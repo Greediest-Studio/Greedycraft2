@@ -1,0 +1,28 @@
+{
+    "name": "守恒合金",
+    "category": "patchouli:ore_category",
+    "icon": "minecraft:book",
+    "sortnum": 0,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "自然生成于$(2)主世界$()的$(3)海洋$()(Ocean)等生物群系的$(5)海底洞穴$()中，替换$(2)海晶石$()生成。$(br2)在获得第一块$(2)水华锭$()后，你可以制作拥有$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%BD%AE%E6%B1%90%E4%B9%8B%E5%8A%9B%EF%BC%88%E5%B7%A5%E5%85%B7%E8%AF%8D%E6%9D%A1%EF%BC%89)潮汐之力$()词条的$(b)水华$(2)匠魂装备$()以获取常驻$(3)水下呼吸$()效果。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/水华矿石)$(2)水华矿石$()",
+            "item": "additions:aqualite_ore"
+        },
+        {
+            "type": "spotlight",
+            "text": "自然生成于$(e)天境$()，最佳生成高度：30<Y<40$(br)推荐使用$(2)钩爪$()在天境浮岛的底部寻找。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/神金矿石)$(2)神金矿石$()\n",
+            "item": "additions:asgardium_ore"
+        },
+        {
+            "type": "spotlight",
+            "text": "自然生成于$(2)主世界$()的$(5)浮云$()结构中(自然生成于Y>200的空中)。$(br)需要使用$(6)挖掘等级$()不小于$(9)工匠(IV)$()的$(2)锹$()才能采集。\n$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/云浮矿石)$(2)云浮矿石$()\n",
+            "item": "additions:aeroite_ore"
+        },
+        {
+            "type": "spotlight",
+            "text": "消耗$(2)陨石$()×$(c)8$()、$(2)星辉锭$()×$(c)4$()，在$(2)熔融固态岩浆$()中通过$(l:guide/guide_fluidfix)$(b)世界内流体合成$()获得。$(br)更多配方详情请查阅JEI。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/)$(2)炽星锭$()\n",
+            "item": "additions:ignite_ingot"
+        }
+    ]
+}

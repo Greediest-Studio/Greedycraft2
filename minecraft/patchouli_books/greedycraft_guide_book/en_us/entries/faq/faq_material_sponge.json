@@ -1,0 +1,13 @@
+{
+    "name": "材料获取-海绵",
+    "category": "patchouli:faq_category",
+    "icon": "minecraft:book",
+    "sortnum": 12,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "",
+            "item": "minecraft:sponge"
+        }
+    ]
+}

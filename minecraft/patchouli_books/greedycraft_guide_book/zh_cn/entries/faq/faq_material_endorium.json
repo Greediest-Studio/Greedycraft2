@@ -1,0 +1,17 @@
+{
+    "name": "材料获取-终末锭",
+    "category": "patchouli:faq_category",
+    "icon": "minecraft:book",
+    "sortnum": 10,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "消耗$(2)原生终末粒$()×$(c)4$()合成。$(br)在$(3)匠魂$()$(2)浇筑台$()上，以$(2)钨锭$()为$(6)铸模$()浇筑$(2)熔融末影$()以获得$(2)原生终末粒$()。$(br2)你可能注意到了$(6)物质实化器$()的复制配方，考虑到$(2)黑曜石触媒$()没有稳定获取途径，并不推荐使用此方法。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/217734.html)$(2)终末锭$()\n"
+        },
+        {
+            "type": "crafting",
+            "text": "$(o)$(c)1440$()$(o)个$(2)钨锭$()$(o)很多？相信我，这才只是开始……",
+            "recipe": "endreborn:items/item_ingot_endorium_2"
+        }
+    ]
+}

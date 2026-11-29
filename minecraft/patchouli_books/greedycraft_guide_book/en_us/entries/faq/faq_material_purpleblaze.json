@@ -1,0 +1,69 @@
+{
+    "name": "材料获取-紫焰粉",
+    "category": "patchouli:faq_category",
+    "icon": "minecraft:book",
+    "sortnum": 7,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "不难发现，贪婪整合包2内的$(5)生物自然生成$()充满$(c)玄学$()，当你尝试在$(c)下界$()寻找自然生成的$(5)紫焰人$()时，结局通常是$(c)一无所获$()。$(br2)通过$(l:guide/guide_compact)压缩合成$()，运气因素可以被彻底排除，在合成第一份$(2)紫焰粉$()后，你可以合成$(2)紫焰人刷怪蛋$()，并通过$(2)套索$()和$(2)生物农场$()刷取$(d)无尽的紫焰粉$()！",
+            "item": "divinerpg:purple_blaze"
+        },
+        {
+            "type": "crafting",
+            "text": "$(m)强娶那个你抽卡求而不得的她$()$(br2)$(6)翻至下一页$()以查看$(3)压缩合成$()的$(2)多方块结构$()，更多信息请查询JEI。",
+            "recipe": "crafttweaker:ct_shaped551238649"
+        },
+        {
+            "type": "multiblock",
+            "text": "$(o)我连制作器的位置都标出来了，是不是很$(m)轮椅$()$(o)贴心？",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "         ",
+                        "         ",
+                        "         ",
+                        "   ABA   ",
+                        "   B B   ",
+                        "   ABA   ",
+                        "         ",
+                        "         ",
+                        "         "
+                    ],
+                    [
+                        "    C    ",
+                        "         ",
+                        "         ",
+                        "   B B   ",
+                        "C       C",
+                        "   B B   ",
+                        "         ",
+                        "         ",
+                        "    C    "
+                    ],
+                    [
+                        "         ",
+                        "         ",
+                        "         ",
+                        "   ABA   ",
+                        "   B0B   ",
+                        "   ABA   ",
+                        "         ",
+                        "         ",
+                        "         "
+                    ]
+                ],
+                "mapping": {
+                    "0": "minecraft:air",
+                    "A": "botania:blazeblock",
+                    "B": "minecraft:lapis_block",
+                    "C": "compactmachines3:fieldprojector"
+                }
+            }
+        },
+        {
+            "type": "text",
+            "text": "注意所有$(2)压缩空间机械制作器$()的朝向应$(5)面向内部$()。$(br2)向$(6)结构投影内$()丢弃$(2)压缩合成表右下角的物品$()($(2)烈焰粉$())以进行合成。"
+        }
+    ]
+}

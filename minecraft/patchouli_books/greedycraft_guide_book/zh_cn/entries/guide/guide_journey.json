@@ -9,12 +9,12 @@
         },
         {
             "type": "multiblock",
-			"text": "如图为必需的召唤台结构，组成方块有血岩 * 13、符文血岩 * 4、血岩柱 * 8、血岩砖 * 21、錾制血岩砖 * 4、方尖碑 * 1、召唤台 * 1",
-			"symmertrical": true,
+            "text": "如图为必需的召唤台结构，组成方块有血岩 * 13、符文血岩 * 4、血岩柱 * 8、血岩砖 * 21、錾制血岩砖 * 4、方尖碑 * 1、召唤台 * 1",
+            "symmertrical": true,
             "multiblock": {
                 "mapping": {
                     "B": "journey:bloodrock",
-					"R": "journey:bloodrune",
+                    "R": "journey:bloodrune",
                     "P": "journey:bloodpillar",
                     "0": "journey:summoningtable",
                     "I": "journey:bloodbricks",
@@ -23,43 +23,43 @@
                 },
                 "pattern": [
                     [
-                    "     ",
-                    " III ",
-                    " III ",
-                    " III ",
-                    "     "
+                        "     ",
+                        " III ",
+                        " III ",
+                        " III ",
+                        "     "
                     ],
                     [
-                    "OI IO",
-                    "II II",
-                    "  C  ",
-                    "II II",
-                    "OI IO"
+                        "OI IO",
+                        "II II",
+                        "  C  ",
+                        "II II",
+                        "OI IO"
                     ],
                     [
-                    "P   P",
-                    "     ",
-                    "     ",
-                    "     ",
-                    "P   P"
+                        "P   P",
+                        "     ",
+                        "     ",
+                        "     ",
+                        "P   P"
                     ],
                     [
-                    "P   P",
-                    "     ",
-                    "  0  ",
-                    "     ",
-                    "P   P"
+                        "P   P",
+                        "     ",
+                        "  0  ",
+                        "     ",
+                        "P   P"
                     ],
                     [
-					" BRB ",
-					"B B B",
-					"RBBBR",
-					"B B B",
-					" BRB "
+                        " BRB ",
+                        "B B B",
+                        "RBBBR",
+                        "B B B",
+                        " BRB "
                     ]
                 ]
             }
-
         }
-    ]
+    ],
+    "sortnum": 11
 }

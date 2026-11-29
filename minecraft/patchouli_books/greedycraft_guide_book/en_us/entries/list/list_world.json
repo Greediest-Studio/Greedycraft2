@@ -2,130 +2,163 @@
     "name": "§2游戏维度图鉴",
     "icon": "minecraft:portal",
     "category": "patchouli:list_category",
-    "pages":[
-    {
-        "type":"text",
-        "text":"在这里你可以找到贪婪2中所有维度，以及各种$(c)传送门$()的$(2)搭建方式"
-    },
-    {
-        "type":"text",
-        "text":"$(c)overworld$(): $(2)主世界$()(dim 0)$(li)$()你一出生就在这里"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)泥土$()*12$(6)水$()*4$(6)暮光宝石$()*1$(6)花$()*12",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"minecraft:dirt",
-                "A":"minecraft:dirt",
-                "B":"minecraft:red_flower",
-                "C":"minecraft:water"
-            },
-            "pattern":[
-                [
-                    "BBBB",
-                    "B  B",
-                    "B  B",
-                    "BBBB"
-                ],
-               [
-                    "0AAA",
-                    "ACCA",
-                    "ACCA",
-                    "AAAA"
-               ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"additions:twilight_gem",
-        "text":"搭建如左图所示多方块结构,将$(6)暮光宝石$()扔进$(6)水$()中即可激活暮色森林传送门$(br)$(c)图中的花可以替换任意种类的花$()$(br)$(c)"
-    },
-    {
-        "type":"multiblock",
-        "text": "如图，你需要$(6)黑曜石$()*14",
-        "symmertrical": true,
-        "multiblock": {
-            "mapping":{
-                "0":"minecraft:obsidian",
-                "A":"minecraft:obsidian"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"minecraft:portal",
-        "link_recipe":true,
-        "text":"$(c)the nether$()$(2)下界$()(Dim -1)$(li)搭建出左图结构，手拿$(6)打火石$()右键此多方块结构即可激活下界传送门$(br)ps:别贪小便宜省四个角的黑曜石，不然打不开的（"
-    },
-    {
-        "type":"spotlight",
-        "item":"minecraft:end_portal_frame",
-        "link_recipe":true,
-        "text":"$(c)the end$(): $()$(2)末地$()(Dim 1)$(li)$()拿着$(6)末影之眼$()右键，跟着末影之眼，找到末地要塞$(li)$()你需要集齐以下$(3)12种$()$(6)末影之眼$()，分别放入$(3)12种$()$(6)末地传送门框架$()中，即可开启末地传送门。$(li)$(4)燋燎之眼$()$(li)$(1)潮汐之眼$()$(li)$(e)雷霆之眼$()$(li)$(2)自然之眼$()$(li)$(7)调谐之眼$()$(li)$(0)混乱之眼$()"
-    },
-    {
-        "type":"text",
-        "text":"续：$(li)$(d)天境之眼$()$(li)$(6)下界之眼$()$(li)$(5)奥秘之眼$()$(li)$(8)渊虚之眼$()$(li)$(3)霜冻之眼$()$(li)$(6)沙丘之眼$()"
-    },
-    {
-        "type":"spotlight",
-        "item":"extrautils2:teleporter:1",
-        "link_recipe":true,
-        "text":"$(c)deep dark$(): $(2)漆黑世界$()(dim -11325)$(li)$()一个全是黑暗的世界，你需要踩在$(6)漆黑之门$()上才能进入，你必须身处光源附近，否则将会受到伤害"
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:key_of_warped_active",
-        "link_recipe":true,
-        "text":"$(c)warped ruin$(): $(2)扭曲遗址$()(Dim 55)$(li)$()你需要用到$(6)激活的深暗之扭曲遗址门钥匙$()右键任意方块即可召唤传送门"
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:creepy_wither_doll",
-        "link_recipe":true,
-        "text":"$(c)the void$(): $(2)虚空之地$()(Dim 100)$(li)$()你需要用到$(6)可怕的凋零玩偶$()，在末地原点（0 0 0 ）处右键，即可直接传送至虚空之地"
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:rng_relinquisher",
-        "link_recipe":true,
-        "text":"$(c)the nowhere$(): $(2)无名之地$()(Dim 101)$(li)你需要用到$(6)随机遗弃器$()在末地原点(0 0 0)右键即可传送至无名之地"
-    },
-    {
-            "type":"multiblock",
-			"text": "如图，你需要$(6)奥数魔力接收器$()*4$(6)元始魔力接收器$()*1$(6)符文托浮架$()*4$(6)虚空种子容器$()*4$(6)元始稳定仪（向上）$()*1$(6)元始稳定仪（向下）$()*1$(6)元始石材$()*12",
-			"symmertrical": true,
+    "pages": [
+        {
+            "type": "text",
+            "text": "本章节的内容旨在简要介绍整合包中$(9)可前往$()的$(6)所有$()$(3)维度$()，以及前往这些维度具体方式。$(br2)条目大致按照$(2)维度ID顺序$()排列，因此$(b)流程相近$()的维度条目可能并不相邻。$(br2)如需获得更多信息，可通过对应维度条目的$(3)底部链接$()快速跳转至$(9)MCMOD$()或$(9)贪婪整合包2wiki$()。"
+        },
+        {
+            "type": "spotlight",
+            "text": "维度：$(a)主世界$()($(c)overworld$())$(br)维度ID：0$(br2)你的贪婪整合包之旅就从这里开始。$(br2)注意$(3)部分模组$()的部分$(5)传送门$()结构$(c)仅能$()在$(a)主世界$()搭建或使用。$(br2)另见：$(br)$(9)MCwiki$()→$(l:https://zh.minecraft.wiki/w/%E4%B8%BB%E4%B8%96%E7%95%8C)$(3)主世界$()",
+            "item": "minecraft:grass",
+            "title": "主世界"
+        },
+        {
+            "type": "spotlight",
+            "item": "randomthings:spectrekey",
+            "link_recipe": true,
+            "text": "维度：$(9)通灵空间$()($(c)spectre$())$(br)维度ID：-343800852$(br2)使用$(6)通灵之钥$()长按右键即可随地传送至$(9)通灵空间$()，右键$(2)通灵核心$()或再次使用以返回原位置。$(br)使用$(2)灵气$()右键$(2)通灵核心$()以升级该空间的高度。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/97434.html)$(3)通灵空间$()"
+        },
+        {
+            "type": "crafting",
+            "text": "$(o)并非逃离现实$()$(br2)$(8)建议阶段$()：$(6)getting_started",
+            "recipe": "randomthings:spectrekey"
+        },
+        {
+            "type": "spotlight",
+            "item": "extrautils2:teleporter:1",
+            "link_recipe": true,
+            "text": "维度：$(l)漆黑世界$()($(c)Deep Dark$())$(br)维度ID：-11325$(br2)踩在$(2)漆黑之门$()上数秒以进入该维度。位于该维度内时，若玩家所处位置$(e)亮度$()过低，则会持续受到伤害。$(br)$(5)暗影矿石$()只会在该维度自然生成。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/139737.html)$(3)漆黑世界$()"
+        },
+        {
+            "type": "crafting",
+            "text": "$(o)其实是一个采矿用维度$(br2)$(8)建议阶段$()：$(6)hardmode",
+            "recipe": "crafttweaker:auto_gen_1921390605"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:portal",
+            "link_recipe": true,
+            "text": "维度：$(c)下界$()($(c)nether$())$(br)维度ID：-1$(br2)\n$(c)the nether$()$(2)下界$()(Dim -1)$(li)搭建出右图结构，手拿$(6)打火石$()右键此多方块结构即可激活下界传送门$(br)ps:别贪小便宜省四个角的黑曜石，不然打不开的（$(br2)另见：$(br)$(9)MCwiki$()→$(l:https://zh.minecraft.wiki/w/%E4%B8%8B%E7%95%8C)$(3)下界$()\n"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)黑曜石$()*14",
+            "symmertrical": true,
             "multiblock": {
-                "mapping":{
-                    "0":"gct_additions:primordial_vis_receiver",
-                    "A":"gct_additions:primordial_stone",
-                    "B":"gct_additions:primordial_portal_holder_up",
-                    "C":"gct_additions:primordial_portal_holder_down",
-                    "D":"gct_additions:void_seed_container",
-                    "E":"gct_additions:arcane_vis_receiver",
-                    "F":"gct_additions:ruin_holder"
+                "mapping": {
+                    "0": "minecraft:obsidian",
+                    "A": "minecraft:obsidian"
                 },
-                "pattern":[
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "additions:twilight_gem",
+            "text": "维度：$(2)暮色森林$()($(c)twilight_forest$())$(br)维度ID：7$(br2)\n建如右图所示多方块结构,将$(6)暮光宝石$()扔进$(6)水$()中即可激活暮色森林传送门$(br)$(c)图中的花可以替换任意种类的花$()$(br)$(c)"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)泥土$()*12$(6)水$()*4$(6)暮光宝石$()*1$(6)花$()*12",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:dirt",
+                    "A": "minecraft:dirt",
+                    "B": "minecraft:red_flower",
+                    "C": "minecraft:water"
+                },
+                "pattern": [
+                    [
+                        "BBBB",
+                        "B  B",
+                        "B  B",
+                        "BBBB"
+                    ],
+                    [
+                        "0AAA",
+                        "ACCA",
+                        "ACCA",
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "text",
+            "text": "续：$(li)$(d)天境之眼$()$(li)$(6)下界之眼$()$(li)$(5)奥秘之眼$()$(li)$(8)渊虚之眼$()$(li)$(3)霜冻之眼$()$(li)$(6)沙丘之眼$()"
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:end_portal_frame",
+            "link_recipe": true,
+            "text": "$(c)the end$(): $()$(2)末地$()(Dim 1)$(li)$()拿着$(6)末影之眼$()右键，跟着末影之眼，找到末地要塞$(li)$()你需要集齐以下$(3)12种$()$(6)末影之眼$()，分别放入$(3)12种$()$(6)末地传送门框架$()中，即可开启末地传送门。$(li)$(4)燋燎之眼$()$(li)$(1)潮汐之眼$()$(li)$(e)雷霆之眼$()$(li)$(2)自然之眼$()$(li)$(7)调谐之眼$()$(li)$(0)混乱之眼$()"
+        },
+        {
+            "type": "spotlight",
+            "item": "additions:ancient_scrab",
+            "link_recipe": true,
+            "text": "$(c)atum$()$(2)阿图姆$()(Dim 17)$(li)右键使用$(6)荒古圣甲虫$()后可以传送到此维度"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "thebetweenlands:swamp_talisman",
+            "link_recipe": true,
+            "text": "$(c)betweenlands$()$(2)交错次元$()(Dim 20)$(li)使用$(6)沼泽护身符$()右击“任意原版树木树苗”即可召唤一颗大树，进入东西南北任意一个传送门即可进入交错次元"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "candymod:teleporter",
+            "text": "$(c)candymod$()$(2)糖果世界$()Dim(23)$(br)吃下$(6)魔法糖果$()即可直接进入糖果世界$()$(br2)$(7)吃货的世界~$()"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "text",
+            "text": "$(c)beside void$()$(2)血腥裂隙$()(Dim 41)$(li)如右图所示，搭建如图所示的多方块结构，完事后，空手右键$(6)元始稳定仪（向上）$()即可开启血腥裂隙"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)奥数魔力接收器$()*4$(6)元始魔力接收器$()*1$(6)符文托浮架$()*4$(6)虚空种子容器$()*4$(6)元始稳定仪（向上）$()*1$(6)元始稳定仪（向下）$()*1$(6)元始石材$()*12",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "gct_mobs:primordial_vis_receiver",
+                    "A": "gct_mobs:primordial_stone",
+                    "B": "gct_mobs:primordial_portal_holder_up",
+                    "C": "gct_mobs:primordial_portal_holder_down",
+                    "D": "gct_mobs:void_seed_container",
+                    "E": "gct_mobs:arcane_vis_receiver",
+                    "F": "gct_mobs:ruin_holder"
+                },
+                "pattern": [
                     [
                         "       ",
                         "       ",
@@ -182,1026 +215,1091 @@
                     ]
                 ]
             }
-    },
-    {
-        "type":"text",
-        "text":"$(c)beside void$()$(2)血腥裂隙$()(Dim 41)$(li)如左图所示，搭建如图所示的多方块结构，完事后，空手右键$(6)元始稳定仪（向上）$()即可开启血腥裂隙"
-    },
-    {
-        "type":"multiblock",
-        "text": "如图，你需要$(6)深空纹石$()*14$(6)深空核心$()*1",
-        "symmertrical": true,
-        "multiblock": {
-            "mapping":{
-                "0":"gct_additions:heavite",
-                "A":"gct_additions:heavite"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
+        },
+        {
+            "type": "spotlight",
+            "item": "botania:twigwand",
+            "link_recipe": true,
+            "text": "$(c)alfheim$()$(2)亚尔夫海姆$()(Dim 42)$(li)搭建出右图结构，正常激活精灵门即可。$(li)精灵门必须面向$(6)南北$()方向，否则无法激活。图中的魔法水晶为渲染错误，实际是盖亚水晶$(li)$(6)注意：$()进入该维度后不会生成返回传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "你需要$(6)彩虹桥方块$()*12$(6)活木$()*8$(6)镶嵌奥里哈刚的梦之木$()*6$(6)盖亚水晶$()*6$(6)固态魔力块$()*4$(6)微光活木$()*3$(6)光子块$()*2$(6)暗影块$()*2$(6)奥利哈刚块$()*2$(6)精灵门核心$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "botania:alfheimportal",
+                    "A": "botania:bifrostperm",
+                    "B": "botania:livingwood",
+                    "C": "gct_mobs:orichalcos_dreamwood",
+                    "D": "botania:pylon[variant=gaia]",
+                    "E": "gct_mobs:mana_block",
+                    "F": "botania:livingwood[variant=glimmering]",
+                    "G": "extrabotany:blockphotonium",
+                    "H": "extrabotany:blockshadowium",
+                    "I": "extrabotany:blockorichalcos"
+                },
+                "pattern": [
+                    [
+                        "     E     ",
+                        "           ",
+                        "           ",
+                        " D       D ",
+                        "           ",
+                        "           ",
+                        "D   BFB   D",
+                        "           ",
+                        "           ",
+                        " D       D ",
+                        "           ",
+                        "           ",
+                        "     E     "
+                    ],
+                    [
+                        "     A     ",
+                        "           ",
+                        "           ",
+                        " A       A ",
+                        "           ",
+                        "           ",
+                        "A  B   B  A",
+                        "           ",
+                        "           ",
+                        " A       A ",
+                        "           ",
+                        "           ",
+                        "     A     "
+                    ],
+                    [
+                        "     A     ",
+                        "           ",
+                        "           ",
+                        " G       H ",
+                        "           ",
+                        "           ",
+                        "I  F   F  I",
+                        "           ",
+                        "           ",
+                        " H       G ",
+                        "           ",
+                        "           ",
+                        "     A     "
+                    ],
+                    [
+                        "     A     ",
+                        "           ",
+                        "           ",
+                        " C       C ",
+                        "           ",
+                        "           ",
+                        "C  B   B  C",
+                        "           ",
+                        "           ",
+                        " C       C ",
+                        "           ",
+                        "           ",
+                        "     A     "
+                    ],
+                    [
+                        "     E     ",
+                        "           ",
+                        "           ",
+                        "           ",
+                        "           ",
+                        "           ",
+                        "    B0B    ",
+                        "           ",
+                        "           ",
+                        "           ",
+                        "           ",
+                        "           ",
+                        "     E     "
+                    ]
                 ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:everheaven",
-        "link_recipe":true,
-        "text":"$(c)everheaven$()$(2)深空之域$()(Dim 78)$(li)搭建出左图结构，手拿$(6)深空核心$()右键此多方块结构（跟打开地狱门一样）即可激活深空之域传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"你需要$(6)彩虹桥方块$()*12$(6)活木$()*8$(6)镶嵌奥里哈刚的梦之木$()*6$(6)盖亚水晶$()*6$(6)固态魔力块$()*4$(6)微光活木$()*3$(6)光子块$()*2$(6)暗影块$()*2$(6)奥利哈刚块$()*2$(6)精灵门核心$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"botania:alfheimportal",
-                "A":"botania:bifrostperm",
-                "B":"botania:livingwood",
-                "C":"gct_additions:orichalcos_dreamwood",
-                "D":"botania:pylon[variant=gaia]",
-                "E":"gct_additions:mana_block",
-                "F":"botania:livingwood[variant=glimmering]",
-                "G":"extrabotany:blockphotonium",
-                "H":"extrabotany:blockshadowium",
-                "I":"extrabotany:blockorichalcos"
-            },
-            "pattern":[
-                [
-                "     E     ",
-                "           ",
-                "           ",
-                " D       D ",
-                "           ",
-                "           ",
-                "D   BFB   D",
-                "           ",
-                "           ",
-                " D       D ",
-                "           ",
-                "           ",
-                "     E     "
+            }
+        },
+        {
+            "type": "spotlight",
+            "text": "维度：$(9)尼福尔海姆$()($(c)nilfheim$())$(br)维度ID：43$(br2)",
+            "item": "gctcore:imaginative_snowball",
+            "title": "尼福尔海姆"
+        },
+        {
+            "type": "multiblock",
+            "text": "",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "     ",
+                        " BCB ",
+                        "     "
+                    ],
+                    [
+                        "     ",
+                        "B   B",
+                        "     "
+                    ],
+                    [
+                        "     ",
+                        "C   C",
+                        "     "
+                    ],
+                    [
+                        "D   D",
+                        "B   B",
+                        "D   D"
+                    ],
+                    [
+                        "A   A",
+                        " B0B ",
+                        "A   A"
+                    ]
                 ],
-                [
-                "     A     ",
-                "           ",
-                "           ",
-                " A       A ",
-                "           ",
-                "           ",
-                "A  B   B  A",
-                "           ",
-                "           ",
-                " A       A ",
-                "           ",
-                "           ",
-                "     A     "
+                "mapping": {
+                    "0": "gctcore:nilfheim_portal_core",
+                    "A": "botaniverse:morepool",
+                    "B": "botaniverse:morewood",
+                    "C": "botaniverse:morewood:4",
+                    "D": "botaniverse:morepylon"
+                }
+            }
+        },
+        {
+            "type": "spotlight",
+            "text": "维度：$(6)约顿海姆$()($(c)jotunheim$())$(br)维度ID：44$(br2)",
+            "item": "gctcore:cloud_sacrificial_eye",
+            "title": "约顿海姆"
+        },
+        {
+            "type": "multiblock",
+            "text": "",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "     ",
+                        " BCB ",
+                        "     "
+                    ],
+                    [
+                        "     ",
+                        "B   B",
+                        "     "
+                    ],
+                    [
+                        "     ",
+                        "C   C",
+                        "     "
+                    ],
+                    [
+                        "D   D",
+                        "B   B",
+                        "D   D"
+                    ],
+                    [
+                        "A   A",
+                        " B0B ",
+                        "A   A"
+                    ]
                 ],
-                [
-                "     A     ",
-                "           ",
-                "           ",
-                " G       H ",
-                "           ",
-                "           ",
-                "I  F   F  I",
-                "           ",
-                "           ",
-                " H       G ",
-                "           ",
-                "           ",
-                "     A     "
-                ],
-                [
-                "     A     ",
-                "           ",
-                "           ",
-                " C       C ",
-                "           ",
-                "           ",
-                "C  B   B  C",
-                "           ",
-                "           ",
-                " C       C ",
-                "           ",
-                "           ",
-                "     A     "
-                ],
-                [
-                "     E     ",
-                "           ",
-                "           ",
-                "           ",
-                "           ",
-                "           ",
-                "    B0B    ",
-                "           ",
-                "           ",
-                "           ",
-                "           ",
-                "           ",
-                "     E     "
-                ]   
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"botania:twigwand",
-        "link_recipe":true,
-        "text":"$(c)alfheim$()$(2)亚尔夫海姆$()(Dim 42)$(li)搭建出左图结构，正常激活精灵门即可。$(li)精灵门必须面向$(6)南北$()方向，否则无法激活。图中的魔法水晶为渲染错误，实际是盖亚水晶$(li)$(6)注意：$()进入该维度后不会生成返回传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)海晶石砖$()*14$(6)亚特兰蒂斯核心$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"minecraft:prismarine[variant=prismarine_bricks]",
-                "A":"minecraft:prismarine[variant=prismarine_bricks]"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
+                "mapping": {
+                    "0": "gctcore:jotunheim_portal_core",
+                    "A": "gctcore:gct_mana_pool",
+                    "B": "gctcore:gct_mana_wood",
+                    "C": "gctcore:gct_mana_wood:3",
+                    "D": "gctcore:gct_mana_pylon"
+                }
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "abyssalcraft:gatewaykey",
+            "link_recipe": true,
+            "text": "$(c)The Abyssal Wastland$()$(2)深渊荒原$()(Dim 50)$(li)使用$(6)门钥匙$()右键任意方块即可召唤深渊荒原传送门"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "abyssalcraft:gatewaykeydl",
+            "link_recipe": true,
+            "text": "$(c)The Dreadlands$()$(2)恐惧之地$()(Dim 51)$(li)使用$(6)阿索拉的恐惧之门钥匙$()右键任意方块即可召唤恐惧之地传送门"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "abyssalcraft:gatewaykeyjzh",
+            "link_recipe": true,
+            "text": "$(c)Omothol$()$(2)奥穆索$()(Dim 52)$(li)使用$(6)查伽洛斯的拉莱耶门钥匙$()右键任意方块即可召唤深渊奥穆索的传送门"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "text",
+            "text": "$(c)The Dark Realm$()$(2)黑暗领域$()(Dim 53)$(li)于奥穆索进行一次$(8)信仰之跃$()跳入虚空，即可进入黑暗领域"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_aby:keyofdark",
+            "link_recipe": true,
+            "text": "$(c)dimdarkerrealm$()$(2)深暗领域$()(Dim 54)$(li)手持$(6)萨多斯的灵魂陨落之钥$()右击任意方块即可召唤深暗领域传送门"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_aby:key_of_warped_active",
+            "link_recipe": true,
+            "text": "$(c)warped ruin$(): $(2)扭曲遗址$()(Dim 55)$(li)$()你需要用到$(6)激活的深暗之扭曲遗址门钥匙$()右键任意方块即可召唤传送门"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "tofucraft:tofustick",
+            "link_recipe": true,
+            "text": "$(c)tofu world$()$(2)豆腐世界$()(Dim 56)$(li)手持$(6)豆腐魔杖$()右键此多方块结构即可开启豆腐世界传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)烤豆腐块$()*14$(6)豆腐魔杖$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "tofucraft:blocktofugrilled",
+                    "A": "tofucraft:blocktofugrilled"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
                 ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:atlantis",
-        "link_recipe":true,
-        "text":"$(c)atlantis$()$(2)亚特兰蒂斯$()(Dim 324987)$(li)搭建出左图结构，手拿$(6)亚特兰蒂斯核心$()右键此多方块结构（跟开地狱门一样）即可激活传送门$()$(br)$(6)亚特兰蒂斯核心$()由$(2)玩家$()击杀$(5)海洋神殿$()的$(c)远古守卫者$()掉落$(br)$(c)传送门结构必须使用海晶石砖，此多方快结构仍能识别！请注意"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图你需要$(6)星辉投影仪$()*1$(6)熏黑大理石$()*4$(6)精致大理石$()*8$(6)星映大理石$()*3$(6)共鸣星杖$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"additions:astral_projector",
-                "A":"astralsorcery:blockblackmarble",
-                "B":"astralsorcery:blockmarble[marbletype=runed]",
-                "C":"gct_additions:astral_portal_core"
-            },
-            "pattern":[
-                [
-                    "ABCBA"
-                ],
-                [
-                    "B   B"
-                ],
-                [
-                    "C   C"
-                ],
-                [
-                    "B   B"
-                ],
-                [
-                    "AB0BA"
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "contenttweaker:malevolent_fruit",
+            "link_recipe": true,
+            "text": "$(c)erebus$()$(2)腐朽之地$()(Dim 66)$(li)食用$(6)恶意果实$()后可以传送到此维度"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_mobs:everheaven",
+            "link_recipe": true,
+            "text": "$(c)everheaven$()$(2)深空之域$()(Dim 78)$(li)搭建出右图结构，手拿$(6)深空核心$()右键此多方块结构（跟打开地狱门一样）即可激活深空之域传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)深空纹石$()*14$(6)深空核心$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "gct_mobs:heavite",
+                    "A": "gct_mobs:heavite"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
                 ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"astralsorcery:itemwand",
-        "link_recipe":true,
-        "text":"$(c)starland$()$(2)永恒星域$()(Dim 80)$(li)搭建如左图所示的多方块结构，在晚上手持$(6)共鸣星杖$()右击中间的$(c)传送门方块$()方可开启传送门$(li)注:在白天进入会直接将玩家传送回主世界，且此传送门为单向传送"
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:door_key_of_orderland",
-        "link_recipe":true,
-        "text":"$(c)orderland$()$(2)秩序之地$()(Dim 102)$(li)使用$(6)守则破坏之秩序之门钥匙$()右键任意方块即可召唤出秩序之地传送门"
-    },
-    {
-        "type":"spotlight",
-        "item":"randomthings:spectrekey",
-        "link_recipe":true,
-        "text":"$(c)spectre$()$(2)通灵口袋$()(Dim -343800852)$(li)使用$(6)通灵之钥$()长按右键即可传送至通灵口袋，这是一个只属于你的口袋空间，你可以随心所欲的做一切你想做的事"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)烤豆腐块$()*14$(6)豆腐魔杖$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"tofucraft:blocktofugrilled",
-                "A":"tofucraft:blocktofugrilled"
-    },
-        "pattern":[
-            [
-                "0AAA"
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "astralsorcery:itemwand",
+            "link_recipe": true,
+            "text": "$(c)starland$()$(2)永恒星域$()(Dim 80)$(li)搭建如右图所示的多方块结构，在晚上手持$(6)共鸣星杖$()右击中间的$(c)传送门方块$()方可开启传送门$(li)注:在白天进入会直接将玩家传送回主世界，且此传送门为单向传送"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图你需要$(6)星辉投影仪$()*1$(6)熏黑大理石$()*4$(6)精致大理石$()*8$(6)星映大理石$()*3$(6)共鸣星杖$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "additions:astral_projector",
+                    "A": "astralsorcery:blockblackmarble",
+                    "B": "astralsorcery:blockmarble[marbletype=runed]",
+                    "C": "gct_mobs:astral_portal_core"
+                },
+                "pattern": [
+                    [
+                        "ABCBA"
+                    ],
+                    [
+                        "B   B"
+                    ],
+                    [
+                        "C   C"
+                    ],
+                    [
+                        "B   B"
+                    ],
+                    [
+                        "AB0BA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_ores:creepy_wither_doll",
+            "link_recipe": true,
+            "text": "$(c)the void$(): $(2)虚空之地$()(Dim 100)$(li)$()你需要用到$(6)可怕的凋零玩偶$()，在末地原点（0 0 0 ）处右键，即可直接传送至虚空之地"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_ores:rng_relinquisher",
+            "link_recipe": true,
+            "text": "$(c)the nowhere$(): $(2)无名之地$()(Dim 101)$(li)你需要用到$(6)随机遗弃器$()在末地原点(0 0 0)右键即可传送至无名之地"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_ores:door_key_of_orderland",
+            "link_recipe": true,
+            "text": "$(c)orderland$()$(2)秩序之地$()(Dim 102)$(li)使用$(6)守则破坏之秩序之门钥匙$()右键任意方块即可召唤出秩序之地传送门"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "additions:order_wand",
+            "link_recipe": true,
+            "text": "$(c)ordercore$()$(2)秩序核心岛$()(Dim 103)$(li)通过解密找到终之秩序石后搭建如图所示多方块结构，使用$(6)秩序嬗变手杖$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)秩序之石$()*13$(6)终之秩序石$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "gct_ores:order_stone_final",
+                    "A": "gct_ores:order_stone"
+                },
+                "pattern": [
+                    [
+                        "AAAA",
+                        "A  A",
+                        "A  A",
+                        "A0AA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "text",
+            "text": "$(c)lostcities$()$(2)失落的城市$()（Dim 111）是一个由废弃城市组成的维度，也是获得$(6)城市保卫者勋章$()的最快方法。下面是前往失落的城市维度的方法。$(br2)$(c)如果你创建世界时是选择的是“失落的城市”或其他带有城市的预设则无法前往！$()$(br2)$(5)请在前往该维度之前准备好搭建返回传送门的材料，返回传送门也是右图但是不会自动生成！$()"
+        },
+        {
+            "type": "multiblock",
+            "text": "搭建完成后右键床即可进入！骷髅头颅可以换成任意头颅。玻璃可以换成任意方块。$(8)(那两个红色的东西是床)",
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:bed[facing=west,occupied=false,part=foot]",
+                    "D": "minecraft:diamond_block",
+                    "S": "minecraft:skull[facing=up]",
+                    "B": "minecraft:bed[facing=west,occupied=false,part=head]",
+                    "G": "minecraft:glass"
+                },
+                "pattern": [
+                    [
+                        " SS ",
+                        "SB0S",
+                        " SS "
+                    ],
+                    [
+                        " GG ",
+                        "GDDG",
+                        " GG "
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "compactmachines3:machine:5",
+            "text": "$(c)CompactMachines$()$(2)压缩空间$()Dim(144)$(br)使用$(6)传送器$()右键$(5)任意大小$()$(6)压缩空间机械$()进入，再次右键即可离开压缩空间"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "minecraft:glowstone",
+            "link_recipe": true,
+            "text": "$(c)Aetherl$()$(2)天境$()(Dim 173)$(li)你需要搭建如图所示多方块结构，再使用$(6)水桶$()右键此多方块结构，即可开启天境传送门$(li)你还可以使用$(6)一键式天境传送门$()来快捷搭建。"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图所示，你需要$(6)萤石$()*14$(6)水桶$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:glowstone",
+                    "A": "minecraft:glowstone"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:twilight_clock",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:eden$()$(2)伊甸$()(Dim 420)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)神圣岩石$()*14$(6)暮光之钟$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "divinerpg:divine_rock",
+                    "A": "divinerpg:divine_rock"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:twilight_clock",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:wildwood$()$(2)原始$()(Dim 421)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)伊甸块$()*14$(6)暮光之钟$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "divinerpg:eden_block",
+                    "A": "divinerpg:eden_block"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:twilight_clock",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:apalachia$()$(2)阿帕拉契亚$()(Dim 422)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)原始块$()*14$(6)暮光之钟$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "divinerpg:wildwood_block",
+                    "A": "divinerpg:wildwood_block"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:twilight_clock",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:skythern$()$(2)冰刺$()(Dim 423)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)阿帕拉契亚块$()*14$(6)暮光之钟$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "divinerpg:apalachia_block",
+                    "A": "divinerpg:apalachia_block"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:twilight_clock",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:mortum$()$(2)黑金$()(Dim 424)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门$(li)进来啦，发现这里是基岩层，下不去吧。还想着怎么破基岩？你把传送门挖了看看"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)冰刺块$()*14$(6)暮光之钟$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "divinerpg:skythern_block",
+                    "A": "divinerpg:skythern_block"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:snow_globe",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:iceka$()$(2)冰晶雪原$()(Dim 425)$(li)你需要搭建如图所示多方块结构，再使用$(6)雪花球$()右键此多方块结构（跟开地狱门一样），即可打开传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)雪$()*14$(6)雪花球$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:snow",
+                    "A": "minecraft:snow"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:arcana_portal_frame",
+            "link_recipe": true,
+            "text": "$(c)divinerpg:arcana$()$(2)秘界$()(Dim 426)$(li)你需要搭建如图所示多方块结构即可开启$(c)秘界传送门$()$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)秘界传送框架$()*12",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "divinerpg:arcana_portal_frame",
+                    "A": "divinerpg:arcana_portal_frame"
+                },
+                "pattern": [
+                    [
+                        " 0AA ",
+                        "A   A",
+                        "A   A",
+                        "A   A",
+                        " AAA "
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "divinerpg:nightmare_bed",
+            "link_recipe": true,
+            "text": "$(c)divingnerpg:vethea$()$(2)梦魇世界$()(Dim 427)$(li)在黑暗环境下右击$(6)梦魇床$()即可进入梦魇世界"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "theaurorian:aurorianportalframebricks",
+            "link_recipe": true,
+            "text": "$(c)theaurorian$()$(2)极光幽境$()(Dim 645)$(li)你需要搭建如图所示多方块结构，再使用$(6)打火石$()右键此多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)极光传送门框架$()*14$(6)打火石$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "theaurorian:aurorianportalframebricks",
+                    "A": "theaurorian:aurorianportalframebricks"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:flamecoin",
+            "link_recipe": true,
+            "text": "$(c)euca$()$(2)桉域$()(Dim 820)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活桉域传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)桉域结界石$()*14$(6)火焰铸币$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:eucaportalframe",
+                    "A": "journey:eucaportalframe"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:darkgem",
+            "link_recipe": true,
+            "text": "$(c)depths$()$(2)噬渊$()(Dim 821)$(li)搭建如图所示多方块结构，再使用$(6)阴暗宝石$()嵌入每个$(6)噬渊结界石$()中即可开启噬渊传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)噬渊结界石$()*12$(6)阴暗宝石$()*12",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:depthsportalframe",
+                    "A": "journey:depthsportalframe"
+                },
+                "pattern": [
+                    [
+                        " 0AA ",
+                        "A   A",
+                        "A   A",
+                        "A   A",
+                        " AAA "
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:flamecoin",
+            "link_recipe": true,
+            "text": "$(c)Charred Fields$()$(2)怒焰石林$()(Dim 822)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)怒焰石林结界石$()*14$(6)火焰铸币$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:boilingportalframe",
+                    "A": "journey:boilingportalframe"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:flamecoin",
+            "link_recipe": true,
+            "text": "$(c)Frozen Lands$()$(2)遗忘冰川$()(Dim 823)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)遗忘冰川结界石$()*14$(6)火焰铸币$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:frozenportalframe",
+                    "A": "journey:frozenportalframe"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:demoniceye",
+            "link_recipe": true,
+            "text": "$(c)corba$()$(2)尘泥沼泽$()(Dim 824)$(li)搭建如图所示多方块结构，再使用$(6)恶魔之眼$()嵌入每个$(6)尘泥沼泽结界石$()中即可开启尘泥沼泽传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)尘泥沼泽结界石$()*12$(6)恶魔之眼$()*12",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:corbaportalframe",
+                    "A": "journey:corbaportalframe"
+                },
+                "pattern": [
+                    [
+                        " 0AA ",
+                        "A   A",
+                        "A   A",
+                        "A   A",
+                        " AAA "
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:flamecoin",
+            "link_recipe": true,
+            "text": "$(c)cloudia$()$(2)苍穹之城$()(Dim 826)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)苍穹之城结界石$()*14$(6)火焰铸币$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:cloudiaportalframe",
+                    "A": "journey:cloudiaportalframe"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:flamecoin",
+            "link_recipe": true,
+            "text": "$(c)terrania$()$(2)迷雾丛林$()(Dim 827)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)迷雾丛林结界石$()*14$(6)火焰铸币$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:terraniaportalframe",
+                    "A": "journey:terraniaportalframe"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "journey:sentryeye",
+            "link_recipe": true,
+            "text": "$(c)senterian$()$(2)黑岩迷宫$()(Dim 829)$(li)搭建如图所示多方块结构，再使用$(6)觉醒之眼$()嵌入每个$(6)黑岩迷宫结界石$()中即可开启黑岩迷宫传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)黑岩迷宫结界石$()*12$(6)觉醒之眼$()*12",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "journey:senterianportalframe",
+                    "A": "journey:senterianportalframe"
+                },
+                "pattern": [
+                    [
+                        " 0AA ",
+                        "A   A",
+                        "A   A",
+                        "A   A",
+                        " AAA "
+                    ]
+                ]
+            }
+        },
+        {
+            "type": "spotlight",
+            "item": "nuclearcraft:wasteland_portal",
+            "text": "找到如右图所示的传送门，站在传送门方块上，即可进入$(2)辐射废土$()世界"
+        },
+        {
+            "type": "image",
+            "images": [
+                "patchouli_books:nc_wastedland.png"
             ],
-            [
-                "A  A"
+            "title": "辐射废土",
+            "text": "$(c)nc_wasteland$()$(2)辐射废土$()Dim(4598)"
+        },
+        {
+            "type": "spotlight",
+            "item": "thaumicaugmentation:augment_caster_rift_energy_storage",
+            "text": "使用一个安装了($(c)充能的$())$(6)元动能量电池$()的$(6)法师护手$()对右图所示的$(2)维度裂缝$()释放$(4)元动能量$()即可打开$(2)虚域$()传送门"
+        },
+        {
+            "type": "image",
+            "images": [
+                "patchouli_books:xuyu.png"
             ],
-            [
-                "A  A"
-            ],
-            [
-                "A  A"
-            ],
-            [
-                "AAAA"
-            ]
-        ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"tofucraft:tofustick",
-        "link_recipe":true,
-        "text":"$(c)tofu world$()$(2)豆腐世界$()(Dim 56)$(li)手持$(6)豆腐魔杖$()右键此多方块结构即可开启豆腐世界传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)极光传送门框架$()*14$(6)打火石$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"theaurorian:aurorianportalframebricks",
-                "A":"theaurorian:aurorianportalframebricks"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
+            "title": "虚域",
+            "text": "$(c)emptiness$()$(2)虚域$()Dim(14676)"
+        },
+        {
+            "type": "spotlight",
+            "item": "contenttweaker:dim_item",
+            "text": "$(2)超平坦世界$()$(c)Dim(114514)$()$(li)在主世界右键进入超平坦世界。这个世界永昼，再次右键离开该维度$(br2)$(2)虚空世界$()$(c)Dim(-114514)$()$(li)在下界右键进入虚空世界。这个世界永夜，再次右键离开该维度"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_mobs:atlantis",
+            "link_recipe": true,
+            "text": "$(c)atlantis$()$(2)亚特兰蒂斯$()(Dim 324987)$(li)搭建出右图结构，手拿$(6)亚特兰蒂斯核心$()右键此多方块结构（跟开地狱门一样）即可激活传送门$()$(br)$(6)亚特兰蒂斯核心$()由$(2)玩家$()击杀$(5)海洋神殿$()的$(c)远古守卫者$()掉落$(br)$(c)传送门结构必须使用海晶石砖，此多方快结构仍能识别！请注意"
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你需要$(6)海晶石砖$()*14$(6)亚特兰蒂斯核心$()*1",
+            "symmertrical": true,
+            "multiblock": {
+                "mapping": {
+                    "0": "minecraft:prismarine[variant=prismarine_bricks]",
+                    "A": "minecraft:prismarine[variant=prismarine_bricks]"
+                },
+                "pattern": [
+                    [
+                        "0AAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "AAAA"
+                    ]
                 ]
-            ]
+            }
         }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"theaurorian:aurorianportalframebricks",
-        "link_recipe":true,
-        "text":"$(c)theaurorian$()$(2)极光幽境$()(Dim 645)$(li)你需要搭建如图所示多方块结构，再使用$(6)打火石$()右键此多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图所示，你需要$(6)萤石$()*14$(6)水桶$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"minecraft:glowstone",
-                "A":"minecraft:glowstone"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"minecraft:glowstone",
-        "link_recipe":true,
-        "text":"$(c)Aetherl$()$(2)天境$()(Dim 173)$(li)你需要搭建如图所示多方块结构，再使用$(6)水桶$()右键此多方块结构，即可开启天境传送门$(li)你还可以使用$(6)一键式天境传送门$()来快捷搭建。"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)雪$()*14$(6)雪花球$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"minecraft:snow",
-                "A":"minecraft:snow"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:snow_globe",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:iceka$()$(2)冰晶雪原$()(Dim 425)$(li)你需要搭建如图所示多方块结构，再使用$(6)雪花球$()右键此多方块结构（跟开地狱门一样），即可打开传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)紫月石砖$()*14$(6)热烈点火器$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"blue_skies:lunar_stonebrick",
-                "A":"blue_skies:lunar_stonebrick"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"blue_skies:zeal_lighter",
-        "link_recipe":true,
-        "text":"$(c)everdawn$()$(2)恒晓之地$()(Dim 77)$(li)你需要搭建如图所示多方块结构，再使用$(6)热烈点火器$()右键此多方块结构（跟开地狱门一样），即可打开传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)天蓝石砖$()*14$(6)热烈点火器$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"blue_skies:turquoise_stonebrick",
-                "A":"blue_skies:turquoise_stonebrick"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"blue_skies:zeal_lighter",
-        "link_recipe":true,
-        "text":"$(c)everdawn$()$(2)永昼之地$()(Dim 77)$(li)你需要搭建如图所示多方块结构，再使用$(6)热烈点火器$()右键此多方块结构（跟开地狱门一样），即可打开传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)秘界传送框架$()*12",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"divinerpg:arcana_portal_frame",
-                "A":"divinerpg:arcana_portal_frame"
-            },
-            "pattern":[
-                [
-                    " 0AA ",
-                    "A   A",
-                    "A   A",
-                    "A   A",
-                    " AAA "
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:arcana_portal_frame",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:arcana$()$(2)秘界$()(Dim 426)$(li)你需要搭建如图所示多方块结构即可开启$(c)秘界传送门$()$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)桉域结界石$()*14$(6)火焰铸币$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:eucaportalframe",
-                "A":"journey:eucaportalframe"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:flamecoin",
-        "link_recipe":true,
-        "text":"$(c)euca$()$(2)桉域$()(Dim 820)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活桉域传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)噬渊结界石$()*12$(6)阴暗宝石$()*12",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:depthsportalframe",
-                "A":"journey:depthsportalframe"
-            },
-            "pattern":[
-                [
-                    " 0AA ",
-                    "A   A",
-                    "A   A",
-                    "A   A",
-                    " AAA "
-                ]
-            ]
-        }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:darkgem",
-        "link_recipe":true,
-        "text":"$(c)depths$()$(2)噬渊$()(Dim 821)$(li)搭建如图所示多方块结构，再使用$(6)阴暗宝石$()嵌入每个$(6)噬渊结界石$()中即可开启噬渊传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)尘泥沼泽结界石$()*12$(6)恶魔之眼$()*12",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:corbaportalframe",
-                "A":"journey:corbaportalframe"
-            },
-            "pattern":[
-                [
-                    " 0AA ",
-                    "A   A",
-                    "A   A",
-                    "A   A",
-                    " AAA "
-                ]
-            ]
-        }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:demoniceye",
-        "link_recipe":true,
-        "text":"$(c)corba$()$(2)尘泥沼泽$()(Dim 824)$(li)搭建如图所示多方块结构，再使用$(6)恶魔之眼$()嵌入每个$(6)尘泥沼泽结界石$()中即可开启尘泥沼泽传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)迷雾丛林结界石$()*14$(6)火焰铸币$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:terraniaportalframe",
-                "A":"journey:terraniaportalframe"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:flamecoin",
-        "link_recipe":true,
-        "text":"$(c)terrania$()$(2)迷雾丛林$()(Dim 827)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)怒焰石林结界石$()*14$(6)火焰铸币$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:boilingportalframe",
-                "A":"journey:boilingportalframe"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:flamecoin",
-        "link_recipe":true,
-        "text":"$(c)Charred Fields$()$(2)怒焰石林$()(Dim 822)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)苍穹之城结界石$()*14$(6)火焰铸币$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:cloudiaportalframe",
-                "A":"journey:cloudiaportalframe"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:flamecoin",
-        "link_recipe":true,
-        "text":"$(c)cloudia$()$(2)苍穹之城$()(Dim 826)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)遗忘冰川结界石$()*14$(6)火焰铸币$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:frozenportalframe",
-                "A":"journey:frozenportalframe"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:flamecoin",
-        "link_recipe":true,
-        "text":"$(c)Frozen Lands$()$(2)遗忘冰川$()(Dim 823)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)神圣岩石$()*14$(6)暮光之钟$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"divinerpg:divine_rock",
-                "A":"divinerpg:divine_rock"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:twilight_clock",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:eden$()$(2)伊甸$()(Dim 420)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)伊甸块$()*14$(6)暮光之钟$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"divinerpg:eden_block",
-                "A":"divinerpg:eden_block"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:twilight_clock",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:wildwood$()$(2)原始$()(Dim 421)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)原始块$()*14$(6)暮光之钟$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"divinerpg:wildwood_block",
-                "A":"divinerpg:wildwood_block"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:twilight_clock",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:apalachia$()$(2)阿帕拉契亚$()(Dim 422)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)阿帕拉契亚块$()*14$(6)暮光之钟$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"divinerpg:apalachia_block",
-                "A":"divinerpg:apalachia_block"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:twilight_clock",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:skythern$()$(2)冰刺$()(Dim 423)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)冰刺块$()*14$(6)暮光之钟$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"divinerpg:skythern_block",
-                "A":"divinerpg:skythern_block"
-            },
-            "pattern":[
-                [
-                    "0AAA"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "A  A"
-                ],
-                [
-                    "AAAA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:twilight_clock",
-        "link_recipe":true,
-        "text":"$(c)divinerpg:mortum$()$(2)黑金$()(Dim 424)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门$(li)进来啦，发现这里是基岩层，下不去吧。还想着怎么破基岩？你把传送门挖了看看"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)黑岩迷宫结界石$()*12$(6)觉醒之眼$()*12",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"journey:senterianportalframe",
-                "A":"journey:senterianportalframe"
-            },
-            "pattern":[
-                [
-                    " 0AA ",
-                    "A   A",
-                    "A   A",
-                    "A   A",
-                    " AAA "
-                ]
-            ]
-        }
-
-    },
-    {
-        "type":"spotlight",
-        "item":"journey:sentryeye",
-        "link_recipe":true,
-        "text":"$(c)senterian$()$(2)黑岩迷宫$()(Dim 829)$(li)搭建如图所示多方块结构，再使用$(6)觉醒之眼$()嵌入每个$(6)黑岩迷宫结界石$()中即可开启黑岩迷宫传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
-    },
-    {
-        "type": "multiblock",
-        "text": "搭建完成后右键床即可进入！骷髅头颅可以换成任意头颅。玻璃可以换成任意方块。$(8)(那两个红色的东西是床)",
-         "multiblock": {
-             "mapping": {
-                 "D": "minecraft:diamond_block",
-                 "S": "minecraft:skull[facing=up]",
-                 "B": "minecraft:bed[facing=west,occupied=false,part=head]",
-                 "0": "minecraft:bed[facing=west,occupied=false,part=foot]",
-                 "G": "minecraft:glass"
-             },
-             "pattern": [
-                [
-                 " SS ",
-                 "SB0S",
-                 " SS "
-                ],
-                [
-                 " GG ",
-                 "GDDG",
-                 " GG "
-                ]
-             ]
-         }
-     },
-     {
-        "type": "text",
-        "text": "$(c)lostcities$()$(2)失落的城市$()（Dim 111）是一个由废弃城市组成的维度，也是获得$(6)城市保卫者勋章$()的最快方法。下面是前往失落的城市维度的方法。$(br2)$(c)如果你创建世界时是选择的是“失落的城市”或其他带有城市的预设则无法前往！$()$(br2)$(5)请在前往该维度之前准备好搭建返回传送门的材料，返回传送门也是右图但是不会自动生成！$()"
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_additions:keyofdark",
-        "link_recipe":true,
-        "text":"$(c)dimdarkerrealm$()$(2)深暗领域$()(Dim 54)$(li)手持$(6)萨多斯的灵魂陨落之钥$()右击任意方块即可召唤深暗领域传送门"
-    },
-    {
-        "type":"spotlight",
-        "item":"divinerpg:nightmare_bed",
-        "link_recipe":true,
-        "text":"$(c)divingnerpg:vethea$()$(2)梦魇世界$()(Dim 427)$(li)在黑暗环境下右击$(6)梦魇床$()即可进入梦魇世界"
-    },
-    {
-        "type":"spotlight",
-        "item":"thebetweenlands:swamp_talisman",
-        "link_recipe":true,
-        "text":"$(c)betweenlands$()$(2)交错次元$()(Dim 20)$(li)使用$(6)沼泽护身符$()右击“任意原版树木树苗”即可召唤一颗大树，进入东西南北任意一个传送门即可进入交错次元"
-    },
-    {
-        "type":"spotlight",
-        "item":"abyssalcraft:gatewaykey",
-        "link_recipe":true,
-        "text":"$(c)The Abyssal Wastland$()$(2)深渊荒原$()(Dim 50)$(li)使用$(6)门钥匙$()右键任意方块即可召唤深渊荒原传送门"
-    },
-    {
-        "type":"spotlight",
-        "item":"abyssalcraft:gatewaykeydl",
-        "link_recipe":true,
-        "text":"$(c)The Dreadlands$()$(2)恐惧之地$()(Dim 51)$(li)使用$(6)阿索拉的恐惧之门钥匙$()右键任意方块即可召唤恐惧之地传送门"
-    },
-    {
-        "type":"spotlight",
-        "item":"abyssalcraft:gatewaykeyjzh",
-        "link_recipe":true,
-        "text":"$(c)Omothol$()$(2)奥穆索$()(Dim 52)$(li)使用$(6)查伽洛斯的拉莱耶门钥匙$()右键任意方块即可召唤深渊奥穆索的传送门"
-    },
-    {
-        "type":"text",
-        "text":"$(c)The Dark Realm$()$(2)黑暗领域$()(Dim 53)$(li)于奥穆索进行一次$(8)信仰之跃$()跳入虚空，即可进入黑暗领域"
-    },
-    {
-        "type":"spotlight",
-        "item":"candymod:teleporter",
-        "text":"$(c)candymod$()$(2)糖果世界$()Dim(23)$(br)吃下$(6)魔法糖果$()即可直接进入糖果世界$()$(br2)$(7)吃货的世界~$()"
-    },
-    {
-        "type":"image",
-        "images":["patchouli_books:xuyu.png"],
-        "title":"虚域",
-        "text":"$(c)emptiness$()$(2)虚域$()Dim(14676)"
-    },
-    {
-        "type":"spotlight",
-        "item":"thaumicaugmentation:augment_caster_rift_energy_storage",
-        "text":"使用一个安装了($(c)充能的$())$(6)元动能量电池$()的$(6)法师护手$()对左图所示的$(2)维度裂缝$()释放$(4)元动能量$()即可打开$(2)虚域$()传送门"
-    },
-    {
-        "type":"image",
-        "images":["patchouli_books:nc_wastedland.png"],
-        "title":"辐射废土",
-        "text":"$(c)nc_wasteland$()$(2)辐射废土$()Dim(4598)"
-    },
-    {
-        "type":"spotlight",
-        "item":"nuclearcraft:wasteland_portal",
-        "text":"找到如左图所示的传送门，站在传送门方块上，即可进入$(2)辐射废土$()世界"
-    },
-    {
-        "type":"spotlight",
-        "item":"contenttweaker:dim_item",
-        "text":"$(2)超平坦世界$()$(c)Dim(114514)$()$(li)在主世界右键进入超平坦世界。这个世界永昼，再次右键离开该维度$(br2)$(2)虚空世界$()$(c)Dim(-114514)$()$(li)在下界右键进入虚空世界。这个世界永夜，再次右键离开该维度"
-    },
-    {
-        "type":"spotlight",
-        "item":"compactmachines3:machine:5",
-        "text":"$(c)CompactMachines$()$(2)压缩空间$()Dim(144)$(br)使用$(6)传送器$()右键$(5)任意大小$()$(6)压缩空间机械$()进入，再次右键即可离开压缩空间"
-    },
-    {
-        "type":"multiblock",
-        "text":"如图，你需要$(6)秩序之石$()*13$(6)终之秩序石$()*1",
-        "symmertrical":true,
-        "multiblock":{
-            "mapping":{
-                "0":"gct_additions:order_stone_final",
-                "A":"gct_additions:order_stone"
-            },
-            "pattern":[
-                [
-                    "AAAA",
-                    "A  A",
-                    "A  A",
-                    "A0AA"
-                ]
-            ]
-        }
-    },
-    {
-        "type":"spotlight",
-        "item":"additions:order_wand",
-        "link_recipe":true,
-        "text":"$(c)ordercore$()$(2)秩序核心岛$()(Dim 103)$(li)通过解密找到终之秩序石后搭建如图所示多方块结构，使用$(6)秩序嬗变手杖$()右键多方块结构即可激活传送门"
-    },
-    {
-        "type":"spotlight",
-        "item":"contenttweaker:malevolent_fruit",
-        "link_recipe":true,
-        "text":"$(c)erebus$()$(2)腐朽之地$()(Dim 66)$(li)食用$(6)恶意果实$()后可以传送到此维度"
-    },
-    {
-        "type":"spotlight",
-        "item":"additions:ancient_scrab",
-        "link_recipe":true,
-        "text":"$(c)atum$()$(2)阿图姆$()(Dim 17)$(li)右键使用$(6)荒古圣甲虫$()后可以传送到此维度"
-    }
-]
+    ],
+    "sortnum": 1
 }

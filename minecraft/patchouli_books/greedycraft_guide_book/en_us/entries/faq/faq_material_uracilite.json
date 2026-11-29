@@ -1,0 +1,13 @@
+{
+    "name": "材料获取-尿嘧锭",
+    "category": "patchouli:faq_category",
+    "icon": "minecraft:book",
+    "sortnum": 8,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "通过在$(3)热力膨胀$()的$(2)感应炉$()中与$(2)钻石粉$()一同烧炼$(6)任意基因金属$()($(6)metalGene$())，有$(c)2%$()的基础概率作为$(d)副产物$()获得。$(br2)为感应炉安装$(2)升级:辅助筛子装置$()以提升$(3)尿嘧锭$()产出的概率。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/尿嘧锭)$(2)尿嘧锭$()\n",
+            "item": "additions:uracilite_ingot"
+        }
+    ]
+}
