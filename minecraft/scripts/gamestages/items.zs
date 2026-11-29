@@ -2579,7 +2579,31 @@ GameStagesUtil.stageDeepDream.addIngredients([
     <ore:blockDubhe>,
     <ore:nuggetDubhe>,
     <ore:dustDubhe>,
-    <additions:crimson_fabric_enhanced>
+    <additions:crimson_fabric_enhanced>,
+    <ore:ingotSpringium>,
+    <ore:blockSpringium>,
+    <ore:nuggetSpringium>,
+    <ore:dustSpringium>,
+    <ore:plateSpringium>,
+    <ore:ingotSummerium>,
+    <ore:blockSummerium>,
+    <ore:nuggetSummerium>,
+    <ore:dustSummerium>,
+    <ore:plateSummerium>,
+    <ore:ingotAutumnium>,
+    <ore:blockAutumnium>,
+    <ore:nuggetAutumnium>,
+    <ore:dustAutumnium>,
+    <ore:plateAutumnium>,
+    <ore:ingotWinterium>,
+    <ore:blockWinterium>,
+    <ore:nuggetWinterium>,
+    <ore:dustWinterium>,
+    <ore:plateWinterium>,
+    <ore:gemPhantasm>,
+    <ore:dustPhantasm>,
+    <ore:blockPhantasm>,
+    <ore:nuggetPhantasm>
 ], false);
 
 GameStagesUtil.stageWakeUp.addIngredients([
@@ -2683,7 +2707,12 @@ GameStagesUtil.stageWakeUp.addIngredients([
     <ore:gemAlkaid>,
     <ore:blockAlkaid>,
     <ore:nuggetAlkaid>,
-    <ore:dustAlkaid>
+    <ore:dustAlkaid>,
+    <ore:ingotSeasonite>,
+    <ore:blockSeasonite>,
+    <ore:nuggetSeasonite>,
+    <ore:dustSeasonite>,
+    <ore:plateSeasonite>
 ], false);
 
 GameStagesUtil.stageMindShock.addIngredients([

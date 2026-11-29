@@ -91,6 +91,17 @@ events.onEntityLivingHurt(function(event as EntityLivingHurtEvent) {
         }
     }
 
+    // Aer Whale King Boss Modifier
+    if (!isNull(event.damageSource.getTrueSource()) && event.damageSource.getTrueSource() instanceof IPlayer && !isNull(entity.definition)) {
+        var player as IPlayer = event.damageSource.getTrueSource();
+        if (entity.definition.id == "lost_aether:king_aerwhale" && player.difficulty >= 6000.0d) {
+            if (!player.onGround()) {
+                event.amount = 0.0f;
+                player.sendChat("§e你需要在地面上才能对帝王云鲸造成伤害！");
+            }
+        } 
+    }
+
     if (isNull(entity) || !entity instanceof IPlayer) {
         return;
     }
