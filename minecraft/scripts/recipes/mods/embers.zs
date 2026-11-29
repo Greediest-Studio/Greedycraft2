@@ -85,7 +85,7 @@ Alchemy.add(<additions:nefrathite_ingot> * 2, [
 });
 
 Alchemy.add(<gctcore:cloud_sacrificial_eye>, [
-    <iceandfire:cyclops_eye>,
+    <iceandfire:cyclops_eye>.withTag({}),
     <ore:blockGravitite>,
     <additions:king_whale_pearl>,
     <ore:blockGravitite>,
