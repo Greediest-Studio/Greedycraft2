@@ -86,6 +86,7 @@ for fuel in fuelList {
         .addRecipeTooltip("§e为冶炼炉提供" + fuelList[fuel] + "点末影能量")
         .setMaxThreads(1)
         .setThreadName("能量输入模块")
+        .setJEICategory("fuel", "§3LV2 - 末影冶炼炉 - 燃料")
         .build();
 }
 
@@ -113,6 +114,7 @@ function addEndForgeRecipe(output as IItemStack, inputs as IIngredient[], energy
     });
     recipe.addRecipeTooltip("§a需要" + energy + "点末影能量");
     recipe.setThreadName("末影锻造模块");
+    recipe.setJEICategory("recipe", "§3LV2 - 末影冶炼炉 - 末影锻造");
     recipe.build();
 }
 
@@ -122,7 +124,31 @@ MMEvents.onMachinePreTick("end_forge", function(event as MachineTickEvent) {
     }
 });
 
-addEndForgeRecipe(<additions:endest_steel_ingot>, [<ore:ingotDarkice> * 2, <ore:ingotEnderite> * 2, <ore:dustEnderium> * 2], 200, 400);
-addEndForgeRecipe(<additions:ender_light>, [<ore:ingotEndestSteel> * 2, <ore:dustDraconiumChaotic> * 9, <moretcon:repitem:2> * 2], 300, 600);
-addEndForgeRecipe(<additions:enderite_ingot>, [<ore:gemResonantDebris> * 3, <ore:dustIridium> * 4], 40, 80);
-addEndForgeRecipe(<endexpansion:plate>, [<ore:ingotEnderiron> * 3, <ore:dustUru> * 2], 50, 100);
+addEndForgeRecipe(<additions:endest_steel_ingot>, [
+    <ore:ingotDarkice> * 2,
+    <ore:ingotEnderite> * 2,
+    <ore:dustEnderium> * 2
+], 200, 400);
+
+addEndForgeRecipe(<additions:ender_light>, [
+    <ore:ingotEndestSteel> * 2,
+    <ore:dustDraconiumChaotic> * 9,
+    <moretcon:compositeenderexamite> * 2
+], 300, 600);
+
+addEndForgeRecipe(<additions:enderite_ingot>, [
+    <ore:gemResonantDebris> * 3,
+    <ore:dustIridium> * 4
+], 40, 80);
+
+addEndForgeRecipe(<endexpansion:plate>, [
+    <ore:ingotEnderiron> * 3,
+    <ore:dustUru> * 2
+], 50, 100);
+
+addEndForgeRecipe(<betterendforge:terminite_ingot> * 2, [
+    <gct_additions:shalloite> * 3,
+    <ore:ingotEndorium> * 4,
+    <ore:ingotSoularium> * 2,
+    <ore:dustGhostMetal> * 2
+], 400, 400);

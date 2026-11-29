@@ -21,7 +21,6 @@ import mods.jei.JEI;
 
 MachineModifier.setMaxThreads("nuclear_bomb_reactor", 1);
 MachineModifier.setMaxParallelism("nuclear_bomb_reactor", 65536);
-MachineModifier.setInternalParallelism("nuclear_bomb_reactor", 1);
 
 MMEvents.onControllerGUIRender("nuclear_bomb_reactor", function(event as ControllerGUIRenderEvent) {
     var info as string[] = ["§a///重型核爆反应釜控制面板///", "§a机器名称：§eLV5 - 重型核爆反应釜"];
@@ -29,28 +28,28 @@ MMEvents.onControllerGUIRender("nuclear_bomb_reactor", function(event as Control
 });
 
 val nuclearBombList as int[IItemStack] = {
-    <trinity:bomb_u233> : 1300,
-    <trinity:bomb_u235> : 1080,
-    <trinity:bomb_np237> : 800,
-    <trinity:bomb_pu239> : 1400,
-    <trinity:bomb_am242> : 1720,
-    <trinity:bomb_cm247> : 1240,
-    <trinity:bomb_bk248> : 1220,
-    <trinity:bomb_cf249> : 1940,
-    <trinity:bomb_cf251> : 2020,
-    <trinity:bomb_cf253> : 2200,
-    <trinity:bomb_es254> : 2360,
-    <trinity:salted_bomb_u233> : 1300,
-    <trinity:salted_bomb_u235> : 1080,
-    <trinity:salted_bomb_np237> : 800,
-    <trinity:salted_bomb_pu239> : 1400,
-    <trinity:salted_bomb_am242> : 1720,
-    <trinity:salted_bomb_cm247> : 1240,
-    <trinity:salted_bomb_bk248> : 1220,
-    <trinity:salted_bomb_cf249> : 1940,
-    <trinity:salted_bomb_cf251> : 2020,
-    <trinity:salted_bomb_cf253> : 2200,
-    <trinity:salted_bomb_es254> : 2360
+    <trinity:bomb_u233> : 13000,
+    <trinity:bomb_u235> : 10800,
+    <trinity:bomb_np237> : 8000,
+    <trinity:bomb_pu239> : 14000,
+    <trinity:bomb_am242> : 17200,
+    <trinity:bomb_cm247> : 12400,
+    <trinity:bomb_bk248> : 12200,
+    <trinity:bomb_cf249> : 19400,
+    <trinity:bomb_cf251> : 20200,
+    <trinity:bomb_cf253> : 22000,
+    <trinity:bomb_es254> : 23600,
+    <trinity:salted_bomb_u233> : 13000,
+    <trinity:salted_bomb_u235> : 10800,
+    <trinity:salted_bomb_np237> : 8000,
+    <trinity:salted_bomb_pu239> : 14000,
+    <trinity:salted_bomb_am242> : 17200,
+    <trinity:salted_bomb_cm247> : 12400,
+    <trinity:salted_bomb_bk248> : 12200,
+    <trinity:salted_bomb_cf249> : 19400,
+    <trinity:salted_bomb_cf251> : 20200,
+    <trinity:salted_bomb_cf253> : 22000,
+    <trinity:salted_bomb_es254> : 23600
 };
 
 for bomb in nuclearBombList.keys {

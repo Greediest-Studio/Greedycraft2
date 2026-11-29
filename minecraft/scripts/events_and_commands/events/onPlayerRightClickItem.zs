@@ -34,6 +34,7 @@ import crafttweaker.world.IWorld;
 
 import mods.contenttweaker.World;
 import mods.ctutils.utils.Math;
+import mods.gctweaker.oreOutput;
 
 import mods.zenutils.ICatenationBuilder;
 
@@ -69,12 +70,28 @@ if (!isNull(event.item) && !event.world.isRemote()) {
     //Store the dimension ID in the item tag
     if (isNull(event.item)) return;
     if (event.item.definition.id == "additions:modular_dimensional_magnifier" && event.hand == "MAIN_HAND") {
-        if (!player.isSneaking) {
-            event.item.mutable().updateTag({dim : event.world.dimension as int, display: {Lore: ["§a当前已绑定维度：§9" ~ event.world.getDimensionType() ~ "§a(ID:§9" ~ event.world.dimension ~ "§a)"], Name: "§1维度放大镜(已绑定至" ~ event.world.getDimensionType() ~ ")"}});
-            event.player.sendChat("§a已将当前维度ID存储在放大镜中！");
+        if (!event.player.isSneaking) {
+            if (isNull(event.item.tag) || isNull(event.item.tag.mode) || event.item.tag.mode == 0) {
+                if (isNull(event.item.tag.dim) || event.item.tag.dim != [event.world.dimension]) {
+                    event.item.mutable().updateTag({mode: 0,dim : [event.world.dimension], display: {Lore: ["§a已绑定维度：§9" ~ oreOutput.getdimName(event.world.dimension) ~ "§a(ID:§9" ~ event.world.dimension ~ "§a)"], Name: "§1维度放大镜(已绑定至" ~ oreOutput.getdimName(event.world.dimension) ~ ")"}});
+                    event.player.sendChat("§a已将当前维度ID存储在放大镜中！");
+                } else 
+                if (event.item.tag.dim != [] as int[] && event.item.tag.dim == [event.world.dimension]) {
+                    event.item.mutable().updateTag({mode: 0, dim: [], display: {Lore: [], Name: "§1维度放大镜(绑定模式)"}});
+                    event.player.sendChat("§a绑定数据已清除！");
+                }
+            } else if (event.item.tag.mode == 1) {
+                event.item.mutable().updateTag({mode: 1, dim: [], display: {Lore: [], Name: "§1维度放大镜(复制粘贴模式)"}});
+                event.player.sendChat("§a复制数据已清除！");
+            }
         } else {
-            event.item.mutable().updateTag({display: {Lore: [], Name: "§1维度放大镜(未绑定)"}});
-            event.player.sendChat("§a绑定数据已清除！");
+            if (isNull(event.item.tag) || isNull(event.item.tag.mode) || event.item.tag.mode == 1) {
+                event.item.mutable().updateTag({mode: 0, dim: [], display: {Name: "§1维度放大镜(绑定模式)"}});
+                player.sendChat("§c已切换至绑定模式，右键绑定/解绑维度");
+            } else {
+                event.item.mutable().updateTag({mode: 1, dim: [], display: {Name: "§1维度放大镜(复制粘贴模式)"}});
+                player.sendChat("§c已切换至复制粘贴模式，右键时空相位采掘机复制/粘贴配置");
+            }
         }
     }
 
@@ -281,24 +298,29 @@ if (!isNull(event.item) && !event.world.isRemote()) {
 
 
     //Back Trait
-    if (isNull(event.item)) return;
+    if (isNull(event.item)) {
+        return;
+    }
     if (TicTool.hasTrait(event.item, "back") && event.hand == "MAIN_HAND") {
         var tool as IItemStack = event.item;
         var player as IPlayer = event.player;
-        if (!isNull(tool.tag.back) && player.isSneaking) {
-            var x as double = tool.tag.back.x as double;
-            var y as double = tool.tag.back.y as double;
-            var z as double = tool.tag.back.z as double;
-            var dimension as int = tool.tag.back.dimension as int;
-            tool.mutable().updateTag({back : {dim : 1919810}});
-            if (dimension != 1919810) {
-                server.commandManager.executeCommandSilent(server, "forge setdimension " + player.name + " " + dimension as string + " " + x as string + " " + y as string + " " + z as string);
-                player.sendChat("§e已回溯到死亡点！§r");
+        if (player.isSneaking) {
+            if (!isNull(tool.tag) && !isNull(tool.tag.back) && (!isNull(tool.tag.back.dim) || !isNull(tool.tag.back.dimension)) && !isNull(tool.tag.back.x) && !isNull(tool.tag.back.y) && !isNull(tool.tag.back.z)) {
+                var dimTag as IData = !isNull(tool.tag.back.dim) ? tool.tag.back.dim : tool.tag.back.dimension;
+                var dimension as int = dimTag as int;
+                if (dimension != 1919810) {
+                    var x as double = tool.tag.back.x as double;
+                    var y as double = tool.tag.back.y as double;
+                    var z as double = tool.tag.back.z as double;
+                    tool.mutable().updateTag({back : {dim : 1919810}});
+                    server.commandManager.executeCommandSilent(server, "forge setdimension " + player.name + " " + dimension as string + " " + x as string + " " + y as string + " " + z as string);
+                    player.sendChat("§e已回溯到死亡点！§r");
+                } else {
+                    player.sendChat("§c没有死亡点数据！§r");
+                }
             } else {
                 player.sendChat("§c没有死亡点数据！§r");
             }
-        } else if (player.isSneaking) {
-            player.sendChat("§c没有死亡点数据！§r");
         }
     }
 
@@ -313,25 +335,25 @@ if (!isNull(event.item) && !event.world.isRemote()) {
         } else if (randomInt <= 30) {
             player.give(<additions:mythsteel_ingot> * 4);
         } else if (randomInt <= 42) {
-            player.give(<gct_mobs:botanical_soul> * 5);
+            player.give(<gct_additions:botanical_soul> * 5);
         } else if (randomInt <= 52) {
             player.give(<extrabotany:material:1> * 3);
         } else if (randomInt <= 62) {
-            player.give(<gct_mobs:botanical_ingot> * 3);
+            player.give(<gct_additions:botanical_ingot> * 3);
         } else if (randomInt <= 70) {
-            player.give(<gct_mobs:dandelionium_ingot> * 5);
+            player.give(<gct_additions:dandelionium_ingot> * 5);
         } else if (randomInt <= 78) {
-            player.give(<gct_mobs:carnationium_ingot> * 5);
+            player.give(<gct_additions:carnationium_ingot> * 5);
         } else if (randomInt <= 86) {
-            player.give(<gct_mobs:rosium_ingot> * 5);
+            player.give(<gct_additions:rosium_ingot> * 5);
         } else if (randomInt <= 94) {
-            player.give(<gct_mobs:begonium_ingot> * 5);
+            player.give(<gct_additions:begonium_ingot> * 5);
         } else if (randomInt <= 102) {
-            player.give(<gct_mobs:myosotisium_ingot> * 5);
+            player.give(<gct_additions:myosotisium_ingot> * 5);
         } else if (randomInt <= 110) {
-            player.give(<gct_mobs:chrysanthemium_ingot> * 5);
+            player.give(<gct_additions:chrysanthemium_ingot> * 5);
         } else if (randomInt <= 116) {
-            player.give(<gct_mobs:gaia_heart> * 2);
+            player.give(<gct_additions:gaia_heart> * 2);
         } else if (randomInt <= 122) {
             player.give(<extrabotany:material:6> * 2);
         } else {

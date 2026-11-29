@@ -48,6 +48,10 @@ MachineModifier.addCoreThread("loot_creater", FactoryRecipeThread.createCoreThre
     .addRecipe("essence_generation_essenceNonenium")
 );
 
+MachineModifier.addCoreThread("loot_creater", FactoryRecipeThread.createCoreThread("流体产出模块")
+    .addRecipe("liquid_output_legendite")
+);
+
 $expand IMachineController$getEssence() as long {
     if (!isNull(this.customData.essence)) {
         return this.customData.essence as long;
@@ -68,12 +72,48 @@ $expand IMachineController$removeEssence(amount as long) {
     this.setEssence(this.getEssence() - amount as long);
 }
 
+$expand IMachineController$getLegendCount() as long {
+    if (!isNull(this.customData.legendCount)) {
+        return this.customData.legendCount as long;
+    } else {
+        return 0 as long;
+    }
+}
+
+$expand IMachineController$setLegendCount(amount as long) {
+    this.customData = this.customData.update({legendCount : amount as long});
+}
+
+$expand IMachineController$addLegendCount(amount as long) {
+    this.setLegendCount(this.getLegendCount() + amount as long);
+}
+
+$expand IMachineController$removeLegendCount(amount as long) {
+    this.setLegendCount(this.getLegendCount() - amount as long);
+}
+
 MMEvents.onControllerGUIRender("loot_creater", function(event as ControllerGUIRenderEvent) {
+    var hasLegendModule = event.controller.hasModule("legend");
+    var ModuleList as string[] = [];
+    if (hasLegendModule) ModuleList += "§e荣耀模块";
+    if (ModuleList.length == 0) ModuleList += "§c无";
+    var showModule as string = "";
+    for Module in ModuleList {
+        if (Module != ModuleList[0]) {
+            showModule = showModule + " " + Module;
+        } else {
+            showModule = Module;
+        }
+    }
     var info as string[] = [
         "§a///战利品扫荡机控制面板///", 
         "§a机器名称：§eLV4 - 战利品扫荡机",
+        "§a附属模块：" + showModule,
         "§a精华储存：§e" + event.controller.getEssence() + "点"
     ];
+    if (hasLegendModule) {
+        info += "§a荣耀储存：§e" + event.controller.getLegendCount() + "点";
+    }
     event.extraInfo = info;
 });
 
@@ -99,6 +139,7 @@ for essence in essenceList {
         .addRecipeTooltip("增加" + essenceList[essence] + "点精华值")
         .setThreadName("精华收集模块")
         .setMaxThreads(1)
+        .setJEICategory("fuel", "§6LV4 - 战利品扫荡机 - 精华燃料")
         .build();
 }
 
@@ -144,6 +185,23 @@ WaviteUpgrade.addDescriptions("§b使战利品扫荡机拥有产出波动阶段�
 WaviteUpgrade.buildAndRegister();
 MachineUpgradeHelper.addFixedUpgrade(<additions:upgrade_wavite>, "wavite_loot");
 
+RecipeBuilder.newBuilder("liquid_output_legendite", "loot_creater", 1)
+    .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
+        var controller as IMachineController = event.controller;
+        var totalLegend as long = controller.getLegendCount();
+        var consumeLegend as int = Math.min(totalLegend, 2147483647 as long) as int;
+        if (consumeLegend <= 0) event.setFailed(true, "没有足够的荣耀值！");
+        if (!controller.hasModule("legend")) event.setFailed(true, "没有安装荣耀模块！");
+        controller.removeLegendCount(consumeLegend as long);
+        if (!controller.hasModifier("parallelism_bonus") && !controller.world.remote) controller.addModifier("parallelism_bonus", RecipeModifierBuilder.create("modularmachinery:fluid", "output", consumeLegend as float, 1, false).build());
+    })
+    .addFluidOutput(<liquid:liquidlegend> * 20)
+    .addRecipeTooltip("§e1点§6荣耀§e对应20mB§6荣耀浆液")
+    .setParallelized(false)
+    .setThreadName("流体产出模块")
+    .setJEICategory("fluid", "§6LV4 - 战利品扫荡机 - 流体产出")
+    .build();
+
 function createLootRecipe(license as string, consume as IItemStack[], output as IItemStack[], time as int, essence as long, priority as int) {
     val licenseMap as string[string] = {
         "stainless_loot" : "不锈钢扫荡升级",
@@ -166,21 +224,32 @@ function createLootRecipe(license as string, consume as IItemStack[], output as 
     builder.addPreCheckHandler(function(event as RecipeCheckEvent) {
         if (!event.controller.hasMachineUpgrade(license)) {
             event.setFailed("需要安装" + licenseMap[license]);
+            return;
+        }
+        var parallelism as int = event.activeRecipe.parallelism;
+        if (essence * parallelism > event.controller.getEssence()) {
+            event.setFailed("精华值不足");
+            return;
         }
     });
     builder.addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
         var parallelism as int = event.activeRecipe.parallelism;
         if (essence * parallelism > event.controller.getEssence()) {
-            event.setFailed(true, "精华值不足");
+            event.preventProgressing("精华值不足");
         }
     });
     builder.addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         var parallelism as int = event.activeRecipe.parallelism;
-        event.controller.removeEssence(essence * parallelism);
+        var controller as IMachineController = event.controller;
+        if (controller.hasModule("legend")) {
+            controller.addLegendCount(parallelism);
+        }
+        controller.removeEssence(essence * parallelism);
     });
     builder.addRecipeTooltip("§e消耗" + essence + "点精华值");
     builder.addRecipeTooltip("§a需要升级：" + licenseMap[license]);
     builder.setMaxThreads(1);
+    builder.setJEICategory("recipe", "§6LV4 - 战利品扫荡机 - 生物扫荡");
     builder.build();
 }
 
@@ -208,7 +277,7 @@ createLootRecipe("cosmilite_loot", [
     <extrabotany:material:6>
 ], [
     <extrabotany:treasurebox>,
-    <gct_mobs:gaia_heart> * 2
+    <gct_additions:gaia_heart> * 2
 ], 45, 1.0E6 as long, 0);
 
 //空之律者
@@ -295,9 +364,9 @@ createLootRecipe("durasteel_loot", [
 
 //天启立方
 createLootRecipe("chromasteel_loot", [
-    <gct_mobs:apocalypse_ruin>
+    <gct_additions:apocalypse_ruin>
 ], [
-    <gct_mobs:apocalypsium_scrap> * 20
+    <gct_additions:apocalypsium_scrap> * 20
 ], 30, 2.0E5 as long, 0);
 
 //混沌守卫
@@ -310,17 +379,19 @@ createLootRecipe("cosmilite_loot", [
 
 //凋灵风暴
 createLootRecipe("cosmilite_loot", [
-    <gct_ores:creepy_witherstorm_doll>
+    <minecraft:command_block> * 1,
+    <minecraft:soul_sand> * 3,
+    <minecraft:skull:1> * 3
 ], [
-    <gct_ores:stormy_shard> * 6,
-    <ageofminecraft:withered_nether_star> * 1,
+    <gct_additions:stormy_shard> * 6,
+    <witherstormmod:withered_nether_star> * 1,
     <additions:withered_nether_star_shard> * 2,
     <minecraft:command_block> * 1
 ], 40, 2.0E6 as long, 0);
 
 //哨兵之心
 createLootRecipe("cosmilite_loot", [
-    <gct_ores:senterian_builder_lab>
+    <gct_additions:senterian_builder_lab>
 ], [
     <additions:dullium_ingot> * 15
 ], 30, 9.0E5 as long, 0);
@@ -386,11 +457,11 @@ createLootRecipe("aeonsteel_loot", [
 
 //秩序守护使
 createLootRecipe("finallium_loot", [
-    <gct_ores:finallium_container>,
-    <gct_ores:ordered_core>,
+    <gct_additions:finallium_container>,
+    <gct_additions:ordered_core>,
     <additions:order_scale> * 1
 ], [
-    <gct_ores:order_crystal> * 8,
+    <gct_additions:order_crystal> * 8,
     <contenttweaker:chaos_heart> * 4,
     <additions:pure_dragonbone> * 16,
     <additions:order_scale> * 18
@@ -406,11 +477,18 @@ createLootRecipe("finallium_loot", [
 
 //狼育母
 createLootRecipe("finallium_loot", [
+    <additions:tarantula_leg>
+], [
+    <additions:tarantula_leg> * 5
+], 35, 8.0E6 as long, 1);
+
+//狼育母（带毒素）
+createLootRecipe("finallium_loot", [
     <additions:tarantula_leg>,
-    <tconstruct:slime:3> * 16
+    <minecraft:glass_bottle> * 16
 ], [
     <additions:tarantula_leg> * 5,
-    <additions:evilblood_slime_block> * 16
+    <additions:tarantula_poison_bottle> * 16
 ], 35, 8.0E6 as long, 0);
 
 //血腥主教
@@ -429,3 +507,31 @@ createLootRecipe("chromasteel_loot", [
     <ftbquests:lootcrate>.withTag({type: "loot_level_3"}) * 2,
     <ftbquests:lootcrate>.withTag({type: "loot_level_4"})
 ], 20, 5.0E5 as long, 0);
+
+//冰与火之歌的龙
+val dragonList as IItemStack[][] = [
+    [<iceandfire:dragonegg_red>, <iceandfire:dragonscales_red> * 16, <iceandfire:fire_dragon_blood> * 8, <iceandfire:fire_dragon_heart>],
+    [<iceandfire:dragonegg_green>, <iceandfire:dragonscales_green> * 16, <iceandfire:fire_dragon_blood> * 8, <iceandfire:fire_dragon_heart>],
+    [<iceandfire:dragonegg_bronze>, <iceandfire:dragonscales_bronze> * 16, <iceandfire:fire_dragon_blood> * 8, <iceandfire:fire_dragon_heart>],
+    [<iceandfire:dragonegg_gray>, <iceandfire:dragonscales_gray> * 16, <iceandfire:fire_dragon_blood> * 8, <iceandfire:fire_dragon_heart>],
+    [<iceandfire:dragonegg_blue>, <iceandfire:dragonscales_blue> * 16, <iceandfire:ice_dragon_blood> * 8, <iceandfire:ice_dragon_heart>],
+    [<iceandfire:dragonegg_white>, <iceandfire:dragonscales_white> * 16, <iceandfire:ice_dragon_blood> * 8, <iceandfire:ice_dragon_heart>],
+    [<iceandfire:dragonegg_sapphire>, <iceandfire:dragonscales_sapphire> * 16, <iceandfire:ice_dragon_blood> * 8, <iceandfire:ice_dragon_heart>],
+    [<iceandfire:dragonegg_silver>, <iceandfire:dragonscales_silver> * 16, <iceandfire:ice_dragon_blood> * 8, <iceandfire:ice_dragon_heart>],
+    [<iceandfire:dragonegg_electric>, <iceandfire:dragonscales_electric> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
+    [<iceandfire:dragonegg_amythest>, <iceandfire:dragonscales_amythest> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
+    [<iceandfire:dragonegg_copper>, <iceandfire:dragonscales_copper> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
+    [<iceandfire:dragonegg_black>, <iceandfire:dragonscales_black> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>]
+];
+
+for entry in dragonList {
+    createLootRecipe("finallium_loot", [
+        entry[0]
+    ], [
+        entry[1],
+        <iceandfire:dragonbone> * 16,
+        entry[2],
+        entry[3],
+        entry[0]
+    ], 50, 6.0E6 as long, 0);
+}

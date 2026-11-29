@@ -5,7 +5,7 @@
 	],
 	x: 9.0d,
 	y: 19.5d,
-	description: "合成钢叶合金",
+	description: "合成钢叶复合质",
 	text: [
 		""
 	],
@@ -13,7 +13,7 @@
 		uid: "c7434058",
 		type: "item",
 		items: [{
-			item: "moretcon:repitem 1 6"
+			item: "moretcon:compositeferroherb"
 		}]
 	}],
 	rewards: [{

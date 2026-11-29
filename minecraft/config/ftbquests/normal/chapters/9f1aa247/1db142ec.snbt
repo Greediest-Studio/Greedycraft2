@@ -1,0 +1,26 @@
+{
+	title: "§b终极编码台老师我还记得你",
+	x: 1.5d,
+	y: 7.0d,
+	description: "合成终极编码台",
+	text: [
+		""
+	],
+	tasks: [{
+		uid: "ea9e079d",
+		type: "item",
+		items: [{
+			item: "ae2fc:ultimate_encoder"
+		}]
+	}],
+	rewards: [{
+		uid: "9e754cff",
+		type: "xp",
+		xp: 5000
+	},
+	{
+		uid: "dc236d39",
+		type: "random",
+		table: 2
+	}]
+}

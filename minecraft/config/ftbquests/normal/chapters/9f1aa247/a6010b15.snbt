@@ -1,0 +1,26 @@
+{
+	title: "§b直接使用流体合成",
+	x: 4.5d,
+	y: 7.0d,
+	description: "合成流体装配室",
+	text: [
+		"需要使用流体样板终端编写出来的样板就可以直接使用流体合成了"
+	],
+	tasks: [{
+		uid: "abfda5c9",
+		type: "item",
+		items: [{
+			item: "ae2fc:fluid_assembler"
+		}]
+	}],
+	rewards: [{
+		uid: "688b029f",
+		type: "xp",
+		xp: 2000
+	},
+	{
+		uid: "3416f7ec",
+		type: "random",
+		table: 2
+	}]
+}

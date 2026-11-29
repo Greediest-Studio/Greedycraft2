@@ -7,6 +7,13 @@
                     "chance": 1.0,
                     "item": "elementalend:aether_eye"
                 }
+            ],
+            "[6000, 2147483647]": [
+                {
+                    "amount": "[1,1]",
+                    "chance": 1.0,
+                    "item": "additions:king_whale_pearl"
+                }
             ]
         },
         "thaumcraft:cultistleader": {
@@ -46,7 +53,7 @@
                 {
                     "amount": "[1,1]",
                     "chance": 1.0,
-                    "item": "gct_ores:senterian_key"
+                    "item": "gct_additions:senterian_key"
                 }
             ]
         },
@@ -92,20 +99,6 @@
                     "amount": "[1,2]",
                     "chance": 0.8,
                     "item": "journey:sentry_observer"
-                }
-            ]
-        },
-        "ageofminecraft:witherstormbosshelpful": {
-            "[0, 2147483647]": [
-                {
-                    "amount": "[5,5]",
-                    "chance": 1.0,
-                    "item": "gct_ores:stormy_shard"
-                },
-                {
-                    "amount": "[8,32]",
-                    "chance": 1.0,
-                    "item": "additions:withered_nether_star_shard"
                 }
             ]
         },
@@ -3245,7 +3238,7 @@
                 {
                     "amount": "[1,3]",
                     "chance": 1,
-                    "item": "gct_mobs:gaia_heart"
+                    "item": "gct_additions:gaia_heart"
                 }
             ]
         },
@@ -3293,16 +3286,16 @@
                 {
                     "amount": "[1,1]",
                     "chance": 0.3,
-                    "item": "gct_aby:remnant_cookie"
+                    "item": "gct_additions:remnant_cookie"
                 }
             ]
         },
-        "gct_aby:remnant_wandering": {
+        "gct_additions:remnant_wandering": {
             "[0, 2147483647]": [
                 {
                     "amount": "[1,1]",
                     "chance": 0.3,
-                    "item": "gct_aby:remnant_cookie"
+                    "item": "gct_additions:remnant_cookie"
                 }
             ]
         },
@@ -3333,12 +3326,21 @@
                 }
             ]
         },
-        "ageofchaos:chaosguardianhelpful": {
+        "abyssalcraft:dragonboss": {
+            "[4000, 2147483647]": [
+                {
+                    "amount": "[3,5]",
+                    "chance": 1,
+                    "item": "additions:spectral_soul"
+                }
+            ]
+        },
+        "gct_additions:order_guardian": {
             "[4800, 2147483647]": [
                 {
                     "amount": "[32,64]",
                     "chance": 1.0,
-                    "item": "gct_ores:order_crystal"
+                    "item": "gct_additions:order_crystal"
                 },
                 {
                     "amount": "[30,40]",
@@ -3359,15 +3361,6 @@
                     "amount": "[12,16]",
                     "chance": 1.0,
                     "item": "draconicevolution:dragon_heart"
-                }
-            ]
-        },
-        "abyssalcraft:dragonboss": {
-            "[4000, 2147483647]": [
-                {
-                    "amount": "[3,5]",
-                    "chance": 1,
-                    "item": "additions:spectral_soul"
                 }
             ]
         }

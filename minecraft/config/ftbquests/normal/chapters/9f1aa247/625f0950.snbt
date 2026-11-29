@@ -1,0 +1,32 @@
+{
+	title: "§b按需分类",
+	x: -11.0d,
+	y: -0.5d,
+	description: "合成模组ID显示元件",
+	text: [
+		""
+	],
+	dependencies: [
+		"86c0e08a"
+	],
+	tasks: [{
+		uid: "5c5b5cdc",
+		type: "item",
+		items: [{
+			id: "ae2modidviewcell:mod_view_cell",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "740511d7",
+		type: "random",
+		table: 1
+	},
+	{
+		uid: "33168c9a",
+		type: "xp",
+		xp: 500
+	}]
+}

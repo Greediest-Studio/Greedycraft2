@@ -1,0 +1,52 @@
+{
+	title: "§b无限潜能",
+	x: -9.0d,
+	y: 3.5d,
+	description: "制作任意存储总线",
+	text: [
+		"能访问相对应容器内部的存储",
+		"那么，一个接口和一个存储总线会碰撞出什么样的火花呢？"
+	],
+	dependencies: [
+		"6a11f04c"
+	],
+	tasks: [{
+		uid: "a2abfc22",
+		type: "item",
+		title: "任意存储总线",
+		items: [{
+			item: "appliedenergistics2:part 1 220"
+		},
+		{
+			item: "appliedenergistics2:part 1 221"
+		},
+		{
+			item: "appliedenergistics2:part 1 222"
+		},
+		{
+			item: "flux_applied:energy_storage_bus"
+		},
+		{
+			item: "appliedenergistics2:part 1 220"
+		},
+		{
+			item: "thaumicenergistics:essentia_storage"
+		},
+		{
+			item: "mekeng:gas_storage_bus"
+		},
+		{
+			item: "ae2_utilix:block_storage_bus"
+		}]
+	}],
+	rewards: [{
+		uid: "6e2eef3f",
+		type: "random",
+		table: 1
+	},
+	{
+		uid: "eaca7f79",
+		type: "xp",
+		xp: 600
+	}]
+}

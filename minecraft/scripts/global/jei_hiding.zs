@@ -10,7 +10,7 @@ for fluidItems in pewter.items {
 
 val modularmachinery as IMod = loadedMods["modularmachinery"];
 for controller in modularmachinery.items {
-    if (controller.definition.id has "_controller" && !(controller.definition.id has "_factory_controller")) {
+    if (controller.definition.id has "_controller" && !(controller.definition.id has "_factory_controller" || controller.definition.id has "_storage_controller")) {
         JEI.addDescription(controller, "§c该物品不可用，请使用机械对应的集成控制器");
         controller.addTooltip("§c该物品不可用，请使用机械对应的集成控制器");
         JEI.hide(controller);
@@ -30,6 +30,12 @@ JEI.hide(<forestry:refractory>);
 JEI.addItem(<thermalfoundation:material:132>);
 
 JEI.hideCategory("Painter");
+JEI.hideCategory("pe.collector");
+JEI.hideCategory("bloodarsenal:sanguineInfusion");
+JEI.hideCategory("bloodmagic:binding");
+JEI.hideCategory("bloodmagic:armourDowngrade");
+JEI.hideCategory("projectex.alchemy_table");
+
 
 JEI.hide(<liquid:brick_nether>);
 JEI.hide(<liquid:brick_nether_glazed>);

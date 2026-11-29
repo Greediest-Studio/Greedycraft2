@@ -16,6 +16,8 @@ import mods.jei.JEI;
 
 import scripts.util.recipes as RecipeUtil;
 import scripts.util.lang as LangUtil;
+import scripts.util.gamestages as GameStagesUtil;
+import crafttweaker.recipes.ICraftingRecipe;
 
 var disabledItems as IIngredient[] = [
     <actuallyadditions:item_drill:3>,
@@ -72,7 +74,7 @@ var disabledItems as IIngredient[] = [
     <cyclicmagic:sprinkler>,
     <cyclicmagic:bundled_pipe>,
     <enderio:block_powered_spawner>,
-    <enderio:item_broken_spawner>,
+    <enderio:item_broken_spawner:*>,
     <bloodmagic:bound_pickaxe>,
     <bloodmagic:bound_axe>,
     <bloodarsenal:bound_sickle>,
@@ -80,13 +82,8 @@ var disabledItems as IIngredient[] = [
     <bloodmagic:bound_sword>,
     <bloodmagic:living_armour_helmet>,
     <bloodmagic:living_armour_chest>,
-    <bloodmagic:living_armour_chest>,
     <bloodmagic:living_armour_leggings>,
     <bloodmagic:living_armour_boots>,
-    <bloodmagic:bound_sword>,
-    <bloodmagic:bound_pickaxe>,
-    <bloodmagic:bound_axe>,
-    <bloodmagic:bound_shovel>,
     <bloodarsenal:stasis_pickaxe>,
     <animus:kama_bound>,
     <cyclicmagic:tool_push>,
@@ -229,12 +226,6 @@ var disabledItems as IIngredient[] = [
     <tiths:nugget_titanium>,
     <tiths:ore_rutile>,
     <tiths:block_titanium>,
-    <ageofminecraft:fusionspiderpig>,
-    <ageofminecraft:fusionmutantsnowgolem>,
-    <ageofminecraft:fusionmutantcreeper>,
-    <ageofminecraft:fusionmutantzombie>,
-    <ageofminecraft:fusionmutantskeleton>,
-    <ageofminecraft:fusionmutantenderman>,
     <buildinggadgets:exchangertool>,
     <avaritia:neutronium_compressor>,
     <divinerpg:healing_stone>,
@@ -787,136 +778,6 @@ var disabledItems as IIngredient[] = [
     <projectex:personal_link>,
     <projectex:refined_link>,
     <projectex:compressed_refined_link>,
-    <ageofminecraft:mana_collector>,
-    <ageofminecraft:entropy_collector>,
-    <ageofminecraft:infinite_well_spring>,
-    <ageofminecraft:statchecker>,
-    <ageofminecraft:heromaker>,
-    <ageofminecraft:last_chance>,
-    <ageofminecraft:trainingstick>,
-    <ageofminecraft:moralhorn>,
-    <ageofminecraft:enderdragonshorn>,
-    <ageofminecraft:convertingstaff>,
-    <ageofminecraft:convertingstaff:1>,
-    <ageofminecraft:convertingstaff:2>,
-    <ageofminecraft:convertingstaff:3>,
-    <ageofminecraft:convertingstaff:4>,
-    <ageofminecraft:summoningstaff>,
-    <ageofminecraft:summoningstaff:1>,
-    <ageofminecraft:summoningstaff:2>,
-    <ageofminecraft:summoningstaff:3>,
-    <ageofminecraft:summoningstaff:4>,
-    <ageofminecraft:commandingstaff>,
-    <ageofminecraft:commandingstaff:1>,
-    <ageofminecraft:commandingstaff:2>,
-    <ageofminecraft:commandingstaff:3>,
-    <ageofminecraft:commandingstaff:4>,
-    <ageofminecraft:portalstaff>,
-    <ageofminecraft:portalstaff:1>,
-    <ageofminecraft:portalstaff:2>,
-    <ageofminecraft:portalstaff:3>,
-    <ageofminecraft:portalstaff:4>,
-    <ageofminecraft:fusionbat>,
-    <ageofminecraft:fusionchicken>,
-    <ageofminecraft:fusioncow>,
-    <ageofminecraft:fusionmooshroom>,
-    <ageofminecraft:fusionozelot>,
-    <ageofminecraft:fusionparrot>,
-    <ageofminecraft:fusionpig>,
-    <ageofminecraft:fusionrabbit>,
-    <ageofminecraft:fusionsheep>,
-    <ageofminecraft:fusionendermite>,
-    <ageofminecraft:fusionllama>,
-    <ageofminecraft:fusionsilverfish>,
-    <ageofminecraft:fusionsnowman>,
-    <ageofminecraft:fusionsquid>,
-    <ageofminecraft:fusionvillager>,
-    <ageofminecraft:fusionwolf>,
-    <ageofminecraft:fusionchickenjockey>,
-    <ageofminecraft:fusioncreeper>,
-    <ageofminecraft:fusionmagmacube>,
-    <ageofminecraft:fusionpolarbear>,
-    <ageofminecraft:fusionprisonslime>,
-    <ageofminecraft:fusionskeleton>,
-    <ageofminecraft:fusionslime>,
-    <ageofminecraft:fusionspider>,
-    <ageofminecraft:fusionspiderjockey>,
-    <ageofminecraft:fusionvex>,
-    <ageofminecraft:fusionzombie>,
-    <ageofminecraft:fusionblaze>,
-    <ageofminecraft:fusioncavespider>,
-    <ageofminecraft:fusioncreeder>,
-    <ageofminecraft:fusionenderman>,
-    <ageofminecraft:fusionghast>,
-    <ageofminecraft:fusionguardian>,
-    <ageofminecraft:fusionhusk>,
-    <ageofminecraft:fusionicespider>,
-    <ageofminecraft:fusionicyendercreeper>,
-    <ageofminecraft:fusionkillerbunny>,
-    <ageofminecraft:fusionprisonspider>,
-    <ageofminecraft:fusionprisonzombie>,
-    <ageofminecraft:fusionshulker>,
-    <ageofminecraft:fusionstray>,
-    <ageofminecraft:fusionvindicator>,
-    <ageofminecraft:fusionwitch>,
-    <ageofminecraft:fusionwitherskeleton>,
-    <ageofminecraft:fusionpigzombie>,
-    <ageofminecraft:fusionabomniablesnowman>,
-    <ageofminecraft:fusionelderguardian>,
-    <ageofminecraft:fusionenderdragon>,
-    <ageofminecraft:fusioneversource>,
-    <ageofminecraft:fusionevoker>,
-    <ageofminecraft:fusionghasther>,
-    <ageofminecraft:fusiongiant>,
-    <ageofminecraft:fusionicegolem>,
-    <ageofminecraft:fusionillusioner>,
-    <ageofminecraft:fusionirongolem>,
-    <ageofminecraft:fusionmagmagolem>,
-    <ageofminecraft:fusionprisongolem>,
-    <ageofminecraft:fusionskeletontrap>,
-    <ageofminecraft:fusionwither>,
-    <ageofminecraft:fusionwitherstorm>,
-    <ageofminecraft:pegun>,
-    <ageofminecraft:pegun1>,
-    <ageofminecraft:pegun2>,
-    <ageofminecraft:pegun3>,
-    <ageofminecraft:pegun4>,
-    <ageofminecraft:abyssalportalstaff>,
-    <ageofminecraft:abyssalportalstaff:1>,
-    <ageofminecraft:abyssalportalstaff:2>,
-    <ageofminecraft:abyssalportalstaff:3>,
-    <ageofminecraft:abyssalportalstaff:4>,
-    <ageofminecraft:fusionabyssalzombie>,
-    <ageofminecraft:fusionabygolem>,
-    <ageofminecraft:fusionchagarothspawn>,
-    <ageofminecraft:fusionchagarothfist>,
-    <ageofminecraft:fusioncoraliumsquid>,
-    <ageofminecraft:fusiondreadgolem>,
-    <ageofminecraft:fusiondreadling>,
-    <ageofminecraft:fusiondreadspawn>,
-    <ageofminecraft:fusiondepthsghoul>,
-    <ageofminecraft:fusionshadowcreature>,
-    <ageofminecraft:fusiongreaterdreadspawn>,
-    <ageofminecraft:fusionomotholghoul>,
-    <ageofminecraft:fusionshadowmonster>,
-    <ageofminecraft:fusionshoggoth>,
-    <ageofminecraft:fusionremnant>,
-    <ageofminecraft:fusionspectraldragon>,
-    <ageofminecraft:fusionasorah>,
-    <ageofminecraft:fusionchagaroth>,
-    <ageofminecraft:fusiondreadguard>,
-    <ageofminecraft:fusiongatekeeperminion>,
-    <ageofminecraft:fusionlesserdreadbeast>,
-    <ageofminecraft:fusionshadowbeast>,
-    <ageofminecraft:fusiongskeleton>,
-    <ageofminecraft:fusionsacthoth>,
-    <ageofminecraft:fusionjzahar>,
-    <ageofminecraft:draconicportalstaff>,
-    <ageofminecraft:draconicportalstaff:1>,
-    <ageofminecraft:draconicportalstaff:2>,
-    <ageofminecraft:draconicportalstaff:3>,
-    <ageofminecraft:draconicportalstaff:4>,
-    <ageofminecraft:fusionchaosguardian>,
     <thaumicwonders:disjunction_cloth>,
     <evilcraft:spirit_furnace>,
     <tiths:ore_tanatonium>,
@@ -979,7 +840,6 @@ var disabledItems as IIngredient[] = [
     <astralsorcery:blockborehead:1>,
     <modularmachineryaddons:blockmeessentiainputbus>,
     <modularmachineryaddons:blockmeessentiaoutputbus>,
-    <gct_aby:shoggoth_clump>,
     <mca:staff_of_life>,
     <iceandfire:gorgon_head>,
     <prefab:item_ender_gateway>,
@@ -987,7 +847,6 @@ var disabledItems as IIngredient[] = [
     <randomportals:upside_down_end_portal_frame>,
     <thermalexpansion:device:9>,
     <tiths:ore_witherium>,
-    <botania:baublebox>,
     <variegated:defiled_ground>,
     <extrabees:honey_comb:26>,
     <erebus:wand_of_animation>,
@@ -1000,7 +859,6 @@ var disabledItems as IIngredient[] = [
     <erebus:silo_supports>,
     <erebus:silo_tank>,
     <erebus:silo_roof>,
-    <gct_mobs:kabalah_builder_block>,
     <betterendforge:iron_hammer>,
     <betterendforge:golden_hammer>,
     <betterendforge:diamond_hammer>,
@@ -1068,32 +926,108 @@ var disabledItems as IIngredient[] = [
     <flux_applied:energy_import_bus>,
     <ae2_utilix:overflow_destruction_card>,
     <tiths:block_punji_cloud>,
-    <betterbuilderswandsfix:break_core>
+    <betterbuilderswandsfix:break_core>,
+    <mmce_complement:batch_hatch>,
+    <cells:import_essentia_interface>,
+    <cells:export_essentia_interface>,
+    <cells:io_essentia_interface>,
+    <cells:essentia_part>,
+    <cells:essentia_part:1>,
+    <cells:essentia_part:2>,
+    <cells:import_combined_interface>,
+    <cells:export_combined_interface>,
+    <cells:part:4>,
+    <cells:part:5>,
+    <plustic:centrifuge>,
+    <plustic:centrifuge:1>,
+    <gct_additions:creepy_witherstorm_doll>,
+    <mekanism:qio_drive_array>,
+    <mekanism:qio_dashboard>,
+    <mekanism:portable_qio_dashboard>,
+    <mekanism:qio_importer>,
+    <mekanism:qio_exporter>,
+    <mekanism:qio_redstone_adapter>,
+    <mekanism:qio_drive_base>,
+    <mekanism:qio_drive_hyper_dense>,
+    <mekanism:qio_drive_time_dilating>,
+    <mekanism:qio_drive_supermassive>,
+    <mekanism:qio_drive_base_item>,
+    <mekanism:qio_drive_hyper_dense_item>,
+    <mekanism:qio_drive_time_dilating_item>,
+    <mekanism:qio_drive_supermassive_item>,
+    <mekanism:qio_drive_base_fluid>,
+    <mekanism:qio_drive_hyper_dense_fluid>,
+    <mekanism:qio_drive_time_dilating_fluid>,
+    <mekanism:qio_drive_supermassive_fluid>,
+    <mekanism:qio_drive_base_gas>,
+    <mekanism:qio_drive_hyper_dense_gas>,
+    <mekanism:qio_drive_time_dilating_gas>,
+    <mekanism:qio_drive_supermassive_gas>,
+    <mekanism_extras:qio_drive_collapse>,
+    <mekanism_extras:qio_drive_singularity>,
+    <mekanism_extras:qio_drive_gamma>,
+    <mekanism_extras:qio_drive_black_hole>
 ] as IIngredient[];
 
-val disabledRecipeRegex as string[] = [
-    "^mysticalagriculture:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(sickle)|(fishing_rod)|(scythe))$",
-    "^twilightforest:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet))$",
-    "^tofucraft:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(leggins)|(chestplate)|(helmet))$",
-    "^defiledlands:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet))$",
-    "^abyssalcraft:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(plate)|(legs)|(helm)|(pick))$",
-    "^netherex:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(plate)|(legs)|(helm)|(pick))$",
-    "^candymod:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))_(.*)$",
-    "^aether_legacy:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$",
-    "^betternether:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$",
-    "^tcomplement:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$",
-    "^bloodarsenal:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$",
-    "^botania:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick)|(chest))$",
-    "^extrabotany:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick)|(chest))$",
-    "^enderio:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet))$",
-    "^thermalfoundation:tool.fishing_rod_(.*)$",
-    "^actuallyadditions:recipes24[3456789]$",
-    "^actuallyadditions:recipes2[56789].$",
-    "^actuallyadditions:recipes3[012].$",
-    "^actuallyadditions:recipes33[01234567]$",
-    "^redstonearsenal:((tool)|(armor))(.*)$",
-    "^redstonerepository:((tool)|(armor))(.*)$"
-];
+val disabledRecipeRegexByMod as string[][string] = {
+    "mysticalagriculture": [
+        "^mysticalagriculture:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(sickle)|(fishing_rod)|(scythe))$"
+    ],
+    "twilightforest": [
+        "^twilightforest:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet))$"
+    ],
+    "tofucraft": [
+        "^tofucraft:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(leggins)|(chestplate)|(helmet))$"
+    ],
+    "defiledlands": [
+        "^defiledlands:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet))$"
+    ],
+    "abyssalcraft": [
+        "^abyssalcraft:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(plate)|(legs)|(helm)|(pick))$"
+    ],
+    "netherex": [
+        "^netherex:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(plate)|(legs)|(helm)|(pick))$"
+    ],
+    "candymod": [
+        "^candymod:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))_(.*)$"
+    ],
+    "aether_legacy": [
+        "^aether_legacy:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$"
+    ],
+    "betternether": [
+        "^betternether:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$"
+    ],
+    "tcomplement": [
+        "^tcomplement:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$"
+    ],
+    "bloodarsenal": [
+        "^bloodarsenal:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick))$"
+    ],
+    "botania": [
+        "^botania:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick)|(chest))$"
+    ],
+    "extrabotany": [
+        "^extrabotany:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet)|(legs)|(helm)|(pick)|(chest))$"
+    ],
+    "enderio": [
+        "^enderio:(.*)((pickaxe)|(paxel)|(bow)|(hoe)|(sword)|(axe)|(shovel)|(boots)|(leggings)|(chestplate)|(helmet))$"
+    ],
+    "thermalfoundation": [
+        "^thermalfoundation:tool.fishing_rod_(.*)$"
+    ],
+    "actuallyadditions": [
+        "^actuallyadditions:recipes24[3456789]$",
+        "^actuallyadditions:recipes2[56789].$",
+        "^actuallyadditions:recipes3[012].$",
+        "^actuallyadditions:recipes33[01234567]$"
+    ],
+    "redstonearsenal": [
+        "^redstonearsenal:((tool)|(armor))(.*)$"
+    ],
+    "redstonerepository": [
+        "^redstonerepository:((tool)|(armor))(.*)$"
+    ]
+};
 
 val outputBlacklist as IItemStack[] = [
     <twilightforest:giant_pickaxe>,
@@ -1101,8 +1035,12 @@ val outputBlacklist as IItemStack[] = [
     <abyssalcraft:dspplate>,
     <abyssalcraft:dltpplate>,
     <abyssalcraft:dirtyplate>,
-    <ageofminecraft:withered_nether_star>
+    <witherstormmod:withered_nether_star>
 ];
+
+val disabledItemName as string = LangUtil.translate("greedycraft.stage.disabled_item.name");
+val disabledItemTooltip as string = game.localize("greedycraft.stage.disabled_item.tooltip");
+val uncraftableItemTooltip as string = game.localize("greedycraft.stage.uncraftable_item.tooltip");
 
 for item in loadedMods["forestry"].items {
     if (item.definition.id has "crated") {
@@ -1111,52 +1049,62 @@ for item in loadedMods["forestry"].items {
 }
 
 for item in loadedMods["mekanism"].items {
-    if (item.definition.id has "gastank") && (item.displayName has "创造") {
+    if ((item.definition.id has "gastank") && (item.displayName has "创造")) {
         JEI.hide(item);
     }
 }
 
-for ingredient in disabledItems {
-    ItemStages.removeItemStage(ingredient);
-    ItemStages.addItemStage("disabled", ingredient);
-    ItemStages.setUnfamiliarName(LangUtil.translate("greedycraft.stage.disabled_item.name"), ingredient);
-    for item in ingredient.items {
-        RecipeUtil.remove(item);
+if (loadedMods has "mekanismqioprocessing") {
+    for item in loadedMods["mekanismqioprocessing"].items {
+        ItemStages.addItemStage("disabled", item);
+        ItemStages.setUnfamiliarName(disabledItemName, item);
         JEI.removeAndHide(item);
-        item.addTooltip(game.localize("greedycraft.stage.disabled_item.tooltip"));
+        item.addTooltip(disabledItemTooltip);
     }
 }
 
-val HideItem as IIngredient[] = [
+for ingredient in disabledItems {
+    GameStagesUtil.disableItemStage(ingredient, disabledItemName);
+    for item in ingredient.items {
+        JEI.removeAndHide(item);
+        item.addTooltip(disabledItemTooltip);
+    }
+}
+
+val hideItems as IIngredient[] = [
     <appliedenergistics2:facade>,
     <thebetweenlands:bl_bucket>.withTag({Fluid: {}})
 ];
 
-for i in HideItem {
-    JEI.removeAndHide(i);
+for item in hideItems {
+    JEI.removeAndHide(item);
 }
 
-
 for recipe in recipes.all {
-    for regex in disabledRecipeRegex {
-        if (recipe.fullResourceDomain.matches(regex)) {
-            var isBlacklisted as bool = false;
-            for item in outputBlacklist {
-                if (recipe.output.definition.id == item.definition.id && recipe.output.metadata == item.metadata) {
-                    isBlacklisted = true;
-                    break;
-                }
-            }
-            if (!isBlacklisted) {
-                RecipeUtil.remove(recipe.output);
-                JEI.removeAndHide(recipe.output);
-                recipe.output.addTooltip(game.localize("greedycraft.stage.uncraftable_item.tooltip"));
-                // Disabled this to fix the problem of zombies holding question marks
-                // ItemStages.removeItemStage(recipe.output);
-                // ItemStages.addItemStage("disabled", recipe.output);
-                // ItemStages.setUnfamiliarName(game.localize("greedycraft.stage.disabled_item.name"), ingredient);
+    if (isNull(recipe) || isNull(recipe.output)) {
+        continue;
+    }
+    val modRegexes as string[] = disabledRecipeRegexByMod[recipe.resourceDomain];
+    if (isNull(modRegexes)) {
+        continue;
+    }
+    for regex in modRegexes {
+        if (!recipe.fullResourceDomain.matches(regex)) {
+            continue;
+        }
+        var isBlacklisted as bool = false;
+        for blackItem in outputBlacklist {
+            if (!isNull(blackItem)
+                && recipe.output.definition.id == blackItem.definition.id
+                && recipe.output.metadata == blackItem.metadata) {
+                isBlacklisted = true;
                 break;
             }
+        }
+        if (!isBlacklisted) {
+            JEI.removeAndHide(recipe.output);
+            recipe.output.addTooltip(uncraftableItemTooltip);
+            break;
         }
     }
 }

@@ -16,7 +16,7 @@ import mods.modularmachinery.MachineTickEvent;
 import mods.modularmachinery.RecipeTickEvent;
 import mods.modularmachinery.MachineModifier;
 import mods.modularmachinery.ControllerGUIRenderEvent;
-import mods.modularmachinery.SmartInterfaceType;
+import mods.modularmachinery.ControllerMode;
 import mods.modularmachinery.IMachineController;
 import mods.modularmachinery.FactoryRecipeFinishEvent;
 import mods.modularmachinery.FactoryRecipeStartEvent;
@@ -29,20 +29,33 @@ MachineModifier.setMaxThreads("unitcell_builder", 1);
 MachineModifier.setMaxParallelism("unitcell_builder", 65536);
 MachineModifier.setInternalParallelism("unitcell_builder", 1);
 
-MachineModifier.addSmartInterfaceType("unitcell_builder", SmartInterfaceType.create("模式", 0.0f).setHeaderInfo("§e///运行模式设置///"));
+MachineModifier.addControllerMode("unitcell_builder",
+    ControllerMode.create("模式", 0)
+        .addMode(0, "原子再构")
+        .addMode(1, "共晶复制")
+        .addMode(2, "星辰重塑")
+        .setControllerButtonVisible(true)
+        .setControllerButtonTooltip(
+            "§e按下按钮切换运行模式",
+            "§a当前模式：§f%s"
+        )
+);
 
 MachineModifier.addCoreThread("unitcell_builder", FactoryRecipeThread.createCoreThread("星辰输入模块"));
 
 MMEvents.onControllerGUIRender("unitcell_builder", function(event as ControllerGUIRenderEvent) {
+    var mode as string = event.controller.getControllerMode("模式") == 0 ? "原子再构" : (event.controller.getControllerMode("模式") == 1 ? "共晶复制" : "星辰重塑");
     var info as string[] = [
         "§a///晶胞重塑器控制面板///",
-        "§a机器名称：§eLV3 - 晶胞重塑器"
+        "§a机器名称：§eLV3 - 晶胞重塑器",
+        "§a附属模块：" ~ (event.controller.hasModule("advanced") ? "§e升级模块" : "§c无") as string,
+        "§a当前模式：§e" ~ mode
     ];
-
-    info += "§a尺寸参数：§e" ~ (event.controller.getSize() as string) ~ "§a，输出后为 §e0";
+    info += "§a尺寸参数：§e" ~ (event.controller.getSize() as string) ~ "§a，输出后为 §e" ~ (((event.controller.getSize() - 1.0E16 < 0.0d) ? 0.0d : (event.controller.getSize() - 1.0E16)) as string);
     info += "§a纯度参数：§e" ~ (event.controller.getPurity() as string) ~ "§a，输出后为 §e" ~ (((event.controller.getPurity() - 10000 < 0) ? 0 : (event.controller.getPurity() - 10000)) as string);
     info += "§a抛光参数：§e" ~ (event.controller.getCollective() as string) ~ "§a，输出后为 §e" ~ (((event.controller.getCollective() - 10000 < 0) ? 0 : (event.controller.getCollective() - 10000)) as string);
-    val cc = (Math.log10(event.controller.getSize() as double == 0.0d ? 1.0d : event.controller.getSize() as double) * 100) as int;
+    val calculatedSize as int = (Math.log10(event.controller.getSize() as double == 0.0d ? 1.0d : event.controller.getSize() as double) * 100) as int;
+    val cc = calculatedSize > 1600 ? 1600 : calculatedSize;
     val cd = Math.sqrt(event.controller.getPurity() as double) as int > 100 ? 100 : Math.sqrt(event.controller.getPurity() as double) as int;
     val pg = Math.sqrt(event.controller.getCollective() as double) as int > 100 ? 100 : Math.sqrt(event.controller.getCollective() as double) as int;
     info += "§a输出水晶石数据：§e" ~ "§a尺寸：§e" ~ cc ~ "，§a纯度：§e" ~ cd ~ "，§a抛光：§e" ~ pg;
@@ -55,8 +68,9 @@ function addCFFusionRecipe(input as IItemStack, output as IItemStack, cost as in
         .addItemInput(input)
         .addItemOutput(output)
         .addEnergyPerTickInput(cost / 10)
-        .addSmartInterfaceDataInput("模式", 0)
+        .addModeSelect("模式", 0)
         .addRecipeTooltip("§a运行模式：原子再构")
+        .setJEICategory("atom_rebuild", "§dLV3 - 晶胞重塑器 - 原子再构")
         .build();
 }
 function addCFFusionRecipeOre(input as IOreDictEntry, output as IItemStack, cost as int) {
@@ -64,8 +78,9 @@ function addCFFusionRecipeOre(input as IOreDictEntry, output as IItemStack, cost
         .addItemInput(input)
         .addItemOutput(output)
         .addEnergyPerTickInput(cost / 10)
-        .addSmartInterfaceDataInput("模式", 0)
+        .addModeSelect("模式", 0)
         .addRecipeTooltip("§a运行模式：原子再构")
+        .setJEICategory("atom_rebuild", "§dLV3 - 晶胞重塑器 - 原子再构")
         .build();
 }
 
@@ -176,9 +191,10 @@ RecipeBuilder.newBuilder("cp_chaotic", "unitcell_builder", 400)
     .addItemOutput(<draconicevolution:chaos_shard:2>).setChance(0.5f)
     .addItemOutput(<draconicevolution:chaos_shard:2>).setChance(0.5f)
     .addItemOutput(<draconicevolution:chaos_shard:2>).setChance(0.5f)
-    .addSmartInterfaceDataInput("模式", 1)
+    .addModeSelect("模式", 1)
     .addRecipeTooltip("§a运行模式：共晶复制")
     .addEnergyPerTickInput(12800)
+    .setJEICategory("crystal_duplicate", "§dLV3 - 晶胞重塑器 - 共晶复制")
     .build();
     
 RecipeBuilder.newBuilder("cp_stormy", "unitcell_builder", 400)
@@ -186,14 +202,15 @@ RecipeBuilder.newBuilder("cp_stormy", "unitcell_builder", 400)
     .addItemInput(<ore:ingotEverite> * 4)
     .addItemInput(<ore:gemTerrestrial> * 4)
     .addItemInput(<actuallyadditions:block_crystal_empowered:4> * 2)
-    .addItemOutput(<gct_ores:stormy_fragment_small> * 2)
-    .addItemOutput(<gct_ores:stormy_fragment_small>).setChance(0.5f)
-    .addItemOutput(<gct_ores:stormy_fragment_small>).setChance(0.5f)
-    .addItemOutput(<gct_ores:stormy_fragment_small>).setChance(0.5f)
-    .addItemOutput(<gct_ores:stormy_fragment_small>).setChance(0.5f)
-    .addSmartInterfaceDataInput("模式", 1)
+    .addItemOutput(<gct_additions:stormy_fragment_small> * 2)
+    .addItemOutput(<gct_additions:stormy_fragment_small>).setChance(0.5f)
+    .addItemOutput(<gct_additions:stormy_fragment_small>).setChance(0.5f)
+    .addItemOutput(<gct_additions:stormy_fragment_small>).setChance(0.5f)
+    .addItemOutput(<gct_additions:stormy_fragment_small>).setChance(0.5f)
+    .addModeSelect("模式", 1)
     .addRecipeTooltip("§a运行模式：共晶复制")
     .addEnergyPerTickInput(12800)
+    .setJEICategory("crystal_duplicate", "§dLV3 - 晶胞重塑器 - 共晶复制")
     .build();
     
 RecipeBuilder.newBuilder("as_crystal", "unitcell_builder", 1200)
@@ -206,11 +223,17 @@ RecipeBuilder.newBuilder("as_crystal", "unitcell_builder", 1200)
         .addItemModifier(function(controller as IMachineController, stack as IItemStack) {
             var realCollective as int = Math.sqrt(controller.getCollective() as double) as int;
             var realPurity as int = Math.sqrt(controller.getPurity() as double) as int;
+            if (realPurity > 100) {
+                realPurity = 100;
+            }
             var realSize as int = (Math.log10(controller.getSize() as double == 0.0d ? 1.0d : controller.getSize() as double) * 100) as int;
+            if (realSize > 1600) {
+                realSize = 1600;
+            }
             var data as IData = {astralsorcery: {crystalProperties: {
                 collectiveCapability: (realCollective > 100) ? 100 : realCollective as int,
                 size : realSize as int,
-                purity : (realPurity > 100) ? 100 : realPurity as int,
+                purity : realPurity as int,
                 sizeOverride: -1
             }}};
             return <astralsorcery:itemcelestialcrystal>.withTag(data);
@@ -227,16 +250,77 @@ RecipeBuilder.newBuilder("as_crystal", "unitcell_builder", 1200)
         } else {
             controller.setPurity(0);
         }
-        controller.setSize(0);
+        val maxSizeParameter as double = 1.0E16;
+        if (controller.getSize() > maxSizeParameter) {
+            controller.removeSize(maxSizeParameter);
+        } else {
+            controller.setSize(0.0d);
+        }
     })
-    .addSmartInterfaceDataInput("模式", 2)
+    .addModeSelect("模式", 2)
     .addRecipeTooltip(
         "§a运行模式：星辰重塑",
         "§a向机器中输入对应物品以提升水晶石参数：",
-        "§e尺寸：§c100×log₁₀<尺寸参数>",
+        "§e尺寸：§c100×log₁₀<尺寸参数>§e（最大1600）",
         "§e纯度：§c<纯度参数>⁰˙⁵%§e（最大100%）",
         "§e抛光：§c<抛光参数>⁰˙⁵%§e（最大100%）"
     )
+    .setJEICategory("astral", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 主线程")
+    .build();
+
+RecipeBuilder.newBuilder("as_eternal_crystal", "unitcell_builder", 1200)
+    .addItemInput(<ore:dustZodiacite>)
+    .addEnergyPerTickInput(6400)
+    .setParallelized(false)
+    .setMaxThreads(1)
+    .addItemOutput(<gctcore:eternal_crystal>)
+        .setPreViewNBT({astralsorcery: {crystalProperties: {sizeOverride: -1}}})
+        .addItemModifier(function(controller as IMachineController, stack as IItemStack) {
+            var realCollective as int = Math.sqrt(controller.getCollective() as double) as int;
+            var realPurity as int = Math.sqrt(controller.getPurity() as double) as int;
+            if (realPurity > 100) {
+                realPurity = 100;
+            }
+            var realSize as int = (Math.log10(controller.getSize() as double == 0.0d ? 1.0d : controller.getSize() as double) * 100) as int;
+            if (realSize > 2500) {
+                realSize = 2500;
+            }
+            var data as IData = {astralsorcery: {crystalProperties: {
+                collectiveCapability: (realCollective > 100) ? 100 : realCollective as int,
+                size : realSize as int,
+                purity : realPurity as int,
+                sizeOverride: -1
+            }}};
+            return <gctcore:eternal_crystal>.withTag(data);
+        })
+    .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
+        var controller as IMachineController = event.controller;
+        if (controller.getCollective() > 10000) {
+            controller.removeCollective(10000);
+        } else {
+            controller.setCollective(0);
+        }
+        if (controller.getPurity() > 10000) {
+            controller.removePurity(10000);
+        } else {
+            controller.setPurity(0);
+        }
+        val maxSizeParameter as double = 1.0E25;
+        if (controller.getSize() > maxSizeParameter) {
+            controller.removeSize(maxSizeParameter);
+        } else {
+            controller.setSize(0.0d);
+        }
+    })
+    .addModeSelect("模式", 2)
+    .addRecipeTooltip(
+        "§a运行模式：星辰重塑",
+        "§a向机器中输入对应物品以提升水晶石参数：",
+        "§e尺寸：§c100×log₁₀<尺寸参数>§e（最大2500）",
+        "§e纯度：§c<纯度参数>⁰˙⁵%§e（最大100%）",
+        "§e抛光：§c<抛光参数>⁰˙⁵%§e（最大100%）"
+    )
+    .setJEICategory("astral", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 主线程")
     .build();
 
 val sizeItems as double[IIngredient] = {
@@ -247,7 +331,8 @@ val sizeItems as double[IIngredient] = {
     <ore:ingotNasalum> : 1.0E8,
     <ore:gemHoshine> : 3.0E10,
     <ore:ingotZodiacite> : 5.0E15,
-    <ore:ingotArimite> : 1.0E15
+    <ore:ingotArimite> : 1.0E15,
+    <ore:gemDubhe> : 1.2E17
 };
 
 val sizeMax as double[IIngredient] = {
@@ -258,7 +343,8 @@ val sizeMax as double[IIngredient] = {
     <ore:ingotNasalum> : 1.0E10,
     <ore:gemHoshine> : 1.0E12,
     <ore:ingotZodiacite> : 1.0E16,
-    <ore:ingotArimite> : 1.0E16
+    <ore:ingotArimite> : 1.0E16,
+    <ore:gemDubhe> : 1.0E18
 };
 
 for item in sizeItems {
@@ -282,6 +368,7 @@ for item in sizeItems {
             .setThreadName("星辰输入模块")
             .addRecipeTooltip("增加" + sizeItems[item] + "点尺寸参数，上限为" + sizeMax[item] + "点")
             .setParallelized(false)
+            .setJEICategory("astral_size", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 尺寸参数调整")
             .build();
     }
 }
@@ -295,6 +382,7 @@ RecipeBuilder.newBuilder("as_z_purity", "unitcell_builder", 1)
     })
     .setThreadName("星辰输入模块")
     .addRecipeTooltip("增加10点纯度参数")
+    .setJEICategory("astral_purity", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 纯度参数调整")
     .build();
 
 RecipeBuilder.newBuilder("as_z_collective", "unitcell_builder", 1)
@@ -306,4 +394,5 @@ RecipeBuilder.newBuilder("as_z_collective", "unitcell_builder", 1)
     })
     .setThreadName("星辰输入模块")
     .addRecipeTooltip("增加10点抛光参数")
+    .setJEICategory("astral_collective", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 抛光参数调整")
     .build();

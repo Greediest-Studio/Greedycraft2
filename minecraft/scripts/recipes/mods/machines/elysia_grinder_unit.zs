@@ -33,7 +33,8 @@ MachineModifier.setMaxParallelism("elysia_grinder", 65536);
 MMEvents.onControllerGUIRender("elysia_grinder", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§e///大型搅拌单元控制面板///",
-        "§a机器名称：§eELYSIA单元 - 大型搅拌单元"
+        "§a机器名称：§eELYSIA单元 - 大型搅拌单元",
+        "§a附属模块：" ~ (event.controller.hasModule("advanced") ? "§e升级模块" : "§c无")
     ];
     event.extraInfo = info;
 });
@@ -251,5 +252,19 @@ RecipeBuilder.newBuilder("grind_eco_basic_alloy", "elysia_grinder", 100)
     .addRecipeTooltip("§d搅拌配方支持模块化电容升级，详情请查询“模块化电容”")
     .addEnergyPerTickInput(2000)
     .addFluidOutput(<liquid:eco_basic_alloy> * 216)
+    .setMaxThreads(1)
+    .build();
+
+RecipeBuilder.newBuilder("steamium", "elysia_grinder", 100)
+    .addFluidInputs([
+        <liquid:steel> * 288,
+        <liquid:tanatonium> * 216,
+        <liquid:liquid_air> * 72
+    ])
+    .addRecipeTooltip("§d搅拌配方支持模块化电容升级，详情请查询“模块化电容”")
+    .addEnergyPerTickInput(2000)
+    .addFluidOutput(
+        <liquid:steamium> * 144
+    )
     .setMaxThreads(1)
     .build();

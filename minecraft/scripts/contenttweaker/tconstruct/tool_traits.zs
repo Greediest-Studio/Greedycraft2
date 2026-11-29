@@ -679,7 +679,7 @@ executionerTrait.color = Color.fromHex("e53935").getIntColor();
 executionerTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.executionerTrait.name");
 executionerTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.executionerTrait.desc");
 executionerTrait.onHit = function(trait, tool, attacker, target, damage, isCritical) {
-    if (isNull(target) || !(target instanceof IEntityLivingBase) || !(attacker instanceof IPlayer) || damage < 0.1) {
+    if (isNull(target) || isNull(target.definition) || !(target instanceof IEntityLivingBase) || !(attacker instanceof IPlayer) || damage < 0.1 || (target.definition.id == "witherstormmod:command_block")) {
         return;
     }
     val player as IPlayer = attacker;
@@ -841,7 +841,7 @@ plasmafusionTrait.onHit = function(trait, tool, attacker, target, damage, isCrit
     if (attacker instanceof IPlayer) {
         val player as IPlayer = attacker;
         if (Math.random() < 0.1) {
-            mods.contenttweaker.Commands.call("give @p gct_tcon:tinyplasmariumdust 1 0", player, player.world, false, true);
+            mods.contenttweaker.Commands.call("give @p gct_additions:tinyplasmariumdust 1 0", player, player.world, false, true);
         }
     }   
 };
@@ -1024,7 +1024,7 @@ worldendTrait.color = Color.fromHex("ffffff").getIntColor();
 worldendTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.worldendTrait.name");
 worldendTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.worldendTrait.desc");
 worldendTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
-    target.addPotionEffect(<potion:gct_mobs:anti_anyposion>.makePotionEffect(20, 0, false, false));
+    target.addPotionEffect(<potion:gct_additions:anti_anyposion>.makePotionEffect(20, 0, false, false));
     return newDamage;
 };
 worldendTrait.register();
@@ -1193,7 +1193,7 @@ alkalinityTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait
 alkalinityTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.alkalinityTrait.desc");
 alkalinityTrait.onHit = function(trait, tool, attacker, target, damage, isCritical) {
     if (Math.random() < 0.2) {
-        target.addPotionEffect(<potion:gct_tcon:alkalinity>.makePotionEffect(200, 0, false, false));
+        target.addPotionEffect(<potion:contenttweaker:alkalinity>.makePotionEffect(200, 0, false, false));
     }
 };
 alkalinityTrait.register();
@@ -1204,7 +1204,7 @@ acidityTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.ac
 acidityTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.acidityTrait.desc");
 acidityTrait.onHit = function(trait, tool, attacker, target, damage, isCritical) {
     if (Math.random() < 0.2) {
-        target.addPotionEffect(<potion:gct_tcon:acidity>.makePotionEffect(200, 0, false, false));
+        target.addPotionEffect(<potion:contenttweaker:acidity>.makePotionEffect(200, 0, false, false));
     }
 };
 acidityTrait.register();
@@ -1255,18 +1255,18 @@ spsTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait
 spsTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     if (attacker instanceof IPlayer) {
         val player as IPlayer = attacker;
-        if (player.isPotionActive(<potion:gct_tcon:superposition>)) {
-            if (player.getActivePotionEffect(<potion:gct_tcon:superposition>).amplifier <= 3) {
-                var level = player.getActivePotionEffect(<potion:gct_tcon:superposition>).amplifier;
-                player.addPotionEffect(<potion:gct_tcon:superposition>.makePotionEffect(40, level + 1, false, false));
+        if (player.isPotionActive(<potion:contenttweaker:superposition>)) {
+            if (player.getActivePotionEffect(<potion:contenttweaker:superposition>).amplifier <= 3) {
+                var level = player.getActivePotionEffect(<potion:contenttweaker:superposition>).amplifier;
+                player.addPotionEffect(<potion:contenttweaker:superposition>.makePotionEffect(40, level + 1, false, false));
                 return newDamage * (0.7f + 0.2f * level);
-            } else if (player.getActivePotionEffect(<potion:gct_tcon:superposition>).amplifier >= 4) {
-                player.addPotionEffect(<potion:gct_tcon:superposition>.makePotionEffect(40, 4, false, false));
+            } else if (player.getActivePotionEffect(<potion:contenttweaker:superposition>).amplifier >= 4) {
+                player.addPotionEffect(<potion:contenttweaker:superposition>.makePotionEffect(40, 4, false, false));
                 return newDamage * 1.5f;
             }
             return newDamage;
         } else {
-            player.addPotionEffect(<potion:gct_tcon:superposition>.makePotionEffect(40, 0, false, false));
+            player.addPotionEffect(<potion:contenttweaker:superposition>.makePotionEffect(40, 0, false, false));
             return newDamage * 0.5f;
         }
         return newDamage;
@@ -1283,12 +1283,12 @@ strong_shockTrait.onUpdate = function(trait, tool, world, owner, itemSlot, isSel
     if (owner instanceof IEntityLivingBase) {
         val player as IPlayer = owner;
         if (isSelected) {
-            if (!(player.isPotionActive(<potion:gct_tcon:shock>))) {
+            if (!(player.isPotionActive(<potion:contenttweaker:shock>))) {
                 if (Math.random() < 0.003) {
-                    player.addPotionEffect(<potion:gct_tcon:shock>.makePotionEffect(200, 0, false, false));
+                    player.addPotionEffect(<potion:contenttweaker:shock>.makePotionEffect(200, 0, false, false));
                 }
             } else {
-                player.addPotionEffect(<potion:gct_tcon:shock>.makePotionEffect(200, 0, false, false));
+                player.addPotionEffect(<potion:contenttweaker:shock>.makePotionEffect(200, 0, false, false));
             }
         }
     }
@@ -1296,8 +1296,8 @@ strong_shockTrait.onUpdate = function(trait, tool, world, owner, itemSlot, isSel
 strong_shockTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     if (attacker instanceof IPlayer) {
         val player as IPlayer = attacker;
-        if (player.isPotionActive(<potion:gct_tcon:shock>)) {
-            player.removePotionEffect(<potion:gct_tcon:shock>);
+        if (player.isPotionActive(<potion:contenttweaker:shock>)) {
+            player.removePotionEffect(<potion:contenttweaker:shock>);
             return newDamage * 2.75f;
         }
         return newDamage;
@@ -1306,8 +1306,8 @@ strong_shockTrait.calcDamage = function(trait, tool, attacker, target, originalD
 };
 strong_shockTrait.onBlockHarvestDrops = function(trait, tool, event) {
     val player as IPlayer = event.player;
-    if (player.isPotionActive(<potion:gct_tcon:shock>)) {
-        player.removePotionEffect(<potion:gct_tcon:shock>);
+    if (player.isPotionActive(<potion:contenttweaker:shock>)) {
+        player.removePotionEffect(<potion:contenttweaker:shock>);
         player.addPotionEffect(<potion:minecraft:haste>.makePotionEffect(100, 4, false, false));
     }
 };
@@ -1427,11 +1427,11 @@ moronismTrait.onHit = function(trait, tool, attacker, target, damage, isCritical
     if (attacker instanceof IPlayer) {
         val player as IPlayer = attacker;
         if (Math.random() < 0.2) {
-            target.addPotionEffect(<potion:gct_aby:abyssplague>.makePotionEffect(40, 0, false, false));
+            target.addPotionEffect(<potion:gct_additions:abyssplague>.makePotionEffect(40, 0, false, false));
             target.addPotionEffect(<potion:potioncore:spin>.makePotionEffect(80, 0, false, false));
         }
         if (Math.random() < 0.05) {
-            player.addPotionEffect(<potion:gct_aby:abyssplague>.makePotionEffect(40, 0, false, false));
+            player.addPotionEffect(<potion:gct_additions:abyssplague>.makePotionEffect(40, 0, false, false));
         }
     }
 };
@@ -1529,8 +1529,8 @@ naturalrefinerTrait.color = Color.fromHex("ffffff").getIntColor();
 naturalrefinerTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.naturalrefinerTrait.name");
 naturalrefinerTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.naturalrefinerTrait.desc");
 naturalrefinerTrait.onBlockHarvestDrops = function(trait, tool, event) {
-    if (!event.silkTouch && event.block.definition.id == "gct_mobs:botanical_stone") {
-        event.drops = [<item:gct_mobs:botanical_soul>.weight(1.0f)];
+    if (!event.silkTouch && event.block.definition.id == "gct_additions:botanical_stone") {
+        event.drops = [<item:gct_additions:botanical_soul>.weight(1.0f)];
     }
 };
 naturalrefinerTrait.register();
@@ -1713,9 +1713,9 @@ cooperationTrait.onUpdate = function(thisTrait, tool, world, entity, itemSlot, i
     if (entity instanceof IPlayer) {
         val player as IPlayer = entity;
         if (isSelected) {
-            player.addPotionEffect(<potion:gct_tcon:cooperation_1>.makePotionEffect(20, 0, false, false));
+            player.addPotionEffect(<potion:contenttweaker:cooperation_1>.makePotionEffect(20, 0, false, false));
         }
-        if (player.isPotionActive(<potion:gct_tcon:cooperation_1>) && player.isPotionActive(<potion:gct_tcon:cooperation_2>)) {
+        if (player.isPotionActive(<potion:contenttweaker:cooperation_1>) && player.isPotionActive(<potion:contenttweaker:cooperation_2>)) {
             player.addPotionEffect(<potion:minecraft:strength>.makePotionEffect(20, 4, false, false));
         }
     }
@@ -1743,7 +1743,7 @@ trapTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trai
 trapTrait.afterHit = function(trait, tool, attacker, target, damageDealt, wasCritical, wasHit)  {
         val entity as IEntityLivingBase = target;
         if(Math.random() < 0.02){
-        entity.addPotionEffect(<potion:gct_aby:stop>.makePotionEffect(100, 0, false, false));
+        entity.addPotionEffect(<potion:gct_additions:stop>.makePotionEffect(100, 0, false, false));
         }
 };
 trapTrait.register();
@@ -1930,7 +1930,7 @@ blue_screenTrait.localizedDescription = game.localize("greedycraft.tconstruct.to
 blue_screenTrait.onHit = function(trait, tool, attacker, target, damage, isCritical) {
     if (attacker instanceof IPlayer) {
         if (Math.random() < 0.3f) {
-            target.addPotionEffect(<potion:gct_mobs:blue_screen>.makePotionEffect(100, 0, false, false));
+            target.addPotionEffect(<potion:gct_additions:blue_screen>.makePotionEffect(100, 0, false, false));
         }
     }
 };
@@ -1978,30 +1978,30 @@ fihTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait
 fihTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     if (attacker instanceof IPlayer) {
         var player as IPlayer = attacker;
-        if (!(player.isPotionActive(<potion:gct_tcon:angry_accumulation>))) {
-            player.addPotionEffect(<potion:gct_tcon:angry_accumulation>.makePotionEffect(60, 0, false, false));
-            if (player.isPotionActive(<potion:gct_tcon:angry>)) {
-                return newDamage * (1.0f + 0.03f * (player.getActivePotionEffect(<potion:gct_tcon:angry>).amplifier + 1));
+        if (!(player.isPotionActive(<potion:contenttweaker:angry_accumulation>))) {
+            player.addPotionEffect(<potion:contenttweaker:angry_accumulation>.makePotionEffect(60, 0, false, false));
+            if (player.isPotionActive(<potion:contenttweaker:angry>)) {
+                return newDamage * (1.0f + 0.03f * (player.getActivePotionEffect(<potion:contenttweaker:angry>).amplifier + 1));
             } else {
                 return newDamage;
             }
-        } else if (player.getActivePotionEffect(<potion:gct_tcon:angry_accumulation>).amplifier < 7) {
-            player.addPotionEffect(<potion:gct_tcon:angry_accumulation>.makePotionEffect(60, player.getActivePotionEffect(<potion:gct_tcon:angry_accumulation>).amplifier + 1, false, false));
-            if (player.isPotionActive(<potion:gct_tcon:angry>)) {
-                return newDamage * (1.0f + 0.03f * (player.getActivePotionEffect(<potion:gct_tcon:angry>).amplifier + 1));
+        } else if (player.getActivePotionEffect(<potion:contenttweaker:angry_accumulation>).amplifier < 7) {
+            player.addPotionEffect(<potion:contenttweaker:angry_accumulation>.makePotionEffect(60, player.getActivePotionEffect(<potion:contenttweaker:angry_accumulation>).amplifier + 1, false, false));
+            if (player.isPotionActive(<potion:contenttweaker:angry>)) {
+                return newDamage * (1.0f + 0.03f * (player.getActivePotionEffect(<potion:contenttweaker:angry>).amplifier + 1));
             } else {
                 return newDamage;
             }
         } else {
-            player.removePotionEffect(<potion:gct_tcon:angry_accumulation>);
-            if (!(player.isPotionActive(<potion:gct_tcon:angry>))) {
-                player.addPotionEffect(<potion:gct_tcon:angry>.makePotionEffect(200, 0, false, false));
+            player.removePotionEffect(<potion:contenttweaker:angry_accumulation>);
+            if (!(player.isPotionActive(<potion:contenttweaker:angry>))) {
+                player.addPotionEffect(<potion:contenttweaker:angry>.makePotionEffect(200, 0, false, false));
                 return newDamage * 1.03f;
-            } else if (player.getActivePotionEffect(<potion:gct_tcon:angry>).amplifier < 7) {
-                player.addPotionEffect(<potion:gct_tcon:angry>.makePotionEffect(200, player.getActivePotionEffect(<potion:gct_tcon:angry>).amplifier + 1, false, false));
-                return newDamage * (1.0f + 0.03f * (player.getActivePotionEffect(<potion:gct_tcon:angry>).amplifier + 1));
+            } else if (player.getActivePotionEffect(<potion:contenttweaker:angry>).amplifier < 7) {
+                player.addPotionEffect(<potion:contenttweaker:angry>.makePotionEffect(200, player.getActivePotionEffect(<potion:contenttweaker:angry>).amplifier + 1, false, false));
+                return newDamage * (1.0f + 0.03f * (player.getActivePotionEffect(<potion:contenttweaker:angry>).amplifier + 1));
             } else {
-                player.addPotionEffect(<potion:gct_tcon:angry>.makePotionEffect(200, 7, false, false));
+                player.addPotionEffect(<potion:contenttweaker:angry>.makePotionEffect(200, 7, false, false));
                 return newDamage * 1.24f;
             }
         }
@@ -2555,10 +2555,10 @@ transitionTrait.onUpdate = function(trait, tool, world, owner, itemSlot, isSelec
     if (owner instanceof IPlayer) {
         var player as IPlayer = owner;
         if (isSelected) {
-            if (!(player.isPotionActive(<potion:gct_tcon:excited_state>))) {
-                player.addPotionEffect(<potion:gct_tcon:ground_state>.makePotionEffect(1, 0, false, false));
+            if (!(player.isPotionActive(<potion:contenttweaker:excited_state>))) {
+                player.addPotionEffect(<potion:contenttweaker:ground_state>.makePotionEffect(1, 0, false, false));
             } else {
-                player.addPotionEffect(<potion:gct_tcon:excited_state>.makePotionEffect(1, 0, false, false));
+                player.addPotionEffect(<potion:contenttweaker:excited_state>.makePotionEffect(1, 0, false, false));
             }
         }
     }
@@ -2566,18 +2566,18 @@ transitionTrait.onUpdate = function(trait, tool, world, owner, itemSlot, isSelec
 transitionTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     if (attacker instanceof IPlayer) {
         var player as IPlayer = attacker;
-        if (player.isPotionActive(<potion:gct_tcon:excited_state>)) {
+        if (player.isPotionActive(<potion:contenttweaker:excited_state>)) {
             if (Math.random() < 0.0625f) {
-                player.removePotionEffect(<potion:gct_tcon:excited_state>);
-                player.addPotionEffect(<potion:gct_tcon:ground_state>.makePotionEffect(1, 0, false, false));
+                player.removePotionEffect(<potion:contenttweaker:excited_state>);
+                player.addPotionEffect(<potion:contenttweaker:ground_state>.makePotionEffect(1, 0, false, false));
                 return newDamage * 1.4f;
             } else {
                 return newDamage * 1.4f;
             }
         } else {
             if (Math.random() < 0.142857f) {
-                player.removePotionEffect(<potion:gct_tcon:ground_state>);
-                player.addPotionEffect(<potion:gct_tcon:excited_state>.makePotionEffect(1, 0, false, false));
+                player.removePotionEffect(<potion:contenttweaker:ground_state>);
+                player.addPotionEffect(<potion:contenttweaker:excited_state>.makePotionEffect(1, 0, false, false));
                 return newDamage * 0.85f;
             } else {
                 return newDamage * 0.85f;
@@ -2596,10 +2596,10 @@ transition2Trait.onUpdate = function(trait, tool, world, owner, itemSlot, isSele
     if (owner instanceof IPlayer) {
         var player as IPlayer = owner;
         if (isSelected) {
-            if (!(player.isPotionActive(<potion:gct_tcon:excited_state>))) {
-                player.addPotionEffect(<potion:gct_tcon:ground_state>.makePotionEffect(1, 0, false, false));
+            if (!(player.isPotionActive(<potion:contenttweaker:excited_state>))) {
+                player.addPotionEffect(<potion:contenttweaker:ground_state>.makePotionEffect(1, 0, false, false));
             } else {
-                player.addPotionEffect(<potion:gct_tcon:excited_state>.makePotionEffect(1, 0, false, false));
+                player.addPotionEffect(<potion:contenttweaker:excited_state>.makePotionEffect(1, 0, false, false));
             }
         }
     }
@@ -2607,18 +2607,18 @@ transition2Trait.onUpdate = function(trait, tool, world, owner, itemSlot, isSele
 transition2Trait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     if (attacker instanceof IPlayer) {
         var player as IPlayer = attacker;
-        if (player.isPotionActive(<potion:gct_tcon:excited_state>)) {
+        if (player.isPotionActive(<potion:contenttweaker:excited_state>)) {
             if (Math.random() < 0.0375f) {
-                player.removePotionEffect(<potion:gct_tcon:excited_state>);
-                player.addPotionEffect(<potion:gct_tcon:ground_state>.makePotionEffect(1, 0, false, false));
+                player.removePotionEffect(<potion:contenttweaker:excited_state>);
+                player.addPotionEffect(<potion:contenttweaker:ground_state>.makePotionEffect(1, 0, false, false));
                 return newDamage * 1.4f;
             } else {
                 return newDamage * 1.4f;
             }
         } else {
             if (Math.random() < 0.285714f) {
-                player.removePotionEffect(<potion:gct_tcon:ground_state>);
-                player.addPotionEffect(<potion:gct_tcon:excited_state>.makePotionEffect(1, 0, false, false));
+                player.removePotionEffect(<potion:contenttweaker:ground_state>);
+                player.addPotionEffect(<potion:contenttweaker:excited_state>.makePotionEffect(1, 0, false, false));
                 return newDamage * 0.85f;
             } else {
                 return newDamage * 0.85f;
@@ -3451,7 +3451,7 @@ chaoticTrait.calcDamage = function(trait, tool, attacker, target, originalDamage
         var entity as IEntityLivingBase = target;
         if (!isNull(entity.definition) && entity.definition.id has "minecraft:ender_dragon") {
             return newDamage * 4.0f;
-        } else if (!isNull(entity.definition) && entity.definition.id has "draconicevolution") {
+        } else if (!isNull(entity.definition) && (entity.definition.id has "draconicevolution" || entity.definition.id == "gct_additions:order_guardian")) {
             return newDamage * 2.0f;
         }
     }
@@ -3466,7 +3466,7 @@ stormyTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_tr
 stormyTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     if (attacker instanceof IPlayer && target instanceof IEntityLivingBase) {
         var entity as IEntityLivingBase = target;
-        if (!isNull(entity.definition) && entity.definition.id has "minecraft:wither") {
+        if (!isNull(entity.definition) && (entity.definition.id == "minecraft:wither" || entity.definition.id has "witherstormmod")) {
             return newDamage * 4.0f;
         }
     }
@@ -3848,7 +3848,7 @@ overglueTrait.onHit = function(trait, tool, attacker, target, damage, isCritical
     if (attacker instanceof IPlayer && tool.hasOverslime()) {
         var player as IPlayer = attacker;
         tool.mutable().removeOverslime(8);
-        target.addPotionEffect(<potion:potioncore:strong_weight>.makePotionEffect(100, 4, false, false));
+        target.addPotionEffect(<potion:potioncore:weight>.makePotionEffect(100, 4, false, false));
     }
 };
 overglueTrait.register();
@@ -4615,7 +4615,7 @@ igneousTrait.color = Color.fromHex("ffffff").getIntColor();
 igneousTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.igneousTrait.name");
 igneousTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.igneousTrait.desc");
 igneousTrait.calcCrit = function(trait, tool, attacker, target) {
-    if (Math.random() < 0.3f && attacker instanceof IPlayer) {
+    if (attacker instanceof IPlayer) {
         var player as IPlayer = attacker;
         var pass as bool = false;
         for i in 0 to 9 {
@@ -4649,7 +4649,7 @@ igneousTrait.calcDamage = function(trait, tool, attacker, target, originalDamage
             }
         }
         if (pass) {
-            return newDamage * 1.15f;
+            return newDamage * 1.5f;
         }
     }
     return newDamage;
@@ -5477,37 +5477,37 @@ hexable_basementTrait.calcDamage = function(trait, tool, attacker, target, origi
             if (!isNull(tool.tag.hexableTurn)) {
                 var turn as int = tool.tag.hexableTurn as int;
                 var pass as bool = false;
-                if (turn.nextBase(1) == 0) {
+                if (turn == 0) {
                     var aqua as int = tool.tag.hexableBasement.aqua as int;
                     if (aqua >= 10 && Math.random() < 0.5f) {
                         pass = true;
                         tool.mutable().updateTag({hexableBasement : {aqua : aqua - 10 as int}});
                     }
-                } else if (turn.nextBase(1) == 1) {
+                } else if (turn == 1) {
                     var ignis as int = tool.tag.hexableBasement.ignis as int;
                     if (ignis >= 10 && Math.random() < 0.5f) {
                         pass = true;
                         tool.mutable().updateTag({hexableBasement : {ignis : ignis - 10 as int}});
                     }
-                } else if (turn.nextBase(1) == 2) {
+                } else if (turn == 2) {
                     var terra as int = tool.tag.hexableBasement.terra as int;
                     if (terra >= 10 && Math.random() < 0.5f) {
                         pass = true;
                         tool.mutable().updateTag({hexableBasement : {terra : terra - 10 as int}});
                     }
-                } else if (turn.nextBase(1) == 3) {
+                } else if (turn == 3) {
                     var aer as int = tool.tag.hexableBasement.aer as int;
                     if (aer >= 10 && Math.random() < 0.5f) {
                         pass = true;
                         tool.mutable().updateTag({hexableBasement : {aer : aer - 10 as int}});
                     }
-                } else if (turn.nextBase(1) == 4) {
+                } else if (turn == 4) {
                     var ordo as int = tool.tag.hexableBasement.ordo as int;
                     if (ordo >= 10 && Math.random() < 0.5f) {
                         pass = true;
                         tool.mutable().updateTag({hexableBasement : {ordo : ordo - 10 as int}});
                     }
-                } else if (turn.nextBase(1) == 5) {
+                } else if (turn == 5) {
                     var perditio as int = tool.tag.hexableBasement.perditio as int;
                     if (perditio >= 10 && Math.random() < 0.5f) {
                         pass = true;
@@ -5542,7 +5542,7 @@ hexaelementalTrait.afterHit = function(trait, tool, attacker, target, damageDeal
             target.setFire(10);
         } else if (turn == 2) {
             server.commandManager.executeCommandSilent(player, "particle smoke " + x as string + " " + y as string + " " + z as string + " 0.5 0.5 0.5 0 10 force");
-            target.addPotionEffect(<potion:gct_aby:stop>.makePotionEffect(60, 0, false, false));
+            target.addPotionEffect(<potion:gct_additions:stop>.makePotionEffect(60, 0, false, false));
         } else if (turn == 3) {
             server.commandManager.executeCommandSilent(player, "particle cloud " + x as string + " " + y as string + " " + z as string + " 0.5 0.5 0.5 0 10 force");
             target.motionY += 0.5d;
@@ -5906,15 +5906,21 @@ smoke_checkerTrait.color = Color.fromHex("ffffff").getIntColor();
 smoke_checkerTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.smoke_checkerTrait.name");
 smoke_checkerTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.smoke_checkerTrait.desc");
 smoke_checkerTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
-    if (attacker instanceof IPlayer) {
-        var player as IPlayer = attacker;
-        var world as IWorld = player.world;
-        var radiationSource as IRadiationSource = RadiationHelper.getRadiationSource(world.native.getChunk(BlockPos(player.x as int, player.y as int, player.z as int)));
-        var radiation as double = radiationSource.getRadiationLevel();
-        var mtp as float = 0.14f * (Math.log10(radiation / 0.00000001d) as float);
-        return newDamage * (1.0f + mtp);
+    if (isNull(attacker) || !(attacker instanceof IPlayer)) {
+        return newDamage;
     }
-    return newDamage;
+    var player as IPlayer = attacker;
+    var world as IWorld = player.world;
+    var radiationSource as IRadiationSource = RadiationHelper.getRadiationSource(world.native.getChunk(BlockPos(player.x as int, player.y as int, player.z as int)));
+    if (isNull(radiationSource)) {
+        return newDamage;
+    }
+    var radiation as double = radiationSource.getRadiationLevel();
+    if (radiation <= 0.00000001d) {
+        return newDamage;
+    }
+    var mtp as float = 0.14f * (Math.log10(radiation / 0.00000001d) as float);
+    return newDamage * (1.0f + Math.max(mtp, 0.0f));
 };
 smoke_checkerTrait.register();
 

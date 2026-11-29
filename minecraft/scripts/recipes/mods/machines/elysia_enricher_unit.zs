@@ -34,14 +34,15 @@ import mods.modularmachinery.FactoryRecipeThread;
 import mods.modularmachinery.MachineUpgradeBuilder;
 import mods.modularmachinery.MachineUpgradeHelper;
 
-MachineModifier.setMaxThreads("elysia_etcher", 8);
-MachineModifier.setInternalParallelism("elysia_etcher", 4);
-MachineModifier.setMaxParallelism("elysia_etcher", 65536);
+MachineModifier.setMaxThreads("elysia_enricher", 8);
+MachineModifier.setInternalParallelism("elysia_enricher", 4);
+MachineModifier.setMaxParallelism("elysia_enricher", 65536);
 
 MMEvents.onControllerGUIRender("elysia_enricher", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§e///大型精炼单元控制面板///",
-        "§a机器名称：§eELYSIA单元 - 大型精炼单元"
+        "§a机器名称：§eELYSIA单元 - 大型精炼单元",
+        "§a附属模块：" ~ (event.controller.hasModule("advanced") ? "§e升级模块" : "§c无")
     ];
     event.extraInfo = info;
 });

@@ -71,7 +71,7 @@ Alchemy.add(<additions:ancient_scrab>, [
 });
 
 Alchemy.add(<additions:nefrathite_ingot> * 2, [
-    <gct_mobs:cthulhurite_block>,
+    <gct_additions:cthulhurite_block>,
     <additions:nefrath_cloth>,
     <additions:nefrath_cloth>,
     <additions:nefrath_cloth>,
@@ -82,4 +82,18 @@ Alchemy.add(<additions:nefrathite_ingot> * 2, [
     "lead": 16 .. 50,
     "salt": 16 .. 50,
     "dawnstone": 16 .. 50
+});
+
+Alchemy.add(<gctcore:cloud_sacrificial_eye>, [
+    <iceandfire:cyclops_eye>.withTag({}),
+    <ore:blockGravitite>,
+    <additions:king_whale_pearl>,
+    <ore:blockGravitite>,
+    <additions:king_whale_pearl>
+], {
+    "silver": 16 .. 50,
+    "iron": 16 .. 50,
+    "lead": 32 .. 60,
+    "copper": 32 .. 60,
+    "mercury": 64 .. 120
 });

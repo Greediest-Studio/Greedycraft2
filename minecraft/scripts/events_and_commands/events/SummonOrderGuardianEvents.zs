@@ -53,10 +53,10 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
     
     if (player.dimension != 103) pass = false;
     if (y > 220) pass = false;
-    if (block.definition.id != "gct_ores:finallium_container_active") pass = false;
+    if (block.definition.id != "gct_additions:finallium_container_active") pass = false;
     if (world.isAirBlock(Position3f.create(x, y - 35, z).asBlockPos())) {
         pass = false;
-    } else if (world.getBlock(x, y - 35, z).definition.id != "gct_ores:order_stone_base") {
+    } else if (world.getBlock(x, y - 35, z).definition.id != "gct_additions:order_stone_base") {
         pass = false;
     }
 
@@ -133,7 +133,7 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
                 performExplosionAndLightning(world, x - 36.0d, y + 5.0d, z + 63.0d, 20.0f, player);
                 performExplosionAndLightning(world, x - 49.0d, y + 5.0d, z + 25.0d, 20.0f, player);
                 performExplosionAndLightning(world, x - 36.0d, y + 5.0d, z - 11.0d, 20.0f, player);
-                Commands.call("summon ageofchaos:chaosguardianhelpful " ~ x ~ " " ~ (y + 20) ~ " " ~ z ~ " {CarryingCrystal:1b,HomeXCoord:" ~ x ~ ",HomeYCoord:" ~ (y + 20) ~ ",HomeZCoord:" ~ z ~ "}", player, world, false, true);
+                Commands.call("summon gct_additions:order_guardian " ~ x ~ " " ~ (y + 20) ~ " " ~ z ~ " {CarryingCrystal:1b,HomeXCoord:" ~ x ~ ",HomeYCoord:" ~ (y + 20) ~ ",HomeZCoord:" ~ z ~ "}", player, world, false, true);
             })
             .start();
     }

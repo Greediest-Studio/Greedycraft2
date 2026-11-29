@@ -6,6 +6,8 @@
 
 #priority 3000
 
+import crafttweaker.item.IWeightedIngredient;
+
 import mods.thermalexpansion.Transposer;
 import mods.thermalexpansion.Compactor;
 import mods.thermalexpansion.InductionSmelter;
@@ -18,6 +20,7 @@ import mods.thermalexpansion.Crucible;
 import mods.thermalexpansion.Refinery;
 import mods.thermalexpansion.Centrifuge;
 import mods.thermalexpansion.Factorizer;
+import mods.thermalexpansion.Extruder;
 
 Transposer.addFillRecipe(<thermalfoundation:fertilizer:1>, <thermalfoundation:fertilizer:0>, <liquid:resin> * 200, 20);
 
@@ -46,6 +49,9 @@ Pulverizer.addRecipe(<additions:dragonbone_dust> * 18, <iceandfire:dragon_skull:
 Pulverizer.addRecipe(<additions:dragonbone_dust> * 18, <iceandfire:dragon_skull:2>, 4500);
 Pulverizer.addRecipe(<enderio:item_material:20> * 12, <tiths:broken_bedrock>, 102400);
 Pulverizer.addRecipe(<additions:ancient_sand>, <thaumcraft:stone_ancient>, 4000);
+Pulverizer.addRecipe(<evilcraft:dark_gem_crushed>, <evilcraft:dark_gem>, 600);
+Pulverizer.addRecipe(<journey:celestiumdust> * 2, <journey:celestiumore>, 4000);
+Pulverizer.addRecipe(<journey:celestiumdust>, <journey:celestiumingot>, 2000);
 
 InductionSmelter.addRecipe(<additions:glowing_signalum_ingot>, <additions:glowing_signalum_dust>, <minecraft:sand>, 4000);
 InductionSmelter.addRecipe(<minecraft:dye:15>, <additions:cytosinite_ingot>, <mekanism:otherdust>, 1000000, <additions:uracilite_ingot>, 2);
@@ -67,6 +73,8 @@ Transposer.addFillRecipe(<additions:glowing_crystal>, <astralsorcery:itemcraftin
 Transposer.addFillRecipe(<elementalend:arid_eye>, <minecraft:ender_eye>, <liquid:sand> * 5000, 20000);
 Transposer.addFillRecipe(<industrialforegoing:pink_slime_ingot>, <additions:stainless_steel_ingot>, <liquid:if.pink_slime> * 2000, 4000);
 Transposer.addFillRecipe(<additions:between_essence>, <mysticalagriculture:fertilized_essence>, <liquid:betweensludge> * 500, 25600);
+
+Transposer.addExtractRecipe(<liquid:tarantula_poison> * 250, <additions:tarantula_poison_bottle>, 400, <minecraft:glass_bottle> as IWeightedIngredient);
 
 Infuser.addRecipe(<thaumcraft:primordial_pearl>, <thaumcraft:primordial_pearl:1>, 200000);
 Infuser.addRecipe(<thaumcraft:primordial_pearl>, <thaumcraft:primordial_pearl:2>, 400000);

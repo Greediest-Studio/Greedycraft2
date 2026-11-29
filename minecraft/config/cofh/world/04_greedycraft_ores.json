@@ -230,7 +230,7 @@
                         "name": "biomesoplenty:grass"
                     },
                     {
-                        "name": "gct_mobs:mana_grass"
+                        "name": "gct_additions:mana_grass"
                     }
                 ],
                 "material": "air",
@@ -633,27 +633,6 @@
             "dimension": {
                 "restriction": "whitelist",
                 "value": [7]
-            }
-        },
-        "heartcrystal": {
-            "enabled": "true",
-            "distribution": "uniform",
-            "generator": {
-                "block": [{
-                    "name": "scalinghealth:crystalore",
-                    "weight": 100
-                }],
-                "material": "minecraft:stone",
-                "cluster-size": 1
-            },
-            "cluster-count": 1,
-            "min-height": 5,
-            "max-height": 32,
-            "retrogen": "true",
-            "biome": "all",
-            "dimension": {
-                "restriction": "whitelist",
-                "value": [4]
             }
         },
         "emerald": {

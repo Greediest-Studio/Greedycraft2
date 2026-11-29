@@ -11,7 +11,7 @@ import mods.ctintegration.util.RecipePattern;
 import mods.extendedcrafting.TableCrafting;
 import mods.extendedcrafting.CombinationCrafting;
 
-CombinationCrafting.addRecipe(<additions:twilit_block> * 1, 2000000000, 8388608, <gct_ores:balanced_matrix_ingot>, [
+CombinationCrafting.addRecipe(<additions:twilit_block> * 1, 2000000000, 8388608, <gct_additions:balanced_matrix_ingot>, [
     <ore:ingotFierymetal>,
     <ore:ingotFierymetal>,
     <ore:ingotFierymetal>,
@@ -36,10 +36,10 @@ CombinationCrafting.addRecipe(<additions:twilit_block> * 1, 2000000000, 8388608,
     <ore:gemTwilightRefined>,
     <ore:gemTwilightRefined>,
     <ore:gemTwilightRefined>,
-    <moretcon:repitem:6>,
-    <moretcon:repitem:6>,
-    <moretcon:repitem:6>,
-    <moretcon:repitem:6>,
+    <moretcon:compositeferroherb>,
+    <moretcon:compositeferroherb>,
+    <moretcon:compositeferroherb>,
+    <moretcon:compositeferroherb>,
     <ore:ingotBalancedMatrix>
 ]);
 
@@ -176,14 +176,14 @@ CombinationCrafting.addRecipe(<additions:dragonbone_spirit>, 640000000, 2560000,
 
 CombinationCrafting.addRecipe(<additions:abyss_catalyst>, 136000000, 1048576, <additions:dubhe_crystal>, [
     <ore:ingotNefrathite>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>,
-    <gct_aby:warped_soul>
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>,
+    <gct_additions:warped_soul>
 ]);
 
 CombinationCrafting.addRecipe(<additions:eco_enhanced_alloy_ingot>, 5000000, 200000, <additions:blue_alloy_ingot>, [
@@ -200,4 +200,47 @@ CombinationCrafting.addRecipe(<additions:eco_enhanced_alloy_ingot>, 5000000, 200
     <ore:ingotNetherite>,
     <ore:ingotStellarAlloy>,
     <ore:ingotFlux>
+]);
+
+CombinationCrafting.addRecipe(<additions:alkaid_crystal>, 98000000, 1024000, <biomesoplenty:terrestrial_artifact>, [
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <ore:ingotArimite>,
+    <ore:ingotArimite>,
+    <ore:ingotArimite>,
+    <ore:ingotArimite>,
+    <ore:ingotTerminite>,
+    <ore:ingotTerminite>,
+    <ore:ingotTerminite>,
+    <ore:ingotTerminite>,
+    <gctcore:jotunheim_crimson_crystal_stone>,
+    <gctcore:jotunheim_azure_crystal_stone>,
+    <gctcore:jotunheim_violet_crystal_stone>
+]);
+
+CombinationCrafting.addRecipe(<additions:alkaid_crystal> * 2, 98000000, 1024000, <biomesoplenty:terrestrial_artifact>, [
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <gctcore:giant_spirit_dust>,
+    <ore:ingotArimite>,
+    <ore:ingotArimite>,
+    <ore:ingotArimite>,
+    <ore:ingotArimite>,
+    <ore:ingotTerminite>,
+    <ore:ingotTerminite>,
+    <ore:ingotTerminite>,
+    <ore:ingotTerminite>,
+    <cyclopstek:cyclops_eye>,
+    <ore:dustAlkaid>
 ]);

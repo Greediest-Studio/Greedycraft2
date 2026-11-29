@@ -1,0 +1,29 @@
+{
+	title: "§b纸箱：我复活辣！",
+	x: 10.5d,
+	y: 7.0d,
+	description: "合成打包器",
+	text: [
+		"将你的AE设备打包带走"
+	],
+	tasks: [{
+		uid: "5b2943c6",
+		type: "item",
+		items: [{
+			id: "ae2_utilix:packer",
+			tag: {}
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "3255c4e0",
+		type: "xp",
+		xp: 2000
+	},
+	{
+		uid: "34fea70a",
+		type: "random",
+		table: 1
+	}]
+}

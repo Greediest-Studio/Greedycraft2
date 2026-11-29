@@ -2829,8 +2829,6 @@ molten_sponge.stillLocation = "base:fluids/molten";
 molten_sponge.flowingLocation = "base:fluids/molten_flowing";
 molten_sponge.register();
 
-
-
 //液化类
 val liquid_air = mods.contenttweaker.VanillaFactory.createFluid("liquid_air", Color.fromHex("ffffff").getIntColor());
 liquid_air.material = <blockmaterial:water>;
@@ -4775,3 +4773,105 @@ concentrated_plant_essence_precursor.color = Color.fromHex("1b5e20").getIntColor
 concentrated_plant_essence_precursor.stillLocation = "base:fluids/liquid";
 concentrated_plant_essence_precursor.flowingLocation = "base:fluids/liquid_flow";
 concentrated_plant_essence_precursor.register();
+
+val tarantula_poison = mods.contenttweaker.VanillaFactory.createFluid("tarantula_poison", Color.fromHex("035003").getIntColor());
+tarantula_poison.material = <blockmaterial:water>;
+tarantula_poison.viscosity = 400;
+tarantula_poison.density = 1100;
+tarantula_poison.colorize = true;
+tarantula_poison.temperature = 300;
+tarantula_poison.luminosity = 0;
+tarantula_poison.color = Color.fromHex("035003").getIntColor();
+tarantula_poison.stillLocation = "base:fluids/liquid";
+tarantula_poison.flowingLocation = "base:fluids/liquid_flow";
+tarantula_poison.register();
+
+val nitrobenzene = mods.contenttweaker.VanillaFactory.createFluid("nitrobenzene", Color.fromHex("7b2cbf").getIntColor());
+nitrobenzene.material = <blockmaterial:water>;
+nitrobenzene.viscosity = 500;
+nitrobenzene.density = 1200;
+nitrobenzene.colorize = true;
+nitrobenzene.temperature = 350;
+nitrobenzene.color = Color.fromHex("7b2cbf").getIntColor();
+nitrobenzene.stillLocation = "base:fluids/liquid";
+nitrobenzene.flowingLocation = "base:fluids/liquid_flow";
+nitrobenzene.register();
+
+val aniline = mods.contenttweaker.VanillaFactory.createFluid("aniline", Color.fromHex("00b4d8").getIntColor());
+aniline.material = <blockmaterial:water>;
+aniline.viscosity = 450;
+aniline.density = 1020;
+aniline.colorize = true;
+aniline.temperature = 330;
+aniline.color = Color.fromHex("00b4d8").getIntColor();
+aniline.stillLocation = "base:fluids/liquid";
+aniline.flowingLocation = "base:fluids/liquid_flow";
+aniline.register();
+
+val sodium_nitrite_solution = mods.contenttweaker.VanillaFactory.createFluid("sodium_nitrite_solution", Color.fromHex("f72585").getIntColor());
+sodium_nitrite_solution.material = <blockmaterial:water>;
+sodium_nitrite_solution.viscosity = 350;
+sodium_nitrite_solution.density = 1100;
+sodium_nitrite_solution.colorize = true;
+sodium_nitrite_solution.temperature = 320;
+sodium_nitrite_solution.color = Color.fromHex("f72585").getIntColor();
+sodium_nitrite_solution.stillLocation = "base:fluids/liquid";
+sodium_nitrite_solution.flowingLocation = "base:fluids/liquid_flow";
+sodium_nitrite_solution.register();
+
+val nitrous_acid_solution = mods.contenttweaker.VanillaFactory.createFluid("nitrous_acid_solution", Color.fromHex("90be6d").getIntColor());
+nitrous_acid_solution.material = <blockmaterial:water>;
+nitrous_acid_solution.viscosity = 320;
+nitrous_acid_solution.density = 1050;
+nitrous_acid_solution.colorize = true;
+nitrous_acid_solution.temperature = 310;
+nitrous_acid_solution.color = Color.fromHex("90be6d").getIntColor();
+nitrous_acid_solution.stillLocation = "base:fluids/liquid";
+nitrous_acid_solution.flowingLocation = "base:fluids/liquid_flow";
+nitrous_acid_solution.register();
+
+val boron_trifluoride = mods.contenttweaker.VanillaFactory.createFluid("boron_trifluoride", Color.fromHex("ff9f1c").getIntColor());
+boron_trifluoride.material = <blockmaterial:water>;
+boron_trifluoride.viscosity = 250;
+boron_trifluoride.density = 900;
+boron_trifluoride.colorize = true;
+boron_trifluoride.temperature = 280;
+boron_trifluoride.color = Color.fromHex("ff9f1c").getIntColor();
+boron_trifluoride.stillLocation = "base:fluids/liquid";
+boron_trifluoride.flowingLocation = "base:fluids/liquid_flow";
+boron_trifluoride.register();
+
+val fluoroboric_acid = mods.contenttweaker.VanillaFactory.createFluid("fluoroboric_acid", Color.fromHex("4361ee").getIntColor());
+fluoroboric_acid.material = <blockmaterial:water>;
+fluoroboric_acid.viscosity = 600;
+fluoroboric_acid.density = 1250;
+fluoroboric_acid.colorize = true;
+fluoroboric_acid.temperature = 340;
+fluoroboric_acid.color = Color.fromHex("4361ee").getIntColor();
+fluoroboric_acid.stillLocation = "base:fluids/liquid";
+fluoroboric_acid.flowingLocation = "base:fluids/liquid_flow";
+fluoroboric_acid.register();
+
+val dichlorofluoromethane = mods.contenttweaker.VanillaFactory.createFluid("dichlorofluoromethane", Color.fromHex("c084fc").getIntColor());
+dichlorofluoromethane.material = <blockmaterial:water>;
+dichlorofluoromethane.viscosity = 3000;
+dichlorofluoromethane.density = -1000;
+dichlorofluoromethane.colorize = true;
+dichlorofluoromethane.temperature = 400;
+dichlorofluoromethane.luminosity = 10;
+dichlorofluoromethane.color = Color.fromHex("c084fc").getIntColor();
+dichlorofluoromethane.stillLocation = "base:fluids/liquid";
+dichlorofluoromethane.flowingLocation = "base:fluids/liquid_flow";
+dichlorofluoromethane.register();
+
+val chlorodifluoromethane = mods.contenttweaker.VanillaFactory.createFluid("chlorodifluoromethane", Color.fromHex("22d3ee").getIntColor());
+chlorodifluoromethane.material = <blockmaterial:water>;
+chlorodifluoromethane.viscosity = 3000;
+chlorodifluoromethane.density = -1000;
+chlorodifluoromethane.colorize = true;
+chlorodifluoromethane.temperature = 400;
+chlorodifluoromethane.luminosity = 10;
+chlorodifluoromethane.color = Color.fromHex("22d3ee").getIntColor();
+chlorodifluoromethane.stillLocation = "base:fluids/liquid";
+chlorodifluoromethane.flowingLocation = "base:fluids/liquid_flow";
+chlorodifluoromethane.register();

@@ -21,12 +21,12 @@ events.onPlayerInteractEntity(function(event as PlayerInteractEntityEvent) {
         var world as IWorld = event.world;
         var pos as IBlockPos = event.position;
         if (!isNull(player.currentItem) && !isNull(entity.definition) && !world.isRemote()) {
-            if (player.currentItem.definition.id == "gct_aby:muddy_flesh" && entity.definition.id == <entity:abyssalcraft:lessershoggoth>.id) {
+            if (player.currentItem.definition.id == "gct_additions:muddy_flesh" && entity.definition.id == <entity:abyssalcraft:lessershoggoth>.id) {
                 if (Math.random() < 0.5) {
                     player.currentItem.mutable().shrink(1);
                     player.sendMessage("§e成功活化！");
                     world.removeEntity(entity);
-                    Commands.call("summon ageofabyssalcraft:lessershoggothhelpful " ~ pos.x ~ " " ~ pos.y ~ " " ~ pos.z, player, world, false, true);
+                    Commands.call("summon gct_additions:active_shoggoth " ~ pos.x ~ " " ~ pos.y ~ " " ~ pos.z, player, world, false, true);
                 } else {
                     player.sendMessage("§c啊哦，活化失败了！");
                 }

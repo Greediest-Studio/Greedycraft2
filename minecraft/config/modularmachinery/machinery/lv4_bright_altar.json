@@ -1,4 +1,4 @@
-{
+﻿{
     "registryname": "bright_altar",
     "localizedname": "§6LV4 - 璀璨祭坛",
     "requires-blueprint": false,
@@ -194,7 +194,7 @@
             "y": -3,
             "z": -5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -218,7 +218,7 @@
             "y": -3,
             "z": 1,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -434,7 +434,7 @@
             "y": -3,
             "z": -5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -698,7 +698,7 @@
             "y": -3,
             "z": -5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -818,7 +818,7 @@
             "y": -3,
             "z": -1,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -930,7 +930,8 @@
             "y": -4,
             "z": -9,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -938,7 +939,7 @@
             "y": -3,
             "z": -5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -1059,7 +1060,7 @@
             "y": -3,
             "z": -3,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -1219,7 +1220,8 @@
             "y": -4,
             "z": -9,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -1467,7 +1469,7 @@
             "y": -3,
             "z": -3,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -1547,7 +1549,8 @@
             "y": -4,
             "z": 0,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -1995,7 +1998,8 @@
             "y": -4,
             "z": 9,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -2235,7 +2239,7 @@
             "y": -3,
             "z": -1,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -2563,7 +2567,8 @@
             "y": -4,
             "z": 5,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -2987,7 +2992,7 @@
             "y": -3,
             "z": 5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -3139,7 +3144,8 @@
             "y": -4,
             "z": 5,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -3355,7 +3361,7 @@
             "y": -3,
             "z": 5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -3435,7 +3441,8 @@
             "y": -4,
             "z": 11,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -3539,7 +3546,7 @@
             "y": -3,
             "z": 5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -3739,7 +3746,7 @@
             "y": -3,
             "z": 3,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -3827,7 +3834,8 @@
             "y": -4,
             "z": -5,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -4043,7 +4051,7 @@
             "y": -3,
             "z": 5,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -4595,7 +4603,8 @@
             "y": -4,
             "z": -5,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -4627,7 +4636,8 @@
             "y": -4,
             "z": 9,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -5315,7 +5325,7 @@
             "y": -3,
             "z": 3,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -5667,7 +5677,8 @@
             "y": -4,
             "z": -11,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -6035,7 +6046,7 @@
             "y": -3,
             "z": 1,
             "elements": [
-                "gct_mobs:astral_portal_core@0"
+                "gct_additions:astral_portal_core@0"
             ]
         },
         {
@@ -6123,7 +6134,8 @@
             "y": -4,
             "z": 0,
             "elements": [
-                "astralsorcery:blockcelestialcollectorcrystal@0"
+                "astralsorcery:blockcelestialcollectorcrystal@0",
+                "gctcore:eternal_collector_crystal@0"
             ]
         },
         {
@@ -6343,3 +6355,4 @@
             ]
         }
     ]}
+

@@ -56,8 +56,9 @@ for capacitorlist in capacitors {
         .addDescriptions("§b增加ELYSIA单元到" + capacitors[capacitorlist][1] as string + "条并行")
         .addModifier(false, capacitorlist.definition.id, RecipeModifierBuilder.create("modularmachinery:duration", "input", 1.0f / (capacitors[capacitorlist][0] as float), 1, false).build())
         .addPreRecipeCheckHandler(function(event as MachineEvent, upgrade as MachineUpgrade) {
-            if (!isNull(event.controller.activeRecipe)) {
-                event.controller.activeRecipe.maxParallelism += capacitors[capacitorlist][1] as int;
+            val activeRecipe = event.controller.activeRecipe;
+            if (!isNull(activeRecipe)) {
+                activeRecipe.maxParallelism += capacitors[capacitorlist][1] as int;
             }
         })
         .addCompatibleMachines("elysia_alloyer")
@@ -76,6 +77,7 @@ for capacitorlist in capacitors {
         .addCompatibleMachines("elysia_polymer")
         .addCompatibleMachines("elysia_etcher")
         .addCompatibleMachines("elysia_enricher")
+        .addCompatibleMachines("elysia_impregnator")
         .buildAndRegister();
 
     MachineUpgradeHelper.addFixedUpgrade(capacitorlist, capacitorlist.definition.id + capacitorlist.metadata as string + "_upg");

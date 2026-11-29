@@ -1,0 +1,26 @@
+{
+	title: "§b§m垃圾桶",
+	x: 7.5d,
+	y: 7.0d,
+	description: "制作物质聚合器",
+	text: [
+		"更改模式后可制造奇点和物质球"
+	],
+	tasks: [{
+		uid: "ec1b3ba1",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:condenser"
+		}]
+	}],
+	rewards: [{
+		uid: "0f57b7e9",
+		type: "xp",
+		xp: 100
+	},
+	{
+		uid: "21bf6d7b",
+		type: "random",
+		table: 1
+	}]
+}

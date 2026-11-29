@@ -34,7 +34,8 @@ MachineModifier.setMaxParallelism("elysia_pyrolyzer", 65536);
 MMEvents.onControllerGUIRender("elysia_pyrolyzer", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§e///大型热解单元控制面板///",
-        "§a机器名称：§eELYSIA单元 - 大型热解单元"
+        "§a机器名称：§eELYSIA单元 - 大型热解单元",
+        "§a附属模块：" ~ (event.controller.hasModule("advanced") ? "§e升级模块" : "§c无")
     ];
     event.extraInfo = info;
 });
@@ -174,6 +175,25 @@ RecipeBuilder.newBuilder("tellurium_calcine_alkaline_leaching", "elysia_pyrolyze
     .addFluidInput(<liquid:sodium_hydroxide_solution> * 666)
     .addEnergyPerTickInput(1024)
     .addFluidOutput(<liquid:sodium_tellurite_solution> * 666)
+    .addRecipeTooltip("§d热解配方支持模块化电容升级，详情请查询“模块化电容”")
+    .setMaxThreads(1)
+    .build();
+
+RecipeBuilder.newBuilder("benzenediazonium_tetrafluoroborate", "elysia_pyrolyzer", 100)
+    .addItemInput(<ore:dustBenzenediazoniumTetrafluoroborate>)
+    .addEnergyPerTickInput(1024)
+    .addFluidOutput(<liquid:fluorobenzene> * 1000)
+    .addFluidOutput(<liquid:boron_trifluoride> * 1000)
+    .addFluidOutput(<liquid:nitrogen> * 1000)
+    .addRecipeTooltip("§d热解配方支持模块化电容升级，详情请查询“模块化电容”")
+    .setMaxThreads(1)
+    .build();
+
+RecipeBuilder.newBuilder("chlorodifluoromethane_pyrolysis", "elysia_pyrolyzer", 100)
+    .addFluidInput(<liquid:chlorodifluoromethane> * 1000)
+    .addEnergyPerTickInput(1024)
+    .addFluidOutput(<liquid:liquidhydrogenchloride> * 1000)
+    .addFluidOutput(<liquid:tetrafluoroethene> * 500)
     .addRecipeTooltip("§d热解配方支持模块化电容升级，详情请查询“模块化电容”")
     .setMaxThreads(1)
     .build();

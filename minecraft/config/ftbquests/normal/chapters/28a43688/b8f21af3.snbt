@@ -4,8 +4,7 @@
 	y: 2.0d,
 	description: "再次击杀凋灵风暴",
 	text: [
-		"你再次解救了世界",
-		"温馨提示：在主世界坐标为0,0的位置会有几率生成一只野生的凋灵风暴"
+		"呃啊，还要再来一次吗？"
 	],
 	can_repeat: 1b,
 	dependencies: [
@@ -14,20 +13,20 @@
 	tasks: [{
 		uid: "d2f8815a",
 		type: "kill",
-		icon: "gct_ores:stormy_shard_block",
-		entity: "ageofminecraft:witherstormbosshelpful",
+		icon: "gct_additions:stormy_shard_block",
+		entity: "witherstormmod:wither_storm",
 		value: 1L
 	}],
 	rewards: [{
 		uid: "4ee5f160",
 		type: "item",
-		item: "gct_ores:stormy_shard",
+		item: "gct_additions:stormy_shard",
 		count: 15
 	},
 	{
 		uid: "aa90a4f1",
 		type: "item",
-		item: "ageofminecraft:withered_nether_star",
+		item: "witherstormmod:withered_nether_star",
 		count: 7
 	},
 	{
@@ -49,15 +48,5 @@
 		uid: "d1a903f4",
 		type: "xp",
 		xp: 20000
-	},
-	{
-		uid: "35439cf4",
-		type: "item",
-		item: {
-			id: "additions:storm_kicker",
-			ForgeCaps: {
-				"customnpcs:itemscripteddata": {}
-			}
-		}
 	}]
 }

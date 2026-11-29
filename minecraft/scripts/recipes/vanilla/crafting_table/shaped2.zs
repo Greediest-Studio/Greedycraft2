@@ -109,9 +109,9 @@ RecipeUtil.addShaped("ecalculator_tail_l6", <ecoaeextension:ecalculator_tail_l6>
     [<ecoaeextension:ecalculator_casing>, <additions:cryonium_block>, null]
 ]);
 RecipeUtil.addShaped("ecalculator_tail_l9", <ecoaeextension:ecalculator_tail_l9>, [
-    [<ecoaeextension:ecalculator_casing>, <gct_ores:ice_alloy_block>, null],
+    [<ecoaeextension:ecalculator_casing>, <gct_additions:ice_alloy_block>, null],
     [<ecoaeextension:ecalculator_casing>, <ecoaeextension:ecalculator_tail_l6>, null],
-    [<ecoaeextension:ecalculator_casing>, <gct_ores:ice_alloy_block>, null]
+    [<ecoaeextension:ecalculator_casing>, <gct_additions:ice_alloy_block>, null]
 ]);
 RecipeUtil.addShaped("ecalculator_me_channel", <ecoaeextension:ecalculator_me_channel>, [
     [<ecoaeextension:ecalculator_casing>, <appliedenergistics2:io_port>, <ecoaeextension:ecalculator_casing>],
@@ -183,19 +183,19 @@ RecipeUtil.addShaped("blockwillprovideroutput", <modularmachinery:blockwillprovi
     [<ore:ingotModularium>, <bloodmagic:item_demon_crystal:3>, <ore:ingotModularium>],
     [<ore:plateSentientMetal>, <ore:ingotModularium>, <ore:plateSentientMetal>]
 ]);
-RecipeUtil.addShaped("ecoc_16m_gas", <ecoaeextension:estorage_cell_gas_16m>.withTag({}), [
+RecipeUtil.addShaped("ecoc_16m_gas", <ecoaeextension:estorage_cell_gas_16m>, [
     [<additions:durasteel_ingot>,<thermalfoundation:material:1>,<additions:durasteel_ingot>],
     [<mekeng:gas_core_64k>,<crazyae:material:11>,<mekeng:gas_core_64k>],
     [<additions:durasteel_ingot>,<mekeng:gas_core_64k>,<additions:durasteel_ingot>]
 ]);
-RecipeUtil.addShaped("ecoc_64m_gas", <ecoaeextension:estorage_cell_gas_64m>.withTag({}), [
+RecipeUtil.addShaped("ecoc_64m_gas", <ecoaeextension:estorage_cell_gas_64m>, [
     [null,<additions:aeonsteel_ingot>,null],
-    [<additions:aeonsteel_ingot>,<ecoaeextension:estorage_cell_gas_16m>.withTag({}),<additions:aeonsteel_ingot>],
+    [<additions:aeonsteel_ingot>,<ecoaeextension:estorage_cell_gas_16m>,<additions:aeonsteel_ingot>],
     [null,<additions:aeonsteel_ingot>,null]
 ]);
-RecipeUtil.addShaped("ecoc_256m_gas", <ecoaeextension:estorage_cell_gas_256m>.withTag({}), [
+RecipeUtil.addShaped("ecoc_256m_gas", <ecoaeextension:estorage_cell_gas_256m>, [
     [null,<additions:chromasteel_ingot>,null],
-    [<additions:chromasteel_ingot>,<ecoaeextension:estorage_cell_gas_64m>.withTag({}),<additions:chromasteel_ingot>],
+    [<additions:chromasteel_ingot>,<ecoaeextension:estorage_cell_gas_64m>,<additions:chromasteel_ingot>],
     [null,<additions:chromasteel_ingot>,null]
 ]);
 RecipeUtil.addShaped("aspcet_gugu_output", <whimcraft:blockmeaspectoutputbus>, [
@@ -263,17 +263,17 @@ RecipeUtil.addShaped("therm_Chloroplast_2", <tiths:ingot_chloroplast> * 2, [
     [<thermalfoundation:material:1024>, null, null],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("therm_Sanite", <gct_mobs:sanite_ingot>, [
+RecipeUtil.addShaped("therm_Sanite", <gct_additions:sanite_ingot>, [
     [<ore:oreSanite>, <thermalfoundation:material:1024>, null],
     [null, null, null],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("therm_Sanite_1", <gct_mobs:sanite_ingot>, [
+RecipeUtil.addShaped("therm_Sanite_1", <gct_additions:sanite_ingot>, [
     [<ore:dustSanite>, <thermalfoundation:material:1024>, null],
     [null, null, null],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("therm_Sanite_2", <gct_mobs:sanite_ingot> * 2, [
+RecipeUtil.addShaped("therm_Sanite_2", <gct_additions:sanite_ingot> * 2, [
     [<ore:oreSanite>, <thermalfoundation:material:1027>, null],
     [<thermalfoundation:material:1024>, null, null],
     [null, null, null]
@@ -508,25 +508,25 @@ RecipeUtil.addShaped("infinity_cell_cobblestone", <extendedae:infinity_cell>.wit
     [<extrautils2:compressedcobblestone:7>, <appliedenergistics2:material:39>, <extrautils2:compressedcobblestone:7>],
     [<extrautils2:compressedcobblestone:7>, <extrautils2:compressedcobblestone:7>, <extrautils2:compressedcobblestone:7>]
 ]);
-RecipeUtil.addShaped("primordial_stonebrick", <gct_mobs:primordial_stonebrick> * 4, [
-    [<gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>, null],
-    [<gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>, null],
+RecipeUtil.addShaped("primordial_stonebrick", <gct_additions:primordial_stonebrick> * 4, [
+    [<gct_additions:primordial_stone>, <gct_additions:primordial_stone>, null],
+    [<gct_additions:primordial_stone>, <gct_additions:primordial_stone>, null],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("primordial_stonebrick_stairs", <gct_mobs:primordial_stonebrick_stairs> * 8, [
-    [<gct_mobs:primordial_stonebrick>, null, null],
-    [<gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>, null],
-    [<gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>]
+RecipeUtil.addShaped("primordial_stonebrick_stairs", <gct_additions:primordial_stonebrick_stairs> * 8, [
+    [<gct_additions:primordial_stonebrick>, null, null],
+    [<gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>, null],
+    [<gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>]
 ]);
-RecipeUtil.addShaped("primordial_stonebrick_slab", <gct_mobs:primordial_stonebrick_slab> * 6, [
+RecipeUtil.addShaped("primordial_stonebrick_slab", <gct_additions:primordial_stonebrick_slab> * 6, [
     [null, null, null],
-    [<gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>],
+    [<gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("primordial_stonebrick_wall", <gct_mobs:primordial_stonebrick_wall> * 6, [
+RecipeUtil.addShaped("primordial_stonebrick_wall", <gct_additions:primordial_stonebrick_wall> * 6, [
     [null, null, null],
-    [<gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>],
-    [<gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>, <gct_mobs:primordial_stonebrick>]
+    [<gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>],
+    [<gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>, <gct_additions:primordial_stonebrick>]
 ]);
 RecipeUtil.addShaped("link_card", <whimcraft:link_card>, [
     [null, <crazyae:material:35>, null],
@@ -538,22 +538,22 @@ RecipeUtil.addShaped("ancient_collection", <additions:ancient_collection>, [
     [<additions:ancient_tome>, <additions:ancient_tome>, <additions:ancient_tome>],
     [<additions:ancient_tome>, <additions:ancient_tome>, <additions:ancient_tome>]
 ]);
-RecipeUtil.addShaped("primordial_stone_slab", <gct_mobs:primordial_stone_slab> * 6, [
+RecipeUtil.addShaped("primordial_stone_slab", <gct_additions:primordial_stone_slab> * 6, [
     [null, null, null],
-    [<gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>],
+    [<gct_additions:primordial_stone>, <gct_additions:primordial_stone>, <gct_additions:primordial_stone>],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("primordial_stone_stairs", <gct_mobs:primordial_stone_stairs> * 8, [
-    [<gct_mobs:primordial_stone>, null, null],
-    [<gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>, null],
-    [<gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>, <gct_mobs:primordial_stone>]
+RecipeUtil.addShaped("primordial_stone_stairs", <gct_additions:primordial_stone_stairs> * 8, [
+    [<gct_additions:primordial_stone>, null, null],
+    [<gct_additions:primordial_stone>, <gct_additions:primordial_stone>, null],
+    [<gct_additions:primordial_stone>, <gct_additions:primordial_stone>, <gct_additions:primordial_stone>]
 ]);
 RecipeUtil.addShaped("summoning_crystal_lightning", <iceandfire:summoning_crystal_lightning>, [
     [<iceandfire:lightning_dragon_blood>, <ore:enderpearl>, null],
     [<ore:gemDiamond>, <ore:gemAmethyst>, null],
     [null, null, null]
 ]);
-RecipeUtil.addShaped("command_dismantler", <gct_ores:command_dismantler>, [
+RecipeUtil.addShaped("command_dismantler", <gct_additions:command_dismantler>, [
     [null, <ore:gemDiamond>, <ore:ingotEverite>],
     [null, <tconstruct:stone_stick>, <ore:gemDiamond>],
     [<tconstruct:stone_stick>, null, null]
@@ -814,9 +814,9 @@ RecipeUtil.addShaped("sink_caesium", <nuclearcraft:solid_fission_sink_cesium>, [
     [null, <ore:ingotCaesium>, null]
 ]);
 RecipeUtil.addShaped("mechanical_teraplate", <crazyae:mechanical_teraplate>, [
-    [<ore:blockMythsteel>, <ore:ingotOrichalcos>, <ore:blockMythsteel>],
+    [<ore:ingotOrichalcos>, <ore:blockMythsteel>, <ore:ingotOrichalcos>],
     [<crazyae:crafting_accelerator_1024x>, <botania:terraplate>, <crazyae:crafting_accelerator_1024x>],
-    [<ore:blockMythsteel>, <ore:ingotOrichalcos>, <ore:blockMythsteel>]
+    [<ore:ingotOrichalcos>, <ore:blockMythsteel>, <ore:ingotOrichalcos>]
 ]);
 RecipeUtil.addShaped("elder_prismarine", <quark:elder_prismarine>, [
     [<additions:time_fragment>, <additions:time_fragment>, <additions:time_fragment>],
@@ -825,7 +825,7 @@ RecipeUtil.addShaped("elder_prismarine", <quark:elder_prismarine>, [
 ]);
 RecipeUtil.addShaped("reversed_elven_passes", <additions:reversed_elven_passes>, [
     [null, <additions:shadowberry>, null],
-    [<additions:shadowberry>, <gct_mobs:elf_passes>, <additions:shadowberry>],
+    [<additions:shadowberry>, <gct_additions:elf_passes>, <additions:shadowberry>],
     [null, <additions:shadowberry>, null]
 ]);
 RecipeUtil.addShaped("extendedcrafting_interface", <extendedcrafting:interface>, [
@@ -1089,14 +1089,14 @@ RecipeUtil.addShaped("universal_eco_le6", <eco_expand:estorage_cell_universal_64
     [<additions:upgrade_cosmilite>, <additions:cosmilite_ingot>, <additions:upgrade_cosmilite>]
 ]);
 RecipeUtil.addShaped("universal_eco_le9", <eco_expand:estorage_cell_universal_256m>, [
-    [<additions:upgrade_finallium>, <gct_ores:finallium_ingot>, <additions:upgrade_finallium>],
-    [<gct_ores:finallium_ingot>, <eco_expand:estorage_cell_universal_64m>, <gct_ores:finallium_ingot>],
-    [<additions:upgrade_finallium>, <gct_ores:finallium_ingot>, <additions:upgrade_finallium>]
+    [<additions:upgrade_finallium>, <gct_additions:finallium_ingot>, <additions:upgrade_finallium>],
+    [<gct_additions:finallium_ingot>, <eco_expand:estorage_cell_universal_64m>, <gct_additions:finallium_ingot>],
+    [<additions:upgrade_finallium>, <gct_additions:finallium_ingot>, <additions:upgrade_finallium>]
 ]);
 RecipeUtil.addShaped("universal_eco_le12", <eco_expand:estorage_cell_universal_1024m>, [
-    [<additions:upgrade_wavite>, <gct_mobs:wavite_ingot>, <additions:upgrade_wavite>],
-    [<gct_mobs:wavite_ingot>, <eco_expand:estorage_cell_universal_256m>, <gct_mobs:wavite_ingot>],
-    [<additions:upgrade_wavite>, <gct_mobs:wavite_ingot>, <additions:upgrade_wavite>]
+    [<additions:upgrade_wavite>, <gct_additions:wavite_ingot>, <additions:upgrade_wavite>],
+    [<gct_additions:wavite_ingot>, <eco_expand:estorage_cell_universal_256m>, <gct_additions:wavite_ingot>],
+    [<additions:upgrade_wavite>, <gct_additions:wavite_ingot>, <additions:upgrade_wavite>]
 ]);
 RecipeUtil.addShaped("trinity_pit_cf253", <additions:pit_cf253>, [
     [<contenttweaker:californium53>, <contenttweaker:californium53>, <contenttweaker:californium53>],
@@ -1478,11 +1478,6 @@ RecipeUtil.addShaped("filtered_item_output_hatch", <mmce_complement:filtered_ite
     [<thermaldynamics:filter:3>, <functionalstoragelegacy:oak_1>|<functionalstoragelegacy:spruce_1>|<functionalstoragelegacy:birch_1>|<functionalstoragelegacy:jungle_1>|<functionalstoragelegacy:acacia_1>|<functionalstoragelegacy:dark_oak_1>, <thermaldynamics:retriever:3>],
     [<ore:ingotModularium>, <compactmachines3:wallbreakable>, <ore:ingotModularium>]
 ]);
-RecipeUtil.addShaped("batch_hatch", <mmce_complement:batch_hatch>, [
-    [<ore:ingotModularium>, <ore:ingotStainlessSteel>, <ore:ingotStainlessSteel>],
-    [<ore:ingotStainlessSteel>, <threng:material:6>, <ore:ingotStainlessSteel>],
-    [<ore:ingotStainlessSteel>, <ore:ingotStainlessSteel>, <ore:ingotModularium>]
-]);
 RecipeUtil.addShaped("energymk2_upgrade", <gctcore:energy_mk2_upgrade>, [
     [null, <ore:blockGlassHardened>, null],
     [<ore:alloyUltimate>, <ore:ingotDurasteel>, <ore:alloyUltimate>],
@@ -1498,8 +1493,7 @@ RecipeUtil.addShaped("original_steel_frame", <additions:original_steel_frame>, [
     [null, <ore:gearOriginalSteel>, null],
     [<ore:ingotOriginalSteel>, null, <ore:ingotOriginalSteel>]
 ]);
-RecipeUtil.addShaped("mmce_builder_tool", <gctcore:mmce_builder_tool>, [
-    [<ore:gemQuartz>, <ore:ingotModularium>, <ore:gemQuartz>],
+RecipeUtil.addShaped("mmce_builder_tool", <mmce_advanced_builder_tool:advanced_builder_tool>.withTag({mmce_abt_dynamic_length: 1}), [    [<ore:gemQuartz>, <ore:ingotModularium>, <ore:gemQuartz>],
     [<additions:basic_assembler>, <ore:circuitBasic>, <modularmachineryaddons:advancedmachinedisassembler>],
     [<ore:gemQuartz>, <ore:ingotModularium>, <ore:gemQuartz>]
 ]);
@@ -1543,13 +1537,168 @@ RecipeUtil.addShaped("myth_mana_storage_component_16m", <botania_applie:mana_sto
     [<botania_applie:mana_storage_component_4m>, <botania:elfglass>, <botania_applie:mana_storage_component_4m>],
     [<ore:dustFirestoneMana>, <botania_applie:mana_storage_component_4m>, <ore:dustFirestoneMana>]
 ]);
-/*RecipeUtil.addShaped("myth_mana_storage_component_64m", <botania_applie:mana_storage_component_64m>, [
-    [<ore:dustFirestoneMana>, <ore:ingotGaiasteel>, <ore:dustFirestoneMana>],
+RecipeUtil.addShaped("myth_mana_storage_component_64m", <botania_applie:mana_storage_component_64m>, [
+    [<ore:dustGorbite>, <ore:ingotOrichalcos>, <ore:dustGorbite>],
     [<botania_applie:mana_storage_component_16m>, <botania:elfglass>, <botania_applie:mana_storage_component_16m>],
-    [<ore:dustFirestoneMana>, <botania_applie:mana_storage_component_16m>, <ore:dustFirestoneMana>]
-]);*/
+    [<ore:dustGorbite>, <botania_applie:mana_storage_component_16m>, <ore:dustGorbite>]
+]);
+RecipeUtil.addShaped("myth_mana_storage_component_256m", <botania_applie:mana_storage_component_256m>, [
+    [<ore:dustGorbite>, <ore:ingotOrichalcos>, <ore:dustGorbite>],
+    [<botania_applie:mana_storage_component_64m>, <botania:elfglass>, <botania_applie:mana_storage_component_64m>],
+    [<ore:dustGorbite>, <botania_applie:mana_storage_component_64m>, <ore:dustGorbite>]
+]);
+RecipeUtil.addShaped("myth_mana_storage_component_1g", <botania_applie:mana_storage_component_1g>, [
+    [<ore:dustGorbite>, <ore:ingotOrichalcos>, <ore:dustGorbite>],
+    [<botania_applie:mana_storage_component_256m>, <botania:elfglass>, <botania_applie:mana_storage_component_256m>],
+    [<ore:dustGorbite>, <botania_applie:mana_storage_component_256m>, <ore:dustGorbite>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_1k", <flux_applied:flux_storage_component_1k>, [
+    [<ore:nuggetVibrantAlloy>, <ore:dustGlowingSignalum>, <ore:nuggetVibrantAlloy>],
+    [<ore:dustGlowingSignalum>, <crazyae:material:36>, <ore:dustGlowingSignalum>],
+    [<ore:nuggetVibrantAlloy>, <ore:dustGlowingSignalum>, <ore:nuggetVibrantAlloy>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_4k", <flux_applied:flux_storage_component_4k>, [
+    [<ore:dustGlowingSignalum>, <appliedenergistics2:material:47>, <ore:dustGlowingSignalum>],
+    [<flux_applied:flux_storage_component_1k>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_1k>],
+    [<ore:dustGlowingSignalum>, <flux_applied:flux_storage_component_1k>, <ore:dustGlowingSignalum>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_16k", <flux_applied:flux_storage_component_16k>, [
+    [<ore:dustGlowingSignalum>, <appliedenergistics2:material:47>, <ore:dustGlowingSignalum>],
+    [<flux_applied:flux_storage_component_4k>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_4k>],
+    [<ore:dustGlowingSignalum>, <flux_applied:flux_storage_component_4k>, <ore:dustGlowingSignalum>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_64k", <flux_applied:flux_storage_component_64k>, [
+    [<ore:dustGlowingSignalum>, <appliedenergistics2:material:47>, <ore:dustGlowingSignalum>],
+    [<flux_applied:flux_storage_component_16k>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_16k>],
+    [<ore:dustGlowingSignalum>, <flux_applied:flux_storage_component_16k>, <ore:dustGlowingSignalum>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_256k", <flux_applied:flux_storage_component_256k>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_64k>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_64k>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_64k>, <ore:blockFluixRefined>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_1m", <flux_applied:flux_storage_component_1m>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_256k>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_256k>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_256k>, <ore:blockFluixRefined>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_4m", <flux_applied:flux_storage_component_4m>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_1m>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_1m>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_1m>, <ore:blockFluixRefined>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_16m", <flux_applied:flux_storage_component_16m>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_4m>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_4m>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_4m>, <ore:blockFluixRefined>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_64m", <flux_applied:flux_storage_component_64m>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_16m>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_16m>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_16m>, <ore:blockFluixRefined>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_256m", <flux_applied:flux_storage_component_256m>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_64m>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_64m>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_64m>, <ore:blockFluixRefined>]
+]);
+RecipeUtil.addShaped("advanced_flux_storage_component_1g", <flux_applied:flux_storage_component_1g>, [
+    [<ore:blockFluixRefined>, <appliedenergistics2:material:47>, <ore:blockFluixRefined>],
+    [<flux_applied:flux_storage_component_256m>, <ore:blockGlowingSignalum>, <flux_applied:flux_storage_component_256m>],
+    [<ore:blockFluixRefined>, <flux_applied:flux_storage_component_256m>, <ore:blockFluixRefined>]
+]);
 RecipeUtil.addShaped("glowing_niflheim_wood", <botaniverse:morewood:4>, [
     [<botaniverse:morewood>, <ore:dustCerlinite>, null],
+    [null, null, null],
+    [null, null, null]
+]);
+RecipeUtil.addShaped("growth_accelerator", <mysticalagriculture:growth_accelerator>, [
+    [<ore:blockInsaniumEssence>, <ore:blockSupremiumEssence>, <ore:blockInsaniumEssence>],
+    [<ore:blockSupremiumEssence>, <ore:blockDiamond>, <ore:blockSupremiumEssence>],
+    [<ore:blockInsaniumEssence>, <ore:blockSupremiumEssence>, <ore:blockInsaniumEssence>]
+]);
+RecipeUtil.addShaped("time_adjuster", <gctcore:time_adjuster>, [
+    [null, null, null],
+    [null, <contenttweaker:dim_item>, null],
+    [null, null, null]
+]);
+RecipeUtil.addShaped("aurora_block_inf_cell", <extendedae:infinity_cell>.withTag({r: {Req: 0 as long, Cnt: 1 as long, Damage: 0 as short, Count: 1, id: "twilightforest:aurora_block", Craft: 0 as byte}, t: "i"}), [
+    [<ore:ingotAurorianite>, <additions:aurora_heart>, <ore:ingotAurorianite>],
+    [<ore:ingotAurorianSteel>, <appliedenergistics2:material:39>, <ore:ingotAurorianSteel>],
+    [<ore:ingotAurorianite>, <additions:aurora_heart>, <ore:ingotAurorianite>]
+]);
+RecipeUtil.addShaped("polarisite_brick", <gct_additions:polarisite_brick> * 4, [
+    [<gct_additions:polarisite>, <gct_additions:polarisite>, null],
+    [<gct_additions:polarisite>, <gct_additions:polarisite>, null],
+    [null, null, null]
+]);
+RecipeUtil.addShaped("polarisite_slab", <gct_additions:polarisite_slab> * 6, [
+    [null, null, null],
+    [<gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>],
+    [null, null, null]
+]);
+RecipeUtil.addShaped("polarisite_stair", <gct_additions:polarisite_stair> * 6, [
+    [<gct_additions:polarisite_brick>, null, null],
+    [<gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>, null],
+    [<gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>]
+]);
+RecipeUtil.addShaped("polarisite_wall", <gct_additions:polarisite_wall> * 6, [
+    [null, null, null],
+    [<gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>],
+    [<gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>, <gct_additions:polarisite_brick>]
+]);
+RecipeUtil.addShaped("polarisite_dark_brick", <gct_additions:polarisite_dark_brick> * 4, [
+    [<gct_additions:polarisite_dark>, <gct_additions:polarisite_dark>, null],
+    [<gct_additions:polarisite_dark>, <gct_additions:polarisite_dark>, null],
+    [null, null, null]
+]);
+RecipeUtil.addShaped("polarisite_dark_slab", <gct_additions:polarisite_dark_slab> * 6, [
+    [null, null, null],
+    [<gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>],
+    [null, null, null]
+]);
+RecipeUtil.addShaped("polarisite_dark_stair", <gct_additions:polarisite_dark_stair> * 6, [
+    [<gct_additions:polarisite_dark_brick>, null, null],
+    [<gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>, null],
+    [<gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>]
+]);
+RecipeUtil.addShaped("polarisite_dark_wall", <gct_additions:polarisite_dark_wall> * 6, [
+    [null, null, null],
+    [<gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>],
+    [<gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>, <gct_additions:polarisite_dark_brick>]
+]);
+RecipeUtil.addShaped("redstone_control_hatch", <mmce_complement:redstone_control_hatch>, [
+    [<ore:ingotModularium>, <minecraft:repeater>, <ore:ingotModularium>],
+    [<ore:dustRedstone>, <minecraft:lever>, <ore:dustRedstone>],
+    [<ore:ingotModularium>, <minecraft:comparator>, <ore:ingotModularium>]
+]);
+RecipeUtil.addShaped("environment_hatch", <gugu-utils:environmenthatch>,[
+    [<modularmachinery:blockcasing>,<appliedenergistics2:material:9>,<modularmachinery:blockcasing>],
+    [<appliedenergistics2:material:9>,<modularmachinery:blockcontroller>,<appliedenergistics2:material:9>],
+    [<modularmachinery:blockcasing>,<appliedenergistics2:material:9>,<modularmachinery:blockcasing>]
+]);
+RecipeUtil.addShaped("formidibomb", <witherstormmod:formidibomb>, [
+    [<ore:blockSupremium>, <ore:coreEpic>, <ore:blockSupremium>],
+    [<ore:metalChaotic>, <witherstormmod:super_tnt>, <ore:metalChaotic>],
+    [<ore:blockSupremium>, <ore:coreEpic>, <ore:blockSupremium>]
+]);
+RecipeUtil.addShaped("redstone_signal_output_hatch", <mmce_complement:redstone_signal_output_hatch>, [
+    [null, <minecraft:comparator>, null],
+    [<jaopca:gear.redstone_alloy>, <modularmachinery:blockcasing>, <jaopca:gear.redstone_alloy>],
+    [null, <minecraft:repeater>, null]
+]);
+RecipeUtil.addShaped("redstone_signal_input_hatch", <mmce_complement:redstone_signal_input_hatch>, [
+    [null, <minecraft:repeater>, null],
+    [<jaopca:gear.redstone_alloy>, <modularmachinery:blockcasing>, <jaopca:gear.redstone_alloy>],
+    [null, <minecraft:comparator>, null]
+]);
+RecipeUtil.addShaped("me_connection_share_hatch", <mmce_complement:me_connection_share_hatch>, [
+    [<ore:blockModularium>, <ore:gearEndestSteel>, <ore:blockModularium>],
+    [<ore:gearEndestSteel>, <ymadditions:network_hub>, <ore:gearEndestSteel>],
+    [<ore:blockModularium>, <ore:gearEndestSteel>, <ore:blockModularium>]
+]);
+RecipeUtil.addShaped("jotunheim_glowing_wood", <gctcore:gct_mana_wood:3>, [
+    [<gctcore:gct_mana_wood>, <ore:dustHighfield>, null],
     [null, null, null],
     [null, null, null]
 ]);

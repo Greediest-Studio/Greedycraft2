@@ -1,0 +1,18 @@
+{
+    "name": "材料获取-猩红锭",
+    "category": "patchouli:faq_category",
+    "icon": "minecraft:book",
+    "sortnum": 11,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "通过$(2)猩红块$()分解而得。$(br)$(c)猩红块$()通过在$(6)注魔祭坛$()上结合$(3)血魔法$()与$(3)神秘时代$()的材料合成，配方详情请查询JEI。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/猩红锭)$(2)猩红锭$()\n",
+            "item": "additions:crimsonite_ingot"
+        },
+        {
+            "type": "crafting",
+            "text": "$(o)每锭价值$(c)4/9$(2)炫$(b)钢$(d)锭$()",
+            "recipe": "crafttweaker:crimsonite_rev"
+        }
+    ]
+}

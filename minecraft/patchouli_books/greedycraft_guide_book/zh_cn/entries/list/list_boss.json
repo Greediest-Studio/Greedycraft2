@@ -3,277 +3,886 @@
     "icon": "additions:sun_totem",
     "category": "patchouli:list_category",
     "pages": [
-       {
-            "type":"entity",
-            "entity":"ender_dragon",
-            "scale":"1.8",
-            "offset":-5,
-            "text":"进入末地猎杀"
-       },
-       {
-            "type":"multiblock",
-            "name":"复活末影龙",
-            "symmertrical": true,
-            "multiblock": {
-                "mapping":{    
-                    "0":"minecraft:bedrock",
-                    "A":"minecraft:bedrock",
-                    "B":"minecraft:end_portal",
-                    "C":"betternether:quartz_stained_glass_framed"
-                    
-            },
-            "pattern":[
-                [
-                    "       ",
-                    "       ",
-                    "       ",
-                    "   0   ",
-                    "       ",
-                    "       ",
-                    "       "
-                ],
-                [
-                    "       ",
-                    "       ",
-                    "       ",
-                    "   A   ",
-                    "       ",
-                    "       ",
-                    "       "
-                ],
-                [
-                    "   C   ",
-                    "       ",
-                    "       ",
-                    "C  A  C",
-                    "       ",
-                    "       ",
-                    "   C   "
-                ],
-                [
-                    "  AAA  ",
-                    " ABBBA ",
-                    "ABBBBBA",
-                    "ABBABBA",
-                    "ABBBBBA",
-                    " ABBBA ",
-                    "  AAA  "
-                ],
-                [
-                    "       ",
-                    "  AAA  ",
-                    " AAAAA ",
-                    " AAAAA ",
-                    " AAAAA ",
-                    "  AAA  ",
-                    "       "
-                ]
-            ]
+        {
+            "type": "text",
+            "text": "本章节的内容旨在简要介绍整合包$(a)主线流程中$()所需要挑战的$(4)BOSS级生物$()。$(br)条目大致按照$(6)游戏阶段顺序$()排列，因此同模组的BOSS条目可能并不相邻。$(br)模组$(3)光明之旅：神之本质$()的部分$(c)BOSS召唤物$()需要$(l:guide/guide_journey)$(2)召唤台$()多方块结构合成；整合包流程自定义的部分BOSS需要$(2)铸造祭坛$()召唤，具体召唤条件请查阅本章节内对应条目。$(br)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%95%99%E7%A8%8B%EF%BC%9ABoss%E6%94%BB%E7%95%A5)$(6)教程：Boss攻略$()\n"
         },
-        "text":"你需准备$(6)末影水晶$()*4$(br)将图中四个玻璃替换为$(6)末影水晶$()即可复活末影龙$(br)$(4)注：龙蛋与火把可有可无"
-    },
-    {
-        "type":"entity",
-        "entity":"Wither",
-        "scale":"1.2",
-        "offset":-0.0000000001,
-        "text":"搭建如右图结构即可召唤凋零$(br)$(c)注：凋零骷髅头需最后放置！"
-   },
-   {
-    "type":"multiblock",
-    "name":"召唤凋零",
-    "symmertrical": true,
-    "multiblock": {
-        "mapping":{    
-            "0":"minecraft:soul_sand",
-            "A":"minecraft:soul_sand",
-            "B":"minecraft:skull[note=1]"
-    },
-    "pattern":[
-       [
-            "BBB"
-       ],
-       [
-            "AAA"
-       ],
-       [
-            " 0 "
-       ]
-    ]
-},
-"text":"你需准备$(6)灵魂沙$()*4$(6)凋零骷髅头$()*3$(br)$(4)注：凋零骷髅头需最后放置！且凋零腰子下不能有方块阻挡！ "
-    },
-    {
-        "type": "entity",
-        "entity": "mowziesmobs:frostmaw",
-        "scale": 0.6,
-        "offset": 1,
-        "text": "$(5)雪地中的巨兽，虎视眈眈地等待着它的猎物。$()"
-    },
-    {
-        "type": "text",
-        "text": "$(9)冰霜巨口$()需要手持$(9)巨兽之手$(8)$()Shift右键$(5)铸造祭坛$()(二者的合成配方如右图所示)进行召唤。$(c)注意：召唤需要祭坛周围有$(2)15 * 15$()$(c)的一块开阔平坦区域，在此区域内不能有其他方块并且地板不能有缺口。$(3)冰霜巨口只有在祭坛位于$(3)寒冷$()的生物群系且正在下雪时才能召唤。$()冰霜巨口是非休闲模式中获得第一块$(d)极寒锭$()的唯一方式，在$(5)600难度以上$()击败它可以获得随机数量的极寒锭，之后可以使用飞龙金属制成的工具在寒冷的生物群系挖掘极寒矿。$(br)注意：在非休闲模式下，冰霜巨口会在任意玩家死亡时消失，请为此做好准备。"
-    },
-    {
-        "type": "crafting",
-        "recipe2": "crafttweaker:auto_gen_100207823",
-        "recipe": "crafttweaker:auto_gen_-14951606"
-    },
-    {
-        "type": "multiblock",
-        "text": "一个有效的Boss场地的示范。最中间的放置于石头上的方块为铸造祭坛。$(3)平台上的积雪会被看作为空气，因此无需扫雪。$()",
-        "symmertrical": true,
-        "multiblock": {
-            "mapping": {
-                "0": "zensummoning:altar",
-                "S": "minecraft:stone"
+        {
+            "type": "multiblock",
+            "text": "有效铸造祭坛场地的示范。$(c)15×15$()格的$(6)任意方块$()平台上，正中心放置$(2)铸造祭坛$()，除此之外的$(c)8$()格高内$(4)不能有任何$()除$(2)空气$()和$(2)积雪$()外的方块。",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "       0       ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               ",
+                        "               "
+                    ],
+                    [
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA",
+                        "AAAAAAAAAAAAAAA"
+                    ]
+                ],
+                "mapping": {
+                    "0": "zensummoning:altar",
+                    "A": "minecraft:stonebrick"
+                }
+            }
+        },
+        {
+            "type": "entity",
+            "text": "冲刺！冲刺！冲！",
+            "entity": "twilightforest:naga"
+        },
+        {
+            "type": "text",
+            "text": "$(3)暮色森林$()流程的第一个BOSS，自然生成于$(6)娜迦庭院$()。在击败$(5)娜迦$()获得$(2)娜迦鳞片$()、解锁进度$(6)娜迦猎人$()前，符文结界会阻止你踏足巫妖塔。$(br2)生命值：$(a)967(简单)$()|$(b)1087(普通)$()|$(c)1162(困难)$()$(br2)借助$(2)盾牌$()或$(3)匠魂$(2)战斗牌子$()，抵挡娜迦的冲刺攻击，可将其$(6)击晕$()并创造输出窗口。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9364.html)$(5)娜迦$()"
+        },
+        {
+            "type": "entity",
+            "text": "你的法术护盾不奏效了，怎么回事呢？",
+            "entity": "twilightforest:lich"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(6)巫妖塔$()的顶端。在击败$(5)巫妖$()解锁进度$(6)巫妖猎人$()前，你无法涉足$(2)暮色沼泽$()、$(9)积雪森林$()与$(8)黑暗森林$()。$(br2)生命值：$(b)1050$()$(br2)造成任意形式的魔法伤害均可击破$(5)巫妖$()的$(6)法术护盾$()，因此投掷$(1)FTB任务奖励$()中的$(c)喷溅型治疗药水$()可助你迅速击败巫妖。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9361.html)$(5)巫妖$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "亲亲抱抱举高高",
+            "entity": "twilightforest:yeti_alpha"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(6)雪怪洞窟$()的中心。在击败$(5)雪怪首领$()解锁进度$(6)首领的毛皮$()前，你无法攀爬$(9)暮色冰川$()中的$(3)极光宫殿$()。$(br2)生命值：$(b)1350$()$(br2)利用$(5)雪怪首领$()狂暴后的休息时间，可以有效规避伤害和集中输出；$(2)幸运马蹄$()和$(2)史莱姆靴子$()则能防止$(5)雪怪$()抛掷造成的摔落伤害。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9709.html)$(5)雪怪首领$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "喜报：$(2)ME无限极光方块元件$()已实装，各位贪友可以放过女王家了",
+            "entity": "twilightforest:snow_queen"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(9)极光宫殿$()的顶端。击败$(5)冰雪女王$()解锁的进度$(6)澄澈之空$()是踏足$(8)暮色高地$()的三个必要前置进度之一。$(br2)生命值：$(b)1650$()$(br2)若在战斗房间内垫高，$(5)冰雪女王$()会下落至地面，此时远程输出将变得较为容易。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9713.html)$(5)冰雪女王$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "残暴的美食家",
+            "title": "twilightforest:minoshroom",
+            "multiblock": {
+                "pattern": [],
+                "mapping": {}
             },
-            "pattern": [
-               [
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "       0       ",
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "               ",
-                "               "
-               ],
-               [
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS",
-                "SSSSSSSSSSSSSSS"
-               ]
-            ]
+            "entity": "twilightforest:minoshroom"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(6)牛头人迷宫$()地下二层的中心房间。在击败$(5)米诺菇$()解锁进度$(6)强力的牛头人沙拉酱肉$()前，你无法前往$(c)火焰沼泽$()中的$(4)九头蛇巢穴$()。$(br2)生命值：$(b)1080$()$(br2)$(8)FTB任务奖励$()会在击败$(5)米诺菇$()后自动给予对应进度，因此无需食用$(2)牛头人沙拉酱肉$()。$(br)不要忘记通过$(a)小地图$()寻找$(6)迷宫宝库房间$()！$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9366.html)$(5)米诺菇$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "$(m)这个波斯可是超馕的对ED来说",
+            "entity": "twilightforest:hydra"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(9)九头蛇巢穴$()内部，也可制作其$(2)刷怪蛋$()。击败$(5)九头蛇$()解锁的进度$(6)九头蛇猎人$()是踏足$(8)暮色高地$()的三个必要前置进度之一。$(br2)生命值：$(b)1800$()$(br2)切忌与九头蛇近身搏斗；$(6)抗火$()效果可以免疫$(5)九头蛇$()的大部分伤害。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9374.html)$(5)九头蛇$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "你们几个一起上吧，我赶时间",
+            "entity": "twilightforest:knight_phantom"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(6)地精骑士要塞$()内部，由$(2)黑曜石$()和$(2)铁栏杆$()所封闭的房间中。在击败所有$(5)幻影骑士$()解锁进度$(6)号令砷铅铁机关$()前，你无法攀爬$(8)黑暗森林腹地$()中的$(8)黑暗高塔$()。$(br2)生命值：$(b)240$()×$(9)6$()$(br2)如有幸获得了$(2)潜地果$()，配合$(3)夜视$()效果可以快速定位BOSS房间。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9700.html)$(5)幻影骑士$()"
+        },
+        {
+            "type": "entity",
+            "text": "血与泪的悲歌",
+            "entity": "twilightforest:ur_ghast"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)暮色森林$()$(9)黑暗高塔$()的顶端。击败$(5)暮色恶魂$()解锁的进度$(6)火之泪$()是踏足$(8)暮色高地$()的三个必要前置进度之一。$(br2)生命值：$(b)1125$()$(br2)受到少量伤害后，$(5)暮色恶魂$()会获得$(c)90%$()的伤害减免并生成会对头盔造成$(c)大量耐久损耗$()的泪雨，击杀$(5)迷你恶魂$()为$(2)恶魂陷阱$()充能，再用$(c)红石信号$()触发即可将$(a)正上方$()的$(5)暮色恶魂$()拉下并创造输出时机。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/9370.html)$(5)暮色恶魂$()"
+        },
+        {
+            "type": "entity",
+            "text": "移动的超大型地牢战利品奖励箱",
+            "title": "betterslimes:quazar",
+            "entity": "betterslimes:quazar"
+        },
+        {
+            "type": "crafting",
+            "text": "自然生成于$(2)可以自然生成史莱姆的维度$()，也可通过击败$(5)各类史莱姆$()或$(6)合成$()获取召唤物$(2)史莱姆皇冠$()。$(br)生命值：$(b)3681$()$(br)穿戴$(2)幸运皮带$()时击败$(5)史莱姆之神$()会掉落更多地牢战利品；召唤物使用$(c)没有冷却$()、固定生成于$(a)使用者上方数格$()，还请注意。",
+            "recipe": "crafttweaker:ct_shaped1884279848",
+            "recipe2": ""
+        },
+        {
+            "type": "entity",
+            "text": "这怎么这么大一只啊",
+            "recipe": "crafttweaker:ct_shaped-684644755",
+            "entity": "divinerpg:ancient_entity"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)神秘之钟$()在$(3)主世界$()随处右击至少$(c)5×5$()格的平坦区域召唤。$(br)生命值：$(3)5700$()$(br)$(5)远古实体$()的攻击会击飞目标，近战时推荐装备$(2)幸运马蹄$()或$(2)史莱姆靴子$()以规避摔落伤害。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/214601.html)$(5)远古实体$()",
+            "recipe": "crafttweaker:ct_shaped-684644755"
+        },
+        {
+            "type": "entity",
+            "text": "自从$(6)压缩合成$()了$(2)紫焰粉$()，$(c)下界$()每天都自然生成$(5)紫焰人$()，这是为什么呢",
+            "recipe": "-162669037",
+            "entity": "divinerpg:king_of_scorchers"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)地狱之火$()在$(c)下界$()随处右击至少$(c)3×3$()格的平坦区域召唤。$(br)生命值：$(3)7650$()$(br)$(5)紫焰王$()仅进行远程攻击，除此之外无特殊机制。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286348.html)$(5)怒焰王$()",
+            "recipe": "crafttweaker:ct_shaped-162669037"
+        },
+        {
+            "type": "entity",
+            "text": "精准采集匠魂镐的噩梦",
+            "entity": "aether_legacy:slider"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(e)天境$()的$(6)青铜地牢$()之中。$(br2)生命值：$(a)750$()$(br2)只有$(3)镐类$()工具才能对其造成伤害；$(5)滑行魔石$()的移动速度与方式较为笨拙，通过诸如$(2)速度饰品$()的方式提升$(b)移动速度$()能轻松躲避撞击伤害。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/217854.html)$(5)滑行魔石$()"
+        },
+        {
+            "type": "entity",
+            "text": "我也要刷奖牌吗$()$(br)提示：$(2)生物农场$()对$(5)女武神$()有效",
+            "entity": "aether_legacy:valkyrie_queen"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(e)天境$()的$(8)白银地牢$()的独立房间内，提交$(c)10$()个$(2)胜利奖牌$()后方可挑战。$(br2)生命值：$(a)750$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)踩踏$(8)白银地牢$()内自然生成的$(2)流光天灵石$()可以快速刷新$(5)女武神$()以获取$(2)胜利奖牌$()。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/217855.html)$(5)武神女王$()"
+        },
+        {
+            "type": "entity",
+            "text": "孩子们，看我和玩家打半小时棒球尬拖时间$(br)布豪孩子们，我被冰坠机了",
+            "entity": "aether_legacy:sun_spirit"
+        },
+        {
+            "type": "spotlight",
+            "text": "自然生成于$(e)天境$()的$(6)黄金地牢$()空岛中心，连续右键对话后方可挑战。$(br2)生命值：$(a)75$()$(br2)仅在受到$(6)反弹后$()的$(5)冰结球$()伤害后可被攻击，建议提前制作$(2)极寒圣物$()以缩短战斗。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/217856.html)$(5)烈阳巨灵$()",
+            "item": "additions:cryonic_artifact"
+        },
+        {
+            "type": "entity",
+            "text": "我就不下去，你气不气",
+            "entity": "lost_aether:king_aerwhale"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(e)天境$()的$(7)铂金地牢$()空岛顶端，右键$(2)歌颂石$()后方可挑战。$(br2)生命值：$(a)750$()$(br2)仅在$(6)下落攻击$()被$(c)格挡$()或$(a)闪避$()后的短暂窗口内可被攻击。$(br2)击败后掉落的$(2)铂金钥匙$()可以作为合成$(2)天境之眼$()($(3)末地传送门$()的十二眼之一)材料之一，请注意保留。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/383599.html)$(5)帝王云鲸$()"
+        },
+        {
+            "type": "entity",
+            "text": "你在做什么，就不能让我们直接测试正常的Boss吗？$(br)T^T",
+            "entity": "gctcore:cloud_giant_priest"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(e)天境$()的$(9)钻石地牢$()结构中心，靠近$(2)云巨人生成方块$()$(c)15$()格内后召唤。$(br2)生命值：$(a)750$()$(br)单次限伤：$(c)4%$()$(d)最大生命值$()$(br2)在累计受到$(c)4$()次伤害后，$(5)云巨人祭司$()会尝试激活四周其中一颗$(5)云巨人水晶$()；水晶受到$(c)10$()次玩家近战攻击后休眠，激活时$(5)云巨人祭司$()$(4)免疫所有伤害$()且$(c)每秒恢复1%$(5)最大生命值$()。$(br2)另见：$(br)$(9)贪婪整合包$()2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E4%BA%91%E5%B7%A8%E4%BA%BA%E7%A5%AD%E5%8F%B8)$(5)云巨人祭司$()"
+        },
+        {
+            "type": "entity",
+            "text": "敢暮色前就挑战我，你的$(2)泰拉钢锭$()是批发的？",
+            "title": "",
+            "entity": "botania:doppleganger"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)泰拉钢锭$()通过$(5)盖亚仪式$()多方块结构，在$(a)直径$(c)25$(a)格$()以上的$(6)圆形$()平坦区域召唤，具体请查阅$(2)植物魔法辞典$()。$(br2)生命值：$(a)955$()×$(c)挑战玩家数$()$(br)单次限伤：$(c)25$()$(br2)$(5)盖亚守护者$()召唤的怪物在$(c)难度加成$()下极为难缠，可尝试使用$(2)击退之杖$()将其打出场外。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/45183.html)$(5)盖亚守护者$()\n",
+            "item": "botania:manaresource:4"
+        },
+        {
+            "type": "entity",
+            "text": "掉把破损$(2)源质钢剑$()偷吃你魔力",
+            "entity": "botania:doppleganger"
+        },
+        {
+            "type": "crafting",
+            "text": "消耗$(2)盖亚魂锭$()召唤，其余同$(5)盖亚守护者I$()。$(br2)生命值：$(a)955$()×$(c)挑战玩家数$()$(br)单次限伤：$(c)22$()$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/45183.html)$(5)盖亚守护者$()\n",
+            "recipe": "botania:manaresource_14"
+        },
+        {
+            "type": "entity",
+            "text": "末影龙带绿帽受不了了就这样了",
+            "entity": "abyssalcraft:dragonboss"
+        },
+        {
+            "type": "text",
+            "text": "通过在$(3)深渊荒原$()执行$(9)沉睡者仪式$()召唤，具体请查阅$(2)深渊荒原死灵之书$()。$(br2)生命值：$(b)1350$()$(br)单次限伤：$(c)10-19$()$(br2)$(5)阿索拉$()除$(6)头部$()外的受击伤害均$(c)降低至$(4)1/4$()，但作为$(3)飞行BOSS$()却缺乏机制，提升$(b)移动速度$()简单拉扯能有效防止受击。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/51291.html)$(5)堕落者阿索拉$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "$(2)硬化玻璃$()：请输入文本",
+            "entity": "minecraft:wither"
+        },
+        {
+            "type": "text",
+            "text": "最熟悉的老朋友，通过$(3)召唤凋灵$()多方块结构召唤，也可自然生成于$(8)虚空之地$()维度，更多信息请见下一页。$(br2)生命值：$(6)12000$()~$(c)204750$()$(br2)各类$(2)防凋灵方块$()能极大削减与$(5)凋灵$()战斗的难度，较为廉价的选择是$(3)热力基本$()的$(2)硬化玻璃$()。$(br2)另见：$(br)$(9)MC中文维基$()——$(l:https://zh.minecraft.wiki/w/%E5%87%8B%E7%81%B5)$(5)凋灵$()\n\n\n"
+        },
+        {
+            "type": "multiblock",
+            "text": "$(4)注意$()：直接在$(c)单格$(2)灵魂沙$()上放置$(2)凋灵骷髅头颅$()会召唤出$(5)凋灵宝宝$()，$(5)凋灵宝宝$()的$(c)战利品更少$()且$(c)无法完成相关任务$()",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "BBB"
+                    ],
+                    [
+                        "AAA"
+                    ],
+                    [
+                        " 0 "
+                    ]
+                ],
+                "mapping": {
+                    "0": "minecraft:soul_sand",
+                    "A": "minecraft:soul_sand",
+                    "B": "minecraft:skull:1"
+                }
+            },
+            "name": ""
+        },
+        {
+            "type": "text",
+            "text": "$(3)进化的BOSS$()使得每个新生成$(5)凋灵$()都会使之后的$(5)凋灵$()拥有$(c)更强的属性$()与$(a)更丰富的掉落物$()(次数$(c)+1$())，部分信息见下表：$(br2) · 最大难度：$(c)256$()$(br) · 生命值提升：$(c)750$()/次数 $(br) · 最大生命恢复：$(c)51$()/秒$(br)· 随从最大数量：$(b)20$()$(br) · $(2)下界之星碎片$()掉落率：$(b)10%$()×$(c)次数$()$(br2)$(6)游戏难度$()高于$(c)2400$()时，击败$(5)凋灵$()会额外掉落$(2)枯萎之魂$()。"
+        },
+        {
+            "type": "entity",
+            "text": "箭支充足，尽管取用！",
+            "entity": "theaurorian:runestonedungeonkeeper"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)极光幽境$()的$(5)符石地牢$()顶端。在击败$(5)符石守卫$()合成$(2)暗石钥匙$()前，你无法以常规方式进入$(8)暗石地牢$()。$(br2)生命值：$(b)4762$()$(br2)$(5)符石守卫$()的$(3)远程伤害$()相对$(c)近战伤害$()较低，但在生命低于$(c)35%$()时会快速发射箭矢，请注意。$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/235345.html)$(5)符石守卫$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "$(2)修损宝珠$()，你似的好惨啊…",
+            "entity": "theaurorian:spider"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)极光幽境$()的$(8)暗石地牢$()底层的特殊房间。在击败$(5)蛛母$()合成$(2)月宫钥匙$()前，你无法以常规方式进入$(d)月宫$()。$(br2)生命值：$(3)5640$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/348953.html)$(5)蛛母$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "可爱捏，想抱回家",
+            "title": "theaurorian:moonqueen",
+            "entity": "theaurorian:moonqueen"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(3)极光幽境$()的$(8)月宫$()顶层。击败$(5)皎月女王$()后，你将集齐制作$(2)极光钢锭$()的所有材料。$(br2)生命值：$(3)6300$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/235348.html)$(5)皎月女王$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "divinerpg:parasecta"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)巫师之书$()在$(3)秘界$()自然生成的$(2)佩拉塞尔塔祭坛$()召唤。$(br2)生命值：$(3)7500$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286350.html)$(5)秘界寄生虫$()",
+            "item": "divinerpg:wizards_book"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "divinerpg:dramix"
+        },
+        {
+            "type": "text",
+            "text": "使用$(2)巫师之书$()在$(3)秘界$()的$(2)奎密克斯祭坛$()召唤。$(br2)生命值：$(6)11100$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286343.html)$(5)地牢监管者$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "$(m)愤怒的ED领主",
+            "entity": "journey:blazier"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)诅咒：燃烧$()在$(c)怒焰石林$()随处右击至少$(c)2×2$()格的平坦区域召唤。$(br2)生命值：$(3)6850$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/334134.html)$(5)怒焰领主$()\n",
+            "item": "journey:blazierorb"
+        },
+        {
+            "type": "entity",
+            "text": "皆若空游无所依",
+            "entity": "journey:soulwatcher"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)诅咒：吞噬$()在$(c)下界$()随处右击至少$(c)5×5$()格的平坦区域召唤。$(br2)生命值：$(3)6700$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/334128.html)$(5)守魂者$()\n",
+            "title": "",
+            "item": "journey:soulwatcherorb"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "journey:witheringbeast"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)诅咒：凋零$()在$(c)下界$()随处右击至少$(c)2×2$()格的平坦区域召唤。$(br2)生命值：$(3)8250$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/334130.html)$(5)凋零狱长$()\n",
+            "item": "journey:witheringbeastorb"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "journey:calcia"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)诅咒：致盲$()在$(c)下界$()随处右击至少$(c)2×2$()格的平坦区域召唤。$(br2)生命值：$(3)8650$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/334131.html)$(5)死目魔像$()\n",
+            "title": "",
+            "item": "journey:calciaorb"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "journey:beastofthenether"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)诅咒：野蛮$()在$(c)下界$()随处右击至少$(c)2×2$()格的平坦区域召唤。$(br2)生命值：$(3)9600$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/334129.html)$(5)下界凶兽$()",
+            "item": "journey:netherbeastorb"
+        },
+        {
+            "type": "entity",
+            "text": "$(c)恐惧瘟疫$()之源$(br)$(m)查Ciallo~斯",
+            "entity": "abyssalcraft:chagaroth"
+        },
+        {
+            "type": "text",
+            "text": "使用$(3)查伽洛斯祭坛$()多方块结构生成$(c)查伽洛斯巢穴$()，$(5)查伽洛斯$()位于最深处的洞穴中。$(br2)生命值：$(b)2400$()$(br)单次限伤：$(c)10-19$()($(c)10$()点$(3)护甲$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/118618.html)$(5)恐惧野兽查伽洛斯$()\n"
+        },
+        {
+            "type": "multiblock",
+            "text": "这也要我教你搭？这也要我教你搭？这也要我教你搭？这也要我教你搭？",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "0"
+                    ],
+                    [
+                        "A"
+                    ]
+                ],
+                "mapping": {
+                    "0": "abyssalcraft:dreadaltarbottom",
+                    "A": "abyssalcraft:dreadaltartop"
+                }
+            },
+            "name": ""
+        },
+        {
+            "type": "spotlight",
+            "text": "为搭建$(4)查伽洛斯祭坛$()多方块结构，你需要前往$(4)恐惧之地$()维度的$(c)恐惧之地山脉$()($(c)Dreadlands Mountains$())生物群系，并于$(c)Y=40$()处放置$(2)查伽洛斯祭坛（底部）$()方块。$(br2)以此法生成的$(3)查伽洛斯巢穴$()结构会$(c)替换$()原先的方块，因此推荐在远离常去区块的位置进行召唤。",
+            "item": "abyssalcraft:dreadaltarbottom"
+        },
+        {
+            "type": "entity",
+            "text": "香草之终结，贪婪之伊始",
+            "entity": "minecraft:ender_dragon"
+        },
+        {
+            "type": "text",
+            "text": "$(o)你的旅程还远没有结束。$()$(br)首次进入$(6)末地$()时自然生成，在此之后可使用$(2)末地水晶$()×$(c)4$()在$(3)末地祭坛$()重新召唤$(5)末影龙$()。$(br2)生命值：$(6)10800$()~$(4)154800$()$(br2)待补充$(br2)另见：$(br)$(9)MC中文维基$()——$(l:https://zh.minecraft.wiki/w/%E6%9C%AB%E5%BD%B1%E9%BE%99)$(5)末影龙$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "暮光套娃的开始",
+            "entity": "divinerpg:ayeraco_red"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)部落号角$()在$(e)末地$()随处右键召唤。$(br)生命值：$(d)12900$()×$(c)5$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286338.html)$(5)五色空影兽$()",
+            "item": "divinerpg:eden_chunk",
+            "recipe": "divinerpg:horde_horn"
+        },
+        {
+            "type": "entity",
+            "text": "到底是要刷几个？",
+            "entity": "divinerpg:sunstorm"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)伊甸宝石$()在$(e)伊甸$()自然生成的$(2)太阳风暴刷怪笼$()召唤。你需要至少$(c)10$()个$(2)伊甸之心$()以前往$(b)原始$()。$(br)生命值：$(d)28500$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286355.html)$(5)太阳风暴$()\n",
+            "recipe": "divinerpg:eden_chunk"
+        },
+        {
+            "type": "entity",
+            "text": "谁家飞天马桶",
+            "entity": "divinerpg:termasect"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)原始森林宝石$()在$(e)$()自然生成的$(2)特玛塞克特刷怪笼$()召唤。你需要至少$(c)10$()个$(2)原始森林之心$()以前往$(5)阿帕拉契亚$()。$(br)生命值：$(d)33075$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286356.html)$(5)原始树虫$()\n",
+            "recipe": "divinerpg:wildwood_chunk"
+        },
+        {
+            "type": "entity",
+            "text": "善使双弓，好不威风！$(br)其实是六把，但由于$(2)岩晶之弓$()被Ban了，你大概只能看见六个$(5)未知之物$()。",
+            "entity": "divinerpg:eternal_archer"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)阿帕拉契亚宝石$()在$(e)$()自然生成的$(2)永恒射手刷怪笼$()召唤。你需要至少$(c)10$()个$(2)阿帕拉契亚之心$()以前往$(7)冰刺$()。$(br)生命值：$(d)32325$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286344.html)$(5)永恒射手$()",
+            "recipe": "divinerpg:apalachia_chunk"
+        },
+        {
+            "type": "entity",
+            "text": "和我的$(2)镭射枪$()说去吧",
+            "entity": "divinerpg:advanced_cori"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)冰刺宝石$()在$(e)$()自然生成的$(2)老道的科尼刷怪笼$()召唤。你需要至少$(c)10$()个$(2)冰刺之心$()以前往$(l)黑金$()。$(br)生命值：$(d)37725$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/329434.html)$(5)历战浮游者$()",
+            "title": "",
+            "recipe": "divinerpg:skythern_chunk"
+        },
+        {
+            "type": "entity",
+            "text": "真是一对笑面虎，两头乌角鲨",
+            "entity": "divinerpg:densos"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)颠叟宝石$()在$(l)黑金$()随处右击至少$(c)2×2$()格的平坦区域召唤。$(br)生命值：$(d)30000$()×$(c)2$()$(br)你可以任选黑金BOSS进行挑战，其中$(2)颠叟水晶$()会召唤双倍的BOSS。$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286342.html)$(5)颠叟$()、$(l:https://www.mcmod.cn/item/286353.html)$(5)瑞弗$()",
+            "recipe": "divinerpg:densos_crystal"
+        },
+        {
+            "type": "entity",
+            "text": "Death By Glamour$(br)$(c)注意：$()本整合包内$(5)盖亚守护者III$(3)无缴械机制$()",
+            "entity": "extrabotany:gaiaiii"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(2)自然蕴息宝珠$()消耗$(c)200000$()自然之息，或消耗$(2)挑战券$()召唤，其余同$(5)盖亚守护者I$()。$(br2)生命值：$(a)900$()$(br)单次限伤：$(c)30$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/110698.html)$(5)盖亚守护者III$()\n",
+            "recipe": "divinerpg:densos_crystal",
+            "item": "extrabotany:natureorb"
+        },
+        {
+            "type": "entity",
+            "text": "$(m)你先把Buff打满，没关系的",
+            "entity": "extrabotany:voidherrscher"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)来自虚空的呼唤$()召唤，区域直径提升至$(c)31$()格，其余同$(5)盖亚守护者I$()。$(br2)生命值：$(a)900$()$(br)单次限伤：$(c)30$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/183436.html)$(5)空之律者$()\n",
+            "recipe": "extrabotany:recipe_voidcaller"
+        },
+        {
+            "type": "entity",
+            "text": "半透明眼皮睡得好觉吗…？",
+            "entity": "abyssalcraft:shadowboss"
+        },
+        {
+            "type": "spotlight",
+            "text": "通过在$(2)主世界$()或$(7)任意深渊维度$()执行$(8)阴影仪式$()，或引爆$(2)湮灭弹$()召唤。$(br2)生命值：$(b)1650$()$(br)单次限伤：$(c)10-19$()($(c)20$()点$(3)护甲$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/52600.html)$(5)末日先驱萨托斯$()\n",
+            "item": "abyssalcraft:odbcore"
+        },
+        {
+            "type": "entity",
+            "text": "小的们，给我拆家！$(br)$(4)警告：这不是玩笑$()，$(5)天气之眼$()召唤的$(5)水柱实体$()可以$(4)$(l)无条件湮灭$()周围的$(4)任何方块$()！",
+            "entity": "gct_additions:weather_eyevil"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(3)冰晶雪原$()时，使用$(2)天气之息$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(d)42000$()$(br)待补充$(br)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E5%A4%A9%E6%B0%94%E4%B9%8B%E7%9C%BC)$(5)天气之眼$()\n\n",
+            "recipe": "crafttweaker:ct_shaped-1276867743"
+        },
+        {
+            "type": "entity",
+            "text": "其实比$(5)西风啸云$()还小只",
+            "entity": "gct_additions:zethur"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(e)天境$()且天气为$(3)雨$()时，使用$(2)雷暴之眼$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(d)28500$()$(br)待补充$(br)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E8%A5%BF%E9%A3%8E%E9%9B%B7%E9%B8%A3%E4%BA%91)$(5)西风雷鸣云$()",
+            "recipe": "crafttweaker:ct_shaped2129313114"
+        },
+        {
+            "type": "entity",
+            "text": "啊呀，骇死我力",
+            "entity": "netherex:ghast_queen"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(c)下界$()时，使用$(2)泣血之泪$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(d)22500$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/105044.html)$(5)恶魂女王$()\n\n",
+            "recipe": "crafttweaker:ct_shaped2016978136"
+        },
+        {
+            "type": "entity",
+            "text": "观赏$(5)雪怪$()进行一个排球的打中",
+            "entity": "mowziesmobs:frostmaw"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(a)主世界$()$(b)寒冷生物群系$()(或当前季节为$(3)冬$())且天气为$(3)雨$()时，使用$(2)巨兽之手$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(d)45000$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/223579.html)$(5)霜冻巨兽$()\n\n",
+            "recipe": "crafttweaker:ct_shaped-181052366"
+        },
+        {
+            "type": "entity",
+            "text": "坚不可摧：每回合最多失去$(m)15$()20点生命（无端）",
+            "entity": "journey:corallator"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "这桉域到底你是主，还是我是主？",
+            "entity": "journey:eudor"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "异色$(5)守魂者$()，真是换换又皮皮啊",
+            "entity": "journey:scale"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "隔壁机器人听说有永续50%移动速度加成，范围发光且免疫过冷就来了",
+            "entity": "journey:thunderbird"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "你去负责写日志",
+            "entity": "journey:logger"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "发射的弹射物会打中自己吗，哈基守你这家伙",
+            "entity": "journey:sentryking"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "吓哭了，真正的减速带$(br)注意：$(5)扎哈尔$()不会施放$(8)黑洞$()技能",
+            "entity": "abyssalcraft:jzahar"
+        },
+        {
+            "type": "text",
+            "text": "首次前往$(8)奥穆索$()的$(3)扎哈尔神殿$()时自然生成于二层王座上，在此之后可执行$(7)时光$(8)倒流$(7)仪式$()重新召唤，具体请查阅$(2)奥穆索死灵之书$()。$(br2)生命值：$(b)1200$()$(br)单次限伤：$(4)$(l)5-9$()($(c)10$()点$(3)护甲$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/118635.html)$(5)深渊的守门人扎哈尔$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "显然JITL的作者对这些方块连接体生物有着异样的执着……",
+            "entity": "journey:terranianprotector"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "梅开三度，真是套套又娃娃啊",
+            "entity": "journey:skystalker"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "$(o)$(l)$(c)你被杀死了……$(br)$()$(4)<玩家名>看着自己的内脏变成了‘外脏’，凶手是巨石。",
+            "entity": "journey:guardianofdestruction"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "碎心成功",
+            "entity": "journey:sentryheart"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "大卫·戴",
+            "entity": "mowziesmobs:barako"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(a)主世界$()且时间为$(6)白天$()、天气$(c)不为$()$(3)雨$()时，使用$(2)太阳图腾$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(c)100000$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/223578.html)$(5)太阳酋长$()\n\n",
+            "recipe": "crafttweaker:auto_gen_1913024224"
+        },
+        {
+            "type": "entity",
+            "text": "看饿了",
+            "entity": "dungeonsmod:kraken"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(a)主世界$(c)Y<50$()时，使用$(2)蓝冰图腾$()在$(2)铸造祭坛$()(范围内额外允许$(3)水方块$()存在)召唤。$(br)生命值：$(c)150000$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/497209.html)$(5)克拉肯$()\n",
+            "recipe": "crafttweaker:ct_shaped1129431739"
+        },
+        {
+            "type": "entity",
+            "text": "并非$(5)钢铁史莱姆$()($(3)Better Slimes Mod$())",
+            "entity": "dungeonsmod:ironslime"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(a)主世界$()时，使用$(2)自然图腾$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(b)1200$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/497207.html)$(5)钢铁史莱姆$()\n",
+            "recipe": "crafttweaker:ct_shaped-151925438"
+        },
+        {
+            "type": "entity",
+            "text": "击败后召唤$(5)末影人$()替身狼狈逃跑",
+            "entity": "endreborn:endlord"
+        },
+        {
+            "type": "crafting",
+            "text": "位于$(6)末地$()时，使用$(2)末影图腾$()在$(2)铸造祭坛$()召唤。$(br)生命值：$(c)150000$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/217816.html)$(5)末地术士巴克莱$()\n",
+            "recipe": "crafttweaker:ct_shaped-906667955"
+        },
+        {
+            "type": "entity",
+            "text": "$(5)熵与无序的支配者。$()$(br)$(m)通过破坏空间法则令你永远跑得没它快",
+            "entity": "draconicevolution:chaosguardian"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(6)末地$()$(c)X、Z$()坐标均为$(c)5000$()的$(6)整倍数$()的$(3)混沌之岛$()。$(br2)生命值：$(6)15000$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/31037.html)$(5)混沌守卫$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "“噩梦般的黑亮体形，那无定形的身躯散发出恶臭，向前蠕动着、流淌着……”",
+            "entity": "gct_additions:ancientshoggoth"
+        },
+        {
+            "type": "spotlight",
+            "text": "位于$(l)深暗领域$()时，使用$(2)远古污泥$()在放置有$(2)黑曜石$()、被$(c)红石信号$()激活的$(2)灵神台座$()上召唤。$(br2)生命值：$(c)180000$()$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E8%BF%9C%E5%8F%A4%E4%BF%AE%E6%A0%BC%E6%96%AF)$(5)远古修格斯$()\n",
+            "item": "gct_additions:ancientmud"
+        },
+        {
+            "type": "entity",
+            "text": "曾被认为仅存于故事中的灾厄之始。$(br)$(m)尝试击杀未长大的凋灵风暴有惊喜哦$()",
+            "entity": "witherstormmod:wither_storm"
+        },
+        {
+            "type": "crafting",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "请不要刚通完暮色就来打天启……",
+            "entity": "gct_additions:apocalypse_knight"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)天启符文$()在$(3)暮色森林$()$(7)终焉城堡$()自然生成的$(2)天启祭坛$()与$(5)天启立方$()一同召唤。$(br)生命值：$(3)9000$()$(br)待补充$(br)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E5%A4%A9%E5%90%AF%E9%AA%91%E5%A3%AB)$(5)天启骑士$()\n",
+            "recipe": "additions:apocalypse_ruin_craft_1"
+        },
+        {
+            "type": "entity",
+            "text": "……启天打来就色暮完通刚要不请",
+            "entity": "gct_additions:apocalypse_cube"
+        },
+        {
+            "type": "crafting",
+            "text": "使用$(2)天启符文$()在$(3)暮色森林$()$(7)终焉城堡$()自然生成的$(2)天启祭坛$()与$(5)天启骑士$()一同召唤。$(br)生命值：$(6)13500$()$(br)待补充$(br)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E5%A4%A9%E5%90%AF%E9%AA%91%E5%A3%AB)$(5)天启骑士$()\n",
+            "title": "",
+            "recipe": "additions:apocalypse_ruin_craft_1"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "thaumicaugmentation:eldritch_warden"
+        },
+        {
+            "type": "spotlight",
+            "text": "使用$(6)装有$(2)元动能量单元$()的$(2)法师护手$()激活$(2)开眼邪术拱顶石$()会召唤$(5)邪术典狱官$()或$(5)邪术构装体$()。$(br2)生命值：$(a)600$()+($(c)受$()$(3)冠军$()$(c)影响$())$()$(br2)640, 1800$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/348385.html)$(5)邪术典狱官$()\n",
+            "item": "thaumicaugmentation:capstone:2"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "thaumicaugmentation:eldritch_golem"
+        },
+        {
+            "type": "spotlight",
+            "text": "召唤同$(5)邪术典狱官$()。$(br2)生命值：$(a)600$()+($(c)受$()$(3)冠军$()$(c)影响$())$()$(br2)640, 1800$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/348387.html)$(5)邪术构装体$()\n",
+            "item": "thaumicaugmentation:capstone:2"
+        },
+        {
+            "type": "entity",
+            "text": "掉不掉战利品？掉不掉战利品？掉不掉战利品？$(br)左转$(6)战利品扫荡机$()……",
+            "entity": "dungeonsmod:sun"
+        },
+        {
+            "type": "spotlight",
+            "text": "在$(a)主世界$()随处使用$(2)幽暗令牌$()召唤。$(br2)生命值：$(c)375000$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/497210.html)$(5)日之子$()\n",
+            "item": "additions:gloomy_passport"
+        },
+        {
+            "type": "entity",
+            "text": "刀下留脸，你会需要$(2)魂灵钛锭$()的",
+            "entity": "thebetweenlands:spirit_tree_face_large"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(1)交错次元$()的$(6)灵魂树$()结构。$(br2)生命值：$(a)600$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/144522.html)$(5)灵魂树$()\n",
+            "title": ""
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "thebetweenlands:sludge_menace"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(1)交错次元$(6)污泥地牢$()的最底层，由$(5)符文巨塞$()触底后生成。$(br2)生命值：$(4)1200900$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/651644.html)$(5)污泥威胁$()"
+        },
+        {
+            "type": "entity",
+            "text": "原始恶意：$(br)Primordial Malevolence$(br)真是简单易懂的名称啊",
+            "entity": "thebetweenlands:fortress_boss"
+        },
+        {
+            "type": "text",
+            "text": "在$(1)交错次元$()$(7)阴魂要塞$()的最顶层$(c)$(n)直面恐惧$()(与$(5)原始恶意传送器$()对视)后方可挑战。$(br2)生命值：$(4)1800480$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/38249.html)$(5)原始恶意$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "彻底熔化$(br)你将在$(3)匠魂$(2)冶炼炉$()内受罪，永世不得逃离……",
+            "entity": "thebetweenlands:dreadful_mummy"
+        },
+        {
+            "type": "spotlight",
+            "text": "在$(1)交错次元$()的$(3)湿地$()或$(1)污泥平原$()群系$(6)以物品形式$()随处抛出$(2)木乃伊诱饵$()召唤。$(br2)生命值：$(c)750825$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/36555.html)$(5)恐虐泥炭木乃伊$()\n",
+            "item": "thebetweenlands:mummy_bait"
+        },
+        {
+            "type": "entity",
+            "text": "扎鲁格新材质征集中，欢迎投稿（",
+            "entity": "gct_additions:zjarugoth"
+        },
+        {
+            "type": "spotlight",
+            "text": "在$(3)扭曲遗址$()自然生成的$(5)窥视祭坛$()上消耗$(2)窃魂者卷轴$()执行$(3)窥视仪式$()方可召唤。$(br2)生命值：$(c)162000$()$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%B7%B1%E6%B8%8A%E7%9A%84%E7%9B%91%E8%A7%86%E8%80%85%E6%89%8E%E9%B2%81%E6%A0%BC)$(5)深渊的监视者扎鲁格$()\n",
+            "item": "gct_additions:soul_stealer_scroll"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "gct_additions:order_guardian"
+        },
+        {
+            "type": "spotlight",
+            "text": "在$(7)$(l)终序之岛$()的$(l)指定位置$()放置$(2)终焉容器（闲置）$()，随后使用$(2)秩序核心$()激活后召唤。$(br2)生命值：$()$()$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%A7%A9%E5%BA%8F%E5%AE%88%E6%8A%A4%E4%BD%BF)$(5)秩序守护使$()\n",
+            "item": "gct_additions:finallium_container_active"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "erebus:erebus.tarantula_mini_boss"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(1)$(l)腐朽之地$()的$(6)巨型猴面包树$()顶层。$()$(br2)生命值：$(4)4260450$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/118607.html)$(5)狼育母$()"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "erebus:erebus.corrupted_ant_emperor"
+        },
+        {
+            "type": "crafting",
+            "text": "在$(1)$(l)腐朽之地$()使用$(2)蚁皇诱饵$()召唤$(3)蚁群入侵$()事件，于该袭击的$(c)最后一波$()自然生成。$(br)生命值：$(4)3840900$()$(br)待补充",
+            "recipe": "crafttweaker:ant_emperor_bait"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "thaumcraft:cultistleader"
+        },
+        {
+            "type": "spotlight",
+            "text": "在$(4)血腥裂隙$()的$(c)血腥神殿$()中，使用$(2)法师护手$()右键神殿中心的$(2)荒古血祭符文石$()消耗$(c)16$()点$(4)血腥意志$()召唤$(5)巨型血腥传送门$()，等待后必定生成。$(br2)生命值：$(a)225$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/210935.html)$(5)血腥主教$()",
+            "item": "contenttweaker:bauble_crimson_ring"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "atum:pharaoh"
+        },
+        {
+            "type": "text",
+            "text": "在$(6)$(l)阿图姆$()的$(6)金字塔$()底层使用$(2)皇家火炬$()×$(c)4$()激活$(2)石棺$()以惊动$(5)法老$()。$(br2)生命值：$(4)4500450$()$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/180478.html)$(5)法老$()\n"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "gaiapro:gaiapro"
+        },
+        {
+            "type": "spotlight",
+            "text": "位于$(6)亚尔夫海姆$()时，使用$(2)苍灵之唤$()在$(a)信标$()被$(2)精灵信标$()替换的$(5)盖亚仪式$()多方块结构上召唤。$(br2)生命值：$(a)960$()$(br)单次限伤：$(c)?$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%9B%96%E4%BA%9A%E5%AE%88%E6%8A%A4%E8%80%85IV)$(5)盖亚守护者IV$()\n",
+            "item": "gaiapro:cerlinite_calling"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "cyclopstek:cyclops"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(6)约顿海姆$()的$(5)独眼巨人洞窟。$(br2)生命值：$(b)1500+$()($(c)受$()$(3)冠军$()$(c)影响$())$()$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%8B%AC%E7%9C%BC%E5%B7%A8%E4%BA%BA%E9%A6%96%E9%A2%86)$(5)独眼巨人首领$()\n"
         }
-    },
-    {
-        "type": "entity",
-        "entity": "netherex:ghast_queen",
-        "scale": 0.8,
-        "text": "$(6)泪之终结$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:ct_shaped1587904294",
-        "text": "$(5)地狱女王$()需要手持$(9)泣血之泪$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有在$(3)地狱$()中才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "gct_mobs:zethur",
-        "scale": 0.8,
-        "text": "$(6)雷霆之巅$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:ct_shaped-180328212",
-        "text": "$(5)西风雷鸣云$()需要手持$(9)雷暴之眼$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有下雨时在$(3)天境$()中才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "gct_mobs:weather_eyevil",
-        "scale": 0.8,
-        "text": "$(6)天气邪眼$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:ct_shaped-1276867743",
-        "text": "$(5)天气之眼$()需要手持$(9)天气之息$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有在$(3)冰晶雪原$()中才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "mowziesmobs:barako",
-        "scale": 0.8,
-        "text": "$(6)世世代代侍奉太阳。$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:auto_gen_1913024224",
-        "text": "$(5)太阳酋长$()需要手持$(9)太阳图腾$(8)(合成配方如右图所示)$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有在天气晴朗的白天才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "dungeonsmod:kraken",
-        "scale": 0.8,
-        "text": "$(6)海洋涡流$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:ct_shaped1129431739",
-        "text": "$(5)克拉肯$()需要手持$(9)蓝冰图腾$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有在$(3)主世界水中$()才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "dungeonsmod:ironslime",
-        "scale": 0.8,
-        "text": "$(6)苍穹之立方$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:ct_shaped-906667955",
-        "text": "$(5)钢铁史莱姆$()需要手持$(9)自然图腾$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有在$(3)主世界$()中才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "endreborn:endlord",
-        "scale": 0.8,
-        "text": "$(6)末地？末影$()"
-    },
-    {
-        "type": "crafting",
-        "recipe": "crafttweaker:ct_shaped1587904294",
-        "text": "$(5)末地术士巴莱克$()需要手持$(9)末影图腾$()Shift右键$(5)铸造祭坛$()进行召唤。召唤方式基本与冰霜巨口相同，但是只有在$(3)末地$()中才能召唤成功。"
-    },
-    {
-        "type": "entity",
-        "entity": "draconicevolution:chaosguardian",
-        "scale": 1.5,
-        "offset": -6,
-        "text": "$(5)熵与无序的支配者。$()"
-    },
-    {
-        "type": "text",
-        "text": "$(5)混沌守卫$()是你需要打的最后一个Boss。它生成在坐标为5000的整数倍的混沌岛处。$(8)（比如(-5000,5000), (5000,0), (0,5000), (5000,-10000)都会有混沌岛生成，但(0,0)除外，因为那里是末地主岛。）$()尽管混沌守卫可以在任何时候挑战，但是只有做出神龙相关装备之后前往才有意义，因为混沌守卫的混沌伤害可以轻易秒杀任何没有混沌防护的玩家，并且混沌碎片也无法在获得觉醒核心前使用。另外，最好拥有能持续飞行的手段（比如神龙护甲板），不然会非常难打。"
-    },
-    {
-        "type": "text",
-        "text": "要想在混沌守卫的密集弹幕中存活，$(6)混沌抗性强化$()是必不可少的，只要将觉醒核心打到你的匠魂盔甲上就能获得混沌抗性效果，最高5级，每个盔甲的效果叠加，因此建议将所有盔甲全打上5级混沌强化再前往。在你能伤害混沌守卫之前，必须打掉所有的$(c)混沌水晶$()。$(5)混沌水晶是不会复活的，但是当所在的区块没被加载时可能会自动重置，建议在战斗前在视频设置中把渲染距离调大（12左右），以防止水晶复活。$()"
-    },
-    {
-        "type": "text",
-        "text": "击败混沌守卫后，游戏难度会提升，并且你可以从混沌岛向下挖掘以获得$(5)混沌碎片$()，这是制作混沌核心的原料。在这之后，下一个要做的东西就是无尽催化剂了，请继续完善工业和魔法直到完成毕业设计。"
-    },
-    {
-        "type":"entity",
-        "entity":"gct_aby:ancientshoggoth",
-        "scale":0.9,
-        "offset":-1.5,
-        "text":"“噩梦般的黑亮形体，那无定型的身躯散发出恶臭，向前蠕动着、流淌着……"
-    },
-    {
-        "type":"spotlight",
-        "item":"gct_aby:ancientmud",
-        "text":"$(6)远古淤泥$()需在$(2)黑暗领域$()处召唤！$(br)具体到达方法请参考本书维度图鉴$(c)召唤时请在灵神台座上放置一个黑曜石"
-    }
- ]
+    ],
+    "sortnum": 1
 }
-    

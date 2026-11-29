@@ -1,0 +1,39 @@
+{
+	title: "§b并非环保",
+	x: -13.0d,
+	y: 8.0d,
+	description: "合成ECO基础合金（点击这里可以查看小知识）",
+	text: [
+		"ECO主机分为4/6/9级，驱动能力依次增强。",
+		"主机可容纳的元件等级向下兼容。",
+		"ECO机器可以横向扩展。",
+		"最大重复结构长度为12。",
+		"使用时需要将矩阵通讯接口连接到AE网络。"
+	],
+	dependencies: [
+		"8f6ffea9"
+	],
+	tasks: [{
+		uid: "63e03071",
+		type: "item",
+		items: [{
+			item: "additions:eco_basic_alloy_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "5d92b781",
+		type: "item",
+		item: "additions:eco_basic_alloy_ingot",
+		count: 8
+	},
+	{
+		uid: "35c965c2",
+		type: "random",
+		table: 2
+	},
+	{
+		uid: "e440b621",
+		type: "xp",
+		xp: 2000
+	}]
+}

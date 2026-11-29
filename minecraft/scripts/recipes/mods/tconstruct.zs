@@ -17,6 +17,7 @@ import mods.tconstruct.Alloy;
 import mods.tconstruct.Fuel;
 import mods.tcomplement.highoven.HighOven;
 import mods.tcomplement.highoven.MixRecipeBuilder;
+import mods.moretcon.MoreTCon;
 
 val VOLUME_BLOCK = 1296;
 val VOLUME_INGOT = 144;
@@ -162,6 +163,8 @@ Alloy.addRecipe(<liquid:hastelloy> * 4, [<liquid:nichrome> * 3, <liquid:molybden
 Alloy.addRecipe(<liquid:nichrome> * 2, [<liquid:nickel>, <liquid:chromium>]);
 Alloy.addRecipe(<liquid:h_s_l_a_steel> * 16, [<liquid:steel> * 13, <liquid:niobium_titanium>, <liquid:vanadium>, <liquid:aluminum>]);
 
+MoreTCon.removeCatalyzedAlloy(<moretcon:catalystrunic>, <liquid:liquidrunesteel>);
+
 Casting.removeBasinRecipe(<tcomplement:scorched_block:10>);
 Casting.removeBasinRecipe(<tcomplement:scorched_block:1>);
 Casting.removeBasinRecipe(<tcomplement:scorched_block>);
@@ -243,6 +246,11 @@ Casting.removeTableRecipe(<jaopca:plate.xenon>);
 Casting.removeTableRecipe(<jaopca:plate.radon>);
 Casting.removeTableRecipe(<thaumcraft:quicksilver>);
 Casting.removeTableRecipe(<tiths:cinnabar>);
+Casting.removeTableRecipe(<moretcon:compositeenderexamite>);
+Casting.removeTableRecipe(<moretcon:compositeshadowglass>);
+Casting.removeTableRecipe(<moretcon:compositeioximite>);
+Casting.removeTableRecipe(<moretcon:compositeferroherb>);
+Casting.removeTableRecipe(<moretcon:compositeemberlight>);
 
 Casting.addBasinRecipe(<additions:astral_metal_block>, null, <liquid:astral_metal>, VOLUME_BLOCK, false, 300);
 Casting.addBasinRecipe(<additions:compressed_experience_block>, <ore:blockExperience>, <liquid:experience>, 10368, true, 300);
@@ -265,18 +273,18 @@ Casting.addBasinRecipe(<additions:chromasteel_block>, null, <liquid:chromasteel>
 Casting.addBasinRecipe(<botanicadds:gaiasteel_block>, null, <liquid:gaiasteel>, VOLUME_BLOCK, false, 300);
 Casting.addBasinRecipe(<additions:modularium_block>, null, <liquid:modularium>, VOLUME_BLOCK, false, 300);
 Casting.addBasinRecipe(<draconicevolution:draconic_block>, null, <liquid:awakened_draconium>, VOLUME_BLOCK, false, 300);
-Casting.addBasinRecipe(<gct_ores:chaotic_draconium_block>, null, <liquid:chaotic_draconium>, VOLUME_BLOCK, false, 300);
-Casting.addBasinRecipe(<gct_ores:genite_machine_frame>, <thermalexpansion:frame>, <liquid:genite>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:everite_machine_frame>, <thermalexpansion:frame>, <liquid:everite>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:manasteel_machine_frame>, <thermalexpansion:frame>, <liquid:manasteel>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:elemetiumsteel_machine_frame>, <thermalexpansion:frame>, <liquid:elementium>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:terrasteel_machine_frame>, <thermalexpansion:frame>, <liquid:terrasteel>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:gaia_spirit_machine_frame>, <thermalexpansion:frame>, <liquid:gaia>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:gaia_steel_machine_frame>, <thermalexpansion:frame>, <liquid:gaiasteel>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:orichalcos_machine_frame>, <thermalexpansion:frame>, <liquid:orichalcos>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:chaotic_draconium_block>, null, <liquid:chaotic_draconium>, VOLUME_BLOCK, false, 300);
+Casting.addBasinRecipe(<gct_additions:genite_machine_frame>, <thermalexpansion:frame>, <liquid:genite>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:everite_machine_frame>, <thermalexpansion:frame>, <liquid:everite>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:manasteel_machine_frame>, <thermalexpansion:frame>, <liquid:manasteel>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:elemetiumsteel_machine_frame>, <thermalexpansion:frame>, <liquid:elementium>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:terrasteel_machine_frame>, <thermalexpansion:frame>, <liquid:terrasteel>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:gaia_spirit_machine_frame>, <thermalexpansion:frame>, <liquid:gaia>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:gaia_steel_machine_frame>, <thermalexpansion:frame>, <liquid:gaiasteel>, 576, false, 100);
+Casting.addBasinRecipe(<gct_additions:orichalcos_machine_frame>, <thermalexpansion:frame>, <liquid:orichalcos>, 576, false, 100);
 Casting.addBasinRecipe(<additions:trichromadentium_frame>, <thermalexpansion:frame>, <liquid:liquidtrichromadentium>, 576, false, 100);
 Casting.addBasinRecipe(<additions:original_steel_frame>, <thermalexpansion:frame>, <liquid:original_steel>, 576, false, 100);
-Casting.addBasinRecipe(<gct_ores:balanced_matrix_block>, null, <liquid:balanced_matrix>, VOLUME_BLOCK, false, 300);
+Casting.addBasinRecipe(<gct_additions:balanced_matrix_block>, null, <liquid:balanced_matrix>, VOLUME_BLOCK, false, 300);
 Casting.addBasinRecipe(<additions:titanium_block>, null, <liquid:titanium>, VOLUME_BLOCK, false, 300);
 Casting.addBasinRecipe(<tiths:block_decurrium>, null, <liquid:decurrium>, VOLUME_BLOCK, false, 300);
 Casting.addBasinRecipe(<tiths:block_oraclium>, null, <liquid:oraclium>, VOLUME_BLOCK, false, 300);
@@ -319,8 +327,8 @@ addTableBasicRecipe(<additions:chromasteel_ingot>, <tconstruct:cast_custom>, <li
 addTableBasicRecipe(<randomthings:ingredient:3>, <tconstruct:cast_custom>, <liquid:spectre>, VOLUME_INGOT, false, 200);
 addTableBasicRecipe(<botanicadds:gaiasteel_ingot>, <tconstruct:cast_custom>, <liquid:gaiasteel>, VOLUME_INGOT, false, 200);
 addTableBasicRecipe(<draconicevolution:draconic_ingot>, <tconstruct:cast_custom>, <liquid:awakened_draconium>, VOLUME_INGOT, false, 200);
-addTableBasicRecipe(<gct_ores:chaotic_draconium_ingot>, <tconstruct:cast_custom>, <liquid:chaotic_draconium>, VOLUME_INGOT, false, 200);
-addTableBasicRecipe(<gct_ores:balanced_matrix_ingot>, <tconstruct:cast_custom>, <liquid:balanced_matrix>, VOLUME_INGOT, false, 200);
+addTableBasicRecipe(<gct_additions:chaotic_draconium_ingot>, <tconstruct:cast_custom>, <liquid:chaotic_draconium>, VOLUME_INGOT, false, 200);
+addTableBasicRecipe(<gct_additions:balanced_matrix_ingot>, <tconstruct:cast_custom>, <liquid:balanced_matrix>, VOLUME_INGOT, false, 200);
 addTableBasicRecipe(<additions:titanium_ingot>, <tconstruct:cast_custom>, <liquid:titanium>, VOLUME_INGOT, false, 200);
 addTableBasicRecipe(<additions:titanium_nugget>, <tconstruct:cast_custom:1>, <liquid:titanium>, VOLUME_INGOT, false, 20);
 addTableBasicRecipe(<thaumcraft:quicksilver>, <tconstruct:cast_custom:2>, <liquid:mercury>, VOLUME_INGOT, false, 20);
@@ -329,7 +337,7 @@ addTableBasicRecipe(<tiths:ingot_oraclium>, <tconstruct:cast_custom>, <liquid:or
 addTableBasicRecipe(<tiths:nugget_decurrium>, <tconstruct:cast_custom:1>, <liquid:decurrium>, VOLUME_NUGGET, false, 20);
 addTableBasicRecipe(<tiths:nugget_oraclium>, <tconstruct:cast_custom:1>, <liquid:oraclium>, VOLUME_NUGGET, false, 20);
 addTableBasicRecipe(<additions:moltenium_ingot>, <tconstruct:cast_custom>, <liquid:moltenium>, VOLUME_INGOT, false, 200);
-addTableBasicRecipe(<gct_mobs:resonated_scrap>, <tconstruct:cast_custom>, <liquid:resonant_debris>, 160, false, 200);
+addTableBasicRecipe(<gct_additions:resonated_scrap>, <tconstruct:cast_custom>, <liquid:resonant_debris>, 160, false, 200);
 addTableBasicRecipe(<journey:hellstoneingot>, <tconstruct:cast_custom>, <liquid:bloodcrust>, VOLUME_INGOT, false, 200);
 addTableBasicRecipe(<divinerpg:hellstone_ingot>, <tconstruct:cast_custom>, <liquid:hellstone>, VOLUME_INGOT, false, 200);
 addTableBasicRecipe(<additions:betwnite_ingot>, <tconstruct:cast_custom>, <liquid:betwnite>, VOLUME_INGOT, false, 200);
@@ -612,7 +620,7 @@ Melting.addRecipe(<liquid:titanium> * VOLUME_BLOCK, <ore:blockTitanium>, 1980);
 Melting.addRecipe(<liquid:titanium> * VOLUME_NUGGET, <ore:nuggetTitanium>, 1020);
 Melting.addRecipe(<liquid:resonant_debris> * 160, <ore:gemResonantDebris>, 3540);
 Melting.addRecipe(<liquid:resonant_debris> * 320, <ore:oreResonantDebris>, 3540);
-Melting.addRecipe(<liquid:resonant_debris> * 160, <gct_mobs:resonate_debris_cracked>, 3540);
+Melting.addRecipe(<liquid:resonant_debris> * 160, <gct_additions:resonate_debris_cracked>, 3540);
 Melting.addRecipe(<liquid:gravity_debris> * 160, <ore:gemGravityDebris>, 4430);
 Melting.addRecipe(<liquid:gravity_debris> * 320, <ore:oreGravityDebris>, 4430);
 Melting.addRecipe(<liquid:unshapable_liquid> * 1000, <additions:unshapable_matter>, 200);

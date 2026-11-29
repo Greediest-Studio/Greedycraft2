@@ -1,0 +1,32 @@
+{
+	title: "§b转移你的元件",
+	x: -5.5d,
+	y: 0.5d,
+	description: "合成一个ME-IO端口",
+	text: [
+		"搭配超速卡食用更佳"
+	],
+	dependencies: [
+		"be0a9a5a"
+	],
+	tasks: [{
+		uid: "df72d075",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:io_port"
+		},
+		{
+			item: "crazyae:improved_io_port"
+		}]
+	}],
+	rewards: [{
+		uid: "d401e4c6",
+		type: "xp",
+		xp: 1000
+	},
+	{
+		uid: "42615076",
+		type: "random",
+		table: 1
+	}]
+}

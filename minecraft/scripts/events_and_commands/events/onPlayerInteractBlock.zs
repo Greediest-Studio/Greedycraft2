@@ -48,6 +48,7 @@ import mods.zenutils.DataUpdateOperation.APPEND;
 import mods.zenutils.DataUpdateOperation.MERGE;
 import mods.zenutils.DataUpdateOperation.REMOVE;
 import mods.zenutils.DataUpdateOperation.BUMP;
+import mods.gctweaker.oreOutput;
 import native.java.math.BigInteger;
 
 import scripts.util.key as KeyHelper;
@@ -124,24 +125,42 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
         if (!isNull(event.player.currentItem)) {
             var item as IItemStack = <additions:modular_dimensional_magnifier>;
             if (player.currentItem.definition.id == item.definition.id) {
-                if (!isNull(player.currentItem.tag.dim) && !isNull(controller.customData.dims)) {
-                    var dim as int = player.currentItem.tag.dim as int;
+                if (!isNull(player.currentItem.tag.dim) && !isNull(controller.customData.dims) && (isNull(player.currentItem.tag.mode) || player.currentItem.tag.mode == 0)) {
+                    var d = player.currentItem.tag.dim as int[];
                     var dimList as int[] = controller.customData.dims as int[];
-                    if (!(dimList has dim)) {
-                        controller.customData = {dims : dimList.add(dim) as int[]};
-                        player.sendChat("§a已将维度数据绑定到时空相位采掘机！");
-                    } else {
-                        var newDimList as int[] = [];
-                        for dimension in dimList {
-                            if (dimension != dim) {
-                                newDimList += dimension;
+                    for dim in d {
+                        if (!(dimList has dim)) {
+                            controller.customData = {dims : dimList.add(dim) as int[]};
+                            player.sendChat("§a已将维度数据绑定到时空相位采掘机！");
+                        } else {
+                            var newDimList as int[] = [];
+                            for dimension in dimList {
+                                if (dimension != dim) {
+                                    newDimList += dimension;
+                                }
                             }
+                            controller.customData = {dims : newDimList as int[]};
+                            player.sendChat("§a维度数据已解绑！");
                         }
-                        controller.customData = {dims : newDimList as int[]};
-                        player.sendChat("§a维度数据已解绑！");
                     }
-                    event.cancel();
                 }
+                if (!isNull(player.currentItem.tag.dim) && !isNull(controller.customData.dims) && !isNull(player.currentItem.tag.mode) && player.currentItem.tag.mode == 1) {
+                    var d = player.currentItem.tag.dim as int[];
+                    var dimList as int[] = controller.customData.dims as int[];
+                    if (d.length == 0) {
+                        var list  = "§9" as string;
+                        for dim in dimList {
+                            list += oreOutput.getdimName(dim);
+                            list += " ";
+                        }
+                        player.currentItem.mutable().updateTag({dim: dimList,display: {Lore: [list], Name: "§1维度放大镜(复制成功)"}});
+                        player.sendChat("§a复制成功！");
+                    } else {
+                        controller.customData = {dims : d};
+                        player.sendChat("§a粘贴成功！");
+                    }
+                }
+                event.cancel();
             }
         }
     }
@@ -156,6 +175,9 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
             ];
             if (ticToolList has event.player.currentItem.definition.id) {
                 var HarvestLevel as int = event.player.currentItem.getHarvestLevel("pickaxe");
+                if (player.currentItem.definition.id == "tcongreedyaddon:allinonetool") {
+                    HarvestLevel = event.player.currentItem.getHarvestLevel("allinonetool");
+                }
                 if (isNull(controller.customData.harvestLevel) || controller.customData.harvestLevel <= HarvestLevel) {
                     controller.customData = controller.customData.update({harvestLevel : HarvestLevel as int});
                     player.sendChat("§a已将采掘等级：" ~ HarvestLevel as string ~ " 绑定到坠星天矛！");
@@ -214,7 +236,7 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
         }
     }
     //Convert order stone to final
-    if (event.block.definition.id == "gct_ores:order_stone" && !event.world.remote && event.hand == "MAIN_HAND") {
+    if (event.block.definition.id == "gct_additions:order_stone" && !event.world.remote && event.hand == "MAIN_HAND") {
         var player as IPlayer = event.player;
         var pos as IBlockPos = event.position;
         var world as IWorld = event.world;
@@ -239,7 +261,7 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
                         }).sleep(20).then(function(world as IWorld, context) {
                             server.commandManager.executeCommandSilent(server, "particleex normal smoke" + state + "0.5 0.5 0.5 0.2 0 0 0 0.5 0.5 0.5 5 20 100 a=0.08;(vx,,vy,,vz)=(-sin(a),0,-cos(a),,0,1,0,,cos(a),0,-sin(a))*(x*2*sin(a),,0,,z*2*sin(a))");
                         }).sleep(40).then(function(world as IWorld, context) {
-                            world.setBlockState(<blockstate:gct_ores:order_stone_final>, pos);
+                            world.setBlockState(<blockstate:gct_additions:order_stone_final>, pos);
                             player.sendStatusMessage("§a转化完成！");
                         }).start();
                     } else {
@@ -382,7 +404,7 @@ events.onPlayerInteractBlock(function(event as PlayerInteractBlockEvent) {
     if (!event.world.remote && event.block.definition.id == "additions:shadowberry_leaves" && event.player.hasGameStage("wake_up")) {
         var pos as IBlockPos = event.position;
         var player as IPlayer = event.player;
-        event.world.setBlockState(<blockstate:gct_mobs:reversed_dreamwood_leaves>, pos);
+        event.world.setBlockState(<blockstate:gct_additions:reversed_dreamwood_leaves>, pos);
         player.give(<additions:shadowberry> * event.world.random.nextInt(1, 3));
     }
 });

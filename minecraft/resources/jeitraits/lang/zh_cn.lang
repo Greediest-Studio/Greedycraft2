@@ -308,7 +308,6 @@ tcongreedyaddon.jei.modifier.correcting.text=8%概率获得correcting效果并�
 tcongreedyaddon.jei.modifier.air_protection.text=在高空维度时每级减少2%伤害(最高95%)
 tcongreedyaddon.jei.modifier.asleep.text=目标为Boss时减少40%伤害
 tcongreedyaddon.jei.modifier.ender_shell.text=目标名称含'ender'或'Ender'时减少80%伤害
-tcongreedyaddon.jei.modifier.power_decrease.text=将周围方块替换为随机方块(圆石/石头/泥土/沙砾)减少5%伤害
 tcongreedyaddon.jei.modifier.comfort.text=不同套装件数提供减伤：1件5%，2件10%...最高9件
 tcongreedyaddon.jei.modifier.soul_calling.text=拥有spirit_possession效果时完全减伤并移除该效果
 tcongreedyaddon.jei.modifier.undefeatable.text=每拥有一个药水效果增加20%减伤(最多8个效果)
@@ -383,7 +382,7 @@ tcongreedyaddon.jei.modifier.rest_lament.text=目标为玩家时伤害固定为0
 tcongreedyaddon.jei.modifier.antiterrorism.text=伤害来源为爆炸时减少80%伤害
 tcongreedyaddon.jei.modifier.parasitism.text=根据寄生等级减伤(每级4.5%)，最多20级
 tcongreedyaddon.jei.modifier.wolf_roar.text=当前为狼人(phase==1)时减少10%伤害
-tcongreedyaddon.jei.modifier.land_of_illusion.text=10%概率使攻击者眩晕60tick(3秒)并传送回原位
+tcongreedyaddon.jei.modifier.land_of_illusion.text=受到攻击时10%概率免疫当次攻击，进入虚幻状态(旁观者模式)60tick(3秒)并传送回原位
 tcongreedyaddon.jei.modifier.containment.text=最终伤害超过3倍护甲值时施加抗性IV和护盾，完全减伤
 tcongreedyaddon.jei.modifier.stacked.text=减伤=原始伤害-护甲数值(最低为护甲等级)
 tcongreedyaddon.jei.modifier.element_force.text=受伤时暂时获得水/火/岩石皮肤效果
@@ -406,7 +405,7 @@ tcongreedyaddon.jei.modifier.void_radiation.text=对周围3格内生物施加凋
 tcongreedyaddon.jei.modifier.old_ones_barrier.text=提供钻石皮肤VII(1秒，持续刷新)
 tcongreedyaddon.jei.modifier.old_ones_barrier2.text=提供钻石皮肤XII(1秒，持续刷新)
 tcongreedyaddon.jei.modifier.permanent_antibody.text=清除champions:plague、abyssalcraft:cplague、abyssalcraft:dplague_long效果
-tcongreedyaddon.jei.modifier.specific_immunity.text=清除champions:plague、abyssalcraft:cplague、abyssalcraft:dplague、gct_aby:abyssplague效果
+tcongreedyaddon.jei.modifier.specific_immunity.text=清除champions:plague、abyssalcraft:cplague、abyssalcraft:dplague、gct_additions:abyssplague效果
 tcongreedyaddon.jei.modifier.bellyful.text=0.3%概率获得饱腹效果
 tcongreedyaddon.jei.modifier.soul_ascend.text=拥有BiomesOPlenty祝福效果时提供生命恢复效果
 tcongreedyaddon.jei.modifier.heaven_guard.text=提供生命恢复I、抗性I、防火I

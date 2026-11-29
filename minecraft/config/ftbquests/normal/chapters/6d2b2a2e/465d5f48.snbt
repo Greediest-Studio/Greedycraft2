@@ -13,13 +13,13 @@
 	tasks: [{
 		uid: "7aceacda",
 		type: "kill",
-		entity: "ageofchaos:chaosguardianhelpful",
+		entity: "gct_additions:order_guardian",
 		value: 1L
 	}],
 	rewards: [{
 		uid: "37dfd06d",
 		type: "item",
-		item: "gct_ores:order_crystal",
+		item: "gct_additions:order_crystal",
 		count: 16
 	},
 	{

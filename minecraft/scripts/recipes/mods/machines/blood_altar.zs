@@ -1,6 +1,11 @@
 /*
- * This script is created for the GreedyCraft Tweaks by mc_Edwin.
- * 被孤梦梦梦梦完全重做！！！
+ * This script is created for the GreedyCraft Tweaks by 孤梦梦梦梦 & mc_Edwin.
+ * A shooting star falls through the sea ~
+ * Floating down into my dream ~
+ * Your echo cries from ~
+ * Far away ~
+ * Oblivion calls out my name ~
+ * Never mind what I became ~
  */
 
 #priority 50
@@ -33,14 +38,13 @@ import mods.modularmachinery.ControllerGUIRenderEvent;
 import mods.modularmachinery.MachineTickEvent;
 
 import mods.modularmachinery.IMachineController;
-import mods.modularmachinery.SmartInterfaceData;
 import mods.modularmachinery.MachineModifier;
-import mods.modularmachinery.SmartInterfaceType;
+import mods.modularmachinery.ControllerMode;
 import mods.modularmachinery.FactoryRecipeThread;
 import mods.modularmachinery.RecipeFinishEvent;
 import mods.modularmachinery.RecipeTickEvent;
-import mods.mmceguiext.MMCEGEEvents;
-import mods.mmceguiext.ControllerButtonClickEvent;
+
+import mods.mmce_complement.RedstoneInterface;
 
 import mods.gctweaker.IBigInteger;
 import mods.gctweaker.IBigDecimal;
@@ -49,7 +53,18 @@ MachineModifier.setMaxThreads("blood_altar", 1);
 MachineModifier.setInternalParallelism("blood_altar", 2147483647);
 MachineModifier.setMaxParallelism("blood_altar", 2147483647);
 
-MachineModifier.addSmartInterfaceType("blood_altar", SmartInterfaceType.create("模式", 0));
+RedstoneInterface.newRedstone("modularmachinery:blood_altar", "已存储LE所占比例").build();
+
+MachineModifier.addControllerMode("blood_altar",
+    ControllerMode.create("模式", 0)
+        .addMode(0, "由外界输入")
+        .addMode(1, "向外界输出")
+        .setControllerButtonVisible(true)
+        .setControllerButtonTooltip(
+            "§e按下按钮切换运行模式",
+            "§a当前模式：§f%s"
+        )
+);
 
 MachineModifier.addCoreThread("blood_altar", FactoryRecipeThread.createCoreThread("源质净化模块").addRecipe("purify"));
 MachineModifier.addCoreThread("blood_altar", FactoryRecipeThread.createCoreThread("宝珠输出模块"));
@@ -88,11 +103,7 @@ function setStoredAltarLP(controller as IMachineController, amount as IBigIntege
 }
 
 $expand IMachineController$getAltarMode() as int {
-    if (!isNull(this.customData.mode)) {
-        return this.customData.mode as int;
-    } else {
-        return 0;
-    }
+    return this.getControllerMode("模式");
 }
 
 $expand IMachineController$getAltarSpeed() as int {
@@ -138,6 +149,7 @@ val capacity = [0,5000,25000,150000,1000000,10000000,30000000,80000000,200000000
 val orbname = ["未绑定气血宝珠","[虚弱]气血宝珠","[学徒]气血宝珠","[法师]气血宝珠","[导师]气血宝珠","[贤者]气血宝珠","[卓越]气血宝珠","[邪术]气血宝珠","[咒渊]气血宝珠"];
 
 MMEvents.onStructureUpdate("blood_altar", function(event as MachineStructureUpdateEvent) {
+    val ctrl = event.controller;
     var levelMap as int[string] = {
         "ONE" : 1,
         "TWO" : 2,
@@ -146,135 +158,177 @@ MMEvents.onStructureUpdate("blood_altar", function(event as MachineStructureUpda
         "FIVE" : 5,
         "SIX" : 6
     };
-    //获取祭坛等级
     if (!event.controller.world.isRemote()) {
         var altarBlock = event.controller.world.getBlock(event.controller.pos.down(4));
+        var runeNum as int = 0;
+        val rune = [
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune>),    //0  空白符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:1>),  //1  速度符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:2>),  //2  效率符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:3>),  //3  献祭符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:4>),  //4  牺牲符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:5>),  //5  转位符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:6>),  //6  增容符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:7>),  //7  超容符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:8>),  //8  宝珠符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:9>),  //9  促进符文
+            ctrl.getBlocksInPattern(<bloodmagic:blood_rune:10>), //10 充能符文
+            ctrl.getBlocksInPattern(<additions:blood_rune_economy>), //11 节流符文
+            ctrl.getBlocksInPattern(<additions:blood_rune_purify>),  //12 净化符文
+            ctrl.getBlocksInPattern(<additions:blood_rune_thread>),  //13 线程符文
+            ctrl.getBlocksInPattern(<additions:blood_rune_personal>) //14 玩家符文
+        ];
+        val runeData = {"rune": rune} as IData;
+    //获取祭坛等级
+        for r in rune {
+            runeNum += r as int;
+        }
         if (!isNull(altarBlock) && !isNull(altarBlock.data) && !isNull(altarBlock.data.bloodAltar)) {
             var altarLevel as int = levelMap[altarBlock.data.bloodAltar.upgradeLevel as string] as int;
-            var runeNum as int = 0;
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:1>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:2>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:3>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:4>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:6>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:7>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>);
-            runeNum += event.controller.getBlocksInPattern(<bloodmagic:blood_rune:10>);
-            runeNum += event.controller.getBlocksInPattern(<additions:blood_rune_economy>);
-            runeNum += event.controller.getBlocksInPattern(<additions:blood_rune_purify>);
-            runeNum += event.controller.getBlocksInPattern(<additions:blood_rune_thread>);
-            runeNum += event.controller.getBlocksInPattern(<additions:blood_rune_personal>);
         if (altarLevel <= 5) {
-            event.controller.customData = event.controller.customData.update({level : altarLevel as int});
+            ctrl.customData = ctrl.customData.update({level : altarLevel as int});
         } else if (
-            event.controller.world.getBlock(event.controller.pos.north(14).west(14)).definition.id == "additions:crimsonite_block" &&
-            event.controller.world.getBlock(event.controller.pos.north(14).east(14)).definition.id == "additions:crimsonite_block" &&
-            event.controller.world.getBlock(event.controller.pos.south(14).west(14)).definition.id == "additions:crimsonite_block" &&
-            event.controller.world.getBlock(event.controller.pos.south(14).east(14)).definition.id == "additions:crimsonite_block" &&
+            ctrl.world.getBlock(ctrl.pos.north(14).west(14)).definition.id == "additions:crimsonite_block" &&
+            ctrl.world.getBlock(ctrl.pos.north(14).east(14)).definition.id == "additions:crimsonite_block" &&
+            ctrl.world.getBlock(ctrl.pos.south(14).west(14)).definition.id == "additions:crimsonite_block" &&
+            ctrl.world.getBlock(ctrl.pos.south(14).east(14)).definition.id == "additions:crimsonite_block" &&
             runeNum >= 284
         ) {
             if (
-                event.controller.world.getBlock(event.controller.pos.up(1).north(18).west(18)).definition.id == "additions:darkest_stonebrick_large" &&
-                event.controller.world.getBlock(event.controller.pos.up(1).north(18).east(18)).definition.id == "additions:darkest_stonebrick_large" &&
-                event.controller.world.getBlock(event.controller.pos.up(1).south(18).west(18)).definition.id == "additions:darkest_stonebrick_large" &&
-                event.controller.world.getBlock(event.controller.pos.up(1).south(18).east(18)).definition.id == "additions:darkest_stonebrick_large" &&
+                ctrl.world.getBlock(ctrl.pos.up(1).north(18).west(18)).definition.id == "additions:darkest_stonebrick_large" &&
+                ctrl.world.getBlock(ctrl.pos.up(1).north(18).east(18)).definition.id == "additions:darkest_stonebrick_large" &&
+                ctrl.world.getBlock(ctrl.pos.up(1).south(18).west(18)).definition.id == "additions:darkest_stonebrick_large" &&
+                ctrl.world.getBlock(ctrl.pos.up(1).south(18).east(18)).definition.id == "additions:darkest_stonebrick_large" &&
                 runeNum >= 416
             ) {
                 if (
-                    event.controller.world.getBlock(event.controller.pos.up(2).north(22).west(22)).definition.id == "additions:murderite_block" &&
-                    event.controller.world.getBlock(event.controller.pos.up(2).north(22).east(22)).definition.id == "additions:murderite_block" &&
-                    event.controller.world.getBlock(event.controller.pos.up(2).south(22).west(22)).definition.id == "additions:murderite_block" &&
-                    event.controller.world.getBlock(event.controller.pos.up(2).south(22).east(22)).definition.id == "additions:murderite_block" &&
+                    ctrl.world.getBlock(ctrl.pos.up(2).north(22).west(22)).definition.id == "additions:murderite_block" &&
+                    ctrl.world.getBlock(ctrl.pos.up(2).north(22).east(22)).definition.id == "additions:murderite_block" &&
+                    ctrl.world.getBlock(ctrl.pos.up(2).south(22).west(22)).definition.id == "additions:murderite_block" &&
+                    ctrl.world.getBlock(ctrl.pos.up(2).south(22).east(22)).definition.id == "additions:murderite_block" &&
                     runeNum >= 580
                 ) {
-                    event.controller.customData = event.controller.customData.update({level : 9});
+                    ctrl.customData = ctrl.customData.update({level : 9});
                 } else {
-                    event.controller.customData = event.controller.customData.update({level : 8});
+                    ctrl.customData = ctrl.customData.update({level : 8});
                 }
             } else {
-                event.controller.customData = event.controller.customData.update({level : 7});
+                ctrl.customData = ctrl.customData.update({level : 7});
             }
             } else {
-                event.controller.customData = event.controller.customData.update({level : 6});
+                ctrl.customData = ctrl.customData.update({level : 6});
             }
         }
     //调整机器线程
-        if (event.controller.getBlocksInPattern(<additions:blood_rune_thread>) > 15) {
-            event.controller.extraThreadCount = 15;
+        if (rune[13] > 15) {
+            ctrl.extraThreadCount = 15;
         } else {
-            event.controller.extraThreadCount = event.controller.getBlocksInPattern(<additions:blood_rune_thread>) as int;
+            ctrl.extraThreadCount = rune[13];
         }
     //定义最大容量
-        val capacity = (IBigDecimal.create("10000") * (IBigDecimal.create("1.1").pow(event.controller.getBlocksInPattern(<bloodmagic:blood_rune:7>) as int)) + IBigDecimal.create("2000") * IBigDecimal.create(event.controller.getBlocksInPattern(<bloodmagic:blood_rune:6>))).toStringScale0();
-        event.controller.customData = event.controller.customData.update({capacityLP : capacity});
+        val capacity = (IBigDecimal.create("10000") * (IBigDecimal.create("1.1").pow(rune[7])) + IBigDecimal.create("2000") * IBigDecimal.create(rune[6])).toStringScale0();
+        ctrl.customData = ctrl.customData.update({capacityLP : capacity});
     //转移速率
-        var speed as int = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:1>);
-        var efficiency as int = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:2>);
-        var speedBuffer as double = 1.0d + 0.2d * speed;
-        var efficiencyBuffer as double = pow(1.05d, efficiency as double);
+        var speedBuffer as double = 1.0d + 0.2d * rune[1] as double;
+        var efficiencyBuffer as double = pow(1.05d, rune[2] as double);
         var LPperSecond as double = 100.0d * speedBuffer * efficiencyBuffer;
-        event.controller.customData = event.controller.customData.update({speed : LPperSecond as int});
+        ctrl.customData = ctrl.customData.update({speed : LPperSecond as int});
+    //写入符文数量
+        ctrl.customData = ctrl.customData.update(runeData);
     }
 });
 
 MMEvents.onMachinePreTick("blood_altar", function(event as MachineTickEvent) {
-    val world = event.controller.world;
-    val altar = world.getBlock(event.controller.pos.down(4));
-    var extractNum = IBigInteger.create((IBigDecimal.create("1.2").pow(event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>)) * IBigDecimal.create("20")).toStringScale0());
-    var acceleration as int = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int;
-    var checkTime as int = (20 - acceleration) > 1 ? (20 - acceleration) : 1;
+    val ctrl = event.controller;
+    val data = ctrl.customData;
+    val rune = data.rune as int[];
+    val levelSpeedMutiplierMap as int[int] = {
+        1 : 1,
+        2 : 1,
+        3 : 2,
+        4 : 4,
+        5 : 20,
+        6 : 80,
+        7 : 400,
+        8 : 2000,
+        9 : 10000
+    };
+    val world = ctrl.world;
+    if (world.isRemote()) {
+        return;
+    }
+    val worldTime = world.getWorldTime();
 
-    //定义祭坛模式
-    if (!isNull(event.controller.getSmartInterfaceData("模式")) && world.getWorldTime() % 20 == 0) {
-        if (event.controller.getSmartInterfaceData("模式").value > 2.0f || event.controller.getSmartInterfaceData("模式").value < 0.0f) {
-            event.controller.customData = event.controller.customData.update({mode : 0});
-        } else {
-            event.controller.customData = event.controller.customData.update({mode : event.controller.getSmartInterfaceData("模式").value as int});
-        }
-    }
     //初始化并修正祭坛 LE
-    if (!world.isRemote()) {
-        if (isNull(event.controller.customData.LP)) {
-            setStoredAltarLP(event.controller, IBigInteger.zero());
-        } else {
-            val rawLP = IBigInteger.create(event.controller.getAltarLP());
-            val storedLP = rawLP.max(IBigInteger.zero());
-            if (rawLP != storedLP) {
-                setStoredAltarLP(event.controller, storedLP);
+    if (isNull(data.LP)) {
+        if (worldTime % 20 == 0) {
+            setStoredAltarLP(ctrl, IBigInteger.zero());
+        }
+    } else if (ctrl.getAltarLP().startsWith("-")) {
+        setStoredAltarLP(ctrl, IBigInteger.zero());
+    }
+
+    val checkTime as int = (20 - rune[9]) > 1 ? (20 - rune[9]) : 1;
+    if (worldTime % checkTime == 0) {
+        val altarMode as int = ctrl.getAltarMode();
+        if (altarMode == 0 || altarMode == 1) {
+            val altarPos = ctrl.pos.down(4);
+            val altar = world.getBlock(altarPos);
+            if (!isNull(altar) && !isNull(altar.data) && !isNull(altar.data.bloodAltar)) {
+                val zeroLP = IBigInteger.zero();
+                val controllerLP = getStoredAltarLP(ctrl);
+                if (altarMode == 0) {
+                    val controllerAvailableSpace = (IBigInteger.create(ctrl.getAltarCapacity()) - controllerLP).max(zeroLP);
+                    if (controllerAvailableSpace != zeroLP) {
+                        val currentAltarAmount = IBigInteger.create(altar.data.bloodAltar.Amount as string).max(zeroLP);
+                        val transferBlood = currentAltarAmount.min(controllerAvailableSpace);
+                        if (transferBlood != zeroLP) {
+                            world.setBlockState(<blockstate:bloodmagic:altar>, altar.data.update({bloodAltar : {Amount : (currentAltarAmount.toString() as int - transferBlood.toString() as int)}}), altarPos);
+                            setStoredAltarLP(ctrl, controllerLP + transferBlood);
+                        }
+                    }
+                } else {
+                    val altarCurrentAmount as int = altar.data.bloodAltar.Amount as int;
+                    val altarCapacity as int = altar.data.bloodAltar.capacity as int;
+                    val altarAvailableSpace as int = altarCapacity - altarCurrentAmount;
+                    if (altarAvailableSpace > 0 && controllerLP != zeroLP) {
+                        val extractNum = IBigInteger.create(levelSpeedMutiplierMap[ctrl.getAltarLevel()] as string) * IBigInteger.create((IBigDecimal.create("1.2").pow(rune[5]) * IBigDecimal.create("20")).toStringScale0());
+                        val transferAmount = controllerLP.min(IBigInteger.create(altarAvailableSpace)).min(extractNum);
+                        if (transferAmount != zeroLP) {
+                            world.setBlockState(<blockstate:bloodmagic:altar>, altar.data.update({bloodAltar : {Amount : altarCurrentAmount + transferAmount.toString() as int}}), altarPos);
+                            setStoredAltarLP(ctrl, controllerLP - transferAmount);
+                        }
+                    }
+                }
             }
         }
     }
-    //外界输入模式
-    if (!world.isRemote() && world.getWorldTime() % checkTime == 0 && event.controller.getAltarMode() == 0) {
-        if (!isNull(altar) && !isNull(altar.data) && !isNull(altar.data.bloodAltar)) {
-            val currentAltarAmount = IBigInteger.create(altar.data.bloodAltar.Amount as string);
-            val controllerLP = getStoredAltarLP(event.controller);
-            val controllerAvailableSpace = (IBigInteger.create(event.controller.getAltarCapacity()) - controllerLP).max(IBigInteger.zero());
-            val transferBlood = currentAltarAmount.min(controllerAvailableSpace);
-            world.setBlockState(<blockstate:bloodmagic:altar>, altar.data.update({bloodAltar : {Amount : (currentAltarAmount.toString() as int - transferBlood.toString() as int)}}), event.controller.pos.down(4));
-            setStoredAltarLP(event.controller, controllerLP + transferBlood);
+
+    // 每秒计算一次红石强度，仅在数值变化时同步缓存。
+    val cachedSignal as IData = ctrl.customData.storedLPSignal;
+    var signal as int = isNull(cachedSignal) ? 0 : cachedSignal.asInt();
+    if (isNull(cachedSignal) || worldTime % 20 == 0) {
+        val capacityStr = ctrl.getAltarCapacity();
+        var nextSignal as int = 0;
+        if (capacityStr != "0") {
+            val capacity = IBigDecimal.create(capacityStr);
+            val storedLP = IBigDecimal.create(getStoredAltarLP(ctrl).toString()) * IBigDecimal.create("150000");
+            val rawSignal = (storedLP / capacity).toString() as int / 10000 as int;
+            nextSignal = min(rawSignal, 15) as int;
         }
-    }
-    //向血之祭坛输出模式
-    if (!world.isRemote() && world.getWorldTime() % checkTime == 0 && event.controller.getAltarMode() == 1) {
-        if (!isNull(altar) && !isNull(altar.data) && !isNull(altar.data.bloodAltar)) {
-            val controllerLP = getStoredAltarLP(event.controller);
-            var altarCurrentAmount as int = altar.data.bloodAltar.Amount as int;
-            var altarCapacity as int = altar.data.bloodAltar.capacity as int;
-            var altarAvailableSpace as int = altarCapacity - altarCurrentAmount;
-            if (altarAvailableSpace > 0) {
-                val transferAmount = controllerLP.min(IBigInteger.create(altarAvailableSpace)).min(extractNum);
-                world.setBlockState(<blockstate:bloodmagic:altar>, altar.data.update({bloodAltar : {Amount : altarCurrentAmount + transferAmount.toString() as int}}), event.controller.pos.down(4));
-                setStoredAltarLP(event.controller, controllerLP - transferAmount);
-            }
+        if (isNull(cachedSignal) || signal != nextSignal) {
+            ctrl.customData = ctrl.customData.update({storedLPSignal : nextSignal});
         }
+        signal = nextSignal;
     }
+    // 红石接口每 tick 清空待输出值，因此必须逐 tick 提交缓存值。
+    ctrl.setRedstone("已存储LE所占比例", signal);
 });
 
 MMEvents.onControllerGUIRender("blood_altar", function(event as ControllerGUIRenderEvent) {
+    val ctrl = event.controller;
+    val data = ctrl.customData;
+    val rune = data.rune as int[];
     val levelName as string[int] = {
         1 : "血徒祭坛（一级）",
         2 : "血印祭坛（二级）",
@@ -305,29 +359,23 @@ MMEvents.onControllerGUIRender("blood_altar", function(event as ControllerGUIRen
     var info as string[] = [
         "§a///血之祭坛控制面板///",
         "§a机器名称：§eLV1 - 血之祭坛",
-        "§a祭坛等级：§e" ~ levelName[event.controller.getAltarLevel()] as string,
-        "§a祭坛容量：§e" ~ addCommas(event.controller.getAltarCapacity() as string),
-        "§a已储存LE：§e" ~ addCommas(getStoredAltarLP(event.controller).toString()),
-        "§a祭坛模式：§e" ~ modeName[event.controller.getAltarMode()] as string,
-        "§a工作效率：§e" ~ (IBigInteger.create(event.controller.getAltarSpeed()as string) * IBigInteger.create(levelSpeedMutiplierMap[event.controller.getAltarLevel()] as string)).toString() ~ "mB每" ~ ((20 - event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) > 1 ? (20 - event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) : 1 as string) ~ "tick",
-        "§a转位效率：§e" ~ (IBigDecimal.create("1.2").pow(event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>)) * IBigDecimal.create("20")).toStringScale0() ~ "mB每" ~ ((20 - event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) > 1 ? (20 - event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) : 1 as string) ~ "tick",
-        "§d增容符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:6>) as string ~ "     §d速度符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:1>) as string ~ "     §d超容符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:7>) as string,
-        "§d转位符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>) as string ~ "     §d促进符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>) as string ~ "     §d效率符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:2>) as string,
-        "§d线程符文§e * " ~ event.controller.getBlocksInPattern(<additions:blood_rune_thread>) as string ~ "     §d节流符文§e * " ~ event.controller.getBlocksInPattern(<additions:blood_rune_economy>) as string ~ "     §d净化符文§e * " ~ event.controller.getBlocksInPattern(<additions:blood_rune_purify>) as string,
-        "§d宝珠符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>) as string ~ "     §d玩家符文§e * " ~ event.controller.getBlocksInPattern(<additions:blood_rune_personal>) as string ~ "     §d献祭符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:3>) as string,
-        "§d牺牲符文§e * " ~ event.controller.getBlocksInPattern(<bloodmagic:blood_rune:4>) as string
+        "§a祭坛等级：§e" ~ levelName[ctrl.getAltarLevel()] as string,
+        "§a祭坛容量：§e" ~ addCommas(ctrl.getAltarCapacity() as string),
+        "§a已储存LE：§e" ~ addCommas(getStoredAltarLP(ctrl).toString()),
+        "§a祭坛模式：§e" ~ modeName[ctrl.getAltarMode()] as string,
+        "§a工作效率：§e" ~ (IBigInteger.create(ctrl.getAltarSpeed()as string) * IBigInteger.create(levelSpeedMutiplierMap[ctrl.getAltarLevel()] as string)).toString() ~ "mB每" ~ ((20 - ctrl.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) > 1 ? (20 - ctrl.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) : 1 as string) ~ "tick",
+        "§a转位效率：§e" ~ (IBigInteger.create(levelSpeedMutiplierMap[ctrl.getAltarLevel()]) * IBigInteger.create((IBigDecimal.create("1.2").pow(ctrl.getBlocksInPattern(<bloodmagic:blood_rune:5>)) * IBigDecimal.create("20")).toStringScale0())).toString() ~ "mB每" ~ ((20 - ctrl.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) > 1 ? (20 - ctrl.getBlocksInPattern(<bloodmagic:blood_rune:9>) as int) : 1 as string) ~ "tick",
+        "§d空白符文§e * " ~ rune[0] ~ "  §d速度符文§e * " ~ rune[1] ~ "  §d效率符文§e * " ~ rune[2],
+        "§d献祭符文§e * " ~ rune[3] ~ "  §d牺牲符文§e * " ~ rune[4] ~ "  §d转位符文§e * " ~ rune[5],
+        "§d增容符文§e * " ~ rune[6] ~ "  §d超容符文§e * " ~ rune[7] ~ "  §d宝珠符文§e * " ~ rune[8],
+        "§d促进符文§e * " ~ rune[9] ~ "  §d充能符文§e * " ~ rune[10] ~ "  §d节流符文§e * " ~ rune[11],
+        "§d净化符文§e * " ~ rune[12] ~ "  §d线程符文§e * " ~ rune[13] ~ "  §d玩家符文§e * " ~ rune[14]
     ];
-
-    val sd = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:1>);
-    val zw = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>);
-    val bz = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>);
-    val cj = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>);
-    val wj = event.controller.getBlocksInPattern(<additions:blood_rune_personal>);
     val player = event.controller.ownerPlayer;
     if (!isNull(player) && !isNull(player.soulNetwork) && server.players has player && event.controller.world.getPlayers() has player) {
         val orbTier = player.soulNetwork.orbTier;
-        var maxcapacity = ((1.0f + 0.02f * bz) * capacity[orbTier]) as int;
-        var maxtransform = (20.0f * (1 + (cj > 19 ? 19 : cj)) as float * (1.0f + sd as float / 5) as float * pow(1.2, zw) * pow(2.0, wj)) as int;
+        var maxcapacity = ((1.0f + 0.02f * rune[8]) * capacity[orbTier]) as int;
+        var maxtransform = (20.0f * (1 + (rune[9] > 19 ? 19 : rune[9])) as float * (1.0f + rune[1] as float / 5) as float * pow(1.2, rune[5]) * pow(2.0, rune[14])) as int;
         var transform = 0;
 
         if (maxtransform < 0) {
@@ -360,22 +408,8 @@ MMEvents.onControllerGUIRender("blood_altar", function(event as ControllerGUIRen
     event.extraInfo = info;
 });
 
-MMCEGEEvents.onControllerButtonClick("blood_altar", function(event as ControllerButtonClickEvent) {
-    val ctrl = event.controller;
-    val data = ctrl.customData;
-    val mode = event.getCustomFloat("mode");
-    if (event.buttonId == "event_mode") {
-        if (mode == 0) {
-            event.setCustomFloat("mode", 1);
-        } else {
-            event.setCustomFloat("mode", 0);
-        }
-        event.syncController();
-    }
-});
-
 function economyCount(event as FactoryRecipeEvent) as IBigDecimal {
-    return IBigDecimal.create("0.9").pow(min(event.controller.getBlocksInPattern(<additions:blood_rune_economy>), 16));
+    return IBigDecimal.create("0.9").pow(min(event.controller.customData.rune[11] as int, 16));
 }
 
 function addAltarRecipe(input as IIngredient, output as IItemStack, costLP as string, level as int) {
@@ -423,9 +457,10 @@ function addAltarRecipe(input as IIngredient, output as IItemStack, costLP as st
             }
         })
         .addRecipeTooltip("§e需求血之祭坛等级：" ~ (level as string))
-        .addRecipeTooltip("§e需求生命源质：" ~ costLP ~ "点")
+        .addRecipeTooltip("§e需求生命源质：" ~ addCommas(costLP) ~ "点")
         .addRecipeTooltip("§c配方加工时间以祭坛实际速度为准，配方显示时间仅为占位符！")
         .setThreadName("血之合成模块")
+        .setJEICategory("recipe", "§aLV1 - 血之祭坛 - 血之灌注")
         .build();
 }
 
@@ -441,42 +476,46 @@ RecipeBuilder.newBuilder("purify", "blood_altar", 1)
     .addFluidInput(<liquid:substrate_lifeessence>)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         val parallelism = event.activeRecipe.parallelism as long;
-        val output = event.controller.getBlocksInPattern(<additions:blood_rune_purify>) as long;
+        val output = event.controller.customData.rune[12] as long;
+        val maxLP = IBigInteger.create(event.controller.getAltarCapacity());
         val ctrlLP = getStoredAltarLP(event.controller);
-        if (event.controller.getBlocksInPattern(<additions:blood_rune_purify>) < 1) {
-            event.setFailed("缺少净化符文");
-        }
-        if ((ctrlLP + IBigInteger.create((parallelism * output) as string)).min(ctrlLP) == ctrlLP) {
+        if ((ctrlLP + IBigInteger.create((parallelism * output) as string)).min(maxLP) == maxLP) {
             event.setFailed("祭坛容量已满");
+        }
+        if (event.controller.customData.rune[12] < 1) {
+            event.setFailed("缺少净化符文");
         }
     })
     .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
         val parallelism = event.activeRecipe.parallelism as long;
-        val output = event.controller.getBlocksInPattern(<additions:blood_rune_purify>) as long;
+        val output = event.controller.customData.rune[12] as long;
+        val maxLP = IBigInteger.create(event.controller.getAltarCapacity());
         val ctrlLP = getStoredAltarLP(event.controller);
-        if ((ctrlLP + IBigInteger.create((parallelism * output) as string)).min(ctrlLP) == ctrlLP) {
+        if ((ctrlLP + IBigInteger.create((parallelism * output) as string)).min(maxLP) == maxLP) {
             event.preventProgressing("祭坛容量已满");
         }
     })
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
         val parallelism = event.activeRecipe.parallelism as long;
-        val output = event.controller.getBlocksInPattern(<additions:blood_rune_purify>) as long;
+        val output = event.controller.customData.rune[12] as long;
+        val maxLP = IBigInteger.create(event.controller.getAltarCapacity());
         val ctrlLP = getStoredAltarLP(event.controller);
         var newLP = ctrlLP + IBigInteger.create((parallelism * output) as string);
-        if (newLP.min(ctrlLP) == ctrlLP) {
-            newLP = ctrlLP;
+        if (newLP.min(maxLP) == maxLP) {
+            newLP = maxLP;
         }
         setStoredAltarLP(event.controller, newLP);
     })
     .addRecipeTooltip("§a此配方仅在祭坛上有净化符文时生效")
     .setThreadName("源质净化模块")
+    .setJEICategory("purify", "§aLV1 - 血之祭坛 - 净化符文")
     .build();
 
 RecipeBuilder.newBuilder("orb", "blood_altar", 20)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         var player = event.controller.ownerPlayer;
         if (!isNull(player) && !isNull(player.soulNetwork)) {
-            var maxcapacity = ((1.0f + 0.02f * event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>)) * capacity[player.soulNetwork.orbTier]) as int;
+            var maxcapacity = ((1.0f + 0.02f * event.controller.customData.rune[8] as float) * capacity[player.soulNetwork.orbTier]) as int;
             if (maxcapacity < 0) {
                 maxcapacity = 2147483647;
             }
@@ -490,11 +529,11 @@ RecipeBuilder.newBuilder("orb", "blood_altar", 20)
     .addItemInput(<bloodmagic:blood_orb>).setChance(0.0f).setPreViewNBT({orb: "bloodmagic:weak", display: {Lore: ["任意等级气血宝珠均可"]}})
     .setParallelized(false)
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val sd = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:1>);
-        val zw = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>);
-        val bz = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>);
-        val cj = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>);
-        val wj = event.controller.getBlocksInPattern(<additions:blood_rune_personal>);
+        val sd = event.controller.customData.rune[1] as float;
+        val zw = event.controller.customData.rune[5] as float;
+        val bz = event.controller.customData.rune[8] as float;
+        val cj = event.controller.customData.rune[9] as float;
+        val wj = event.controller.customData.rune[14] as float;
         val player = event.controller.ownerPlayer;
         if (!isNull(player) && !isNull(player.soulNetwork)) {
             val orbTier = player.soulNetwork.orbTier;
@@ -527,17 +566,18 @@ RecipeBuilder.newBuilder("orb", "blood_altar", 20)
     .addRecipeTooltip("§a输出速率为§e20*促进符文数*(1+0.2*速度符文数)*1.2^转位符文数§a")
     .addRecipeTooltip("§a存在§e玩家符文§a时无需在输入仓放置宝珠，且输出速率额外获得§e2^玩家符文数§a倍修正")
     .setThreadName("宝珠输出模块")
+    .setJEICategory("orb", "§aLV1 - 血之祭坛 - 宝珠输出")
     .build();
 
 RecipeBuilder.newBuilder("orb1", "blood_altar", 20)
     .addPreCheckHandler(function(event as RecipeCheckEvent) {
         var player = event.controller.ownerPlayer;
         if (!isNull(player) && !isNull(player.soulNetwork)) {
-            var maxcapacity = ((1.0f + 0.02f * event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>)) * capacity[player.soulNetwork.orbTier]) as int;
+            var maxcapacity = ((1.0f + 0.02f * event.controller.customData.rune[8] as float) * capacity[player.soulNetwork.orbTier]) as int;
             if (maxcapacity < 0) {
                 maxcapacity = 2147483647;
             }
-            else if (event.controller.getBlocksInPattern(<additions:blood_rune_personal>) < 1) {
+            else if (event.controller.customData.rune[14] < 1) {
                 event.setFailed("缺少玩家符文");
             }
             else if (player.soulNetwork.currentEssence >= maxcapacity) {
@@ -549,11 +589,11 @@ RecipeBuilder.newBuilder("orb1", "blood_altar", 20)
     })
     .setParallelized(false)
     .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-        val sd = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:1>);
-        val zw = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:5>);
-        val bz = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:8>);
-        val cj = event.controller.getBlocksInPattern(<bloodmagic:blood_rune:9>);
-        val wj = event.controller.getBlocksInPattern(<additions:blood_rune_personal>);
+        val sd = event.controller.customData.rune[1] as float;
+        val zw = event.controller.customData.rune[5] as float;
+        val bz = event.controller.customData.rune[8] as float;
+        val cj = event.controller.customData.rune[9] as float;
+        val wj = event.controller.customData.rune[14] as float;
         val player = event.controller.ownerPlayer;
         if (!isNull(player) && !isNull(player.soulNetwork)) {
             val orbTier = player.soulNetwork.orbTier;
@@ -585,6 +625,7 @@ RecipeBuilder.newBuilder("orb1", "blood_altar", 20)
     })
     .setLoadJEI(false)
     .setThreadName("宝珠输出模块")
+    .setJEICategory("orb", "§aLV1 - 血之祭坛 - 宝珠输出")
     .build();
 
 addAltarRecipe(<ore:gemEmerald>, <bloodmagic:blood_orb>.withTag({orb: "bloodmagic:weak"}), 2000, 1);
@@ -626,7 +667,7 @@ addAltarRecipe(<ore:blockDarkest>, <additions:darkest_stonebrick_large>, 3840000
 addAltarRecipe(<additions:catalyst_star>, <additions:proliferation_star>, 6400000, 7);
 addAltarRecipe(<minecraft:bone_block>, <additions:ivorium_ingot>, 1280000, 7);
 addAltarRecipe(<additions:balanced_slate>, <additions:murderite_ingot>, 80000000, 8);
-addAltarRecipe(<gct_ores:blue_print_forge>, <modularmachinery:itemblueprint>.withTag({dynamicmachine: "modularmachinery:builder_3"}), 100000, 6);
+addAltarRecipe(<gct_additions:blue_print_forge>, <modularmachinery:itemblueprint>.withTag({dynamicmachine: "modularmachinery:builder_3"}), 100000, 6);
 
 addAltarRecipe(<ore:stone>, <bloodmagic:slate>, 1000, 1);
 addAltarRecipe(<bloodmagic:slate>, <bloodmagic:slate:1>, 2000, 2);

@@ -37,6 +37,13 @@ import mods.jaopca.JAOPCA;
 
 import native.thelm.jaopca.materials.MaterialHandler;
 import native.thelm.jaopca.materials.Material;
+import native.vazkii.botania.api.BotaniaAPI;
+
+var allSpecialFlowers as IIngredient = <botania:specialflower> as IIngredient;
+var allSpecialFlowerSet as [string] = BotaniaAPI.getAllSubTiles();
+for flowerName in allSpecialFlowerSet {
+    allSpecialFlowers = allSpecialFlowers | <botania:specialflower>.withTag({type : flowerName});
+}
 
 val m as string = "m";
 val u as string = "u";
@@ -217,11 +224,11 @@ Melter.addRecipe(<ore:dustPhosphorusPentaoxide>, <liquid:phosphorus_pentaoxide> 
 Melter.addRecipe(<ore:materialMethane>, <liquid:methane> * 200);
 Melter.addRecipe(<additions:ancient_debris>, <liquid:ancient_debris> * 320);
 Melter.addRecipe(<additions:netherite_scrap>, <liquid:ancient_debris> * 160);
-Melter.addRecipe(<gct_mobs:resonate_debris>, <liquid:resonant_debris> * 320);
-Melter.addRecipe(<gct_mobs:resonate_debris_cracked>, <liquid:resonant_debris> * 160);
-Melter.addRecipe(<gct_mobs:resonated_scrap>, <liquid:resonant_debris> * 160);
-Melter.addRecipe(<gct_mobs:gravity_debris>, <liquid:gravity_debris> * 320);
-Melter.addRecipe(<gct_mobs:gravity_scrap>, <liquid:gravity_debris> * 160);
+Melter.addRecipe(<gct_additions:resonate_debris>, <liquid:resonant_debris> * 320);
+Melter.addRecipe(<gct_additions:resonate_debris_cracked>, <liquid:resonant_debris> * 160);
+Melter.addRecipe(<gct_additions:resonated_scrap>, <liquid:resonant_debris> * 160);
+Melter.addRecipe(<gct_additions:gravity_debris>, <liquid:gravity_debris> * 320);
+Melter.addRecipe(<gct_additions:gravity_scrap>, <liquid:gravity_debris> * 160);
 Melter.addRecipe(<tcomplement:materials:1>, <liquid:scorched> * 144);
 Melter.addRecipe(<ore:itemSilicon>, <liquid:silicon> * 144);
 Melter.addRecipe(<twilightforest:mazebreaker_pickaxe>, <liquid:fracturite> * 432);
@@ -229,42 +236,46 @@ Melter.addRecipe(<ore:ingotArsenic>, <liquid:arsenic> * 144);
 Melter.addRecipe(<ore:dustArsenic>, <liquid:arsenic> * 144);
 Melter.addRecipe(<ore:blockArsenic>, <liquid:arsenic> * 1296);
 Melter.addRecipe(<ore:nuggetArsenic>, <liquid:arsenic> * 16);
-Melter.addRecipe(<ore:ingotSkyAlloy>, <liquid:sky_alloy> * 144);
-Melter.addRecipe(<ore:dustSkyAlloy>, <liquid:sky_alloy> * 144);
-Melter.addRecipe(<ore:blockSkyAlloy>, <liquid:sky_alloy> * 1296);
-Melter.addRecipe(<ore:nuggetSkyAlloy>, <liquid:sky_alloy> * 16);
-Melter.addRecipe(<ore:ingotFireAlloy>, <liquid:fire_alloy> * 144);
-Melter.addRecipe(<ore:dustFireAlloy>, <liquid:fire_alloy> * 144);
-Melter.addRecipe(<ore:blockFireAlloy>, <liquid:fire_alloy> * 1296);
-Melter.addRecipe(<ore:nuggetFireAlloy>, <liquid:fire_alloy> * 16);
-Melter.addRecipe(<ore:ingotIceAlloy>, <liquid:ice_alloy> * 144);
-Melter.addRecipe(<ore:dustIceAlloy>, <liquid:ice_alloy> * 144);
-Melter.addRecipe(<ore:blockIceAlloy>, <liquid:ice_alloy> * 1296);
-Melter.addRecipe(<ore:nuggetIceAlloy>, <liquid:ice_alloy> * 16);
-Melter.addRecipe(<ore:ingotDraconiumAwakened>, <liquid:awakened_draconium> * 144);
-Melter.addRecipe(<ore:dustDraconiumAwakened>, <liquid:awakened_draconium> * 144);
-Melter.addRecipe(<ore:blockDraconiumAwakened>, <liquid:awakened_draconium> * 1296);
-Melter.addRecipe(<ore:nuggetDraconiumAwakened>, <liquid:awakened_draconium> * 16);
-Melter.addRecipe(<ore:ingotDraconiumChaotic>, <liquid:chaotic_draconium> * 144);
-Melter.addRecipe(<ore:dustDraconiumChaotic>, <liquid:chaotic_draconium> * 144);
-Melter.addRecipe(<ore:blockDraconiumChaotic>, <liquid:chaotic_draconium> * 1296);
-Melter.addRecipe(<ore:nuggetDraconiumChaotic>, <liquid:chaotic_draconium> * 16);
-Melter.addRecipe(<ore:ingotDraconiumRuled>, <liquid:ruled_draconium> * 144);
-Melter.addRecipe(<ore:dustDraconiumRuled>, <liquid:ruled_draconium> * 144);
-Melter.addRecipe(<ore:blockDraconiumRuled>, <liquid:ruled_draconium> * 1296);
-Melter.addRecipe(<ore:nuggetDraconiumRuled>, <liquid:ruled_draconium> * 16);
-Melter.addRecipe(<ore:ingotWitheriumRelifed>, <liquid:relifed_witherium> * 144);
-Melter.addRecipe(<ore:dustWitheriumRelifed>, <liquid:relifed_witherium> * 144);
-Melter.addRecipe(<ore:blockWitheriumRelifed>, <liquid:relifed_witherium> * 1296);
-Melter.addRecipe(<ore:nuggetWitheriumRelifed>, <liquid:relifed_witherium> * 16);
-Melter.addRecipe(<ore:ingotWitheriumStormy>, <liquid:stormy_witherium> * 144);
-Melter.addRecipe(<ore:dustWitheriumStormy>, <liquid:stormy_witherium> * 144);
-Melter.addRecipe(<ore:blockWitheriumStormy>, <liquid:stormy_witherium> * 1296);
-Melter.addRecipe(<ore:nuggetWitheriumStormy>, <liquid:stormy_witherium> * 16);
-Melter.addRecipe(<ore:ingotWitheriumEquipment>, <liquid:equipment_witherium> * 144);
-Melter.addRecipe(<ore:dustWitheriumEquipment>, <liquid:equipment_witherium> * 144);
-Melter.addRecipe(<ore:blockWitheriumEquipment>, <liquid:equipment_witherium> * 1296);
-Melter.addRecipe(<ore:nuggetWitheriumEquipment>, <liquid:equipment_witherium> * 16);
+Melter.addRecipe(<gct_additions:sky_alloy_ingot>, <liquid:sky_alloy> * 144);
+Melter.addRecipe(<gct_additions:sky_alloy_dust>, <liquid:sky_alloy> * 144);
+Melter.addRecipe(<gct_additions:sky_alloy_block>, <liquid:sky_alloy> * 1296);
+Melter.addRecipe(<gct_additions:sky_alloy_nugget>, <liquid:sky_alloy> * 16);
+Melter.addRecipe(<gct_additions:fire_alloy_ingot>, <liquid:fire_alloy> * 144);
+Melter.addRecipe(<gct_additions:fire_alloy_dust>, <liquid:fire_alloy> * 144);
+Melter.addRecipe(<gct_additions:fire_alloy_block>, <liquid:fire_alloy> * 1296);
+Melter.addRecipe(<gct_additions:fire_alloy_nugget>, <liquid:fire_alloy> * 16);
+Melter.addRecipe(<gct_additions:ice_alloy_ingot>, <liquid:ice_alloy> * 144);
+Melter.addRecipe(<gct_additions:ice_alloy_dust>, <liquid:ice_alloy> * 144);
+Melter.addRecipe(<gct_additions:ice_alloy_block>, <liquid:ice_alloy> * 1296);
+Melter.addRecipe(<gct_additions:ice_alloy_nugget>, <liquid:ice_alloy> * 16);
+Melter.addRecipe(<gct_additions:everite_ingot>, <liquid:everite> * 144);
+Melter.addRecipe(<gct_additions:everite_dust>, <liquid:everite> * 144);
+Melter.addRecipe(<gct_additions:everite_block>, <liquid:everite> * 1296);
+Melter.addRecipe(<gct_additions:everite_nugget>, <liquid:everite> * 16);
+Melter.addRecipe(<draconicevolution:draconic_ingot>, <liquid:awakened_draconium> * 144);
+Melter.addRecipe(<gct_additions:awakened_draconium_dust>, <liquid:awakened_draconium> * 144);
+Melter.addRecipe(<draconicevolution:draconic_block>, <liquid:awakened_draconium> * 1296);
+Melter.addRecipe(<draconicevolution:nugget:1>, <liquid:awakened_draconium> * 16);
+Melter.addRecipe(<gct_additions:chaotic_draconium_ingot>, <liquid:chaotic_draconium> * 144);
+Melter.addRecipe(<gct_additions:chaotic_draconium_dust>, <liquid:chaotic_draconium> * 144);
+Melter.addRecipe(<gct_additions:chaotic_draconium_block>, <liquid:chaotic_draconium> * 1296);
+Melter.addRecipe(<gct_additions:chaotic_draconium_nugget>, <liquid:chaotic_draconium> * 16);
+Melter.addRecipe(<gct_additions:ruled_draconium_ingot>, <liquid:ruled_draconium> * 144);
+Melter.addRecipe(<gct_additions:ruled_draconium_dust>, <liquid:ruled_draconium> * 144);
+Melter.addRecipe(<gct_additions:ruled_draconium_block>, <liquid:ruled_draconium> * 1296);
+Melter.addRecipe(<gct_additions:ruled_draconium_nugget>, <liquid:ruled_draconium> * 16);
+Melter.addRecipe(<gct_additions:relifed_witherium_ingot>, <liquid:relifed_witherium> * 144);
+Melter.addRecipe(<gct_additions:relifed_witherium_dust>, <liquid:relifed_witherium> * 144);
+Melter.addRecipe(<gct_additions:relifed_witherium_block>, <liquid:relifed_witherium> * 1296);
+Melter.addRecipe(<gct_additions:relifed_witherium_nugget>, <liquid:relifed_witherium> * 16);
+Melter.addRecipe(<gct_additions:stormy_witherium_ingot>, <liquid:stormy_witherium> * 144);
+Melter.addRecipe(<gct_additions:stormy_witherium_dust>, <liquid:stormy_witherium> * 144);
+Melter.addRecipe(<gct_additions:stormy_witherium_block>, <liquid:stormy_witherium> * 1296);
+Melter.addRecipe(<gct_additions:stormy_witherium_nugget>, <liquid:stormy_witherium> * 16);
+Melter.addRecipe(<gct_additions:equipment_witherium_ingot>, <liquid:equipment_witherium> * 144);
+Melter.addRecipe(<gct_additions:equipment_witherium_dust>, <liquid:equipment_witherium> * 144);
+Melter.addRecipe(<gct_additions:equipment_witherium_block>, <liquid:equipment_witherium> * 1296);
+Melter.addRecipe(<gct_additions:equipment_witherium_nugget>, <liquid:equipment_witherium> * 16);
 Melter.addRecipe(<ore:ingotGalliumIndiumPhosphide>, <liquid:gallium_indium_phosphide> * 144);
 Melter.addRecipe(<ore:dustGalliumIndiumPhosphide>, <liquid:gallium_indium_phosphide> * 144);
 Melter.addRecipe(<ore:blockGalliumIndiumPhosphide>, <liquid:gallium_indium_phosphide> * 1296);
@@ -297,8 +308,8 @@ Melter.addRecipe(<ore:ingotRoyalAlloy>, <liquid:royal_alloy> * 144);
 Melter.addRecipe(<ore:dustRoyalAlloy>, <liquid:royal_alloy> * 144);
 Melter.addRecipe(<ore:blockRoyalAlloy>, <liquid:royal_alloy> * 1296);
 Melter.addRecipe(<ore:nuggetRoyalAlloy>, <liquid:royal_alloy> * 16);
-Melter.addRecipe(<gct_ores:balanced_matrix_ingot>, <liquid:balanced_matrix> * 144);
-Melter.addRecipe(<gct_ores:balanced_matrix_block>, <liquid:balanced_matrix> * 1296);
+Melter.addRecipe(<gct_additions:balanced_matrix_ingot>, <liquid:balanced_matrix> * 144);
+Melter.addRecipe(<gct_additions:balanced_matrix_block>, <liquid:balanced_matrix> * 1296);
 Melter.addRecipe(<ore:nuggetBalancedMatrix>, <liquid:balanced_matrix> * 16);
 Melter.addRecipe(<ore:dustBalancedMatrix>, <liquid:balanced_matrix> * 144);
 Melter.addRecipe(<abyssalcraft:cingot>, <liquid:liquified_coralium> * 144);
@@ -479,6 +490,10 @@ Melter.addRecipe(<ore:ingotBlueAlloy>, <liquid:blue_alloy> * 144);
 Melter.addRecipe(<ore:dustBlueAlloy>, <liquid:blue_alloy> * 144);
 Melter.addRecipe(<ore:blockBlueAlloy>, <liquid:blue_alloy> * 1296);
 Melter.addRecipe(<ore:nuggetBlueAlloy>, <liquid:blue_alloy> * 16);
+Melter.addRecipe(<moretcon:ingottrichromadentium>, <liquid:liquidtrichromadentium> * 144);
+Melter.addRecipe(<moretcon:dusttrichromadentium>, <liquid:liquidtrichromadentium> * 144);
+Melter.addRecipe(<moretcon:blocktrichromadentium>, <liquid:liquidtrichromadentium> * 1296);
+Melter.addRecipe(<moretcon:nuggettrichromadentium>, <liquid:liquidtrichromadentium> * 16);
 Melter.addRecipe(<additions:ldpe_sheet>, <liquid:polyethylene_low_density> * 144);
 Melter.addRecipe(<mekanism:hdpe_sheet>, <liquid:polyethylene_high_density> * 144);
 Melter.addRecipe(<contenttweaker:einsteinium52>, <liquid:einsteinium_252> * 144);
@@ -487,14 +502,14 @@ Melter.addRecipe(<thermalfoundation:material:893>, <liquid:redstone> * 250);
 Melter.addRecipe(<thermalfoundation:material:894>, <liquid:glowstone> * 250);
 Melter.addRecipe(<thermalfoundation:material:895>, <liquid:ender> * 250);
 
-Melter.addRecipe(<gct_mobs:bnatuz_dust>, <liquid:naturaeum> * 100);
-Melter.addRecipe(<gct_mobs:bthdz_dust>, <liquid:tonitruium> * 100);
-Melter.addRecipe(<gct_mobs:bligtz_dust>, <liquid:lumixeium> * 100);
-Melter.addRecipe(<gct_mobs:bninz_dust>, <liquid:noxexeum> * 100);
-Melter.addRecipe(<gct_mobs:naturaeum_dust>, <liquid:naturaeum> * 250);
-Melter.addRecipe(<gct_mobs:tonitruium_dust>, <liquid:tonitruium> * 250);
-Melter.addRecipe(<gct_mobs:lumixeium_dust>, <liquid:lumixeium> * 250);
-Melter.addRecipe(<gct_mobs:noxexeum_dust>, <liquid:noxexeum> * 250);
+Melter.addRecipe(<gct_additions:bnatuz_dust>, <liquid:naturaeum> * 100);
+Melter.addRecipe(<gct_additions:bthdz_dust>, <liquid:tonitruium> * 100);
+Melter.addRecipe(<gct_additions:bligtz_dust>, <liquid:lumixeium> * 100);
+Melter.addRecipe(<gct_additions:bninz_dust>, <liquid:noxexeum> * 100);
+Melter.addRecipe(<gct_additions:naturaeum_dust>, <liquid:naturaeum> * 250);
+Melter.addRecipe(<gct_additions:tonitruium_dust>, <liquid:tonitruium> * 250);
+Melter.addRecipe(<gct_additions:lumixeium_dust>, <liquid:lumixeium> * 250);
+Melter.addRecipe(<gct_additions:noxexeum_dust>, <liquid:noxexeum> * 250);
 
 AlloyFurnace.removeRecipeWithOutput(<ore:ingotBrass> * 4);
 AlloyFurnace.removeRecipeWithOutput(<ore:blockBrass> * 4);
@@ -527,11 +542,11 @@ IngotFormer.addRecipe(<liquid:livingrock> * 72, <additions:empty_rune>);
 IngotFormer.addRecipe(<liquid:polyethylene_low_density> * 144, <additions:ldpe_sheet>);
 IngotFormer.addRecipe(<liquid:polyethylene_high_density> * 144, <mekanism:hdpe_sheet>);
 IngotFormer.addRecipe(<liquid:awakened_draconium> * 144, <draconicevolution:draconic_ingot>);
-IngotFormer.addRecipe(<liquid:chaotic_draconium> * 144, <gct_ores:chaotic_draconium_ingot>);
-IngotFormer.addRecipe(<liquid:ruled_draconium> * 144, <gct_ores:ruled_draconium_ingot>);
-IngotFormer.addRecipe(<liquid:relifed_witherium> * 144, <gct_ores:relifed_witherium_ingot>);
-IngotFormer.addRecipe(<liquid:stormy_witherium> * 144, <gct_ores:stormy_witherium_ingot>);
-IngotFormer.addRecipe(<liquid:equipment_witherium> * 144, <gct_ores:equipment_witherium_ingot>);
+IngotFormer.addRecipe(<liquid:chaotic_draconium> * 144, <gct_additions:chaotic_draconium_ingot>);
+IngotFormer.addRecipe(<liquid:ruled_draconium> * 144, <gct_additions:ruled_draconium_ingot>);
+IngotFormer.addRecipe(<liquid:relifed_witherium> * 144, <gct_additions:relifed_witherium_ingot>);
+IngotFormer.addRecipe(<liquid:stormy_witherium> * 144, <gct_additions:stormy_witherium_ingot>);
+IngotFormer.addRecipe(<liquid:equipment_witherium> * 144, <gct_additions:equipment_witherium_ingot>);
 IngotFormer.addRecipe(<liquid:gallium_indium_phosphide> * 144, <additions:gallium_indium_phosphide>);
 IngotFormer.addRecipe(<liquid:gallium_phosphide> * GEM, <additions:gallium_phosphide>);
 IngotFormer.addRecipe(<liquid:indium_phosphide> * GEM, <additions:indium_phosphide>);
@@ -540,7 +555,7 @@ IngotFormer.addRecipe(<liquid:rose_gold> * 144, <mca:rose_gold_ingot>);
 IngotFormer.addRecipe(<liquid:fluxed_electrum> * 144, <redstonearsenal:material:32>);
 IngotFormer.addRecipe(<liquid:glowing_signalum> * 144, <additions:glowing_signalum_ingot>);
 IngotFormer.addRecipe(<liquid:royal_alloy> * 144, <tiths:ingot_royal_alloy>);
-IngotFormer.addRecipe(<liquid:balanced_matrix> * 144, <gct_ores:balanced_matrix_ingot>);
+IngotFormer.addRecipe(<liquid:balanced_matrix> * 144, <gct_additions:balanced_matrix_ingot>);
 IngotFormer.addRecipe(<liquid:liquified_coralium> * 144, <abyssalcraft:cingot>);
 IngotFormer.addRecipe(<liquid:basalt_fluid> * 144, <taiga:basalt_ingot>);
 IngotFormer.addRecipe(<liquid:tiberium_fluid> * 144, <taiga:tiberium_ingot>);
@@ -589,6 +604,9 @@ IngotFormer.addRecipe(<liquid:cadmium_telluride> * 666, <additions:cadmium_tellu
 IngotFormer.addRecipe(<liquid:cadmium_polonide> * 666, <additions:cadmium_polonide>);
 IngotFormer.addRecipe(<liquid:cadmium_chalcogenide> * 144, <additions:cadmium_chalcogenide_ingot>);
 IngotFormer.addRecipe(<liquid:boundless_alloy> * 144, <additions:boundless_alloy_ingot>);
+IngotFormer.addRecipe(<liquid:liquidpenguinite> * 144, <moretcon:ingotpenguinite>);
+IngotFormer.addRecipe(<liquid:liquidtrichromadentium> * 144, <moretcon:ingottrichromadentium>);
+IngotFormer.addRecipe(<liquid:everite> * 144, <gct_additions:everite_ingot>);
 
 SaltMixer.removeRecipeWithInput(<liquid:arsenic> * 1332, <liquid:nak> * 144);
 
@@ -604,6 +622,8 @@ ChemicalReactor.removeRecipeWithInput(<liquid:sodium> * 144, <liquid:sulfur> * 3
 ChemicalReactor.removeRecipeWithInput(<liquid:potassium> * 144, <liquid:sulfur> * 333);
 ChemicalReactor.removeRecipeWithInput(<liquid:sulfur> * 333, <liquid:oxygen> * 500);
 ChemicalReactor.removeRecipeWithInput(<liquid:witherite_water> * 1000, <liquid:nitric_acid> * 2000);
+ChemicalReactor.removeRecipeWithInput(<liquid:oxygen> * 250, <liquid:fluorine> * 500);
+ChemicalReactor.removeRecipeWithInput(<liquid:water> * 250, <liquid:fso_vapor> * 250);
 
 ChemicalReactor.addRecipe(<liquid:nitric_acid> * 250, <liquid:hydrofluoric_acid> * 750, <liquid:aqua_fluoride> * 1000, null);
 ChemicalReactor.addRecipe(<liquid:nitric_acid> * 250, <liquid:liquidhydrofluricacid> * 750, <liquid:aqua_fluoride> * 1000, null);
@@ -624,6 +644,8 @@ ChemicalReactor.addRecipe(<liquid:methane> * 250, <liquid:liquidchlorine> * 250,
 ChemicalReactor.addRecipe(<liquid:chloromethane> * 250, <liquid:liquidchlorine> * 250, <liquid:dichloromethane> * 250, <liquid:liquidhydrogenchloride> * 250);
 ChemicalReactor.addRecipe(<liquid:dichloromethane> * 250, <liquid:liquidchlorine> * 250, <liquid:trichloromethane> * 250, <liquid:liquidhydrogenchloride> * 250);
 ChemicalReactor.addRecipe(<liquid:trichloromethane> * 250, <liquid:liquidchlorine> * 250, <liquid:carbon_tetrachloride> * 250, <liquid:liquidhydrogenchloride> * 250);
+ChemicalReactor.addRecipe(<liquid:trichloromethane> * 250, <liquid:hydrogen_fluoride> * 250, <liquid:dichlorofluoromethane> * 250, <liquid:liquidhydrogenchloride> * 250);
+ChemicalReactor.addRecipe(<liquid:dichlorofluoromethane> * 250, <liquid:hydrogen_fluoride> * 250, <liquid:chlorodifluoromethane> * 250, <liquid:liquidhydrogenchloride> * 250);
 ChemicalReactor.addRecipe(<liquid:rich_brine> * 1000, <liquid:liquidchlorine> * 500, <liquid:poor_brine> * 750, <liquid:halogen_brine> * 250);
 ChemicalReactor.addRecipe(<liquid:iodine_solution> * 1000, <liquid:carbon_tetrachloride> * 200, <liquid:water> * 1000, <liquid:iodine_carbon_tetrachloride_solution> * 200);
 ChemicalReactor.addRecipe(<liquid:halogen_brine> * 100, <liquid:sulfur_dioxide> * 100, <liquid:bromine_gas> * 800, <liquid:iodine_solution> * 100);
@@ -720,6 +742,12 @@ ChemicalReactor.addRecipe(<liquid:pentaethylene_glycol> * 1000, <liquid:liquidhy
 ChemicalReactor.addRecipe(<liquid:nitrobenzo_18_crown_6_solution> * 666, <liquid:hydrogen> * 1500, <liquid:aminobenzo_18_crown_6_solution> * 666, <liquid:water> * 1000);
 ChemicalReactor.addRecipe(<liquid:crown_ether_phosphonated_styrene_divinylbenzene_copolymer> * 144, <liquid:chlorosulfonic_acid> * 1000, <liquid:crown_ether_phosphonic_sulfonated_styrene_divinylbenzene_copolymer> * 144, <liquid:liquidhydrogenchloride> * 1000);
 ChemicalReactor.addRecipe(<liquid:calcium_lactate_solution> * 1000, <liquid:sulfuric_acid> * 1000, <liquid:lactic_acid> * 1332, <liquid:calcium_sulfate_solution> * 666);
+ChemicalReactor.addRecipe(<liquid:sodium_nitrite_solution> * 666, <liquid:sulfuric_acid> * 500, <liquid:nitrous_acid_solution> * 1000, <liquid:sodium_sulfate_solution> * 333);
+ChemicalReactor.addRecipe(<liquid:boron> * 72, <liquid:fluorine> * 750, <liquid:boron_trifluoride> * 500, null);
+ChemicalReactor.addRecipe(<liquid:boron_trifluoride> * 250, <liquid:hydrofluoric_acid> * 250, <liquid:fluoroboric_acid> * 250, null);
+ChemicalReactor.addRecipe(<liquid:nitrobenzene> * 250, <liquid:hydrogen> * 750, <liquid:aniline> * 250, <liquid:water> * 500);
+ChemicalReactor.addRecipe(<liquid:benzene> * 250, <liquid:nitric_acid> * 250, <liquid:nitrobenzene> * 250, <liquid:water> * 250);
+ChemicalReactor.addRecipe(<liquid:sodium_hydroxide_solution> * 333, <liquid:fluorine> * 500, <liquid:sodium_fluoride_solution> * 333, <liquid:oxygen_difluoride> * 250);
 
 Crystallizer.addRecipe(<liquid:iodine_carbon_tetrachloride_solution> * 200, <jaopca:dust.iodine>);
 Crystallizer.addRecipe(<liquid:chloroplatinic_acid_solution> * 666, <additions:chloroplatinic_acid>);
@@ -810,9 +838,12 @@ Enricher.addRecipe(<additions:dtpa>, <liquid:lactic_acid> * 1000, <liquid:diethy
 Enricher.addRecipe(<additions:dtpa>, <liquid:water> * 1000, <liquid:diethylenetriaminepentaacetic_acid_solution> * 1000, 2.0d, 6.0d, 0.0d);
 Enricher.addRecipe(<additions:alpha_hydroxyisobutyric_acid>, <liquid:water> * 1000, <liquid:alpha_hydroxyisobutyric_acid_solution> * 666);
 Enricher.addRecipe(<additions:calcium_acetate>, <liquid:water> * 1000, <liquid:calcium_acetate_solution> * 666);
-Enricher.addRecipe(<botania:specialflower>, <liquid:diluted_plant_essence> * 100, <liquid:concentrated_plant_essence_precursor> * 100);
+Enricher.addRecipe(allSpecialFlowers, <liquid:diluted_plant_essence> * 100, <liquid:concentrated_plant_essence_precursor> * 100);
 
-Infuser.addRecipe(<botania:manaresource:5>, <liquid:concentrated_plant_essence> * 250, <gct_mobs:botanical_soul>, 2.0d, 8.0d);
+Infuser.addRecipe(<botania:manaresource:5>, <liquid:concentrated_plant_essence> * 250, <gct_additions:botanical_soul>, 2.0d, 8.0d);
+Infuser.addRecipe(<ore:blockIronwood>, <liquid:tarantula_poison> * 250, <additions:petrified_ironwood_block>);
+Infuser.addRecipe(<tconstruct:slime:3>, <liquid:tarantula_poison> * 250, <additions:evilblood_slime_block>);
+Infuser.addRecipe(<ore:blockTerrasteel>, <liquid:tarantula_poison> * 250, <jaopca:block.terrasteel_poisonous>);
 
 Electrolyzer.addRecipe(<liquid:brine> * 1000, <liquid:sodium_hydroxide_solution> * 666, <liquid:hydrogen> * 500, <liquid:liquidchlorine> * 500, null, 1.0d, 1.0d, 0.0d);
 Electrolyzer.addRecipe(<liquid:sodium_chloride> * 333, <liquid:sodium> * 72, <liquid:liquidchlorine> * 250, null, null);
@@ -829,6 +860,7 @@ Centrifuge.removeRecipeWithInput(<liquid:arsenic_nak> * 144);
 
 Centrifuge.addRecipe(<liquid:arsenic_nak> * 144, <liquid:arsenic> * 288, <liquid:nak> * 144, null, null, null, null);
 Centrifuge.addRecipe(<liquid:trinitite_leachate> * 500, <liquid:fluorosilicic_acid_solution> * 450, <liquid:actinide_solution> * 50, null, null, null, null, 3.0d, 20.0d, number(20.0d, p));
+Centrifuge.addRecipe(<liquid:fso_vapor> * 250, <liquid:fluorine> * 250, <liquid:sulfur_trioxide> * 250, null, null, null, null);
 
 Supercooler.addRecipe(<liquid:bromine_gas> * 8000, <liquid:bromine> * 25, 0.9d, 1.0d, 0.0d);
 Supercooler.addRecipe(<liquid:hydrogen> * 8000, <liquid:liquid_hydrogen> * 25, 1.0d, 1.0d, 0.0d);
@@ -868,6 +900,8 @@ Assembler.addRecipe(<mmce_complement:input_assembly_hatch:1>, <modularmachinery:
 Assembler.addRecipe(<mmce_complement:input_assembly_hatch:2>, <modularmachinery:blocksmartinterface>, <ore:circuitFinal>, null, <mmce_complement:data_input_assembly_hatch:2>);
 Assembler.addRecipe(<mmce_complement:input_assembly_hatch:3>, <modularmachinery:blocksmartinterface>, <ore:circuitFinal>, null, <mmce_complement:data_input_assembly_hatch:3>);
 Assembler.addRecipe(<mmce_complement:input_assembly_hatch:4>, <modularmachinery:blocksmartinterface>, <ore:circuitFinal>, null, <mmce_complement:data_input_assembly_hatch:4>);
+Assembler.addRecipe(<modularmachinery:blockmepatternprovider>, <modularmachinery:blocksmartinterface>, <ore:circuitArcane> * 2, null, <mmce_complement:me_data_pattern_provider>);
+Assembler.addRecipe(<mmce_complement:me_pattern_provider_ii>, <modularmachinery:blocksmartinterface>, <ore:circuitArcane> * 8, null, <mmce_complement:me_data_pattern_provider_ii>);
 
 Pressurizer.addRecipe(<ore:compressed1xCobblestone> * 3, <compactmachines3:wallbreakable> * 32, 0.25d, 0.25d);
 
@@ -913,8 +947,9 @@ for plant in ErebusPlants {
     Extractor.addRecipe(plant, null, <liquid:erebus_organic_fluid> * 20);
 }
 
-Extractor.addRecipe(<gct_mobs:botanical_soul>, <botania:manaresource:5>, <liquid:concentrated_plant_essence> * 200, 10.0d, 8.0d);
-Extractor.addRecipe(<gct_mobs:botanical_stone>, <gct_mobs:alf_stone>, <liquid:concentrated_plant_essence> * 50, 1.5d, 4.0d);
+Extractor.addRecipe(<gct_additions:botanical_soul>, <botania:manaresource:5>, <liquid:concentrated_plant_essence> * 200, 10.0d, 8.0d);
+Extractor.addRecipe(<gct_additions:botanical_stone>, <gct_additions:alf_stone>, <liquid:concentrated_plant_essence> * 50, 1.5d, 4.0d);
+Extractor.addRecipe(<additions:tarantula_poison_bottle>, <minecraft:glass_bottle>, <liquid:tarantula_poison> * 250, 0.05d, 0.1d);
 
 DecayHastener.addRecipe(<ore:dustIridium192>, <mekanism:dust:2>, 0.12d, 1.0d, number(850.0d, u));
 DecayHastener.addRecipe(<ore:dustGold198>, <thaumcraft:quicksilver>, 0.059d, 1.0d, 20.5d);

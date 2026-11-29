@@ -1,0 +1,31 @@
+{
+	title: "§b安全绑定",
+	x: -4.5d,
+	y: 3.5d,
+	description: "合成ME安全终端",
+	text: [
+		"使用无线终端的必须步骤",
+		"将想要绑定的终端放到安全终端里绑定"
+	],
+	dependencies: [
+		"6f8b667f",
+		"6a11f04c"
+	],
+	tasks: [{
+		uid: "f1c758a0",
+		type: "item",
+		items: [{
+			item: "appliedenergistics2:security_station"
+		}]
+	}],
+	rewards: [{
+		uid: "9bed2f0e",
+		type: "random",
+		table: 1
+	},
+	{
+		uid: "47a94a50",
+		type: "xp",
+		xp: 500
+	}]
+}

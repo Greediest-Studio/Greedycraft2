@@ -86,3 +86,13 @@ RecipeBuilder.newBuilder("concentrated_plant_essence_precipitation", "stratified
     .addItemOutput(<botania:manaresource:23> * 2)
     .setMaxThreads(1)
     .build();
+
+RecipeBuilder.newBuilder("benzenediazonium_tetrafluoroborate_precipitation", "stratified_precipitator", 120)
+    .addFluidInput(<liquid:aniline> * 1000)
+    .addFluidInput(<liquid:nitrous_acid_solution> * 1000)
+    .addFluidInput(<liquid:fluoroboric_acid> * 1000)
+    .addEnergyPerTickInput(20000)
+    .addFluidOutput(<liquid:water> * 2000)
+    .addItemOutput(<additions:benzenediazonium_tetrafluoroborate>)
+    .setMaxThreads(1)
+    .build();

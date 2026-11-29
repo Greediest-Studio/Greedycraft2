@@ -1,0 +1,14 @@
+{
+    "name": "材料获取-哈斯塔锭",
+    "category": "patchouli:faq_category",
+    "icon": "minecraft:book",
+    "sortnum": 12,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "通过$(2)哈斯塔粉$()转化而得。$(br)$(2)哈斯塔粉$()可通过$(3)热力膨胀$()的$(2)流体转置机$()($(5)装填$())，将$(2)飞扬之清风$()灌入$(2)克苏鲁粉$()获得。$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/哈斯塔锭)$(2)哈斯塔锭$()\n",
+            "recipe": "additions:husturite_ingot",
+            "item": "additions:husturite_ingot"
+        }
+    ]
+}

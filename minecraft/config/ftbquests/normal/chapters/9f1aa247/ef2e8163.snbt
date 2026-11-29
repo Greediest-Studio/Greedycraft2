@@ -1,0 +1,88 @@
+{
+	title: "§bAE版本的压缩抽屉？",
+	x: -2.0d,
+	y: 0.0d,
+	description: "合成压缩元件",
+	text: [
+		"使用元件工作台标记可3*3压缩或2*2压缩的物品",
+		"放入§e压缩/解压等级卡§r即可实现解压或压缩"
+	],
+	dependencies: [
+		"be0a9a5a"
+	],
+	tasks: [{
+		uid: "052d5a85",
+		type: "item",
+		title: "任意压缩存储元件",
+		items: [{
+			id: "cells:compacting_cell",
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 1s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 2s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 3s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 4s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 5s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 6s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 7s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 9s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 8s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 10s,
+			tag: {}
+		},
+		{
+			id: "cells:compacting_cell",
+			Damage: 11s,
+			tag: {}
+		}],
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "7d685433",
+		type: "random",
+		table: 1
+	},
+	{
+		uid: "71f90e5b",
+		type: "xp",
+		xp: 1500
+	}]
+}

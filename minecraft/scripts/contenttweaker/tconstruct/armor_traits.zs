@@ -1195,7 +1195,7 @@ specific_immunityTrait.onAbility = function(trait, level, world, player) {
         player.removePotionEffect(<potion:champions:plague>);
         player.removePotionEffect(<potion:abyssalcraft:cplague>);
         player.removePotionEffect(<potion:abyssalcraft:dplague>);
-        player.removePotionEffect(<potion:gct_aby:abyssplague>);
+        player.removePotionEffect(<potion:gct_additions:abyssplague>);
     }
 };
 specific_immunityTrait.register();
@@ -1343,12 +1343,12 @@ cooperationTrait.localizedName = game.localize("greedycraft.tconstruct.armor_tra
 cooperationTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.cooperationTrait.desc");
 cooperationTrait.onAbility = function(trait, level, world, player) {
     if (!isNull(player)) {
-        player.addPotionEffect(<potion:gct_tcon:cooperation_2>.makePotionEffect(20, 0, false, false));
+        player.addPotionEffect(<potion:contenttweaker:cooperation_2>.makePotionEffect(20, 0, false, false));
     }
 };
 cooperationTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player)) {
-        if (player.isPotionActive(<potion:gct_tcon:cooperation_1>) && player.isPotionActive(<potion:gct_tcon:cooperation_2>)) {
+        if (player.isPotionActive(<potion:contenttweaker:cooperation_1>) && player.isPotionActive(<potion:contenttweaker:cooperation_2>)) {
             return newDamage * 0.65f;
         }
         return newDamage;
@@ -1695,9 +1695,9 @@ correctingTrait.localizedDescription = game.localize("greedycraft.tconstruct.arm
 correctingTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player)) {
         if (Math.random() < 0.08) {
-            player.addPotionEffect(<potion:gct_mobs:correcting>.makePotionEffect(60, 0, false, false));
+            player.addPotionEffect(<potion:gct_additions:correcting>.makePotionEffect(60, 0, false, false));
         }
-        if (player.isPotionActive(<potion:gct_mobs:correcting>)) {
+        if (player.isPotionActive(<potion:gct_additions:correcting>)) {
             return 0.0f;
         }
     }
@@ -1817,21 +1817,6 @@ antilevitationTrait.onAbility = function(trait, level, world, player) {
 };
 antilevitationTrait.register();
 
-val power_decreaseTrait = ArmorTraitBuilder.create("power_decrease");
-power_decreaseTrait.color = Color.fromHex("ffffff").getIntColor();
-power_decreaseTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.power_decreaseTrait.name");
-power_decreaseTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.power_decreaseTrait.desc");
-power_decreaseTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
-    if (!isNull(player)) {
-        mods.contenttweaker.Commands.call("/fill ~2 ~2 ~2 ~-2 ~-2 ~-2 minecraft:sand 0 replace minecraft:gravel", player, player.world, false, true);
-        mods.contenttweaker.Commands.call("/fill ~2 ~2 ~2 ~-2 ~-2 ~-2 minecraft:gravel 0 replace minecraft:cobblestone", player, player.world, false, true);
-        mods.contenttweaker.Commands.call("/fill ~2 ~2 ~2 ~-2 ~-2 ~-2 minecraft:cobblestone 0 replace minecraft:stone", player, player.world, false, true);
-        return newDamage * 0.95f;
-    }
-    return newDamage;
-};
-power_decreaseTrait.register();
-
 val comfortTrait = ArmorTraitBuilder.create("comfort");
 comfortTrait.color = Color.fromHex("ffffff").getIntColor();
 comfortTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.comfortTrait.name");
@@ -1893,21 +1878,21 @@ soul_callingTrait.localizedName = game.localize("greedycraft.tconstruct.armor_tr
 soul_callingTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.soul_callingTrait.desc");
 soul_callingTrait.onAbility = function(trait, level, world, player) {
     if (!isNull(player)) {
-        if (!player.isPotionActive(<potion:gct_tcon:spirit_possession>)) {
+        if (!player.isPotionActive(<potion:contenttweaker:spirit_possession>)) {
             if (Math.random() < 0.01) {
                 if (Math.random() < 0.05) {
-                    player.addPotionEffect(<potion:gct_tcon:spirit_possession>.makePotionEffect(1, 0, true, false));
+                    player.addPotionEffect(<potion:contenttweaker:spirit_possession>.makePotionEffect(1, 0, true, false));
                 }
             }
         } else {
-            player.addPotionEffect(<potion:gct_tcon:spirit_possession>.makePotionEffect(1, 0, true, false));
+            player.addPotionEffect(<potion:contenttweaker:spirit_possession>.makePotionEffect(1, 0, true, false));
         }
     }
 };
 soul_callingTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player)) {
-        if (player.isPotionActive(<potion:gct_tcon:spirit_possession>)) {
-            player.removePotionEffect((<potion:gct_tcon:spirit_possession>));
+        if (player.isPotionActive(<potion:contenttweaker:spirit_possession>)) {
+            player.removePotionEffect((<potion:contenttweaker:spirit_possession>));
             return newDamage * 0.0f;
         }
     }
@@ -2358,7 +2343,8 @@ land_of_illusionTrait.onHurt = function(trait, armor, player, source, damage, ne
             player.sendChat("§a[太虚幻境] 显形！");
         })
         .start();
-    return newDamage;
+    evt.cancel();
+    return 0.0f;
 };
 land_of_illusionTrait.register();
 
@@ -2658,7 +2644,7 @@ stormyTrait.onHurt = function(trait, armor, player, source, damage, newDamage, e
                 if (entity.definition.id == "minecraft:wither") {
                     return newDamage * 0.4f;
                 }
-                if (entity.definition.id has "ageofminecraft:witherstorm") {
+                if (entity.definition.id has "witherstormmod") {
                     return newDamage * 0.5f;
                 }
             }
@@ -3416,7 +3402,7 @@ underwaterregenTrait.localizedDescription = game.localize("greedycraft.tconstruc
 underwaterregenTrait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
         if (player.isInWater) {
-            player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(1, 3, false, false));
+            player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(10, 3, false, false));
             player.motionX *= 0.5f;
             player.motionZ *= 0.5f;
         }
@@ -4107,11 +4093,9 @@ dubhe_lightTrait.onArmorTick = function(trait, armor, world, player) {
 };
 dubhe_lightTrait.onArmorRemove = function(trait, armor, player, index) {
     if (!isNull(player)) {
-        if (TicTool.getArmorSlotTraits(player, "helmet") has "dubhe_light_armor") {
-            var armorAttribute as AttributeModifier = AttributeModifier.createModifier("generic.armor", -0.2f, 2, "b6e4f2a3-8c9d-4b71-9c42-1e7f5a3d8b90");
-            if (player.getAttribute("generic.armor").hasModifier(armorAttribute)) {
-                player.getAttribute("generic.armor").removeModifier(armorAttribute);
-            }
+        var armorAttribute as AttributeModifier = AttributeModifier.createModifier("generic.armor", -0.2f, 2, "b6e4f2a3-8c9d-4b71-9c42-1e7f5a3d8b90");
+        if (player.getAttribute("generic.armor").hasModifier(armorAttribute)) {
+            player.getAttribute("generic.armor").removeModifier("b6e4f2a3-8c9d-4b71-9c42-1e7f5a3d8b90");
         }
     }
 };
@@ -4317,7 +4301,7 @@ erebus_walkerTrait.onArmorTick = function(trait, armor, world, player) {
             }
         } else {
             if (player.getAttribute("generic.movementSpeed").hasModifier(speedAttribute)) {
-                player.getAttribute("generic.movementSpeed").removeModifier(speedAttribute);
+                player.getAttribute("generic.movementSpeed").removeModifier("d4f5e6b7-9c8d-4a71-8c42-2e7f5a3d8c91");
             }
         }
     }
@@ -4338,7 +4322,7 @@ barrierToughTrait.localizedName = game.localize("greedycraft.tconstruct.armor_tr
 barrierToughTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.barrier_toughTrait.desc");
 barrierToughTrait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
-        var armorToughAttribute as AttributeModifier = AttributeModifier.createModifier("generic.armorToughness", 1.1f, 1, "e7f6d5c4-1b2a-4c3d-9e5f-3f8f6b4d9e92");
+        var armorToughAttribute as AttributeModifier = AttributeModifier.createModifier("generic.armorToughness", 0.1f, 1, "e7f6d5c4-1b2a-4c3d-9e5f-3f8f6b4d9e92");
         if (!player.getAttribute("generic.armorToughness").hasModifier(armorToughAttribute)) {
             player.getAttribute("generic.armorToughness").applyModifier(armorToughAttribute);
         }
@@ -4346,7 +4330,7 @@ barrierToughTrait.onArmorTick = function(trait, armor, world, player) {
 };
 barrierToughTrait.onArmorRemove = function(trait, armor, player, index) {
     if (!isNull(player)) {
-        var armorToughAttribute as AttributeModifier = AttributeModifier.createModifier("generic.armorToughness", 1.1f, 1, "e7f6d5c4-1b2a-4c3d-9e5f-3f8f6b4d9e92");
+        var armorToughAttribute as AttributeModifier = AttributeModifier.createModifier("generic.armorToughness", 0.1f, 1, "e7f6d5c4-1b2a-4c3d-9e5f-3f8f6b4d9e92");
         if (player.getAttribute("generic.armorToughness").hasModifier(armorToughAttribute)) {
             player.getAttribute("generic.armorToughness").removeModifier("e7f6d5c4-1b2a-4c3d-9e5f-3f8f6b4d9e92");
         }
@@ -4656,11 +4640,7 @@ dragon_bodyTrait.localizedName = game.localize("greedycraft.tconstruct.armor_tra
 dragon_bodyTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.dragon_bodyTrait.desc");
 dragon_bodyTrait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
-        var count as int = 0;
-        count += TicTool.getArmorSlotTraits(player, "helmet") has "dragon_body_armor" ? 1 : 0;
-        count += TicTool.getArmorSlotTraits(player, "chestplate") has "dragon_body_armor" ? 1 : 0;
-        count += TicTool.getArmorSlotTraits(player, "leggings") has "dragon_body_armor" ? 1 : 0;
-        count += TicTool.getArmorSlotTraits(player, "boots") has "dragon_body_armor" ? 1 : 0;
+        var count as int = player.hasTraitAmount("dragon_body_armor");
         if (count == 3) {
             player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(20, 0, true, false));
         } else if (count == 4) {
@@ -4904,37 +4884,37 @@ hexable_basementTrait.onHurt = function(trait, armor, player, source, damage, ne
         }
         var turn as int = armor.tag.hexableTurn as int;
         var pass as bool = false;
-        if (turn.nextBase(1) == 0) {
+        if (turn == 0) {
             var aqua as int = armor.tag.hexableBasement.aqua as int;
             if (aqua >= 10 && Math.random() < 0.5f) {
                 pass = true;
                 armor.mutable().updateTag({hexableBasement : {aqua : aqua - 10 as int}});
             }
-        } else if (turn.nextBase(1) == 1) {
+        } else if (turn == 1) {
             var ignis as int = armor.tag.hexableBasement.ignis as int;
             if (ignis >= 10 && Math.random() < 0.5f) {
                 pass = true;
                 armor.mutable().updateTag({hexableBasement : {ignis : ignis - 10 as int}});
             }
-        } else if (turn.nextBase(1) == 2) {
+        } else if (turn == 2) {
             var terra as int = armor.tag.hexableBasement.terra as int;
             if (terra >= 10 && Math.random() < 0.5f) {
                 pass = true;
                 armor.mutable().updateTag({hexableBasement : {terra : terra - 10 as int}});
             }
-        } else if (turn.nextBase(1) == 3) {
+        } else if (turn == 3) {
             var aer as int = armor.tag.hexableBasement.aer as int;
             if (aer >= 10 && Math.random() < 0.5f) {
                 pass = true;
                 armor.mutable().updateTag({hexableBasement : {aer : aer - 10 as int}});
             }
-        } else if (turn.nextBase(1) == 4) {
+        } else if (turn == 4) {
             var ordo as int = armor.tag.hexableBasement.ordo as int;
             if (ordo >= 10 && Math.random() < 0.5f) {
                 pass = true;
                 armor.mutable().updateTag({hexableBasement : {ordo : ordo - 10 as int}});
             }
-        } else if (turn.nextBase(1) == 5) {
+        } else if (turn == 5) {
             var perditio as int = armor.tag.hexableBasement.perditio as int;
             if (perditio >= 10 && Math.random() < 0.5f) {
                 pass = true;
@@ -4974,7 +4954,7 @@ hexaelementalTrait.onHurt = function(trait, armor, player, source, damage, newDa
             attacker.setFire(10);
         } else if (turn == 2) {
             server.commandManager.executeCommandSilent(player, "particle smoke " + x as string + " " + y as string + " " + z as string + " 0.5 0.5 0.5 0 10 force");
-            attacker.addPotionEffect(<potion:gct_aby:stop>.makePotionEffect(60, 0, false, false));
+            attacker.addPotionEffect(<potion:gct_additions:stop>.makePotionEffect(60, 0, false, false));
         } else if (turn == 3) {
             server.commandManager.executeCommandSilent(player, "particle cloud " + x as string + " " + y as string + " " + z as string + " 0.5 0.5 0.5 0 10 force");
             attacker.motionY += 0.5d;
@@ -5275,15 +5255,21 @@ smoke_checkerTrait.color = Color.fromHex("ffffff").getIntColor();
 smoke_checkerTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.smoke_checkerTrait.name");
 smoke_checkerTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.smoke_checkerTrait.desc");
 smoke_checkerTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
-    if (!isNull(player)) {
-        var world as IWorld = player.world;
-        var radiationSource as IRadiationSource = RadiationHelper.getRadiationSource(world.native.getChunk(BlockPos(player.x as int, player.y as int, player.z as int)));
-        var radiation as double = radiationSource.getRadiationLevel();
-        var mtp as float = 0.07f * (Math.log10(radiation / 0.00000001d) as float);
-        var reduction as float = Math.min(Math.max(mtp as double, 0.0d) as float, 1.0f) as float;
-        return newDamage * (1.0f - reduction);
+    if (isNull(player)) {
+        return newDamage;
     }
-    return newDamage;
+    var world as IWorld = player.world;
+    var radiationSource as IRadiationSource = RadiationHelper.getRadiationSource(world.native.getChunk(BlockPos(player.x as int, player.y as int, player.z as int)));
+    if (isNull(radiationSource)) {
+        return newDamage;
+    }
+    var radiation as double = radiationSource.getRadiationLevel();
+    if (radiation <= 0.00000001d) {
+        return newDamage;
+    }
+    var mtp as float = 0.07f * (Math.log10(radiation / 0.00000001d) as float);
+    var reduction as float = Math.min(Math.max(mtp as double, 0.0d) as float, 1.0f) as float;
+    return newDamage * (1.0f - reduction);
 };
 smoke_checkerTrait.register();
 

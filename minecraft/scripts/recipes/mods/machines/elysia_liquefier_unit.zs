@@ -33,7 +33,8 @@ MachineModifier.setMaxParallelism("elysia_liquefier", 65536);
 MMEvents.onControllerGUIRender("elysia_liquefier", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§e///大型液化单元控制面板///",
-        "§a机器名称：§eELYSIA单元 - 大型液化单元"
+        "§a机器名称：§eELYSIA单元 - 大型液化单元",
+        "§a附属模块：" ~ (event.controller.hasModule("advanced") ? "§e升级模块" : "§c无")
     ];
     event.extraInfo = info;
 });
@@ -63,3 +64,6 @@ addLiquefaction(<liquid:liquid_xenon>, <gas:xenon>);
 addLiquefaction(<liquid:liquid_radon>, <gas:radon>);
 addLiquefaction(<liquid:iodine>, <gas:iodine>);
 addLiquefaction(<liquid:hecryo_liquid>, <gas:hecryo_gas>);
+addLiquefaction(<liquid:polonium>, <gas:polonium>);
+addLiquefaction(<liquid:plutonium>, <gas:plutonium>);
+addLiquefaction(<liquid:sodium>, <gas:sodium>);

@@ -1,14 +1,13 @@
 {
-	title: "§b最好的升级！",
-	x: 3.5d,
-	y: 8.0d,
+	title: "§b超级升级",
+	x: -6.5d,
+	y: 6.0d,
 	description: "制作一个终极工厂安装器",
 	text: [
 		"对着精英工厂右键使用，可以将其升级为终极工厂"
 	],
-	hide_dependency_lines: 1b,
 	dependencies: [
-		"f432f2f5"
+		"237e7dcc"
 	],
 	tasks: [{
 		uid: "56a57d31",
