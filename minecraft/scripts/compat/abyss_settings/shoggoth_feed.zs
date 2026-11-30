@@ -12,8 +12,6 @@ import crafttweaker.item.IItemStack;
 import mods.ctutils.utils.Math;
 import mods.contenttweaker.Commands;
 
-import scripts.compat.abyss_settings.sanity_functions as SanityHelper;
-
 events.onPlayerInteractEntity(function(event as PlayerInteractEntityEvent) {
     if (!isNull(event.target)) {
         var player as IPlayer = event.player;
