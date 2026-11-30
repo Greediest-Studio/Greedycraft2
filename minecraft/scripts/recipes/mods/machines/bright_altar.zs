@@ -484,3 +484,18 @@ RecipeBuilder.newBuilder("spirit_fuel", "bright_altar", 600)
     .addItemOutput(<extrabotany:spiritfuel> * 16)
     .setMaxThreads(1)
     .build();
+
+RecipeBuilder.newBuilder("phantasm_crystal", "bright_altar", 600)
+    .addItemInput(<extrautils2:snowglobe:1>).setChance(0.0f)
+    .addItemInput(<ore:ingotPutrallium> * 16)
+    .addItemInput(<ore:ingotNeutronium> * 8)
+    .addItemInput(<ore:dustNaturaeum> * 24)
+    .addItemInput(<minecraft:barrier> * 5)
+    .addItemInput(<botania:manaresource:15> * 8)
+    .addMixStarlightInput(24000, "astralsorcery.constellation.fornax", 2400)
+    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
+        addBrightAltarRecipeModifiers(event);
+    })
+    .addItemOutput(<additions:phantasm_crystal>)
+    .setMaxThreads(1)
+    .build();

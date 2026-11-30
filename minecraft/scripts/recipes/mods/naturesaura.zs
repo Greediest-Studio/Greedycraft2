@@ -49,3 +49,10 @@ TreeRitual.addRecipe("daynight_ingot", <minecraft:sapling>, <additions:daynight_
     <tconevo:metal:2>,
     <journey:gorbitegem>
 ]);
+
+TreeRitual.addRecipe("seasonite_ingot", <minecraft:sapling>, <additions:seasonite_ingot> * 2, 500, [
+    <additions:springium_ingot>,
+    <additions:summerium_ingot>,
+    <additions:autumnium_ingot>,
+    <additions:winterium_ingot>
+]);
