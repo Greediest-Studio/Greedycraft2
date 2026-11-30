@@ -3,7 +3,6 @@
  */
 
 #priority 50
-#reloadable
 
 import crafttweaker.oredict.IOreDictEntry;
 import crafttweaker.item.IItemStack;
