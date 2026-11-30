@@ -68,8 +68,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/ae2-search-optimization.pw.toml"
-hash = "6d4286ce42242f3bc53b8fe433d030a11871b6c71a653f35035ee3cceaba5251"
-alias = "mods/ae2searchoptimization-1.0.5.jar"
+hash = "290897baaa8ba940e2c944fd95526a6d9e946d50bc65f099fe77de58f47c36e1"
+alias = "mods/ae2searchoptimization-1.0.6.jar"
 metafile = true
 
 [[files]]
@@ -80,8 +80,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/ae2-utilix.pw.toml"
-hash = "3dffc5cfeb98a09623188037e86f80b8ecab44aca3f83fa91cdc10e4ad705807"
-alias = "mods/ae2_utilix-1.2.2.jar"
+hash = "d8f1279025261b8c5eb6898828c487fb321f4b1f4151f46d2f4554402e1ab4e3"
+alias = "mods/ae2_utilix-1.3.1.jar"
 metafile = true
 
 [[files]]
@@ -460,12 +460,6 @@ metafile = true
 file = "mods/.index/brilliant-text-remixin.pw.toml"
 hash = "f4f0de3640d23bf470447a580247108c42779ebd0896039acbf42ad33c94de31"
 alias = "mods/Brilliant-Text-Remixin-0.2.2.jar"
-metafile = true
-
-[[files]]
-file = "mods/.index/broken-wings.pw.toml"
-hash = "c7ea318046048840b6cae8cc237790ee1594dc34d68ccc996207737288a63b2a"
-alias = "mods/brokenwings-3.0.0.jar"
 metafile = true
 
 [[files]]
@@ -1466,8 +1460,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/modularmachinery-community-edition-complement.pw.toml"
-hash = "132beff37f5ad15d6f0a324672f5088623bcf3925485d6f5e4502439661da1c3"
-alias = "mods/mmce_complement-1.6.4.jar"
+hash = "d7b2c4b29f36915ca9695dabb0e9a893af1525455b505c7ab39c0d73ce5cadce"
+alias = "mods/mmce_complement-1.7.0.jar"
 metafile = true
 
 [[files]]
@@ -2216,8 +2210,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/thaumic-energistics-interaction.pw.toml"
-hash = "dfa4c3a9c0910cf42871cbe62e86942d88849e5895e6c96d38c479a2f5d7ec28"
-alias = "mods/thaumic_energistics_interaction-1.0.4.jar"
+hash = "164a868000ca4f5949d03e0ae3979e5bccea6de1dec32ffb21ebb8996ff18a37"
+alias = "mods/thaumic_energistics_interaction-1.0.6.jar"
 metafile = true
 
 [[files]]
@@ -2631,6 +2625,10 @@ file = "resourcepacks/Minecraft-Mod-Language-Modpack.zip"
 hash = "7acf9f3dbbc5f64ec694ce6ca86800af420c2873f56076098a1f9c53dfd7a418"
 
 [[files]]
-file = "shaderpacks/ComplementaryShaders_v4.7.2.zip"
-hash = "6c84c8894a16544ef40e1c3a6d586bccb0adb9cc59e425f1ed4f1c8137f732e4"
+file = "shaderpacks/[推荐 特调适配]ComplementaryUnbound_r5.10 + EuphoriaPatches_1.11.2.zip"
+hash = "3b3b6f1b8e7ec8e12e6c05331380aefdabc276466e086335e54222a677272539"
+
+[[files]]
+file = "shaderpacks/photon_v1.2a.zip"
+hash = "a7134a10138f6e5fe523dafa23bd266ba2e53621ac65a5e23294fe9a125b9d73"
 
