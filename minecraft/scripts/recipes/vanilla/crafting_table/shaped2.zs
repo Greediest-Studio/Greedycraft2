@@ -1702,6 +1702,11 @@ RecipeUtil.addShaped("jotunheim_glowing_wood", <gctcore:gct_mana_wood:3>, [
     [null, null, null],
     [null, null, null]
 ]);
+RecipeUtil.addShaped("season_detector_hatch", <mmce_complement:season_detector_hatch>, [
+    [<ore:ingotModularium>, <sereneseasons:season_sensor_spring>, <ore:ingotModularium>],
+    [<sereneseasons:season_sensor_spring>, <modularmachinery:blockcasing>, <sereneseasons:season_sensor_spring>],
+    [<ore:ingotModularium>, <sereneseasons:season_sensor_spring>, <ore:ingotModularium>]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],
