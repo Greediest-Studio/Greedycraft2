@@ -3177,57 +3177,56 @@
             ]
         },
         "mowziesmobs:frostmaw": {
-            "[0, 2147483647]": [
+            "[600, 2147483647]": [
                 {
-                    "amount": "[1,1]",
-                    "chance": 1.0,
-                    "item": "mowziesmobs:ice_crystal"
-                }
-            ],
-            "[590, 2147483647]": [
-                {
-                    "amount": "[3,5]",
+                    "amount": "[18,30]",
                     "chance": 1.0,
                     "item": "additions:cryonium_ingot"
                 },
                 {
-                    "amount": "[3,5]",
+                    "amount": "[8,12]",
                     "chance": 1.0,
                     "item": "botania:manaresource:5"
                 }
-            ],
-            "[690, 2147483647]": [
+            ]
+        },
+        "gct_additions:weather_eyevil": {
+            "[600, 2147483647]": [
                 {
-                    "amount": "[2,4]",
+                    "amount": "[18,30]",
                     "chance": 1.0,
-                    "item": "additions:cryonium_ingot"
+                    "item": "additions:snowingium_ingot"
                 },
                 {
-                    "amount": "[3,5]",
+                    "amount": "[8,12]",
                     "chance": 1.0,
                     "item": "botania:manaresource:5"
                 }
-            ],
-            "[790, 2147483647]": [
+            ]
+        },
+        "gct_additions:zethur": {
+            "[600, 2147483647]": [
                 {
-                    "amount": "[4,5]",
+                    "amount": "[18,30]",
                     "chance": 1.0,
-                    "item": "additions:cryonium_ingot"
+                    "item": "additions:aetherium_ingot"
                 },
                 {
-                    "amount": "[3,5]",
+                    "amount": "[8,12]",
                     "chance": 1.0,
                     "item": "botania:manaresource:5"
                 }
-            ],
-            "[890, 2147483647]": [
+            ]
+        },
+        "netherex:ghast_queen": {
+            "[600, 2147483647]": [
                 {
-                    "amount": "[10,14]",
+                    "amount": "[18,30]",
                     "chance": 1.0,
-                    "item": "additions:cryonium_ingot"
+                    "item": "additions:lavarite_ingot"
                 },
                 {
-                    "amount": "[3,5]",
+                    "amount": "[8,12]",
                     "chance": 1.0,
                     "item": "botania:manaresource:5"
                 }

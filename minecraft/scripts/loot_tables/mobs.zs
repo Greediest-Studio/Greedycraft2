@@ -81,7 +81,6 @@ LootTweaker.getTable("mowziesmobs:entities/ferrous_wroughtnaut").getPool("main")
 LootTweaker.getTable("mowziesmobs:entities/ferrous_wroughtnaut").getPool("main").addItemEntry(<thermalfoundation:material:160>, 1, 1, [Functions.setCount(4, 16)], []);
 LootTweaker.getTable("mowziesmobs:entities/ferrous_wroughtnaut").getPool("main").addItemEntry(<minecraft:iron_ingot>, 1, 1, [Functions.setCount(32, 64)], []);
 LootTweaker.getTable("mowziesmobs:entities/ferrous_wroughtnaut").getPool("main").addLootTableEntry("minecraft:chests/simple_dungeon", 1, 1, [Conditions.killedByPlayer()]);
-LootTweaker.getTable("netherex:entity/ghast/ghast_queen").getPool("main").addItemEntry(<additions:lavarite_ingot>, 1, 1, [Functions.setCount(1, 2)], []);
 
 LootTweaker.getTable("aether_legacy:entities/bosses/slider").getPool("main").addItemEntry(<additions:soul_of_slider>, 1, 1, [Functions.setCount(2, 8)], []);
 LootTweaker.getTable("aether_legacy:entities/bosses/valkyrie_queen").getPool("main").addItemEntry(<additions:gem_of_valkyrie>, 1, 1, [Functions.setCount(2, 8)], []);
@@ -91,13 +90,6 @@ LootTweaker.getTable("journey:mobs/boss/nether_beast").getPool("main").addItemEn
 LootTweaker.getTable("journey:mobs/boss/withering_beast").getPool("main").addItemEntry(<additions:hellite_ingot>, 1, 1, [Functions.setCount(1, 1)], []);
 LootTweaker.getTable("journey:mobs/boss/calcia").getPool("main").addItemEntry(<additions:hellite_ingot>, 1, 1, [Functions.setCount(1, 1)], []);
 LootTweaker.getTable("journey:mobs/boss/soul_watcher").getPool("main").addItemEntry(<additions:hellite_ingot>, 1, 1, [Functions.setCount(1, 1)], []);
-
-LootTweaker.getTable("gct_additions:entities/bligtz").addPool("bligtz", 1, 1, 0, 0).addItemEntry(<gct_additions:bligtz_rod>, 1, 1, [Functions.setCount(1, 4)], []);
-LootTweaker.getTable("gct_additions:entities/bninz").addPool("bninz", 1, 1, 0, 0).addItemEntry(<gct_additions:bninz_rod>, 1, 1, [Functions.setCount(1, 4)], []);
-LootTweaker.getTable("gct_additions:entities/bthdz").addPool("bthdz", 1, 1, 0, 0).addItemEntry(<gct_additions:bthdz_rod>, 1, 1, [Functions.setCount(1, 4)], []);
-LootTweaker.getTable("gct_additions:entities/bnatuz").addPool("bnatuz", 1, 1, 0, 0).addItemEntry(<gct_additions:bnatuz_rod>, 1, 1, [Functions.setCount(1, 4)], []);
-LootTweaker.getTable("gct_additions:entities/weather_eyevil").addPool("weather_eyevil", 1, 1, 0, 0).addItemEntry(<additions:snowingium_ingot>, 1, 1, [Functions.setCount(6, 25)], []);
-LootTweaker.getTable("gct_additions:entities/zethur").addPool("zethur", 1, 1, 0, 0).addItemEntry(<additions:aetherium_ingot>, 1, 1, [Functions.setCount(6, 25)], []);
 
 LootTweaker.getTable("divinerpg:entities/vanilla/rainbour").removePool("divinerpg:rainbour");
 LootTweaker.getTable("divinerpg:entities/boss/eternal_archer").removePool("divinerpg:eternal_archer");

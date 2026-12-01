@@ -160,9 +160,16 @@ fixImeInput = true
 	#允许 CJK 换行机会，同时强制执行基本的行首和行尾标点规则。
 	cjkLineBreak = true
 	relaxedObfuscation = true
+	protocolWrap = true
+
+	[fix.protocolWrapScopes]
+		chat = true
+		tooltip = true
+		sign = true
+		other = true
 
 [ui]
-	showMainMenuBranding = true
+	showMainMenuBranding = false
 
 #实验性功能。
 [laboratory]
