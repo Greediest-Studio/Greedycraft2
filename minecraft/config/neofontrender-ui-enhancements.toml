@@ -1,0 +1,1359 @@
+[cursor]
+	#Use the hand cursor over enabled buttons.
+	buttons = true
+	#Use the forbidden cursor over disabled buttons.
+	disabledButtons = false
+	#Use the text cursor over editable text fields.
+	textFields = true
+	#Enable semantic native cursors while a GUI is open.
+	enabled = true
+
+	[cursor.images]
+		#Custom button cursor image ID; empty uses the system cursor.
+		button = ""
+		#Custom disabled-button cursor image ID; empty uses the system cursor.
+		disabledButton = ""
+		#Custom default cursor image ID; empty uses the system cursor.
+		default = ""
+		#Custom text cursor image ID; empty uses the system cursor.
+		text = ""
+
+[outlines]
+	#Outline pattern: solid, dashed, or dotted.
+	pattern = "solid"
+	#Default selection-outline color in #AARRGGBB format.
+	globalColor = "#66000000"
+	#Per-block rules: modid:block[:meta]=width;#AARRGGBB
+	blockOverrides = []
+	#Master switch for configurable block-selection outlines.
+	enabled = true
+	#Additional outline expansion in world block units.
+	expansion = 0.0
+	#geometry uses framebuffer pixels; native uses the driver's GL line-width units.
+	renderMode = "geometry"
+	#Outline RGB intensity multiplier (0-4).
+	brightness = 1.0
+	#Geometry line caps: square or round.
+	cap = "round"
+	#Default selection-outline width (0.5-64).
+	globalLineWidth = 2.0
+	#Opacity multiplier for the hidden x-ray pass.
+	xrayHiddenOpacity = 0.3499999940395355
+	#Blend mode: alpha or additive.
+	blendMode = "alpha"
+	#Apply analytic edge antialiasing in geometry mode.
+	antialias = true
+	#Dash or dot spacing length in framebuffer pixels.
+	dashLength = 8.0
+	#Depth mode: visible, always, or xray.
+	depthMode = "visible"
+	#Outline alpha multiplier (0-1).
+	opacity = 1.0
+	#Geometry edge feather width in framebuffer pixels.
+	antialiasWidth = 1.0
+	#Pattern gap in framebuffer pixels.
+	dashGap = 5.0
+
+	[outlines.noHarvest]
+		#Default non-harvestable outline color in #AARRGGBB format.
+		color = "#66FF0000"
+		#Per-block non-harvestable rules: modid:block[:meta]=width;#AARRGGBB
+		blockOverrides = []
+		#Use a distinct outline when the player cannot harvest the selected block.
+		enabled = false
+		#Default non-harvestable outline width (0.5-64).
+		lineWidth = 2.0
+
+	[outlines.fill]
+		#Fill opacity relative to the outline alpha.
+		opacity = 0.15000000596046448
+		#Draw a translucent fill inside the selected block.
+		enabled = false
+
+	[outlines.rainbow]
+		#Number of rainbow cycles distributed across the selection box (0.25-4).
+		density = 1.0
+		#Animate a spatial rainbow gradient along geometry outlines.
+		enabled = true
+		#Milliseconds for the rainbow gradient to complete one color cycle.
+		cycleMillis = 3000.0
+
+	[outlines.pulse]
+		#Minimum pulse alpha multiplier.
+		minimumAlpha = 0.3499999940395355
+		#Animate outline and fill opacity.
+		enabled = false
+		#Pulse cycle duration in milliseconds.
+		periodMillis = 1500.0
+
+	[outlines.glow]
+		#Glow opacity multiplier (0-2).
+		intensity = 0.6499999761581421
+		#Glow edge falloff exponent (0.5-4).
+		falloff = 2.0
+		#Glow radius in framebuffer pixels (0.5-24).
+		radius = 4.0
+		#Draw an additive distance-field halo around geometry outlines.
+		enabled = false
+
+	[mainMenu.continueGame]
+		#World folder or server address.
+		lastIdentifier = "zp@贪婪"
+		#Last successful target type.
+		lastType = "singleplayer"
+		#Last multiplayer server address.
+		lastAddress = ""
+		#Name displayed on the button.
+		lastDisplayName = "MpServer"
+		#Show a direct Continue Game button for the last joined world or server.
+		enabled = false
+
+[worldLoading]
+	#Save the last clean singleplayer frame and use it on the next world entry.
+	lastExitSnapshot = false
+	#Fade the loading UI away after terrain becomes available.
+	fadeOut = false
+	#ARGB progress-line and spinner color.
+	accentColor = "#FF52E875"
+	#Draw a bottom-up dark gradient behind the loading UI.
+	bottomShade = false
+	#ARGB loading-label and percentage color.
+	textColor = "#FFFFFFFF"
+	#Replace the 1.12 terrain-download screen with a modern loading overlay.
+	enabled = false
+	#Use integrated-server spawn preparation for singleplayer world-entry progress.
+	singleplayerServerProgress = false
+	#Use the overlay when entering a world.
+	worldJoin = false
+	#Loading UI fade-out duration (0-1500 ms).
+	fadeOutDurationMillis = 360
+	#Modernize Forge startup queries shown while a world is loading.
+	modernPrompts = true
+	#Draw the thin progress line along the bottom edge.
+	progressBar = false
+	#Show the smoothed client-readiness estimate.
+	percentage = false
+	#Use the overlay while changing dimensions.
+	dimensionChange = false
+	#Show the programmatically drawn rotating indicator.
+	spinner = false
+
+[resourceReload]
+	#Show progress when switching languages.
+	languageSwitch = true
+	#Show progress when applying resource packs.
+	resourcePackSwitch = true
+	#ARGB progress-line and spinner color.
+	accentColor = "#FF52E875"
+	#Draw the thin progress line along the bottom edge.
+	progressBar = true
+	#Show exact stage progress.
+	percentage = true
+	#ARGB loading-label and percentage color.
+	textColor = "#FFFFFFFF"
+	#Show progress while Minecraft reloads client resources.
+	enabled = true
+	#Show the generated rotating indicator.
+	spinner = true
+
+[emojiImages]
+	#Render allowlisted <img:https://...> tokens as image glyphs.
+	externalImageGlyphs = false
+	#Render :alias: tokens from the client-owned neofontrender/images gallery.
+	localImageGlyphs = false
+	#Show a large cached preview when hovering an image glyph.
+	imageGlyphHover = true
+	#Comma-separated exact hosts or *.domain rules allowed for external image glyphs.
+	imageAllowlist = ""
+	#Render Gosling-compatible aliases and Discord custom tags as image glyphs; raw Unicode uses fonts.
+	goslingImageGlyphs = false
+	#Comma-separated image hosts denied before the allowlist and built-in providers.
+	imageBlocklist = ""
+
+[tooltip]
+	#Border shading: gradient, solid, horizontal, vertical or spectrum.
+	borderShading = "gradient"
+	#Horizontal shadow offset in GUI pixels.
+	shadowOffsetX = 0.0
+	#Derive border colors from formatted title colors, rarity and enchantment.
+	adaptiveBorder = true
+	#Vertical shadow offset in GUI pixels.
+	shadowOffsetY = 2.0
+	#Legendary resource ownership: auto, uie, legendary, or resource-pack.
+	legendaryOwnership = "auto"
+	#Four ARGB colors: UL, UR, LR, LL.
+	fillColors = ["#D0101018", "#D0101018", "#D0101018", "#D0101018"]
+	#Replace Forge 1.12.2 tooltip layout and background.
+	enabled = true
+	#Corner radius in GUI pixels (0-16).
+	cornerRadius = 4.0
+	#Prefer LegendaryTooltips panel colors and decorations while keeping NFR text layout.
+	yieldToLegendaryTooltips = false
+	#Border width in GUI pixels (0.5-4).
+	borderWidth = 1.25
+	#Capture already-rendered GUI content behind Mica tooltips; false samples only the world and HUD.
+	micaSampleUi = false
+	#Replace Quark's parchment map preview with a compact NFR modern panel.
+	quarkModernMapTooltip = false
+	#ARGB shadow color.
+	shadowColor = "#FF000000"
+	#Let Obscure Tooltips draw its own panel and frame instead of combining its effects with NFR's modern panel.
+	yieldToObscureTooltips = false
+	#Apply NFR's panel and frame to HEI tooltips that contain custom-rendered ingredient grids.
+	heiCustomTooltips = true
+	#Rarity row alignment: left, center or right.
+	rarityAlignment = "left"
+	#Milliseconds for a spectrum color to move to the next corner.
+	borderCycleMillis = 500
+	#Four ARGB colors: UL, UR, LR, LL.
+	borderColors = ["#F0AADCF0", "#F0DAD0F4", "#F0DAD0F4", "#F0AADCF0"]
+	#Title text alignment: left, center or right.
+	titleAlignment = "left"
+	#Ordinary tooltip text alignment: left, center or right.
+	bodyAlignment = "left"
+	#Use alternate Mica capture and compositing for better legibility in low-brightness scenes.
+	lowBrightnessMicaEnhancement = false
+	#Soft shadow radius in GUI pixels (0-12).
+	shadowRadius = 0.0
+	#Draw a divider after the title.
+	titleBreak = true
+	#Draw rounded antialiased corners.
+	rounded = true
+	#Renderer style: modernui, mica or legacy.
+	style = "modernui"
+	#Maximum shadow alpha (0-255).
+	shadowAlpha = 72
+
+	[tooltip.preview]
+		#Measure full-turn model bounds for tooltip layout. Special renderers are sampled once and cached.
+		measureBounds = true
+		#Item IDs or namespace:* rules blocked from showing previews.
+		blacklist = []
+		#Item IDs or namespace:* rules allowed to show previews.
+		whitelist = []
+		#Side preview and text vertical alignment: top or center.
+		alignment = "top"
+
+		[tooltip.preview.item]
+			#Item preview scope: tools or all.
+			scope = "tools"
+			#Width of an item model preview.
+			width = 30
+			#Show rotating 3D item previews.
+			enabled = false
+
+		[tooltip.preview.effects]
+			#Allow particle-style preview effects.
+			particles = true
+			#Draw decorative preview effects selected by JSON styles.
+			enabled = true
+			#Preview effect animation speed multiplier.
+			speed = 1.0
+			#Maximum particles emitted by a preview effect.
+			particleCount = 8
+
+		[tooltip.preview.armor]
+			#Armor contents: single_piece or full_set.
+			mode = "single_piece"
+			#Width of an armor model preview.
+			width = 40
+			#Armor model: armor_stand or player.
+			model = "armor_stand"
+			#Show 3D previews for armor items.
+			enabled = false
+
+			[tooltip.preview.armor.stand]
+				#Show the stone base plate under armor stand previews.
+				basePlate = false
+
+			[tooltip.preview.armor.player]
+				#Player preview pose: idle or swing.
+				pose = "idle"
+				#Render the player preview in a crouched pose.
+				sneaking = false
+				#Copy the local player's held items to the player preview.
+				copyHands = false
+
+		[tooltip.preview.sound]
+			#Preview appearance sound volume.
+			volume = 0.35
+			#Pitch of the preview appearance sound.
+			pitch = 1.0
+			#Sound event played when a preview appears.
+			event = "ui.button.click"
+			#Minimum interval between preview appearance sounds.
+			cooldownMillis = 250
+			#Play a sound when a model preview first appears.
+			enabled = false
+
+		[tooltip.preview.icon]
+			#Use rounded corners for the title icon frame and background.
+			rounded = true
+			#Title icon vertical alignment: header, title or first_line.
+			alignment = "header"
+			#Show the 2D item icon in the tooltip title header.
+			enabled = true
+			#Title icon frame and background corner radius.
+			cornerRadius = 3.0
+
+			[tooltip.preview.icon.background]
+				#Title icon background color.
+				color = "#80101018"
+				#Draw a background behind the item title icon.
+				enabled = false
+
+			[tooltip.preview.icon.frame]
+				#Custom title icon frame color; its alpha also controls rarity-frame opacity.
+				color = "#D0AAB4C4"
+				#Use the item rarity color for the title icon frame.
+				rarityColor = true
+				#Draw a rarity-colored frame around the item title icon.
+				enabled = false
+
+			[tooltip.preview.icon.animation]
+				#Item title icon appearance animation duration in milliseconds.
+				durationMillis = 180
+				#Animate the item title icon when a tooltip first appears.
+				enabled = false
+
+		[tooltip.preview.panel]
+			#Use rounded corners for the preview area.
+			rounded = true
+			#Preview area corner radius in GUI pixels.
+			cornerRadius = 3.0
+
+			[tooltip.preview.panel.background]
+				#Preview area background ARGB color.
+				color = "#80101018"
+				#Draw a background behind the side preview area.
+				enabled = false
+
+			[tooltip.preview.panel.frame]
+				#Preview area frame ARGB color.
+				color = "#D0AAB4C4"
+				#Use the item rarity color for the preview area frame.
+				rarityColor = true
+				#Draw a frame around the side preview area.
+				enabled = false
+
+		[tooltip.preview.rarity]
+			#Show the item rarity label below the tooltip title.
+			enabled = false
+
+		[tooltip.preview.animation]
+			#Preview appearance animation duration in milliseconds.
+			durationMillis = 180
+			#Animate preview appearance with a short fade and scale.
+			enabled = true
+
+	[tooltip.advanced]
+		#Show NBT information.
+		nbt = true
+		#Require Shift to reveal NBT contents.
+		nbtRequireShift = true
+		#Require Ctrl to expand advanced information.
+		requireCtrl = true
+		#Show deduplicated Forge OreDictionary names.
+		oreDictionary = true
+		#Show unlocalized item names.
+		unlocalizedName = true
+		#Show item metadata.
+		meta = true
+		#Show the registry name.
+		registryName = true
+		#Maximum NBT characters; zero means unlimited.
+		nbtCharacterLimit = 0
+		#Generate advanced item information in the modern tooltip.
+		enabled = true
+
+	[tooltip.durability]
+		#Show exact remaining and maximum durability in item tooltips.
+		enabled = false
+
+		[tooltip.profiles.thaumcraft]
+			#Tooltip text horizontal offset for the thaumcraft renderer.
+			offsetX = 0.0
+			#Tooltip text vertical baseline offset for the thaumcraft renderer.
+			offsetY = 0.0
+			#Tooltip text scale for the thaumcraft renderer.
+			textScale = 1.0
+
+		[tooltip.profiles.quark]
+			#Tooltip text horizontal offset for the quark renderer.
+			offsetX = 0.0
+			#Tooltip text vertical baseline offset for the quark renderer.
+			offsetY = 0.0
+			#Tooltip text scale for the quark renderer.
+			textScale = 1.0
+
+		[tooltip.profiles.hei]
+			#Tooltip text horizontal offset for the hei renderer.
+			offsetX = 0.0
+			#Tooltip text vertical baseline offset for the hei renderer.
+			offsetY = 0.0
+			#Tooltip text scale for the hei renderer.
+			textScale = 1.0
+
+		[tooltip.profiles.vanilla]
+			#Tooltip text horizontal offset for the vanilla renderer.
+			offsetX = 0.0
+			#Tooltip text vertical baseline offset for the vanilla renderer.
+			offsetY = 0.0
+			#Tooltip text scale for the vanilla renderer.
+			textScale = 1.0
+
+	[tooltip.zoomOverlay]
+		#Enlarged item side: auto, left or right.
+		side = "auto"
+		#Motion when enabled: spin or sway; 2D icons only sway.
+		motion = "spin"
+		#Fit enlarged 3D models using measured rotation bounds, including equipment layers.
+		measureBounds = true
+		#Item IDs or namespace:* rules blocked from the enlarged overlay.
+		blacklist = []
+		#Item IDs or namespace:* rules allowed for the enlarged overlay.
+		whitelist = []
+		#Show an enlarged item beside an inventory when a stack is hovered.
+		enabled = false
+		#Overlap order: below_tooltip keeps the tooltip on top; above_tooltip keeps the enlarged item on top.
+		layer = "below_tooltip"
+		#Preview size in GUI pixels (32-512), reduced only to fit the available screen space.
+		size = 88
+		#Enlarged item scope: tools or all.
+		scope = "tools"
+		#Gap between the enlarged item and the container.
+		gap = 8
+
+		[tooltip.zoomOverlay.other]
+			#Category presentation: off, 2d or 3d.
+			mode = "2d"
+
+		[tooltip.zoomOverlay.rotation]
+			#Rotate the enlarged item while it is visible.
+			enabled = true
+			#Enlarged item rotation speed in degrees per second.
+			speed = 18.0
+
+		[tooltip.zoomOverlay.show]
+			#Show the stack count on the enlarged item.
+			stackSize = false
+			#Show the durability bar on the enlarged item.
+			durability = false
+			#Show the cooldown overlay on the enlarged item.
+			cooldown = false
+
+		[tooltip.zoomOverlay.toggled]
+			#Runtime Item Zoom toggle state; Shift+Z switches it in GUI screens.
+			enabled = true
+
+		[tooltip.zoomOverlay.equipment]
+			#Category presentation: off, 2d or 3d.
+			mode = "3d"
+			#Equipment outfit: follow, single_piece or full_set.
+			outfit = "follow"
+			#Equipment model: follow, player or armor_stand.
+			model = "follow"
+
+		[tooltip.zoomOverlay.tool]
+			#Category presentation: off, 2d or 3d.
+			mode = "3d"
+
+		[tooltip.zoomOverlay.animation]
+			#Enlarged item appearance duration in milliseconds.
+			durationMillis = 180
+			#Animate the enlarged item when its hovered stack changes.
+			enabled = true
+			#Rapid item switches: restart the appearance, continue its progress, or show the new item instantly.
+			switch = "continue"
+
+		[tooltip.zoomOverlay.block]
+			#Category presentation: off, 2d or 3d.
+			mode = "3d"
+
+		[tooltip.zoomOverlay.panel]
+			#Draw a border around the enlarged item panel.
+			border = true
+			#ARGB enlarged item panel border color.
+			borderColor = "#D0AAB4C4"
+			#Panel inset around the enlarged item.
+			inset = 5
+			#ARGB enlarged item panel background color.
+			background = "#C0101018"
+			#Draw a panel behind the enlarged item.
+			enabled = false
+
+	[tooltip.modName]
+		#Space-separated TextFormatting friendly names; empty means unformatted.
+		format = "blue italic"
+		#Append the owning mod's display name to item tooltips.
+		enabled = true
+		#Place the owning mod's display name after all other tooltip lines.
+		moveToEnd = true
+
+[tips]
+	#Show tips on the resource reload screen.
+	showOnResourceReload = false
+	#Show tips on Forge loading screens (LoadingScreenRenderer, GuiScreenWorking, GuiDownloadTerrain).
+	showOnForgeLoading = false
+	#Show tips on the ModernSplash startup screen.
+	showOnModernSplash = false
+	#Show tips on the modern world loading screen.
+	showOnWorldLoading = false
+	#Default display duration per tip in milliseconds.
+	cycleTimeMillis = 6000
+	#Show tips on loading screens.
+	enabled = false
+
+[hover]
+	#Fade vanilla inventory-slot highlights in and out.
+	slots = true
+	#Slot hover fade-in duration in milliseconds (0-1000).
+	slotEnterMillis = 100
+	#Cross-fade vanilla and Forge button states.
+	buttons = true
+	#Button hover fade-out duration in milliseconds (0-1000).
+	buttonExitMillis = 160
+	#ARGB vanilla slot-highlight color and opacity.
+	slotColor = "#80FFFFFF"
+	#Keep each ModularUI theme's slot-highlight color.
+	modularUiThemeColor = true
+	#Animate JEI and HEI ingredient-grid highlights.
+	jeiIngredientGrid = true
+	#Animate ModularUI ItemSlot highlights.
+	modularUiSlots = true
+	#Master switch for smooth control hover transitions.
+	enabled = true
+	#Button hover fade-in duration in milliseconds (0-1000).
+	buttonEnterMillis = 120
+	#Slot hover fade-out duration in milliseconds (0-1000).
+	slotExitMillis = 180
+
+[scrolling]
+	#Pixels added to the target per wheel notch (8-160). 
+	wheelStep = 40
+	#Smooth chat history scrolling.
+	chat = true
+	#Smooth vanilla GuiSlot based lists.
+	vanillaLists = true
+	#Animation duration in milliseconds (60-600).
+	durationMillis = 200
+	#Smooth the creative inventory item grid.
+	creativeInventory = true
+	#Master switch for smooth wheel movement.
+	enabled = true
+	#Smooth Forge GuiScrollingList based lists.
+	forgeLists = true
+
+[createWorld]
+	#Create-world interface theme: vanilla, tabbed or modernui.
+	theme = "tabbed"
+
+[hudBars]
+	#ARGB one-pixel border.
+	border = "#B0606060"
+	#Disable this renderer when Classic Bar is installed.
+	yieldToClassicBar = true
+	#Numeric text position: center or classic.
+	textPosition = "center"
+	#Show absorption as a separate bar.
+	absorption = true
+	#Draw current and maximum values in bars.
+	showNumbers = true
+	#Replace vanilla health hearts.
+	health = true
+	#Numeric text scale in percent (50-125).
+	textScale = 80
+	#Replace underwater air bubbles.
+	air = true
+	#Master switch; false leaves every vanilla HUD element untouched.
+	enabled = true
+	#Replace hunger and render saturation, exhaustion and food preview.
+	food = true
+	#Draw vanilla HUD icons beside status bars.
+	showIcons = true
+	#Replace vanilla armor icons.
+	armor = true
+	#ARGB bar background.
+	background = "#A0000000"
+	#Vertical gap between bars (0-8).
+	gap = 2
+	#Bar width in GUI pixels (48-160).
+	width = 81
+	#Replace mount hearts.
+	mountHealth = true
+	#Use rounded analytic geometry.
+	rounded = true
+	#Visual theme: modern, flat, glass, segmented or minimal.
+	theme = "modern"
+	#Show armor toughness when non-zero.
+	toughness = true
+	#Animate fill changes.
+	smoothValues = true
+	#Bar height in GUI pixels (7-16).
+	height = 9
+
+	[hudBars.color]
+		#Saturation color.
+		saturation = "#FFFFD54F"
+		#Armor color.
+		armor = "#FFB7C4D6"
+		#Absorption color.
+		absorption = "#FFFFC928"
+		#Low-health color.
+		healthLow = "#FFE53935"
+		#High-health color.
+		healthHigh = "#FF43A047"
+		#Air color.
+		air = "#FF39C7E8"
+		#Armor toughness color.
+		toughness = "#FF8068B3"
+		#Mount-health color.
+		mount = "#FFE46A6A"
+		#Hunger color.
+		food = "#FFD77B24"
+
+[text]
+	#Title divider alpha (0-255).
+	dividerAlpha = 176
+	#Draw Minecraft's text shadow.
+	shadow = true
+	#ARGB body text color.
+	color = "#FFFFFFFF"
+	#ARGB title text color.
+	titleColor = "#FFFFFFFF"
+
+[audio]
+	#Allow vanilla music scheduling.
+	vanillaEnabled = true
+	#Play vanilla scene entries in resource order.
+	vanillaOrdered = false
+	#Pause vanilla BGM while independent music is active.
+	exclusive = true
+	#Use Minecraft scene scheduling for independent music.
+	sceneMode = false
+
+	[camera.cursorLook]
+		#Place cursor-look with the configured Shoulder camera offset and collision.
+		useShoulderOffset = true
+		#Rotate player movement input so WASD remains relative to the detached camera.
+		cameraRelativeMovement = false
+		#Keep body yaw stable while cursor aiming fits within the natural head-turn range.
+		headOnlyAim = false
+		#World distance used to align player and ranged weapons when the cursor has no reachable hit.
+		aimDistance = 400.0
+		#Multiplier applied to raw mouse movement while moving the aim cursor.
+		speed = 1.0
+
+	[camera.freelook]
+		#Absolute quaternion free-look pitch limit.
+		pitchLimitDegrees = 90.0
+		#When true, free-look starts in player-control mode (mouse rotates player body). Toggle with key.
+		controlPlayerByDefault = false
+		#Clamp the free-look orbit camera against blocks.
+		collision = true
+		#Multiplier applied after vanilla mouse sensitivity and Omnilook's 0.15 turn scale.
+		mouseResponse = 1.0
+		#Third-person orbit distance used by the detached quaternion camera.
+		distance = 4.0
+		#Frame-rate independent orientation inertia response.
+		orientationResponse = 18.0
+		#Step size per keypress for free-look camera position movement (numpad keys).
+		moveStepSize = 0.25
+		#Toggle when pressed; when false, hold the free-look key.
+		toggleMode = true
+		#Free-look roll speed for CAMERA_ROLL input.
+		rollSpeedDegrees = 180.0
+
+	[camera.f5Cycle]
+		#Include free-look view in the F5 cycle.
+		freeLook = true
+		#Include cursor-look view in the F5 cycle.
+		cursorLook = true
+		#Initial F5 mode, including UIE camera modes.
+		defaultMode = "vanilla_first"
+		#Use Shoulder in the vanilla third-person-back slot.
+		replaceDefaultPerspective = false
+		#Include Shoulder view in the F5 cycle.
+		shoulder = true
+		#Skip vanilla front-facing third person.
+		skipThirdPersonFront = false
+		#Insert UIE camera modes into vanilla F5 perspective cycling.
+		enabled = true
+		#Include Drone view in the F5 cycle.
+		drone = true
+		#Remember the last selected F5 mode.
+		rememberLastPerspective = true
+		#Initial perspective: 0 first, 1 third, 2 front.
+		defaultPerspective = 0
+
+	[camera.shoulder]
+		#Offset transition response.
+		transitionSpeed = 0.25
+		#ADAPTIVE, DYNAMIC, STATIC, STATIC_WITH_1PP, or DYNAMIC_WITH_1PP.
+		crosshairType = "dynamic"
+		#Limit interaction reach to the camera ray.
+		limitPlayerReach = true
+		#Scale applied to Shoulder Surfing's geometric local-player alpha.
+		playerTransparencyPercent = 100
+		#Maximum adjustable Y offset.
+		maxOffsetY = 1.5
+		#Allow Shoulder camera collision with Valkyrien Skies ships.
+		valkyrienShipCollision = false
+		#Maximum adjustable Z offset.
+		maxOffsetZ = 5.0
+		#Upward hide angle; zero disables.
+		hidePlayerWhenLookingUpAngle = 15.0
+		#Adaptive crosshair active-use items.
+		adaptiveUseItems = []
+		#Maximum adjustable X offset.
+		maxOffsetX = 3.0
+		#Local left/right shoulder offset.
+		offsetX = -0.75
+		#Passenger Z offset multiplier.
+		passengerZMultiplier = 1.0
+		#Shoulder distance; positive is behind the player.
+		offsetZ = 3.0
+		#Local vertical shoulder offset.
+		offsetY = 0.0
+		#Fade the local player when the shoulder camera intersects the body.
+		playerTransparency = true
+		#Offset change per adjustment step.
+		cameraStepSize = 0.025
+		#Sprint Z offset multiplier.
+		sprintZMultiplier = 1.0
+		#Hide player when camera looks above the body.
+		hidePlayerWhenLookingUp = true
+		#Adaptive held item properties.
+		adaptiveHoldProperties = ["minecraft:charged"]
+		#Remove Z offset limits.
+		unlimitedOffsetZ = false
+		#Remove Y offset limits.
+		unlimitedOffsetY = false
+		#camera, player, dual, or off projected crosshair routing.
+		crosshairMode = "camera"
+		#Remove X offset limits.
+		unlimitedOffsetX = false
+		#Adaptive crosshair ray distance.
+		customRaytraceDistance = 400.0
+		#Adapt offsets when space is constrained.
+		dynamicallyAdjustOffsets = true
+		#Adaptive active-use properties.
+		adaptiveUseProperties = ["minecraft:pull", "minecraft:throwing"]
+		#Use custom adaptive ray distance.
+		useCustomRaytraceDistance = true
+		#Center shoulder view while climbing.
+		centerWhenClimbing = true
+		#Passenger Y offset multiplier.
+		passengerYMultiplier = 1.0
+		#Head clearance multiplier.
+		keepCameraOutOfHeadMultiplier = 0.75
+		#Adaptive crosshair held items.
+		adaptiveHoldItems = ["minecraft:snowball", "minecraft:egg", "minecraft:experience_bottle", "minecraft:ender_pearl", "minecraft:splash_potion", "minecraft:fishing_rod", "minecraft:lingering_potion"]
+		#Minimum adjustable Z offset.
+		minOffsetZ = -3.0
+		#Sprint X offset multiplier.
+		sprintXMultiplier = 1.0
+		#Minimum adjustable Y offset.
+		minOffsetY = -1.0
+		#Clamp the shoulder camera against blocks.
+		collision = true
+		#Center horizontal shoulder offset close to straight down; zero disables.
+		centerWhenLookingDownDegrees = 15.0
+		#Sprint Y offset multiplier.
+		sprintYMultiplier = 1.0
+		#Minimum adjustable X offset.
+		minOffsetX = -3.0
+		#Passenger X offset multiplier.
+		passengerXMultiplier = 1.0
+
+		[camera.shoulder.visibility]
+			#Third-person-back crosshair visibility rule.
+			thirdPersonBack = "never"
+			#Third-person-front crosshair visibility rule.
+			thirdPersonFront = "never"
+			#Shoulder crosshair visibility rule.
+			shoulder = "always"
+			#First-person crosshair visibility rule.
+			firstPerson = "always"
+
+	[camera.drone]
+		#Clamp detached camera movement against blocks.
+		collision = true
+		#Frame-rate independent response for drone translation inertia.
+		translationResponse = 10.0
+		#Drone camera radians per mouse unit.
+		lookSensitivity = 0.0025
+		#Allow interaction from the camera origin; disabled by default.
+		allowCameraInteraction = false
+		#Drone roll speed for CAMERA_ROLL input.
+		rollSpeedDegrees = 180.0
+		#Drone translation speed in blocks per second.
+		speed = 12.0
+
+[cjkTypography]
+	#CJK paragraph engine: tiqian (experimental, Simplified Chinese) or legacy.
+	engine = "tiqian"
+
+[languageScreen]
+	#Language codes pinned to the top of the language selection screen.
+	favorites = ["el_gr", "cs_cz"]
+
+[embeddedContent]
+	#Optional LaTeX text font family; empty follows NFR primary and fallback families.
+	latexFontFamily = ""
+	#Maximum number of rasterized LaTeX/SVG entries kept by the LRU cache (16-1024).
+	rasterCacheEntries = 192
+	#Enable all JSVG-supported static features and embedded resources; scripts remain disabled.
+	fullSvg = false
+	#Align LaTeX inline content to the active FontRenderer line height.
+	latexMatchLineHeight = true
+	#Render explicit local, resource-pack and external SVG tokens.
+	svg = false
+	#Show tooltip layout bounds while the F3 debug overlay is visible.
+	tooltipLayoutDebug = false
+	#Render bounded single-line Markdown through the standard text pipeline.
+	markdown = false
+	#Maximum decoded texture pixels kept by the raster cache (4-128 megapixels).
+	rasterCacheMegapixels = 24.0
+	#LaTeX raster oversampling factor (1-8).
+	latexOversample = 2.0
+	#Render $...$ and $$...$$ formulas through JLaTeXMath.
+	latex = false
+
+[zoom]
+	#Zoom mouse adjustment (-100 decreases, 0 preserves, 100 increases).
+	mouseSensitivityAdjustmentPercent = 0
+	#Animate FOV changes when entering and leaving zoom.
+	smoothTransition = true
+	#FOV magnification while the zoom key is held (2-8).
+	magnification = 6.0
+	#Temporarily enable smooth camera while zooming.
+	smoothCamera = true
+	#Zoom transition duration in milliseconds (40-1000).
+	transitionDurationMillis = 200
+	#Enable the hold-to-zoom key binding.
+	enabled = true
+
+[flightRoll]
+	#Yaw sensitivity for FlightControllerInputEvent providers.
+	controllerYawSensitivity = 0.4000000059604645
+	#Barrel-roll animation duration.
+	barrelDurationTicks = 14
+	#Enable the remappable left/right keyboard yaw bindings.
+	keyboardYaw = false
+	#Horizontal roll sensitivity.
+	rollSensitivity = 1.0
+	#Invert pitch input.
+	invertPitch = false
+	#Pitch sensitivity for FlightControllerInputEvent providers.
+	controllerPitchSensitivity = 1.0
+	#Enable the left/right barrel-roll keys.
+	barrelRolls = true
+	#Use mouse displacement as a persistent virtual flight stick.
+	momentumMouse = true
+	#Invert roll input.
+	invertRoll = false
+	#Keyboard yaw sensitivity for the left/right yaw bindings.
+	yawSensitivity = 0.4000000059604645
+	#Maximum momentum-mode roll speed in degrees per second.
+	maximumRollSpeed = 180.0
+	#Vertical pitch sensitivity.
+	pitchSensitivity = 1.0
+	#Roll sensitivity for FlightControllerInputEvent providers.
+	controllerRollSensitivity = 1.0
+	#Enable continuous three-axis elytra control.
+	enabled = false
+	#Automatically coordinate turns from the current roll attitude.
+	banking = false
+	#Invert yaw input.
+	invertYaw = false
+	#Virtual flight-stick deadzone percentage.
+	momentumDeadzonePercent = 5
+	#Keep flight-roll control active while the player is in water.
+	allowInWater = false
+	#Render roll values synchronized by the UIE server companion.
+	remotePlayerRoll = true
+	#Map the forward/back movement keys (W/S) to the pitch axis while flying.
+	wsPitch = false
+
+	[flightRoll.hud]
+		#Hide the first-person hand while the flight HUD is visible.
+		hideFirstPersonHand = false
+		#Hide the experience bar while the flight HUD is visible.
+		hideExperience = false
+		#Hide health, armor, food, air, mount health, and jump bars while flying.
+		hidePlayerStatus = false
+		#Hide chat while the flight HUD is visible.
+		hideChat = false
+		#FEET, METERS, or BLOCKS.
+		altitudeUnit = "FEET"
+		#Hide the vanilla hotbar while the flight HUD is visible.
+		hideHotbar = false
+		#Hide subtitles while the flight HUD is visible.
+		hideSubtitles = false
+		#Hide vanilla overlay text while the flight HUD is visible.
+		hideText = false
+		#Hide potion-effect icons while the flight HUD is visible.
+		hidePotionIcons = false
+		#Show the Arc3D flight HUD while gliding.
+		enabled = true
+		#Show momentum/controller input position.
+		inputIndicator = true
+		#Show the artificial horizon.
+		horizon = true
+		#Hide the player list while the flight HUD is visible.
+		hidePlayerList = false
+		#KNOTS, KPH, MPS, or BPS.
+		speedUnit = "KNOTS"
+		#Flight HUD scale percentage.
+		scalePercent = 100
+		#Hide boss bars while the flight HUD is visible.
+		hideBossBars = false
+		#FPM, MPS, or BPS.
+		verticalSpeedUnit = "FPM"
+		#Built-in or user-authored JSON flight HUD theme id.
+		theme = "airbus-a350"
+
+		[flightRoll.hud.mask]
+			#Flight HUD mask RGB color.
+			color = "#FF808080"
+			#Flight HUD mask opacity percentage.
+			opacityPercent = 15
+			#Draw a configurable translucent mask behind the flight HUD.
+			enabled = false
+
+[quality]
+	#Curve segments per rounded corner (3-32).
+	cornerSegments = 12
+	#Number of continuous shadow gradient rings (2-32).
+	shadowSteps = 12
+	#Outer edge coverage width in GUI pixels.
+	antialiasWidth = 0.55
+
+[layout]
+	#Left inset from the content bounds.
+	leftPadding = 5
+	#Vertical tooltip distance from the mouse cursor; positive values move it downward.
+	cursorOffsetY = 5
+	#Top inset from the visible content bounds.
+	topPadding = 5
+	#Right inset from the content bounds.
+	rightPadding = 5
+	#Legacy symmetric distance from the mouse cursor.
+	cursorOffset = 12
+	#Distance between text baselines.
+	lineHeight = 10
+	#Bottom inset from the visible content bounds.
+	bottomPadding = 5
+	#Space between the divider and body text.
+	dividerBottomMargin = 3
+	#Space between title text and the divider.
+	dividerTopMargin = 0
+	#Horizontal tooltip distance from the mouse cursor; negative values move it toward the cursor.
+	cursorOffsetX = 5
+	#Maximum text width; zero uses Forge/screen limits.
+	maxWidth = 0
+
+[input]
+	#Use the operating system text cursor over vanilla text fields.
+	iBeamCursor = true
+
+[crosshair]
+	#Use Minecraft's contrast/invert blending for the main shape.
+	adaptiveColor = false
+	#Custom crosshair ARGB color.
+	color = "#FFFFFFFF"
+	#Line thickness in pixels.
+	thickness = 4
+	#Use the vanilla 3D debug crosshair while F3 is visible.
+	keepDebugCrosshair = false
+	#Legacy arm length; used as the initial width and height.
+	armLength = 5
+	#Horizontal screen offset in scaled pixels.
+	offsetX = 0
+	#Custom crosshair scale percentage.
+	scalePercent = 100
+	#Vertical screen offset in scaled pixels.
+	offsetY = 0
+	#Cancel the CROSSHAIRS event during flight; this may hide crosshairs or HUD elements from other mods.
+	cancelEventDuringFlight = false
+	#Center gap in pixels at 100% scale.
+	gap = 2
+	#Cancel the CROSSHAIRS event on the ground; this may hide crosshairs or HUD elements from other mods.
+	cancelEventOnGround = false
+	#Allow themes using HIDE_VANILLA to suppress Minecraft's vanilla/custom crosshair.
+	hideVanillaDuringFlightHud = true
+	#Vertical shape size in pixels.
+	height = 0
+	#Enable UIE's custom crosshair renderer.
+	customEnabled = false
+	#Allow item-specific mod crosshairs such as TiC's to take priority; UIE remains the fallback.
+	preferModCrosshair = true
+	#Clockwise rotation in degrees.
+	rotation = 0
+	#Cancel Forge's CROSSHAIRS layer too; this can also hide mod crosshairs.
+	hideForgeLayerDuringFlightHud = false
+	#Horizontal shape size in pixels.
+	width = 0
+	#vanilla, vanilla_plus, cross, dot, circle, square, triangle, arrow, debug, drawn, or chevron
+	style = "square"
+
+	[crosshair.indicator]
+		#Show remaining durability when it reaches ten or less.
+		toolDamage = true
+		#Show the selected bow ammunition and count.
+		projectiles = true
+
+		[crosshair.indicator.blockInteraction]
+			#Show a block-interaction marker in Free Look.
+			freeLook = false
+			#Show a block-interaction marker in Cursor Look.
+			cursorLook = true
+			#Show a block-interaction marker in ordinary third person.
+			thirdPerson = false
+			#Show a block-interaction marker in Shoulder view.
+			shoulder = false
+			#Show a block-interaction marker in Drone view.
+			drone = false
+			#Show a block-interaction marker in first person.
+			firstPerson = false
+
+	[crosshair.dot]
+		#Center-dot ARGB color.
+		color = "#FF000000"
+		#Draw a center dot in addition to the selected style.
+		enabled = false
+
+	[crosshair.highlight]
+		#Color the crosshair when targeting hostile mobs.
+		hostiles = true
+		#Color the crosshair when targeting players.
+		players = true
+		#Hostile target ARGB color.
+		hostileColor = "#FFDC2828"
+		#Passive target ARGB color.
+		passiveColor = "#FF28E628"
+		#Player target ARGB color.
+		playerColor = "#FF3C3CF0"
+		#Color the crosshair when targeting passive mobs.
+		passives = true
+
+	[crosshair.outline]
+		#Outline ARGB color.
+		color = "#FF000000"
+		#Draw a contrasting outline around supported shapes.
+		enabled = false
+
+	[crosshair.dynamic]
+		#Expand the gap while the attack cooldown recovers.
+		attack = false
+		#Contract the gap as a bow is drawn.
+		bow = true
+
+	[crosshair.drawn]
+		#Semicolon-separated x,y coordinates for the drawn style.
+		pixels = "2,2;2,3;2,4;2,5;2,6;3,2;3,6;4,2;4,6;5,2;5,6;6,2;6,3;6,4;6,5;6,6"
+		#Editable drawn-crosshair canvas size.
+		size = 9
+
+	[crosshair.visible]
+		#Show while holding a throwable item.
+		holdingThrowable = true
+		#Master visibility for the custom crosshair.
+		default = true
+		#Show while the F3 debug HUD is visible.
+		debug = true
+		#Show while holding a bow.
+		holdingRanged = true
+		#Show while using a backported spyglass/telescope or UIE's C-key zoom.
+		usingSpyglass = false
+		#Show in spectator mode.
+		spectator = true
+		#Show in ordinary third-person views; Shoulder Surfing is treated separately.
+		thirdPerson = false
+		#Keep the crosshair when the vanilla HUD is hidden, where supported by Forge.
+		hiddenGui = true
+
+	[crosshair.rainbow]
+		#Animate the main color through a rainbow.
+		enabled = true
+		#Rainbow animation speed from 0 to 1000.
+		speed = 500
+
+	[crosshair.itemCooldown]
+		#Item cooldown ring ARGB color.
+		color = "#50FFFFFF"
+		#Draw cooldown rings for pearls and chorus fruit.
+		enabled = true
+
+	[crosshair.compat]
+		#Additional exact crossbow item IDs, separated by commas; bundled TOML defaults remain active.
+		crossbowItems = ""
+		#Additional exact non-charging ranged weapon IDs, separated by commas; bundled TOML defaults remain active.
+		rangedItems = ""
+		#Additional exact trident item IDs, separated by commas; bundled TOML defaults remain active.
+		tridentItems = ""
+		#Additional exact spyglass item IDs, separated by commas; bundled TOML defaults remain active.
+		spyglassItems = ""
+
+[effects]
+	#Apply the dark overlay to chat screens.
+	gradientChat = true
+	#Integer Gaussian blur radius (1-16).
+	blurRadius = 5
+	#Draw a four-corner color gradient over the blurred world.
+	gradient = true
+	#Apply the dark overlay to inventory and container screens.
+	gradientContainers = true
+	#Fade-in and fade-out duration in milliseconds (0-1000).
+	fadeDurationMillis = 300
+	#Use Minecraft's two-pass Gaussian post shader while a screen is open.
+	blur = true
+	#Apply blur to inventory and container screens.
+	blurContainers = true
+	#Replace the in-world GUI background with configurable effects.
+	enabled = false
+	#Four ARGB colors: UL, UR, LR, LL.
+	gradientColors = ["#70000000", "#70000000", "#90000000", "#90000000"]
+	#Apply blur to menu screens.
+	blurMenus = true
+	#Fade the background overlay in and out at screen-session boundaries.
+	fade = true
+	#Animate transitions for menu screens.
+	fadeMenus = true
+	#Animate transitions for inventory and container screens.
+	fadeContainers = true
+	#Apply the dark overlay to menu screens.
+	gradientMenus = true
+	#Animate transitions for chat screens.
+	fadeChat = true
+	#Apply blur to chat screens.
+	blurChat = true
+
+[chat]
+	#Server avatar: rack, tower, storage, narrow.
+	serverAvatar = "rack"
+	#Enable the embedded TabbyChat channel and filter interface.
+	tabbedChat = false
+	#Command template used by the private-message action.
+	privateMessageCommand = "/msg {player}"
+	#Increase vanilla's 100-message chat limit.
+	extendedHistory = false
+	#Completion engine for integrated chat: uie or pregenerator. Missing adapters fall back to UIE.
+	commandCompletionEngine = "cleanroom"
+	#Maximum received and sent messages retained (100-32767).
+	maxMessages = 16384
+	#Persist received chat components with formatting and events.
+	persistReceived = false
+	#Master switch for integrated chat enhancements.
+	enabled = false
+	#Persist sent-message command history.
+	persistSent = false
+	#Search and filter the current chat history with Ctrl+F.
+	search = false
+	#Show only the first avatar in consecutive server messages.
+	serverHeadGroupFirst = false
+	#Display cached player heads next to chat messages.
+	playerHeads = false
+	#Draw a one-pixel shadow behind chat heads.
+	playerHeadShadow = false
+	#Show the private command as a removable fixed block in TabbyChat PM inputs.
+	privateCommandBlock = false
+	#Include Minecraft formatting codes in copied text.
+	copyFormattingCodes = false
+	#Write copied formatting codes with & instead of section signs.
+	copyAmpersandFormatting = false
+	#Display item icons beside SHOW_ITEM chat components.
+	itemIcons = false
+	#Show only the first avatar in consecutive messages from the same player.
+	playerHeadGroupFirst = false
+	#Write restored historical messages to chat logs. Disabled by default to avoid replay-like log entries.
+	logRestoredHistory = false
+	#Show command completions in Salutation and embedded TabbyChat inputs.
+	commandCompletion = true
+	#Display server message avatars independently of player heads.
+	serverHeads = false
+	#Copy chat text by dragging over it while chat is open.
+	copySelection = false
+	#Restore chat for the same world or server across reconnects and game restarts.
+	persistence = false
+	#Independent suggestion display: uie, pregenerator, or hidden. Hidden retains Tab completion.
+	commandCompletionDisplay = "cleanroom"
+
+	[chat.sources]
+		#Regex overriding messages to the player source.
+		playerPattern = ""
+		#Regex overriding messages to the server source.
+		serverPattern = ""
+		#Regex overriding messages to the private source.
+		privatePattern = ""
+		#Classify messages as player, server or private messages.
+		enabled = false
+
+	[chat.tabs]
+		#Comma-separated channel names pinned to the front of the tab tray, in priority order.
+		pinned = ""
+		#Arrange chat tabs vertically on the left edge, Edge-browser style.
+		vertical = false
+
+	[chat.block]
+		#Hide all messages classified as server messages.
+		server = false
+		#Hide all messages classified as private messages.
+		private = false
+		#Comma-separated player names whose messages should be hidden.
+		players = ""
+		#Regex matching messages that should be hidden.
+		pattern = ""
+		#Hide all messages classified as player messages.
+		allPlayers = false
+
+	[chat.animation]
+		#Input entrance distance in GUI pixels.
+		inputDistance = 8.0
+		#Animate the chat input when opening chat.
+		input = true
+		#Input entrance easing.
+		inputEasing = "back"
+		#Message entrance duration in milliseconds.
+		messageDuration = 150
+		#Message entrance easing.
+		messageEasing = "sine"
+		#Animate newly received messages.
+		messages = true
+		#Message entrance distance in GUI pixels.
+		messageDistance = 7.0
+		#Input entrance duration in milliseconds.
+		inputDuration = 170
+
+	[chat.input]
+		#Reveal recognized formatting source while the caret edits it.
+		sourcePreview = false
+		#Allow the section sign in vanilla, TabbyChat and Salutation chat inputs.
+		allowSectionSign = false
+
+	[chat.keepOpen]
+		#Keep the chat screen open after sending from the server-source channel.
+		server = false
+		#Keep the chat screen open after sending from private-message channels.
+		private = false
+		#Keep the chat screen open after sending from the public channel.
+		public = false
+		#Keep the chat screen open after sending from custom channels.
+		custom = false
+		#Keep the chat screen open after sending from the player-source channel.
+		player = false
+
+	[chat.hud]
+		#Close the current chat screen immediately after detaching it to the HUD.
+		closeOnDetach = false
+		#Keep the expanded TabbyChat window visible in the HUD.
+		persistent = false
+
+	[chat.mentions]
+		#Complete @player tokens from the online player list.
+		completion = true
+		#Play a sound when the local player is mentioned.
+		notification = false
+		#Mention notification sound event.
+		sound = "minecraft:entity.experience_orb.pickup"
+
+	[chat.style]
+		#Chat border ARGB color.
+		border = "#80484848"
+		#Input area background ARGB color.
+		inputBackground = "#B0000000"
+		#Chat scrollbar ARGB color.
+		scrollbar = "#C0A0A0A0"
+		#Inactive channel tab ARGB color.
+		tabBackground = "#90101010"
+		#Unread channel tab ARGB color.
+		unreadTab = "#C03A3420"
+		#Replace TabbyChat's fixed texture with configurable colors.
+		enabled = true
+		#Channel tray background ARGB color.
+		trayBackground = "#A0000000"
+		#Hovered channel tab ARGB color.
+		hoveredTab = "#B0383838"
+		#Additional style opacity multiplier (10-100).
+		opacityPercent = 100
+		#Main chat background ARGB color.
+		background = "#98000000"
+		#Panel border width in pixels (0-8).
+		borderWidth = 1
+		#Chat and input text ARGB color.
+		text = "#FFFFFFFF"
+		#Mentioned channel tab ARGB color.
+		pingedTab = "#C0502028"
+		#Active channel tab ARGB color.
+		activeTab = "#C0282828"
+
+	[chat.salutation]
+		#Keep vanilla GuiChat instead of Salutation's original chat screen when TabbyChat is disabled.
+		disableOverride = false
+		#Use server-side Salutation translations even when UIE is installed.
+		forceServerTranslations = false
+
+		[chat.tabby.layout]
+			#Chat visibility mode.
+			visibility = "NORMAL"
+			#Chat fade time in ticks.
+			fadeTime = 200
+			#Unfocused chat height ratio.
+			unfocusedHeight = 0.5
+			#Chat panel X position; vanilla default is 2.
+			x = 0
+			#Chat panel width; vanilla default is 320.
+			width = 300
+			#Chat panel Y position; -1 follows vanilla bottom anchoring.
+			y = 191
+			#Hide the active channel tag.
+			hideTag = false
+			#Keep chat open after sending.
+			keepChatOpen = false
+			#Chat panel height.
+			height = 160
+
+			[chat.tabby.layout.memory]
+				#width:height:guiScale:chatScale1000:x:y:chatWidth:chatHeight
+				profiles = []
+				#Remember chat position and size per display resolution, GUI scale and chat scale.
+				enabled = false
+
+		[chat.tabby.general]
+			#Split logs by channel.
+			splitLog = false
+			#Timestamp format.
+			timestampStyle = "MILITARYSECONDS"
+			#Anti-spam comparison tolerance.
+			antiSpamPrejudice = 0.0
+			#Enable spelling assistance.
+			spelling = false
+			#Write chat logs.
+			logChat = false
+			#Timestamp color.
+			timestampColor = "WHITE"
+			#Collapse duplicate messages.
+			antiSpam = false
+			#Prefix chat with timestamps.
+			timestampChat = false
+			#Flash tabs with unread messages.
+			unreadFlashing = false
+
+			[chat.tabby.servers.singleplayer]
+				channels = "{\"value\":{\"crafttweaker\":{\"name\":\"crafttweaker\",\"isPm\":false,\"alias\":\"crafttweaker\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"__uie_source_private\":{\"name\":\"__uie_source_private\",\"isPm\":false,\"alias\":\"私聊\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"__uie_source_server\":{\"name\":\"__uie_source_server\",\"isPm\":false,\"alias\":\"服务器\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"__uie_source_player\":{\"name\":\"__uie_source_player\",\"isPm\":false,\"alias\":\"玩家\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"MMT\":{\"name\":\"MMT\",\"isPm\":false,\"alias\":\"MMT\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"AromaBackup\":{\"name\":\"AromaBackup\",\"isPm\":false,\"alias\":\"AromaBackup\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"✳\":{\"name\":\"✳\",\"isPm\":false,\"alias\":\"✳\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"调试\":{\"name\":\"调试\",\"isPm\":false,\"alias\":\"调试\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"},\"死亡次数统计\":{\"name\":\"死亡次数统计\",\"isPm\":false,\"alias\":\"死亡次数统计\",\"prefix\":\"\",\"prefixHidden\":false,\"command\":\"\"}}}"
+				useDefaultTab = true
+				messagePattern = "WHISPERS"
+				channelCommand = ""
+				channelsEnabled = true
+				ignoredChannels = []
+				filters = "{\"value\":[]}"
+				pmEnabled = true
+				defaultChannel = ""
+				channelPattern = "BRACKETS"
+				messageCommand = ""
+				privateMessages = "{\"value\":{}}"
+
+	[compat.shoulderSurfing]
+		#Shoulder Surfing crosshair mode: patched, adaptive, static, dual, or off.
+		crosshairMode = "patched"

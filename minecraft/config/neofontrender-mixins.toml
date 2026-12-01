@@ -37,3 +37,187 @@
 	MixinGuiUtilRenderComponents = true
 	# neofontrender.mixin.MixinGuiIngameForgeDebugText
 	MixinGuiIngameForgeDebugText = true
+	# neofontrender.addons.mixin.MixinMinecraftDroneInputGate
+	MixinMinecraftDroneInputGate = true
+	# neofontrender.addons.mixin.MixinMinecraftPerspectiveCycle
+	MixinMinecraftPerspectiveCycle = true
+	# neofontrender.addons.mixin.MixinMinecraftResourceReloadProgress
+	MixinMinecraftResourceReloadProgress = true
+	# neofontrender.addons.mixin.MixinMinecraftWorldLoadingSnapshot
+	MixinMinecraftWorldLoadingSnapshot = true
+	# neofontrender.addons.mixin.AccessorGuiScreenNavigation
+	AccessorGuiScreenNavigation = true
+	# neofontrender.addons.mixin.MixinGuiScreenBackground
+	MixinGuiScreenBackground = true
+	# neofontrender.addons.mixin.MixinGuiScreenSyntheticMouseInput
+	MixinGuiScreenSyntheticMouseInput = true
+	# neofontrender.addons.mixin.MixinGuiScreenPlayerLinks
+	MixinGuiScreenPlayerLinks = true
+	# neofontrender.addons.mixin.MixinGuiMainMenuContinueGame
+	MixinGuiMainMenuContinueGame = true
+	# neofontrender.addons.mixin.AccessorGuiChatFeatures
+	AccessorGuiChatFeatures = true
+	# neofontrender.addons.mixin.MixinGuiChatAnimation
+	MixinGuiChatAnimation = true
+	# neofontrender.addons.mixin.MixinGuiChatCommandCompletion
+	MixinGuiChatCommandCompletion = true
+	# neofontrender.addons.mixin.tabbychat.MixinGuiChat
+	MixinGuiChat = true
+	# neofontrender.addons.mixin.MixinEntityCameraRayTrace
+	MixinEntityCameraRayTrace = true
+	# neofontrender.addons.mixin.AccessorGuiContainer
+	AccessorGuiContainer = true
+	# neofontrender.addons.mixin.MixinGuiContainerSlotHover
+	MixinGuiContainerSlotHover = true
+	# neofontrender.addons.mixin.AccessorMovementInputState
+	AccessorMovementInputState = true
+	# neofontrender.addons.mixin.MixinMovementInputFromOptionsDroneGate
+	MixinMovementInputFromOptionsDroneGate = true
+	# neofontrender.addons.mixin.InvokerGuiIngameCrosshair
+	InvokerGuiIngameCrosshair = true
+	# neofontrender.addons.mixin.tabbychat.IGuiIngame
+	IGuiIngame = true
+	# neofontrender.addons.mixin.MixinGuiIngameForgeCrosshair
+	MixinGuiIngameForgeCrosshair = true
+	# neofontrender.addons.mixin.MixinMinecraftServerSpawnProgress
+	MixinMinecraftServerSpawnProgress = true
+	# neofontrender.addons.mixin.MixinMinecraftServerSpawnProgressChunk
+	MixinMinecraftServerSpawnProgressChunk = true
+	# neofontrender.addons.mixin.MixinItemCameraRayTrace
+	MixinItemCameraRayTrace = true
+	# neofontrender.addons.mixin.MixinItemBoatCameraRayTrace
+	MixinItemBoatCameraRayTrace = false
+	# neofontrender.addons.mixin.InvokerEntityArmorStandPreview
+	InvokerEntityArmorStandPreview = true
+	# neofontrender.addons.mixin.MixinWorldInfoCreateGameRules
+	MixinWorldInfoCreateGameRules = true
+	# neofontrender.addons.mixin.MixinForgeGuiNotificationModern
+	MixinForgeGuiNotificationModern = true
+	# neofontrender.addons.mixin.MixinForgeGuiConfirmationModern
+	MixinForgeGuiConfirmationModern = true
+	# neofontrender.addons.mixin.MixinProgressManagerResourceReload
+	MixinProgressManagerResourceReload = true
+	# neofontrender.addons.mixin.MixinLocaleAddonTranslations
+	MixinLocaleAddonTranslations = true
+	# neofontrender.addons.mixin.MixinProgressBarResourceReload
+	MixinProgressBarResourceReload = true
+	# neofontrender.addons.mixin.MixinGuiButtonCreateWorldStyle
+	MixinGuiButtonCreateWorldStyle = true
+	# neofontrender.addons.mixin.MixinGuiButtonCursor
+	MixinGuiButtonCursor = true
+	# neofontrender.addons.mixin.MixinGuiButtonHover
+	MixinGuiButtonHover = true
+	# neofontrender.addons.mixin.MixinRenderGlobalBlockOutlines
+	MixinRenderGlobalBlockOutlines = true
+	# neofontrender.addons.mixin.AccessorEntityRendererCameraDistance
+	AccessorEntityRendererCameraDistance = true
+	# neofontrender.addons.mixin.MixinEntityRendererScreenEffects
+	MixinEntityRendererScreenEffects = true
+	# neofontrender.addons.mixin.MixinEntityRendererMouseInputEvent
+	MixinEntityRendererMouseInputEvent = true
+	# neofontrender.addons.mixin.MixinEntityRendererUiNavigationPointer
+	MixinEntityRendererUiNavigationPointer = true
+	# neofontrender.addons.mixin.MixinEntityRendererCameraPresentation
+	MixinEntityRendererCameraPresentation = true
+	# neofontrender.addons.mixin.MixinEntityRendererZoomMouse
+	MixinEntityRendererZoomMouse = true
+	# neofontrender.addons.mixin.MixinGlStateManagerCameraTransparency
+	MixinGlStateManagerCameraTransparency = true
+	# neofontrender.addons.mixin.MixinRenderLivingBaseCameraViewIdentity
+	MixinRenderLivingBaseCameraViewIdentity = true
+	# neofontrender.addons.mixin.MixinServerChatCharacters
+	MixinServerChatCharacters = true
+	# neofontrender.addons.mixin.MixinNetworkManagerChatCharacters
+	MixinNetworkManagerChatCharacters = true
+	# neofontrender.addons.mixin.AccessorAudioChannels
+	AccessorAudioChannels = true
+	# neofontrender.addons.mixin.MixinRenderPlayerFlightRoll
+	MixinRenderPlayerFlightRoll = true
+	# neofontrender.addons.mixin.MixinRenderPlayerCameraTransparency
+	MixinRenderPlayerCameraTransparency = true
+	# neofontrender.addons.mixin.MixinTextAnimatorGameRules
+	MixinTextAnimatorGameRules = true
+	# neofontrender.addons.mixin.MixinCommandHandlerCompletionProviders
+	MixinCommandHandlerCompletionProviders = true
+	# neofontrender.addons.mixin.MixinTextureManagerResourceReloadPulse
+	MixinTextureManagerResourceReloadPulse = true
+	# neofontrender.addons.mixin.MixinLoadingScreenRenderer
+	MixinLoadingScreenRenderer = true
+	# neofontrender.addons.mixin.MixinLoadingScreenRendererTips
+	MixinLoadingScreenRendererTips = true
+	# neofontrender.addons.mixin.MixinMusicTickerControl
+	MixinMusicTickerControl = true
+	# neofontrender.addons.mixin.MixinContainerRepairTextAnimator
+	MixinContainerRepairTextAnimator = true
+	# neofontrender.addons.mixin.AccessorGuiSlotNavigation
+	AccessorGuiSlotNavigation = true
+	# neofontrender.addons.mixin.MixinGuiSlotSmoothScroll
+	MixinGuiSlotSmoothScroll = true
+	# neofontrender.addons.mixin.MixinGuiSlotLanguageFavorites
+	MixinGuiSlotLanguageFavorites = true
+	# neofontrender.addons.mixin.MixinGuiContainerCreativeSmoothScroll
+	MixinGuiContainerCreativeSmoothScroll = true
+	# neofontrender.addons.mixin.AccessorGuiTextFieldNavigation
+	AccessorGuiTextFieldNavigation = true
+	# neofontrender.addons.mixin.MixinGuiTextFieldChatCharacters
+	MixinGuiTextFieldChatCharacters = true
+	# neofontrender.addons.mixin.MixinGuiTextFieldCursor
+	MixinGuiTextFieldCursor = true
+	# neofontrender.addons.mixin.AccessorGuiNewChatFeatures
+	AccessorGuiNewChatFeatures = true
+	# neofontrender.addons.mixin.InvokerGuiNewChatHistory
+	InvokerGuiNewChatHistory = true
+	# neofontrender.addons.mixin.MixinGuiNewChatSmoothScroll
+	MixinGuiNewChatSmoothScroll = true
+	# neofontrender.addons.mixin.MixinGuiNewChatFeatures
+	MixinGuiNewChatFeatures = true
+	# neofontrender.addons.mixin.MixinGuiNewChatHistory
+	MixinGuiNewChatHistory = true
+	# neofontrender.addons.mixin.MixinChatLineMetadata
+	MixinChatLineMetadata = true
+	# neofontrender.addons.mixin.GuiCreateWorldAccessor
+	GuiCreateWorldAccessor = true
+	# neofontrender.addons.mixin.MixinGuiCreateWorldModularBridge
+	MixinGuiCreateWorldModularBridge = true
+	# neofontrender.addons.mixin.MixinGuiButtonExtHover
+	MixinGuiButtonExtHover = true
+	# neofontrender.addons.mixin.MixinGuiOptionsWorldOptions
+	MixinGuiOptionsWorldOptions = true
+	# neofontrender.addons.mixin.AccessorChunkProviderClient
+	AccessorChunkProviderClient = true
+	# neofontrender.addons.mixin.MixinCustomGuiButtonNavigationCapture
+	MixinCustomGuiButtonNavigationCapture = true
+	# neofontrender.addons.mixin.AccessorShaderGroup
+	AccessorShaderGroup = true
+	# neofontrender.addons.mixin.MixinGuiLanguageSearch
+	MixinGuiLanguageSearch = true
+	# neofontrender.addons.mixin.MixinGuiListExtendedNavigationCapture
+	MixinGuiListExtendedNavigationCapture = true
+	# neofontrender.addons.mixin.MixinGuiScreenBookCjkTypography
+	MixinGuiScreenBookCjkTypography = true
+	# neofontrender.addons.mixin.AccessorGuiScrollingListNavigation
+	AccessorGuiScrollingListNavigation = true
+	# neofontrender.addons.mixin.MixinForgeGuiScrollingListSmoothScroll
+	MixinForgeGuiScrollingListSmoothScroll = true
+	# neofontrender.addons.mixin.AccessorGuiOptionSliderNavigation
+	AccessorGuiOptionSliderNavigation = true
+	# neofontrender.addons.mixin.AccessorGuiKeyBindingEntryNavigation
+	AccessorGuiKeyBindingEntryNavigation = true
+	# neofontrender.addons.mixin.MixinCommandMessageSelfTarget
+	MixinCommandMessageSelfTarget = true
+	# neofontrender.addons.mixin.MixinCommandMessageRecord
+	MixinCommandMessageRecord = true
+	# neofontrender.addons.mixin.MixinViewFrustumLoadingProgress
+	MixinViewFrustumLoadingProgress = true
+	# neofontrender.addons.mixin.MixinForgeGuiUtilsButtonAlpha
+	MixinForgeGuiUtilsButtonAlpha = true
+	# neofontrender.addons.mixin.MixinGuiScreenResourcePacksProgress
+	MixinGuiScreenResourcePacksProgress = true
+	# neofontrender.addons.mixin.MixinModularTextFieldCursor
+	MixinModularTextFieldCursor = true
+	# neofontrender.addons.mixin.MixinModularItemSlotHover
+	MixinModularItemSlotHover = true
+	# neofontrender.addons.mixin.tabbychat.IChatTabCompleter
+	IChatTabCompleter = true
+	# neofontrender.addons.mixin.tabbychat.MixinChatTabCompleter
+	MixinChatTabCompleter = true
