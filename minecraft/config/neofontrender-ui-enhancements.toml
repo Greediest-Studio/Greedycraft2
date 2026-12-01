@@ -348,7 +348,7 @@
 
 	[tooltip.advanced]
 		#Show NBT information.
-		nbt = true
+		nbt = false
 		#Require Shift to reveal NBT contents.
 		nbtRequireShift = true
 		#Require Ctrl to expand advanced information.
@@ -400,7 +400,7 @@
 			#Tooltip text vertical baseline offset for the vanilla renderer.
 			offsetY = 0.0
 			#Tooltip text scale for the vanilla renderer.
-			textScale = 1.0
+			textScale = 0.9
 
 	[tooltip.zoomOverlay]
 		#Enlarged item side: auto, left or right.
