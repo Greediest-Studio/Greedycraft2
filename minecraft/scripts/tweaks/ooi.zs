@@ -113,5 +113,6 @@ ConversionItem.create(<additions:dreamic_control_circuit>).addMatchItem(<mekanis
 ConversionItem.create(<additions:finest_control_circuit>).addMatchItem(<mekanism_extras:supreme_control_circuit>).register();
 ConversionItem.create(<additions:immortal_control_circuit>).addMatchItem(<mekanism_extras:cosmic_control_circuit>).register();
 ConversionItem.create(<additions:novachrome_control_circuit>).addMatchItem(<mekanism_extras:infinite_control_circuit>).register();
+ConversionItem.create(<additions:gallium_ore>).addMatchItem(<ore:oreGallium>).register();
 
 // 流体请去config\ooi\ooi_fluid.json中写！！！ 你也不想再出现水变碳化硅吧！
