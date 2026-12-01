@@ -1,5 +1,6 @@
 {
     "name": "§2游戏阶段图鉴",
+    "sortnum": 1,
     "icon": "additions:blueprint",
     "category": "patchouli:list_category",
     "pages": [
@@ -63,6 +64,5 @@
             "type": "text",
             "text": "$(li)$(c)shuriken_blueprint$()：蓝图[回旋镖]$(br)使用$(6)回旋镖蓝图$()获得，可以制作并使用$(6)匠魂回旋镖$()"
         }
-    ],
-    "sortnum": 2
+    ]
 }

@@ -1,5 +1,6 @@
 {
     "name": "§2天地宝晶",
+    "sortnum": 2,
     "icon": "biomesoplenty:terrestrial_artifact",
     "category": "patchouli:ore_category",
     "priority": true,
@@ -49,6 +50,5 @@
             "item": "biomesoplenty:gem_ore:7",
             "text": "生成在$(2)主世界$()($(c)overworld$())$(5)森林类$()生物群系"
         }
-    ],
-    "sortnum": 2
+    ]
 }

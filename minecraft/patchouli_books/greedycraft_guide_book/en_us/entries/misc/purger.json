@@ -1,5 +1,6 @@
 {
     "name": "清理掉落物",
+    "sortnum": 7,
     "icon": "additions:item_purger",
     "category": "patchouli:misc_category",
     "pages": [
@@ -11,6 +12,5 @@
             "type": "crafting",
             "recipe": "crafttweaker:auto_gen_11266081"
         }
-    ],
-    "sortnum": 8
+    ]
 }

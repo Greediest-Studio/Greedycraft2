@@ -81,10 +81,10 @@
                     ]
                 ],
                 "mapping": {
-                    "0": "abyssalcraft:stone:7",
+                    "0": "abyssalcraft:stone[type=monolithstone]",
                     "A": "abyssalcraft:statue",
-                    "B": "abyssalcraft:statue:2",
-                    "C": "abyssalcraft:statue:1"
+                    "B": "abyssalcraft:statue[type=hastur]",
+                    "C": "abyssalcraft:statue[type=azathoth]"
                 }
             }
         },

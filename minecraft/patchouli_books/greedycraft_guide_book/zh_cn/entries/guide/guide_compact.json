@@ -10,7 +10,7 @@
         },
         {
             "type": "multiblock",
-            "text": "星辉投影仪",
+            "text": "",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
@@ -114,7 +114,16 @@
                         "BBBBBBBBBBBBB"
                     ]
                 ]
-            }
+            },
+            "name": "星辉投影仪"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "text",
+            "text": ""
         }
     ],
     "sortnum": 6

@@ -1,5 +1,6 @@
 {
     "name": "§2能否开光影？",
+    "sortnum": 3,
     "icon": "minecraft:observer",
     "category": "patchouli:faq_category",
     "pages": [
@@ -7,6 +8,5 @@
             "type": "text",
             "text": "Q:$(br)$(2)能否开光影？$()$(br)A:$(br)目前我们$(3)不完全$()支持光影！$()$(br)你可以尝试开启光影，但请关闭实时阴影，否则会出现一点渲染bug。如果你出现了崩溃问题，请首先关闭光影！"
         }
-    ],
-    "sortnum": 3
+    ]
 }

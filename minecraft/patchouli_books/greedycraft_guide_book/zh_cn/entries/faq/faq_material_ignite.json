@@ -1,13 +1,18 @@
 {
     "name": "材料获取-炽星锭",
     "category": "patchouli:faq_category",
-    "icon": "minecraft:book",
+    "icon": "additions:ignite_ingot",
     "sortnum": 6,
     "pages": [
         {
             "type": "spotlight",
             "text": "消耗$(2)陨石$()×$(c)8$()、$(2)星辉锭$()×$(c)4$()，在$(2)熔融固态岩浆$()中通过$(l:guide/guide_fluidfix)$(b)世界内流体合成$()获得。$(br)更多配方详情请查阅JEI。$(br2)你也可以跳转$(l:ore/ore_balancite)守恒合金$()章节查看更多信息。$(m)两个炽星锭页面了，再在群里问我要生气了$()$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/)$(2)炽星锭$()\n",
             "item": "additions:ignite_ingot"
+        },
+        {
+            "type": "crafting",
+            "text": "作为$(2)守恒合金$()四原料中唯一有$(c)精华种子$()的金属，中后期推荐种植$(2)炽星种子$()以批量生产$(2)炽星锭$()。",
+            "recipe": "crafttweaker:item.ma.ignite_seed_essence"
         }
     ]
 }

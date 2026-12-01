@@ -1,5 +1,6 @@
 {
     "name": "§2任务系统",
+    "sortnum": 2,
     "icon": "ftbquests:book",
     "category": "patchouli:quick_start_category",
     "pages": [
@@ -7,16 +8,16 @@
             "type": "text",
             "text": "本整合包采用FTB任务系统。你可以在物品栏界面的左上角找到打开任务界面的按钮。$(br2)$(li)所有任务都有不同的奖励，请记得领取。当有未领取奖励的任务时，物品栏左上角的任务图标上会有红色的标记。$(li)可在JEI中搜索$(5)＠FTBQuests$()来查找和任务系统有关的物品。"
         },
-	    {
-            "type":"spotlight",
-            "item":"akashictome:tome",
-            "link_recipe":true,
+        {
+            "type": "spotlight",
+            "item": "akashictome:tome",
+            "link_recipe": true,
             "text": "阿卡什宝典是你第一个任务的奖励。将旧版的阿卡什宝典放入合成台也可以得到最新版的阿卡什宝典。阿卡什宝典包含了所有mod自带的指导手册。手拿阿卡什宝典右键可查看包含的所有指南书。在变成指南书的情况下，$(9)对着空气左键$()可以将其变回阿卡什宝典。"
-        }, 
- 	    {
+        },
+        {
             "type": "crafting",
             "recipe2": "crafttweaker:encyclopedia",
-	        "recipe": "akashictome:tome_1"
+            "recipe": "akashictome:tome_1"
         }
     ]
 }

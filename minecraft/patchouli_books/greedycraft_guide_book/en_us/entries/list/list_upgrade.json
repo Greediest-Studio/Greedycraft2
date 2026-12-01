@@ -1,5 +1,6 @@
 {
     "name": "§2模块化电容图鉴",
+    "sortnum": 4,
     "icon": "additions:upgrade_blank",
     "category": "patchouli:list_category",
     "pages": [
@@ -102,6 +103,5 @@
             "item": "additions:upgrade_wavite",
             "text": "$(6)模块化电容—恒钢3$()$(br)本电容具有多种模块化机械的升级：$(li)使战利品扫荡机产出恒钢3阶段战利品的能力$(li)降低ELYSIA单元配方处理时间至1/12,增加ELYSIA单元到4096条并行$(li)使模块化矿机采集恒钢3阶段的矿物，矿机能耗变为原来的128倍$(li)适用于战利品扫荡机，ELYSIA单元和模块化矿机。"
         }
-    ],
-    "sortnum": 4
+    ]
 }

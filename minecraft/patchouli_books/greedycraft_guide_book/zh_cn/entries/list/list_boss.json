@@ -267,7 +267,7 @@
                 "mapping": {
                     "0": "minecraft:soul_sand",
                     "A": "minecraft:soul_sand",
-                    "B": "minecraft:skull:1"
+                    "B": "minecraft:skull[note=1]"
                 }
             },
             "name": ""
@@ -390,10 +390,10 @@
             "multiblock": {
                 "pattern": [
                     [
-                        "0"
+                        "A"
                     ],
                     [
-                        "A"
+                        "0"
                     ]
                 ],
                 "mapping": {
@@ -426,7 +426,7 @@
             "type": "crafting",
             "text": "使用$(2)部落号角$()在$(e)末地$()随处右键召唤。$(br)生命值：$(d)12900$()×$(c)5$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286338.html)$(5)五色空影兽$()",
             "item": "divinerpg:eden_chunk",
-            "recipe": "divinerpg:horde_horn"
+            "recipe": "crafttweaker:ct_shaped-1891982711"
         },
         {
             "type": "entity",
@@ -611,7 +611,7 @@
         },
         {
             "type": "text",
-            "text": "首次前往$(8)奥穆索$()的$(3)扎哈尔神殿$()时自然生成于二层王座上，在此之后可执行$(7)时光$(8)倒流$(7)仪式$()重新召唤，具体请查阅$(2)奥穆索死灵之书$()。$(br2)生命值：$(b)1200$()$(br)单次限伤：$(4)$(l)5-9$()($(c)10$()点$(3)护甲$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/118635.html)$(5)深渊的守门人扎哈尔$()\n"
+            "text": "首次前往$(8)奥穆索$()的$(3)扎哈尔神殿$()时自然生成于二层王座上，在此之后可执行$(7)时光$(8)倒流$(7)仪式$()重新召唤，具体请查阅$(2)奥穆索死灵之书$()。$(br2)生命值：$(b)1200$()$(br)单次限伤：$(4)$(l)5-9$()($(c)10$()点$(3)护甲$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/118635.html)$(5)深渊的守门人扎哈尔$()$(br)$(8)奥穆索死灵之书$()→$(7)仪式/奥穆索$()\n"
         },
         {
             "type": "entity",
@@ -884,5 +884,5 @@
             "text": "自然生成于$(6)约顿海姆$()的$(5)独眼巨人洞窟。$(br2)生命值：$(b)1500+$()($(c)受$()$(3)冠军$()$(c)影响$())$()$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%8B%AC%E7%9C%BC%E5%B7%A8%E4%BA%BA%E9%A6%96%E9%A2%86)$(5)独眼巨人首领$()\n"
         }
     ],
-    "sortnum": 1
+    "sortnum": 0
 }

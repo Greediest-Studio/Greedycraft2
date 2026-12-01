@@ -1,5 +1,6 @@
 {
     "name": "领地与区块加载",
+    "sortnum": 9,
     "icon": "minecraft:map",
     "category": "patchouli:misc_category",
     "pages": [
@@ -11,6 +12,5 @@
             "type": "text",
             "text": "$(c)注意：请只将完全有必要保持加载的区块设为保持加载。保持加载区块会极大的影响游戏性能，加载的区块越多，影响越明显。同时加载的区块内的机器数量也会影响性能。请谨慎使用加载区块功能。"
         }
-    ],
-    "sortnum": 10
+    ]
 }

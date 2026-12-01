@@ -1,6 +1,7 @@
 {
     "name": "§e万§c化§b锭",
-    "icon": "gct_ores:everite_ingot",
+    "sortnum": 3,
+    "icon": "gct_additions:everite_ingot",
     "category": "patchouli:ore_category",
     "priority": true,
     "pages": [
@@ -84,6 +85,5 @@
             "item": "additions:adeninite_ore",
             "text": "生成在$(2)恐惧之地$()($(c)the dreadlands$())$(br)$(9)5≤Y≤60$()的$(6)渊素石$()中"
         }
-    ],
-    "sortnum": 3
+    ]
 }

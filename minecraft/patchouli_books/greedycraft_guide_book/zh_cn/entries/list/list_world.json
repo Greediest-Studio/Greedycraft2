@@ -17,7 +17,8 @@
             "type": "spotlight",
             "item": "randomthings:spectrekey",
             "link_recipe": true,
-            "text": "维度：$(9)通灵空间$()($(c)spectre$())$(br)维度ID：-343800852$(br2)使用$(6)通灵之钥$()长按右键即可随地传送至$(9)通灵空间$()，右键$(2)通灵核心$()或再次使用以返回原位置。$(br)使用$(2)灵气$()右键$(2)通灵核心$()以升级该空间的高度。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/97434.html)$(3)通灵空间$()"
+            "text": "维度：$(9)通灵空间$()($(c)spectre$())$(br)维度ID：-343800852$(br2)使用$(6)通灵之钥$()长按右键即可随地传送至$(9)通灵空间$()，右键$(2)通灵核心$()或再次使用以返回原位置。$(br)使用$(2)灵气$()右键$(2)通灵核心$()以升级该空间的高度。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/97434.html)$(3)通灵空间$()",
+            "title": "通灵空间"
         },
         {
             "type": "crafting",
@@ -28,55 +29,69 @@
             "type": "spotlight",
             "item": "extrautils2:teleporter:1",
             "link_recipe": true,
-            "text": "维度：$(l)漆黑世界$()($(c)Deep Dark$())$(br)维度ID：-11325$(br2)踩在$(2)漆黑之门$()上数秒以进入该维度。位于该维度内时，若玩家所处位置$(e)亮度$()过低，则会持续受到伤害。$(br)$(5)暗影矿石$()只会在该维度自然生成。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/139737.html)$(3)漆黑世界$()"
+            "text": "维度：$(l)漆黑世界$()($(c)Deep Dark$())$(br)维度ID：-11325$(br2)踩在$(2)漆黑之门$()上数秒以进入该维度。位于该维度内时，若玩家所处位置$(e)亮度$()过低，则会持续受到伤害。$(br)$(5)暗影矿石$()只会在该维度自然生成。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/139737.html)$(3)漆黑世界$()",
+            "title": "漆黑世界"
         },
         {
             "type": "crafting",
-            "text": "$(o)其实是一个采矿用维度$(br2)$(8)建议阶段$()：$(6)hardmode",
+            "text": "$(o)其实是一个采矿用维度$()$(br2)$(8)建议阶段$()：$(6)hardmode",
             "recipe": "crafttweaker:auto_gen_1921390605"
         },
         {
             "type": "spotlight",
             "item": "minecraft:portal",
             "link_recipe": true,
-            "text": "维度：$(c)下界$()($(c)nether$())$(br)维度ID：-1$(br2)\n$(c)the nether$()$(2)下界$()(Dim -1)$(li)搭建出右图结构，手拿$(6)打火石$()右键此多方块结构即可激活下界传送门$(br)ps:别贪小便宜省四个角的黑曜石，不然打不开的（$(br2)另见：$(br)$(9)MCwiki$()→$(l:https://zh.minecraft.wiki/w/%E4%B8%8B%E7%95%8C)$(3)下界$()\n"
+            "text": "维度：$(c)下界$()($(c)nether$())$(br)维度ID：-1$(br2)若你已获得$(6)游戏阶段$()$(c)twilight_shield$()，搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)打火石$()或$(2)火焰弹$()右键激活传送门。$(br2)$(c)注意$()：与原版$(c)不同$()，$()四个角落的$(2)黑曜石$()方块$(4)不可省略$()！$(br2)另见：$(br)$(9)MCwiki$()→$(l:https://zh.minecraft.wiki/w/%E4%B8%8B%E7%95%8C)$(3)下界$()\n",
+            "title": "下界"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)黑曜石$()*14",
+            "text": "如图，你需要$(2)黑曜石$()*$(c)14$()$(br2)$(8)建议阶段$()：$(6)twilight_shield\n",
             "symmertrical": true,
             "multiblock": {
+                "pattern": [
+                    [
+                        "AAAA"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A0AA"
+                    ]
+                ],
                 "mapping": {
                     "0": "minecraft:obsidian",
                     "A": "minecraft:obsidian"
-                },
-                "pattern": [
-                    [
-                        "0AAA"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "AAAA"
-                    ]
-                ]
+                }
             }
         },
         {
             "type": "spotlight",
+            "item": "minecraft:end_portal_frame",
+            "link_recipe": true,
+            "text": "维度：$(6)末地$()($(c)the_end$())$(br)维度ID：1$(br2)自然生成于$(a)主世界$()的$(6)要塞$()中，请使用$(2)末影之眼$()或类似道具以定位该结构。$(br)在获得$(6)游戏阶段$()$(c)ender_charm$()后，你还需要集齐$(c)12$()种$(2)不同的眼睛$()以开启$(5)末地传送门$()。$(br2)另见：$(br)$(9)MCwiki$()→$(l:https://zh.minecraft.wiki/w/%E6%9C%AB%E5%9C%B0)$(3)末地$()",
+            "title": "末地"
+        },
+        {
+            "type": "text",
+            "text": "$(c)12$()种$(2)眼睛$()分别为：$(li)$(4)燋燎之眼$()$(li)$(1)潮汐之眼$()$(li)$(e)雷霆之眼$()$(li)$(2)自然之眼$()$(li)$(7)调谐之眼$()$(li)$(0)混乱之眼$()$(li)$(d)天境之眼$()$(li)$(6)下界之眼$()$(li)$(5)奥秘之眼$()$(li)$(8)渊虚之眼$()$(li)$(3)霜冻之眼$()$(li)$(6)沙丘之眼$()$(br)具体获取方式与配方详情请查询JEI与对应眼睛的工具提示。"
+        },
+        {
+            "type": "spotlight",
             "item": "additions:twilight_gem",
-            "text": "维度：$(2)暮色森林$()($(c)twilight_forest$())$(br)维度ID：7$(br2)\n建如右图所示多方块结构,将$(6)暮光宝石$()扔进$(6)水$()中即可激活暮色森林传送门$(br)$(c)图中的花可以替换任意种类的花$()$(br)$(c)"
+            "text": "维度：$(2)暮色森林$()($(c)twilight_forest$())$(br)维度ID：7$(br2)搭建如右图所示多方块结构后，将$(2)暮光宝石$()以掉落物形式扔进$(2)水$()中即可激活$(5)暮色森林传送门$()。$(br)结构中的$(2)虞美人$()可以使用$(c)几乎任何花朵$()替代。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/432146.html)$(3)暮色森林$()",
+            "title": "暮色森林"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)泥土$()*12$(6)水$()*4$(6)暮光宝石$()*1$(6)花$()*12",
+            "text": "如图，你需要$(2)泥土$()*$(c)12$()、$(2)水$()*$(c)4$()、$(2)暮光宝石$()*$(c)1$()、$(2)任意花$()*$(c)12$()$(br2)$(8)建议阶段$()：$(6)getting_started",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
@@ -102,61 +117,60 @@
             }
         },
         {
-            "type": "text",
-            "text": "续：$(li)$(d)天境之眼$()$(li)$(6)下界之眼$()$(li)$(5)奥秘之眼$()$(li)$(8)渊虚之眼$()$(li)$(3)霜冻之眼$()$(li)$(6)沙丘之眼$()"
-        },
-        {
-            "type": "spotlight",
-            "item": "minecraft:end_portal_frame",
-            "link_recipe": true,
-            "text": "$(c)the end$(): $()$(2)末地$()(Dim 1)$(li)$()拿着$(6)末影之眼$()右键，跟着末影之眼，找到末地要塞$(li)$()你需要集齐以下$(3)12种$()$(6)末影之眼$()，分别放入$(3)12种$()$(6)末地传送门框架$()中，即可开启末地传送门。$(li)$(4)燋燎之眼$()$(li)$(1)潮汐之眼$()$(li)$(e)雷霆之眼$()$(li)$(2)自然之眼$()$(li)$(7)调谐之眼$()$(li)$(0)混乱之眼$()"
-        },
-        {
             "type": "spotlight",
             "item": "additions:ancient_scrab",
             "link_recipe": true,
-            "text": "$(c)atum$()$(2)阿图姆$()(Dim 17)$(li)右键使用$(6)荒古圣甲虫$()后可以传送到此维度"
+            "text": "维度：$(6)阿图姆$()($(c)atum$())$(br)维度ID：17$(br2)右键$(c)消耗$(2)荒古圣甲虫$()传送至$(6)阿图姆$()并获得$(c)120$()秒的$(6)尘沙守护$()效果。若你没有$(6)尘沙守护$()，在该维度内受到任何伤害时，你$(c)直接死亡$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/181353.html)$(3)阿图姆$()",
+            "title": "阿图姆"
         },
         {
-            "type": "text",
-            "text": ""
+            "type": "spotlight",
+            "text": "在打败$(5)法老$()后，你可以制作$(2)光昼天枢头冠$()以获得永久的$(6)尘沙守护$()效果。$(br2)$(8)建议阶段$()：$(6)deep_dream",
+            "recipe": "",
+            "item": "contenttweaker:bauble_dubhe_light_clown",
+            "title": "永久尘沙守护"
         },
         {
             "type": "spotlight",
             "item": "thebetweenlands:swamp_talisman",
             "link_recipe": true,
-            "text": "$(c)betweenlands$()$(2)交错次元$()(Dim 20)$(li)使用$(6)沼泽护身符$()右击“任意原版树木树苗”即可召唤一颗大树，进入东西南北任意一个传送门即可进入交错次元"
+            "text": "维度：$(8)交错$(7)次元$()($(c)betweenlands$())$(br)维度ID：20$(br2)使用$(2)沼泽护身符$()右键$(2)任意树苗$()即可在$(3)相对开阔的区域$()生成$(5)交错次元传送树$()。$(br)该结构$(6)体积较大$()且$(c)会替换方块$()，还请注意。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/36353.html)$(3)交错次元$()",
+            "title": "交错次元"
         },
         {
             "type": "text",
-            "text": ""
+            "text": "寻找自然生成的$(5)黑暗德鲁伊祭坛$()以获取$(2)沼泽护身符碎片$()并不现实，请使用较为昂贵的$(l:guide/guide_fluidfix)流体合成$()配方获得这些材料。$(br2)更多整合包内$(8)交错$(7)次元$()攻略请查询本书的$(d)部分Mod教程$()章节。$(br2)$(8)建议阶段$()：$(6)betweenland_traveller$(br2)另见：$(br)$(c)贪婪整合包手册$()→$(l:guide/guide_betweenland)$(5)部分Mod教程/交错次元"
         },
         {
             "type": "spotlight",
             "item": "candymod:teleporter",
-            "text": "$(c)candymod$()$(2)糖果世界$()Dim(23)$(br)吃下$(6)魔法糖果$()即可直接进入糖果世界$()$(br2)$(7)吃货的世界~$()"
+            "text": "维度：$(d)糖果世界$()($(c)candymod$())$(br)维度ID：23$(br2)吃下$(2)魔法糖果$()即可传送至$(d)糖果世界$()！以此法进入该维度时会返还$(2)魔法糖果$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/135548.html)$(3)糖果世界$()",
+            "title": "糖果世界"
         },
         {
-            "type": "text",
-            "text": ""
+            "type": "crafting",
+            "text": "$(o)生活调味料福音$()$(br2)$(8)建议阶段$()：$(6)ender_charm",
+            "recipe": "candymod:other_food/teleporter0"
         },
         {
-            "type": "text",
-            "text": "$(c)beside void$()$(2)血腥裂隙$()(Dim 41)$(li)如右图所示，搭建如图所示的多方块结构，完事后，空手右键$(6)元始稳定仪（向上）$()即可开启血腥裂隙"
+            "type": "spotlight",
+            "text": "维度：$(4)血腥裂隙$()($(c)beside_void$())$(br)维度ID：41$(br2)搭建右图的多方快结构后，右键$(2)元始稳定仪（向上）$()以激活传送门，随后进入$(2)空间裂缝$()以传送至$(4)血腥裂隙$()。$(br2)$(8)建议阶段$()：$(6)epic_wizard$(br)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E8%A1%80%E8%85%A5%E8%A3%82%E9%9A%99)$(3)血腥裂隙$()",
+            "item": "gct_additions:beside_void_portal_2",
+            "title": "血腥裂隙"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)奥数魔力接收器$()*4$(6)元始魔力接收器$()*1$(6)符文托浮架$()*4$(6)虚空种子容器$()*4$(6)元始稳定仪（向上）$()*1$(6)元始稳定仪（向下）$()*1$(6)元始石材$()*12",
+            "text": "如图，你需要$(6)奥数魔力接收器$()*4$(c)元始魔力接收器$()*1$(6)符文托浮架$()*4$(c)虚空种子容器$()*4$(6)元始稳定仪（向上）$()*1$(c)元始稳定仪（向下）$()*1$(6)元始石材$()*12",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
-                    "0": "gct_mobs:primordial_vis_receiver",
-                    "A": "gct_mobs:primordial_stone",
-                    "B": "gct_mobs:primordial_portal_holder_up",
-                    "C": "gct_mobs:primordial_portal_holder_down",
-                    "D": "gct_mobs:void_seed_container",
-                    "E": "gct_mobs:arcane_vis_receiver",
-                    "F": "gct_mobs:ruin_holder"
+                    "0": "gct_additions:primordial_vis_receiver",
+                    "A": "gct_additions:primordial_stone",
+                    "B": "gct_additions:primordial_portal_holder_up",
+                    "C": "gct_additions:primordial_portal_holder_down",
+                    "D": "gct_additions:void_seed_container",
+                    "E": "gct_additions:arcane_vis_receiver",
+                    "F": "gct_additions:ruin_holder"
                 },
                 "pattern": [
                     [
@@ -220,20 +234,21 @@
             "type": "spotlight",
             "item": "botania:twigwand",
             "link_recipe": true,
-            "text": "$(c)alfheim$()$(2)亚尔夫海姆$()(Dim 42)$(li)搭建出右图结构，正常激活精灵门即可。$(li)精灵门必须面向$(6)南北$()方向，否则无法激活。图中的魔法水晶为渲染错误，实际是盖亚水晶$(li)$(6)注意：$()进入该维度后不会生成返回传送门"
+            "text": "维度：$(2)亚尔夫海姆$()($(c)alfheim$())$(br)维度ID：42$(br2)搭建右图结构后，正常激活其中的$(5)精灵传送门$()，产生$(2)光束特效$()则说明激活成功。$(br)$(5)精灵传送门$()必须为$(c)南北朝向$()，预览中的$(2)魔法水晶$()为渲染错误，请正确使用$(2)盖亚水晶$()。$(br)注意：进入后$(c)不会生成$()返回传送门$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E4%BA%9A%E5%B0%94%E5%A4%AB%E6%B5%B7%E5%A7%86)$(3)亚尔夫海姆$()",
+            "title": "亚尔夫海姆"
         },
         {
             "type": "multiblock",
-            "text": "你需要$(6)彩虹桥方块$()*12$(6)活木$()*8$(6)镶嵌奥里哈刚的梦之木$()*6$(6)盖亚水晶$()*6$(6)固态魔力块$()*4$(6)微光活木$()*3$(6)光子块$()*2$(6)暗影块$()*2$(6)奥利哈刚块$()*2$(6)精灵门核心$()*1",
+            "text": "你需要$(6)彩虹桥方块$()*12$(c)活木$()*8$(6)镶嵌奥里哈刚的梦之木$()*6$(c)盖亚水晶$()*6$(6)固态魔力块$()*4$(c)微光活木$()*3$(6)光子块$()*2$(c)暗影块$()*2$(6)奥利哈刚块$()*2$(c)精灵门核心$()*1",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
                     "0": "botania:alfheimportal",
                     "A": "botania:bifrostperm",
                     "B": "botania:livingwood",
-                    "C": "gct_mobs:orichalcos_dreamwood",
+                    "C": "gct_additions:orichalcos_dreamwood",
                     "D": "botania:pylon[variant=gaia]",
-                    "E": "gct_mobs:mana_block",
+                    "E": "gct_additions:mana_block",
                     "F": "botania:livingwood[variant=glimmering]",
                     "G": "extrabotany:blockphotonium",
                     "H": "extrabotany:blockshadowium",
@@ -320,13 +335,13 @@
         },
         {
             "type": "spotlight",
-            "text": "维度：$(9)尼福尔海姆$()($(c)nilfheim$())$(br)维度ID：43$(br2)",
+            "text": "维度：$(9)尼福尔海姆$()($(c)nilfheim$())$(br)维度ID：43$(br2)搭建右图的$(5)\"类精灵传送门\"$()结构后，使用$(2)风雪幻象之珠$()右键激活传送门。$(br)结构中的$(2)魔力池$()可用拥有共计$(c)40,000,000$()魔力的$(c)任意魔力池$()替换。$(br2)$(8)建议阶段$()：$(6)wake_up$(br)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E5%B0%BC%E7%A6%8F%E5%B0%94%E6%B5%B7%E5%A7%86)$(3)尼福尔海姆$()\n",
             "item": "gctcore:imaginative_snowball",
             "title": "尼福尔海姆"
         },
         {
             "type": "multiblock",
-            "text": "",
+            "text": "如图，你需要$(6)尼福尔海姆之木$()*8、$(c)尼福尔海姆水晶$()(图中的$(2)染色玻璃$()位置)*4、$(6)任意魔力池$()*4、$(c)微光尼福尔海姆之木$()*3、$(6)霜雾之门核心$()*1",
             "multiblock": {
                 "pattern": [
                     [
@@ -359,20 +374,20 @@
                     "0": "gctcore:nilfheim_portal_core",
                     "A": "botaniverse:morepool",
                     "B": "botaniverse:morewood",
-                    "C": "botaniverse:morewood:4",
-                    "D": "botaniverse:morepylon"
+                    "C": "botaniverse:morewood[variant=nilfheimglowing]",
+                    "D": "minecraft:stained_glass[color=blue]"
                 }
             }
         },
         {
             "type": "spotlight",
-            "text": "维度：$(6)约顿海姆$()($(c)jotunheim$())$(br)维度ID：44$(br2)",
+            "text": "维度：$(6)约顿海姆$()($(c)jotunheim$())$(br)维度ID：44$(br2)搭建右图的$(5)\"类精灵传送门\"$()结构后，使用$(2)云穹献祭之眼$()右键激活传送门。$(br)结构中的$(2)魔力池$()可用拥有共计$(c)80,000,000$()魔力的$(c)任意魔力池$()替换。$(br2)$(8)建议阶段$()：$(6)wake_up$(br)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%BA%A6%E9%A1%BF%E6%B5%B7%E5%A7%86)$(3)约顿海姆$()\n",
             "item": "gctcore:cloud_sacrificial_eye",
             "title": "约顿海姆"
         },
         {
             "type": "multiblock",
-            "text": "",
+            "text": "如图，你需要$(6)约顿海姆之木$()*8、$(c)约顿海姆水晶$()(图中的$(2)染色玻璃$()位置)*4、$(6)任意魔力池$()*4、$(c)微光约顿海姆之木$()*3、$(6)巨人之门核心$()*1",
             "multiblock": {
                 "pattern": [
                     [
@@ -405,8 +420,8 @@
                     "0": "gctcore:jotunheim_portal_core",
                     "A": "gctcore:gct_mana_pool",
                     "B": "gctcore:gct_mana_wood",
-                    "C": "gctcore:gct_mana_wood:3",
-                    "D": "gctcore:gct_mana_pylon"
+                    "C": "gctcore:gct_mana_wood[variant=joetunheimglowing]",
+                    "D": "minecraft:stained_glass[color=orange]"
                 }
             }
         },
@@ -414,78 +429,57 @@
             "type": "spotlight",
             "item": "abyssalcraft:gatewaykey",
             "link_recipe": true,
-            "text": "$(c)The Abyssal Wastland$()$(2)深渊荒原$()(Dim 50)$(li)使用$(6)门钥匙$()右键任意方块即可召唤深渊荒原传送门"
-        },
-        {
-            "type": "text",
-            "text": ""
+            "text": "维度：$(3)深渊荒原$()($(c)The Abyssal Wasteland$())$(br)维度ID：50$(br2)在$(a)主世界$()使用(等级至少为)$(2)门钥匙$()随处右键即可生成$(3)深渊荒原传送门$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/36661.html)$(3)深渊荒原$()",
+            "title": "深渊荒原"
         },
         {
             "type": "spotlight",
             "item": "abyssalcraft:gatewaykeydl",
             "link_recipe": true,
-            "text": "$(c)The Dreadlands$()$(2)恐惧之地$()(Dim 51)$(li)使用$(6)阿索拉的恐惧之门钥匙$()右键任意方块即可召唤恐惧之地传送门"
-        },
-        {
-            "type": "text",
-            "text": ""
+            "text": "维度：$(4)恐惧之地$()($(c)The Dreadlands$())$(br)维度ID：51$(br2)在$(3)深渊荒原$()使用(等级至少为)$(4)阿索拉的恐惧之门钥匙$()随处右键即可生成$(4)恐惧之地传送门$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/60287.html)$(3)恐惧之地$()\n",
+            "title": "恐惧之地"
         },
         {
             "type": "spotlight",
             "item": "abyssalcraft:gatewaykeyjzh",
             "link_recipe": true,
-            "text": "$(c)Omothol$()$(2)奥穆索$()(Dim 52)$(li)使用$(6)查伽洛斯的拉莱耶门钥匙$()右键任意方块即可召唤深渊奥穆索的传送门"
-        },
-        {
-            "type": "text",
-            "text": ""
-        },
-        {
-            "type": "text",
-            "text": "$(c)The Dark Realm$()$(2)黑暗领域$()(Dim 53)$(li)于奥穆索进行一次$(8)信仰之跃$()跳入虚空，即可进入黑暗领域"
-        },
-        {
-            "type": "text",
-            "text": ""
+            "text": "维度：$(8)奥穆索$()($(c)Omothol$())$(br)维度ID：52$(br2)在$(4)恐惧之地$()使用(等级至少为)$(9)查伽洛斯的拉莱耶门钥匙门钥匙$()随处右键即可生成$(8)奥穆索传送门$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/118597.html)$(3)奥穆索$()\n",
+            "title": "奥穆索"
         },
         {
             "type": "spotlight",
-            "item": "gct_aby:keyofdark",
-            "link_recipe": true,
-            "text": "$(c)dimdarkerrealm$()$(2)深暗领域$()(Dim 54)$(li)手持$(6)萨多斯的灵魂陨落之钥$()右击任意方块即可召唤深暗领域传送门"
-        },
-        {
-            "type": "text",
-            "text": ""
+            "text": "维度：$(0)黑暗领域$()($(c)The Dark Realm$())$(br)维度ID：53$(br2)掉入$(8)奥穆索$()的$(7)虚空$()即可传送至$(0)黑暗领域$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/118619.html)$(3)黑暗领域$()",
+            "item": "abyssalcraft:soulreaper",
+            "title": "黑暗领域"
         },
         {
             "type": "spotlight",
-            "item": "gct_aby:key_of_warped_active",
+            "item": "gct_additions:keyofdark",
             "link_recipe": true,
-            "text": "$(c)warped ruin$(): $(2)扭曲遗址$()(Dim 55)$(li)$()你需要用到$(6)激活的深暗之扭曲遗址门钥匙$()右键任意方块即可召唤传送门"
+            "text": "维度：$(0)$(l)深暗领域$()($(c)dimdarkerrealm$())$(br)维度ID：54$(br2)使用$(4)萨多斯的灵魂堕落之匙$()随处右键即可生成$(l)深暗领域传送门$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%B7%B1%E6%9A%97%E9%A2%86%E5%9F%9F)$(3)深暗领域$()",
+            "title": "深暗领域"
         },
         {
-            "type": "text",
-            "text": ""
+            "type": "spotlight",
+            "item": "gct_additions:key_of_warped_active",
+            "link_recipe": true,
+            "text": "维度：$(3)扭曲遗址$()($(c)warped_ruin$())$(br)维度ID：55$(br2)使用$(2)激活的深暗之扭曲遗址门钥匙$()随处右键即可生成$(3)扭曲遗址传送门$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%89%AD%E6%9B%B2%E9%81%97%E5%9D%80)$(3)扭曲遗址$()",
+            "title": "扭曲遗址"
         },
         {
             "type": "spotlight",
             "item": "tofucraft:tofustick",
             "link_recipe": true,
-            "text": "$(c)tofu world$()$(2)豆腐世界$()(Dim 56)$(li)手持$(6)豆腐魔杖$()右键此多方块结构即可开启豆腐世界传送门"
+            "text": "维度：$(e)豆腐世界$()($(c)Tofu World$())$(br)维度ID：56$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)豆腐魔杖$()$(6)右键激活$()传送门。\n$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/176094.html)$(3)豆腐世界$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)烤豆腐块$()*14$(6)豆腐魔杖$()*1",
+            "text": "如图，你需要$(6)烤豆腐块$()*10、$(6)豆腐魔杖$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "tofucraft:blocktofugrilled",
-                    "A": "tofucraft:blocktofugrilled"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -497,39 +491,43 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "tofucraft:blocktofugrilled",
+                    "A": "tofucraft:blocktofugrilled",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "contenttweaker:malevolent_fruit",
             "link_recipe": true,
-            "text": "$(c)erebus$()$(2)腐朽之地$()(Dim 66)$(li)食用$(6)恶意果实$()后可以传送到此维度"
-        },
-        {
-            "type": "text",
-            "text": ""
+            "text": "维度：$(1)腐朽之地$()($(c)EREBUS$())$(br)维度ID：66$(br2)吃掉$(2)恶意果实$()传送至$(1)腐朽之地$()并获得$(c)120$()秒的$(1)腐朽守护$()效果。若你没有$(1)腐朽守护$()，你会以$(c)超高频率持续受到大量伤害。$()$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/118647.html)$(3)混沌之地$()"
         },
         {
             "type": "spotlight",
-            "item": "gct_mobs:everheaven",
+            "text": "在击败$(5)狼育母$()后，你可以制作$(2)暗夜天枢头冠$()以获得永久的$(1)腐朽守护$()效果。$(br2)$(8)建议阶段$()：$(6)deep_dream",
+            "recipe": "",
+            "item": "contenttweaker:bauble_dubhe_night_clown",
+            "title": "永久腐朽守护"
+        },
+        {
+            "type": "spotlight",
+            "item": "gct_additions:everheaven",
             "link_recipe": true,
-            "text": "$(c)everheaven$()$(2)深空之域$()(Dim 78)$(li)搭建出右图结构，手拿$(6)深空核心$()右键此多方块结构（跟打开地狱门一样）即可激活深空之域传送门"
+            "text": "维度：$(1)深空之域$()($(c)everheaven$())$(br)维度ID：78$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(7)深空核心$()$(6)右键激活$()传送门。\n$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%B7%B1%E7%A9%BA%E4%B9%8B%E5%9F%9F)$(3)深空之域$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)深空纹石$()*14$(6)深空核心$()*1",
+            "text": "如图，你需要$(6)深空纹石$()*10、$(6)深空核心$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "gct_mobs:heavite",
-                    "A": "gct_mobs:heavite"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -541,16 +539,21 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "gct_additions:heavite",
+                    "A": "gct_additions:heavite",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "astralsorcery:itemwand",
             "link_recipe": true,
-            "text": "$(c)starland$()$(2)永恒星域$()(Dim 80)$(li)搭建如右图所示的多方块结构，在晚上手持$(6)共鸣星杖$()右击中间的$(c)传送门方块$()方可开启传送门$(li)注:在白天进入会直接将玩家传送回主世界，且此传送门为单向传送"
+            "text": "维度：$(5)永恒星域$()($(c)starland$())$(br)维度ID：80$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%B0%B8%E6%81%92%E6%98%9F%E5%9F%9F)$(3)永恒星域$()\n$(c)starland$()$(2)永恒星域$()(Dim 80)$(li)搭建如右图所示的多方块结构，在晚上手持$(6)共鸣星杖$()右击中间的$(c)传送门方块$()方可开启传送门$(li)注:在白天进入会直接将玩家传送回主世界，且此传送门为单向传送"
         },
         {
             "type": "multiblock",
@@ -561,7 +564,7 @@
                     "0": "additions:astral_projector",
                     "A": "astralsorcery:blockblackmarble",
                     "B": "astralsorcery:blockmarble[marbletype=runed]",
-                    "C": "gct_mobs:astral_portal_core"
+                    "C": "gct_additions:astral_portal_core"
                 },
                 "pattern": [
                     [
@@ -584,9 +587,9 @@
         },
         {
             "type": "spotlight",
-            "item": "gct_ores:creepy_wither_doll",
+            "item": "gct_additions:creepy_wither_doll",
             "link_recipe": true,
-            "text": "$(c)the void$(): $(2)虚空之地$()(Dim 100)$(li)$()你需要用到$(6)可怕的凋零玩偶$()，在末地原点（0 0 0 ）处右键，即可直接传送至虚空之地"
+            "text": "维度：$(8)虚空之地$()($(c)the_void$())$(br)维度ID：100$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E8%99%9A%E7%A9%BA%E4%B9%8B%E5%9C%B0)$(3)虚空之地$()\n$(c)the void$(): $(2)虚空之地$()(Dim 100)$(li)$()你需要用到$(6)可怕的凋零玩偶$()，在末地原点（0 0 0 ）处右键，即可直接传送至虚空之地"
         },
         {
             "type": "text",
@@ -594,9 +597,9 @@
         },
         {
             "type": "spotlight",
-            "item": "gct_ores:rng_relinquisher",
+            "item": "gct_additions:rng_relinquisher",
             "link_recipe": true,
-            "text": "$(c)the nowhere$(): $(2)无名之地$()(Dim 101)$(li)你需要用到$(6)随机遗弃器$()在末地原点(0 0 0)右键即可传送至无名之地"
+            "text": "维度：$(5)无名之地$()($(c)the_nowhere$())$(br)维度ID：101$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E6%97%A0%E5%90%8D%E4%B9%8B%E5%9C%B0)$(3)无名之地$()\n$(c)the nowhere$(): $(2)无名之地$()(Dim 101)$(li)你需要用到$(6)随机遗弃器$()在末地原点(0 0 0)右键即可传送至无名之地"
         },
         {
             "type": "text",
@@ -604,9 +607,9 @@
         },
         {
             "type": "spotlight",
-            "item": "gct_ores:door_key_of_orderland",
+            "item": "gct_additions:door_key_of_orderland",
             "link_recipe": true,
-            "text": "$(c)orderland$()$(2)秩序之地$()(Dim 102)$(li)使用$(6)守则破坏之秩序之门钥匙$()右键任意方块即可召唤出秩序之地传送门"
+            "text": "维度：$(7)秩序之地$()($(c)orderland$())$(br)维度ID：102$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%A7%A9%E5%BA%8F%E4%B9%8B%E5%9C%B0)$(3)秩序之地$()\n$(c)orderland$()$(2)秩序之地$()(Dim 102)$(li)使用$(6)守则破坏之秩序之门钥匙$()右键任意方块即可召唤出秩序之地传送门"
         },
         {
             "type": "text",
@@ -616,7 +619,7 @@
             "type": "spotlight",
             "item": "additions:order_wand",
             "link_recipe": true,
-            "text": "$(c)ordercore$()$(2)秩序核心岛$()(Dim 103)$(li)通过解密找到终之秩序石后搭建如图所示多方块结构，使用$(6)秩序嬗变手杖$()右键多方块结构即可激活传送门"
+            "text": "维度：$(7)$(l)秩序核心岛$()($(c)ordercore$())$(br)维度ID：103$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%A7%A9%E5%BA%8F%E6%A0%B8%E5%BF%83%E5%B2%9B)$(3)秩序核心岛$()\n$(c)ordercore$()$(2)秩序核心岛$()(Dim 103)$(li)通过解密找到终之秩序石后搭建如图所示多方块结构，使用$(6)秩序嬗变手杖$()右键多方块结构即可激活传送门"
         },
         {
             "type": "multiblock",
@@ -624,8 +627,8 @@
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
-                    "0": "gct_ores:order_stone_final",
-                    "A": "gct_ores:order_stone"
+                    "0": "gct_additions:order_stone_final",
+                    "A": "gct_additions:order_stone"
                 },
                 "pattern": [
                     [
@@ -639,7 +642,7 @@
         },
         {
             "type": "text",
-            "text": "$(c)lostcities$()$(2)失落的城市$()（Dim 111）是一个由废弃城市组成的维度，也是获得$(6)城市保卫者勋章$()的最快方法。下面是前往失落的城市维度的方法。$(br2)$(c)如果你创建世界时是选择的是“失落的城市”或其他带有城市的预设则无法前往！$()$(br2)$(5)请在前往该维度之前准备好搭建返回传送门的材料，返回传送门也是右图但是不会自动生成！$()"
+            "text": "维度：$(6)失落的城市$()($(c)lostcities$())$(br)维度ID：111$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/class/1295.html)$(3)失落的城市$()\n$(c)lostcities$()$(2)失落的城市$()（Dim 111）是一个由废弃城市组成的维度，也是获得$(6)城市保卫者勋章$()的最快方法。下面是前往失落的城市维度的方法。$(br2)$(c)如果你创建世界时是选择的是“失落的城市”或其他带有城市的预设则无法前往！$()$(br2)$(5)请在前往该维度之前准备好搭建返回传送门的材料，返回传送门也是右图但是不会自动生成！$()"
         },
         {
             "type": "multiblock",
@@ -669,7 +672,7 @@
         {
             "type": "spotlight",
             "item": "compactmachines3:machine:5",
-            "text": "$(c)CompactMachines$()$(2)压缩空间$()Dim(144)$(br)使用$(6)传送器$()右键$(5)任意大小$()$(6)压缩空间机械$()进入，再次右键即可离开压缩空间"
+            "text": "维度：$(2)压缩空间$()($(c)CompactMachines$())$(br)维度ID：144$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/145229.html)$(3)空间机械内部空间$()\n$(c)CompactMachines$()$(2)压缩空间$()Dim(144)$(br)使用$(6)传送器$()右键$(5)任意大小$()$(6)压缩空间机械$()进入，再次右键即可离开压缩空间"
         },
         {
             "type": "text",
@@ -677,90 +680,88 @@
         },
         {
             "type": "spotlight",
-            "item": "minecraft:glowstone",
+            "item": "aether_legacy:aether_portal_frame",
             "link_recipe": true,
-            "text": "$(c)Aetherl$()$(2)天境$()(Dim 173)$(li)你需要搭建如图所示多方块结构，再使用$(6)水桶$()右键此多方块结构，即可开启天境传送门$(li)你还可以使用$(6)一键式天境传送门$()来快捷搭建。"
+            "text": "维度：$(e)天境$()($(c)AetherI$())$(br)维度ID：173$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/567160.html)$(3)天境$()\n$(c)Aetherl$()$(2)天境$()(Dim 173)$(li)你需要搭建如图所示多方块结构，再使用$(6)水桶$()右键此多方块结构，即可开启天境传送门$(li)你还可以使用$(6)一键式天境传送门$()来快捷搭建。"
         },
         {
             "type": "multiblock",
-            "text": "如图所示，你需要$(6)萤石$()*14$(6)水桶$()*1",
+            "text": "如图所示，你需要$(6)萤石$()*10$(6)水桶$()*1",
             "symmertrical": true,
             "multiblock": {
+                "pattern": [
+                    [
+                        "BAAB"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "B0AB"
+                    ]
+                ],
                 "mapping": {
                     "0": "minecraft:glowstone",
-                    "A": "minecraft:glowstone"
-                },
-                "pattern": [
-                    [
-                        "0AAA"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "AAAA"
-                    ]
-                ]
+                    "A": "minecraft:glowstone",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "divinerpg:twilight_clock",
             "link_recipe": true,
-            "text": "$(c)divinerpg:eden$()$(2)伊甸$()(Dim 420)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+            "text": "维度：$(e)伊甸$()($(c)divinerpg:eden$())$(br)维度ID：420$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)暮光之钟$()$(6)右键激活$()传送门。$(br)四角的方块$(4)并非必需$()，可节省$(c)4$()个对应Boss掉落物。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/186641.html)$(3)伊甸世界(暮光维度)$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)神圣岩石$()*14$(6)暮光之钟$()*1",
+            "text": "如图，你需要$(6)神圣岩石$()*10$(6)暮光之钟$()*1",
             "symmertrical": true,
             "multiblock": {
+                "pattern": [
+                    [
+                        "BAAB"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "B0AB"
+                    ]
+                ],
                 "mapping": {
                     "0": "divinerpg:divine_rock",
-                    "A": "divinerpg:divine_rock"
-                },
-                "pattern": [
-                    [
-                        "0AAA"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "AAAA"
-                    ]
-                ]
+                    "A": "divinerpg:divine_rock",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "divinerpg:twilight_clock",
             "link_recipe": true,
-            "text": "$(c)divinerpg:wildwood$()$(2)原始$()(Dim 421)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+            "text": "维度：$(b)原始$()($(c)divinerpg:wildwood$())$(br)维度ID：421$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)暮光之钟$()$(6)右键激活$()传送门。$(br)四角的方块$(4)并非必需$()，可节省$(c)4$()个对应Boss掉落物。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/186641.html)$(3)伊甸世界(暮光维度)$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)伊甸块$()*14$(6)暮光之钟$()*1",
+            "text": "如图，你需要$(6)伊甸块$()*10$(6)暮光之钟$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "divinerpg:eden_block",
-                    "A": "divinerpg:eden_block"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -772,29 +773,35 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "divinerpg:eden_block",
+                    "A": "divinerpg:eden_block",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "divinerpg:twilight_clock",
             "link_recipe": true,
-            "text": "$(c)divinerpg:apalachia$()$(2)阿帕拉契亚$()(Dim 422)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+            "text": "维度：$(d)阿帕拉契亚$()($(c)divinerpg:apalachia$())$(br)维度ID：422$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)暮光之钟$()$(6)右键激活$()传送门。$(br)四角的方块$(4)并非必需$()，可节省$(c)4$()个对应Boss掉落物。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/186641.html)$(3)伊甸世界(暮光维度)$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)原始块$()*14$(6)暮光之钟$()*1",
+            "text": "如图，你需要$(6)原始块$()*10$(6)暮光之钟$()*1",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
                     "0": "divinerpg:wildwood_block",
-                    "A": "divinerpg:wildwood_block"
+                    "A": "divinerpg:wildwood_block",
+                    "B": "minecraft:glass"
                 },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -806,7 +813,7 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
                 ]
             }
@@ -815,54 +822,51 @@
             "type": "spotlight",
             "item": "divinerpg:twilight_clock",
             "link_recipe": true,
-            "text": "$(c)divinerpg:skythern$()$(2)冰刺$()(Dim 423)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门"
+            "text": "维度：$(7)冰刺$()($(c)divinerpg:skythern$())$(br)维度ID：423$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)暮光之钟$()$(6)右键激活$()传送门。$(br)四角的方块$(4)并非必需$()，可节省$(c)4$()个对应Boss掉落物。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/186641.html)$(3)伊甸世界(暮光维度)$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)阿帕拉契亚块$()*14$(6)暮光之钟$()*1",
+            "text": "如图，你需要$(6)阿帕拉契亚块$()*10$(6)暮光之钟$()*1",
             "symmertrical": true,
             "multiblock": {
+                "pattern": [
+                    [
+                        "BAAB"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "A  A"
+                    ],
+                    [
+                        "B0AB"
+                    ]
+                ],
                 "mapping": {
                     "0": "divinerpg:apalachia_block",
-                    "A": "divinerpg:apalachia_block"
-                },
-                "pattern": [
-                    [
-                        "0AAA"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "A  A"
-                    ],
-                    [
-                        "AAAA"
-                    ]
-                ]
+                    "A": "divinerpg:apalachia_block",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "divinerpg:twilight_clock",
             "link_recipe": true,
-            "text": "$(c)divinerpg:mortum$()$(2)黑金$()(Dim 424)$(li)搭建如图所示多方块结构，使用$(6)暮光之钟$()右键多方块结构即可激活传送门$(li)进来啦，发现这里是基岩层，下不去吧。还想着怎么破基岩？你把传送门挖了看看"
+            "text": "维度：$(l)黑金$()($(c)divinerpg:mortum$())$(br)维度ID：424$(br2)搭建右图的$(5)\"类下界门\"$()结构后，使用$(2)暮光之钟$()$(6)右键激活$()传送门。$(br)四角的方块$(4)并非必需$()，可节省$(c)4$()个对应Boss掉落物。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/186641.html)$(3)伊甸世界(暮光维度)$()"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)冰刺块$()*14$(6)暮光之钟$()*1",
+            "text": "如图，你需要$(6)冰刺块$()*10$(6)暮光之钟$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "divinerpg:skythern_block",
-                    "A": "divinerpg:skythern_block"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -874,29 +878,30 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "divinerpg:skythern_block",
+                    "A": "divinerpg:skythern_block",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "divinerpg:snow_globe",
             "link_recipe": true,
-            "text": "$(c)divinerpg:iceka$()$(2)冰晶雪原$()(Dim 425)$(li)你需要搭建如图所示多方块结构，再使用$(6)雪花球$()右键此多方块结构（跟开地狱门一样），即可打开传送门"
+            "text": "维度：$(b)冰晶雪原$()($(c)divinerpg:iceika$())$(br)维度ID：425$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/314128.html)$(3)冰极$()\n$(c)divinerpg:iceka$()$(2)冰极$()(Dim 425)$(li)你需要搭建如图所示多方块结构，再使用$(6)雪花球$()右键此多方块结构（跟开地狱门一样），即可打开传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)雪$()*14$(6)雪花球$()*1",
+            "text": "如图，你需要$(6)雪$()*10$(6)雪花球$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "minecraft:snow",
-                    "A": "minecraft:snow"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -908,16 +913,21 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "minecraft:snow",
+                    "A": "minecraft:snow",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "divinerpg:arcana_portal_frame",
             "link_recipe": true,
-            "text": "$(c)divinerpg:arcana$()$(2)秘界$()(Dim 426)$(li)你需要搭建如图所示多方块结构即可开启$(c)秘界传送门$()$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+            "text": "维度：$(3)秘界$()($(c)divinerpg:arcana$())$(br)维度ID：426$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/204832.html)$(3)秘界$()\n$(c)divinerpg:arcana$()$(2)秘界$()(Dim 426)$(li)你需要搭建如图所示多方块结构即可开启$(c)秘界传送门$()$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
         },
         {
             "type": "multiblock",
@@ -943,7 +953,7 @@
             "type": "spotlight",
             "item": "divinerpg:nightmare_bed",
             "link_recipe": true,
-            "text": "$(c)divingnerpg:vethea$()$(2)梦魇世界$()(Dim 427)$(li)在黑暗环境下右击$(6)梦魇床$()即可进入梦魇世界"
+            "text": "维度：$(4)梦魇世界$()($(c)divinerpg:vethea$())$(br)维度ID：427$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/322039.html)$(3)梦魇世界$()\n$(c)divingnerpg:vethea$()$(2)梦魇世界$()(Dim 427)$(li)在黑暗环境下右击$(6)梦魇床$()即可进入梦魇世界"
         },
         {
             "type": "text",
@@ -953,20 +963,16 @@
             "type": "spotlight",
             "item": "theaurorian:aurorianportalframebricks",
             "link_recipe": true,
-            "text": "$(c)theaurorian$()$(2)极光幽境$()(Dim 645)$(li)你需要搭建如图所示多方块结构，再使用$(6)打火石$()右键此多方块结构即可激活传送门"
+            "text": "维度：$(3)极光幽境$()($(c)theaurorian$())$(br)维度ID：645$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/class/2383.html)$(3)极光幽境$()\n$(c)theaurorian$()$(2)极光幽境$()(Dim 645)$(li)你需要搭建如图所示多方块结构，再使用$(6)打火石$()右键此多方块结构即可激活传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)极光传送门框架$()*14$(6)打火石$()*1",
+            "text": "如图，你需要$(6)极光传送门框架$()*10$(6)打火石$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "theaurorian:aurorianportalframebricks",
-                    "A": "theaurorian:aurorianportalframebricks"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -978,29 +984,30 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "theaurorian:aurorianportalframebricks",
+                    "A": "theaurorian:aurorianportalframebricks",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "journey:flamecoin",
             "link_recipe": true,
-            "text": "$(c)euca$()$(2)桉域$()(Dim 820)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活桉域传送门"
+            "text": "维度：$(6)桉域$()($(c)euca$())$(br)维度ID：820$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/595641.html)$(3)桉域$()\n$(c)euca$()$(2)桉域$()(Dim 820)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活桉域传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)桉域结界石$()*14$(6)火焰铸币$()*1",
+            "text": "如图，你需要$(6)桉域结界石$()*10$(6)火焰铸币$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "journey:eucaportalframe",
-                    "A": "journey:eucaportalframe"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -1012,16 +1019,21 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "journey:eucaportalframe",
+                    "A": "journey:eucaportalframe",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "journey:darkgem",
             "link_recipe": true,
-            "text": "$(c)depths$()$(2)噬渊$()(Dim 821)$(li)搭建如图所示多方块结构，再使用$(6)阴暗宝石$()嵌入每个$(6)噬渊结界石$()中即可开启噬渊传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+            "text": "维度：$(3)噬渊$()($(c)depths$())$(br)维度ID：821$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/597985.html)$(3)噬渊$()\n$(c)depths$()$(2)噬渊$()(Dim 821)$(li)搭建如图所示多方块结构，再使用$(6)阴暗宝石$()嵌入每个$(6)噬渊结界石$()中即可开启噬渊传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
         },
         {
             "type": "multiblock",
@@ -1047,20 +1059,16 @@
             "type": "spotlight",
             "item": "journey:flamecoin",
             "link_recipe": true,
-            "text": "$(c)Charred Fields$()$(2)怒焰石林$()(Dim 822)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+            "text": "维度：$(c)怒焰石林$()($(c)boiling_point$())$(br)维度ID：822$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/596783.html)$(3)怒焰石林$()\n$(c)Charred Fields$()$(2)怒焰石林$()(Dim 822)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)怒焰石林结界石$()*14$(6)火焰铸币$()*1",
+            "text": "如图，你需要$(6)怒焰石林结界石$()*10$(6)火焰铸币$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "journey:boilingportalframe",
-                    "A": "journey:boilingportalframe"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -1072,29 +1080,30 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "journey:boilingportalframe",
+                    "A": "journey:boilingportalframe",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "journey:flamecoin",
             "link_recipe": true,
-            "text": "$(c)Frozen Lands$()$(2)遗忘冰川$()(Dim 823)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+            "text": "维度：$(b)遗忘冰川$()($(c)frozen_lands$())$(br)维度ID：823$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/595212.html)$(3)遗忘冰川$()\n$(c)Frozen Lands$()$(2)遗忘冰川$()(Dim 823)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)遗忘冰川结界石$()*14$(6)火焰铸币$()*1",
+            "text": "如图，你需要$(6)遗忘冰川结界石$()*10$(6)火焰铸币$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "journey:frozenportalframe",
-                    "A": "journey:frozenportalframe"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -1106,16 +1115,21 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "journey:frozenportalframe",
+                    "A": "journey:frozenportalframe",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "journey:demoniceye",
             "link_recipe": true,
-            "text": "$(c)corba$()$(2)尘泥沼泽$()(Dim 824)$(li)搭建如图所示多方块结构，再使用$(6)恶魔之眼$()嵌入每个$(6)尘泥沼泽结界石$()中即可开启尘泥沼泽传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+            "text": "维度：$(2)尘泥沼泽$()($(c)corba$())$(br)维度ID：824$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/597185.html)$(3)尘泥沼泽$()\n$(c)corba$()$(2)尘泥沼泽$()(Dim 824)$(li)搭建如图所示多方块结构，再使用$(6)恶魔之眼$()嵌入每个$(6)尘泥沼泽结界石$()中即可开启尘泥沼泽传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
         },
         {
             "type": "multiblock",
@@ -1141,20 +1155,21 @@
             "type": "spotlight",
             "item": "journey:flamecoin",
             "link_recipe": true,
-            "text": "$(c)cloudia$()$(2)苍穹之城$()(Dim 826)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+            "text": "维度：$(d)苍穹之城$()($(c)cloudia$())$(br)维度ID：826$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/955127.html)$(3)苍穹之城$()\n$(c)cloudia$()$(2)苍穹之城$()(Dim 826)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)苍穹之城结界石$()*14$(6)火焰铸币$()*1",
+            "text": "如图，你需要$(6)苍穹之城结界石$()*10$(6)火焰铸币$()*1",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
                     "0": "journey:cloudiaportalframe",
-                    "A": "journey:cloudiaportalframe"
+                    "A": "journey:cloudiaportalframe",
+                    "B": "minecraft:glass"
                 },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -1166,7 +1181,7 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
                 ]
             }
@@ -1175,20 +1190,16 @@
             "type": "spotlight",
             "item": "journey:flamecoin",
             "link_recipe": true,
-            "text": "$(c)terrania$()$(2)迷雾丛林$()(Dim 827)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
+            "text": "维度：$(5)迷雾丛林$()($(c)terrania$())$(br)维度ID：827$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/954799.html)$(3)迷雾森林$()\n$(c)terrania$()$(2)迷雾丛林$()(Dim 827)$(li)搭建如图所示多方块结构，使用$(6)火焰铸币$()右键多方块结构即可激活传送门"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)迷雾丛林结界石$()*14$(6)火焰铸币$()*1",
+            "text": "如图，你需要$(6)迷雾丛林结界石$()*10$(6)火焰铸币$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "journey:terraniaportalframe",
-                    "A": "journey:terraniaportalframe"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -1200,16 +1211,21 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "journey:terraniaportalframe",
+                    "A": "journey:terraniaportalframe",
+                    "B": "minecraft:glass"
+                }
             }
         },
         {
             "type": "spotlight",
             "item": "journey:sentryeye",
             "link_recipe": true,
-            "text": "$(c)senterian$()$(2)黑岩迷宫$()(Dim 829)$(li)搭建如图所示多方块结构，再使用$(6)觉醒之眼$()嵌入每个$(6)黑岩迷宫结界石$()中即可开启黑岩迷宫传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
+            "text": "维度：$(8)黑岩迷宫$()($(c)senterian$())$(br)维度ID：829$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/class/2417.html)$(3)[JITL]光明之旅·神之本质$()\n$(c)senterian$()$(2)黑岩迷宫$()(Dim 829)$(li)搭建如图所示多方块结构，再使用$(6)觉醒之眼$()嵌入每个$(6)黑岩迷宫结界石$()中即可开启黑岩迷宫传送门$(li)这个投影的方向是错的，实际搭建方式与末地门相同，即你需要站在中间向外摆传送门方块，方向错了打不开哦~"
         },
         {
             "type": "multiblock",
@@ -1234,7 +1250,7 @@
         {
             "type": "spotlight",
             "item": "nuclearcraft:wasteland_portal",
-            "text": "找到如右图所示的传送门，站在传送门方块上，即可进入$(2)辐射废土$()世界"
+            "text": "维度：$(7)辐射废土$()($(c)nc_wasteland$())$(br)维度ID：4598$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/323682.html)$(3)辐射废土$()\n找到如右图所示的传送门，站在传送门方块上，即可进入$(2)辐射废土$()世界"
         },
         {
             "type": "image",
@@ -1247,7 +1263,7 @@
         {
             "type": "spotlight",
             "item": "thaumicaugmentation:augment_caster_rift_energy_storage",
-            "text": "使用一个安装了($(c)充能的$())$(6)元动能量电池$()的$(6)法师护手$()对右图所示的$(2)维度裂缝$()释放$(4)元动能量$()即可打开$(2)虚域$()传送门"
+            "text": "维度：$(5)虚域$()($(c)emptiness$())$(br)维度ID：14676$(br2)$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/300674.html)$(3)虚域$()\n使用一个安装了($(c)充能的$())$(6)元动能量电池$()的$(6)法师护手$()对右图所示的$(2)维度裂缝$()释放$(4)元动能量$()即可打开$(2)虚域$()传送门"
         },
         {
             "type": "image",
@@ -1260,30 +1276,28 @@
         {
             "type": "spotlight",
             "item": "contenttweaker:dim_item",
-            "text": "$(2)超平坦世界$()$(c)Dim(114514)$()$(li)在主世界右键进入超平坦世界。这个世界永昼，再次右键离开该维度$(br2)$(2)虚空世界$()$(c)Dim(-114514)$()$(li)在下界右键进入虚空世界。这个世界永夜，再次右键离开该维度"
+            "text": "维度：$(2)停机坪$()($(c)airport$())$(br)维度ID：114514$(br2)$(br2)维度：$(7)虚无维度$()($(c)nothingness$())$(br)维度ID：-114514$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%BB%B4%E5%BA%A6%E8%A3%82%E9%9A%99)$(2)维度裂隙$()\n"
         },
         {
-            "type": "text",
-            "text": ""
+            "type": "crafting",
+            "text": "",
+            "recipe2": "crafttweaker:time_adjuster",
+            "recipe": "crafttweaker:dimension_teleporter"
         },
         {
             "type": "spotlight",
-            "item": "gct_mobs:atlantis",
+            "item": "gct_additions:atlantis",
             "link_recipe": true,
-            "text": "$(c)atlantis$()$(2)亚特兰蒂斯$()(Dim 324987)$(li)搭建出右图结构，手拿$(6)亚特兰蒂斯核心$()右键此多方块结构（跟开地狱门一样）即可激活传送门$()$(br)$(6)亚特兰蒂斯核心$()由$(2)玩家$()击杀$(5)海洋神殿$()的$(c)远古守卫者$()掉落$(br)$(c)传送门结构必须使用海晶石砖，此多方快结构仍能识别！请注意"
+            "text": "维度：$(3)亚特兰蒂斯$()($(c)atlantis$())$(br)维度ID：$(br2)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E4%BA%9A%E7%89%B9%E5%85%B0%E8%92%82%E6%96%AF)$(3)亚特兰蒂斯$()\n$(c)atlantis$()$(2)亚特兰蒂斯$()(Dim 324987)$(li)搭建出右图结构，手拿$(6)亚特兰蒂斯核心$()右键此多方块结构（跟开地狱门一样）即可激活传送门$()$(br)$(6)亚特兰蒂斯核心$()由$(2)玩家$()击杀$(5)海洋神殿$()的$(c)远古守卫者$()掉落$(br)$(c)传送门结构必须使用海晶石砖，此多方快结构仍能识别！请注意"
         },
         {
             "type": "multiblock",
-            "text": "如图，你需要$(6)海晶石砖$()*14$(6)亚特兰蒂斯核心$()*1",
+            "text": "如图，你需要$(6)海晶石砖$()*10$(6)亚特兰蒂斯核心$()*1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "0": "minecraft:prismarine[variant=prismarine_bricks]",
-                    "A": "minecraft:prismarine[variant=prismarine_bricks]"
-                },
                 "pattern": [
                     [
-                        "0AAA"
+                        "BAAB"
                     ],
                     [
                         "A  A"
@@ -1295,11 +1309,16 @@
                         "A  A"
                     ],
                     [
-                        "AAAA"
+                        "B0AB"
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "minecraft:prismarine[variant=prismarine_bricks]",
+                    "A": "minecraft:prismarine[variant=prismarine_bricks]",
+                    "B": "minecraft:glass"
+                }
             }
         }
     ],
-    "sortnum": 1
+    "sortnum": 2
 }

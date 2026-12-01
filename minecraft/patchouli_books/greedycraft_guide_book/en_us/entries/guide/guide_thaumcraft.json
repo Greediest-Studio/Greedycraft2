@@ -1,5 +1,6 @@
 {
     "name": "§3神秘时代",
+    "sortnum": 17,
     "icon": "thaumcraft:thaumonomicon",
     "category": "patchouli:guide_category",
     "pages": [
@@ -52,6 +53,5 @@
             "type": "text",
             "text": "$(2)风、气$()-$(5)Aer$()：$()甘蔗，空白标签$(br)$(2)水$()-$(5)Aqua$()：$()粘土，ME线缆,海晶石$(br)$(2)地$()-$(5)Terra$()：$()泥土$(br)$(2)秩序、规则、纯净$()-$(5)Ordo$()：$()铅锭，钢锭$(br)$(2)神秘生灵$()-$(5)Mythus$()：$()$(br)$(2)火$()-$(5)Ignis$()：$()煤炭$(br)$(2)珊瑚$()-$(5)Colaros$()：$(br)$(2)感官$()-$(5)Sensus$()：骨块，青金石块$(br)$(2)破坏、毁坏$()-$(5)Exitium$()：原石，TNT"
         }
-    ],
-    "sortnum": 17
+    ]
 }

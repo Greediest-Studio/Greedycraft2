@@ -1,13 +1,19 @@
 {
     "name": "材料获取-黑冰锭",
     "category": "patchouli:faq_category",
-    "icon": "minecraft:book",
+    "icon": "additions:darkice_ingot",
     "sortnum": 9,
     "pages": [
         {
             "type": "spotlight",
             "text": "通过在$(3)匠魂$()$(2)冶炼炉$()中熔化$(2)远古翡翠冰$()获得熔融态$(2)熔融黑冰$()，成型为锭后获得。$(br)远古翡翠冰自然生成于$(6)末地$()的$(3)Ice Starfield$()群系，可借助$(2)自然指南针$()快速寻找指定群系。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/黑冰锭)$(2)黑冰锭$()\n",
             "item": "additions:darkice_ingot"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "betterendforge:dense_emerald_ice",
+            "recipe2": "betterendforge:ancient_emerald_ice"
         }
     ]
 }

@@ -1,12 +1,12 @@
 {
     "name": "材料获取-锰锭",
     "category": "patchouli:faq_category",
-    "icon": "minecraft:book",
+    "icon": "additions:manganese_ingot",
     "sortnum": 4,
     "pages": [
         {
             "type": "spotlight",
-            "text": "$(2)锰矿石$()自然生成于$(a)主世界$()的$(3)海洋$()(Ocean)等生物群系的$(5)海底洞穴$()中。$(br2)为对抗$(5)深海的压强$()，你需要提前准备任意$(3)水下呼吸$()效果(如$(3)匠魂$()$(2)头盔$()的$(3)水下呼吸$()强化)",
+            "text": "$(2)锰矿石$()自然生成于$(a)主世界$()的$(3)海洋$()(Ocean)等生物群系的$(5)海底洞穴$()中。$(br2)为对抗$(5)深海的压强$()，你需要提前准备任意$(3)水下呼吸$()效果(如$(3)匠魂$()$(2)头盔$()的$(3)水下呼吸$()强化)$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/%E9%94%B0%E9%94%AD)$(2)锰锭$()\n",
             "item": "additions:manganese_ingot"
         }
     ]

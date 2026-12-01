@@ -1,5 +1,6 @@
 {
     "name": "§8极密合金",
+    "sortnum": 5,
     "icon": "additions:compressite_ingot",
     "category": "patchouli:ore_category",
     "priority": true,
@@ -74,6 +75,5 @@
             "item": "tiths:ore_altairium",
             "text": "生成在$(2)深空之域$()($(c)everheaven$())$(br)$(9)1≤Y≤255$()"
         }
-    ],
-    "sortnum": 5
+    ]
 }

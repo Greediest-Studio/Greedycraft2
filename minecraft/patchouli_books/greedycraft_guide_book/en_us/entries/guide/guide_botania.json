@@ -1,5 +1,6 @@
 {
     "name": "§2植物魔法",
+    "sortnum": 5,
     "icon": "botania:lexicon",
     "category": "patchouli:guide_category",
     "pages": [
@@ -14,6 +15,5 @@
             "item": "extrabotany:spiritfuel",
             "text": "$(6)精神燃料$()由$(4)玩家$()食用$(6)梦魇燃料$()获得$(br2)手持魔法词典对着放置有$(6)精神燃料$()的活石祭坛$(c)shift+右键$()即可解锁$(2)植物魔法-额外植物学$()的内容"
         }
-    ],
-    "sortnum": 5
+    ]
 }

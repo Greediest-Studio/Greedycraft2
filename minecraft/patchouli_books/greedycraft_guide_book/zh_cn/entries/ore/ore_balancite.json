@@ -1,7 +1,7 @@
 {
-    "name": "守恒合金",
+    "name": "§2守恒合金",
     "category": "patchouli:ore_category",
-    "icon": "minecraft:book",
+    "icon": "additions:balancite_ingot",
     "sortnum": 0,
     "pages": [
         {
@@ -24,5 +24,6 @@
             "text": "消耗$(2)陨石$()×$(c)8$()、$(2)星辉锭$()×$(c)4$()，在$(2)熔融固态岩浆$()中通过$(l:guide/guide_fluidfix)$(b)世界内流体合成$()获得。$(br)更多配方详情请查阅JEI。$(br2)另见：$(br)$(9)贪婪整合包2wiki$()→$(l:https://greedycraft2.huijiwiki.com/wiki/)$(2)炽星锭$()\n",
             "item": "additions:ignite_ingot"
         }
-    ]
+    ],
+    "priority": true
 }

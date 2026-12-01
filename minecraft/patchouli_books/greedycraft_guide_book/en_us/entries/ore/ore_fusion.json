@@ -1,5 +1,6 @@
 {
     "name": "§4聚合矩阵",
+    "sortnum": 1,
     "icon": "tconevo:material:0",
     "category": "patchouli:ore_category",
     "priority": true,
@@ -79,6 +80,5 @@
             "item": "taiga:eezo_ore",
             "text": "生成在$(2)主世界$()($(c)overworld$())$(br)$(5)底部基岩层$()处"
         }
-    ],
-    "sortnum": 1
+    ]
 }

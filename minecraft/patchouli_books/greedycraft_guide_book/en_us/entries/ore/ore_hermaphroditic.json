@@ -1,6 +1,7 @@
 {
     "name": "§7阴阳宝晶",
-    "icon": "gct_ores:hermaphroditic_artifact",
+    "sortnum": 4,
+    "icon": "gct_additions:hermaphroditic_artifact",
     "category": "patchouli:ore_category",
     "priority": true,
     "pages": [
@@ -49,6 +50,5 @@
             "item": "tiths:ore_lizanite",
             "text": "生成在$(2)下界$()($(c)the nether$())"
         }
-    ],
-    "sortnum": 4
+    ]
 }

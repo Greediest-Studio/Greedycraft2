@@ -1,5 +1,6 @@
 {
     "name": "通量网络",
+    "sortnum": 1,
     "icon": "fluxnetworks:fluxcontroller",
     "category": "patchouli:guide_category",
     "priority": true,
@@ -33,6 +34,5 @@
             "item": "fluxnetworks:fluxplug",
             "text": "$(2)通量网络$()的电力输入装置$(li)可以将各类机器发的电输入$(6)通量存储器$()$(li)可以通过$(9)网络选择$()选择存入的网络"
         }
-    ],
-    "sortnum": 1
+    ]
 }

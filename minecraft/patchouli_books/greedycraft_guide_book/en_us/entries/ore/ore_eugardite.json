@@ -1,5 +1,6 @@
 {
     "name": "§e神光合金",
+    "sortnum": 6,
     "icon": "additions:eugardite_ingot",
     "category": "patchouli:ore_category",
     "priority": true,
@@ -89,6 +90,5 @@
             "item": "gct_ores:reditrite_block",
             "text": "生成于$(2)无名之地$()($(c)the nowhere$())$(br)空中的球状体"
         }
-    ],
-    "sortnum": 6
+    ]
 }

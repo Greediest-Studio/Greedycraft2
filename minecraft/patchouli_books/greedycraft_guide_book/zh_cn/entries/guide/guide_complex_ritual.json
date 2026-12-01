@@ -1,6 +1,6 @@
 {
     "name": "融合仪式",
-    "icon": "gct_aby:abyss_wand",
+    "icon": "gct_additions:abyss_wand",
     "category": "patchouli:guide_category",
     "pages": [
         {
@@ -14,7 +14,7 @@
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
-                    "0": "gct_aby:seek_brick",
+                    "0": "gct_additions:seek_brick",
                     "A": "abyssalcraft:monolithpillar",
                     "B": "abyssalcraft:stone[type=monolithstone]",
                     "C": "abyssalcraft:energypedestal"
@@ -42,5 +42,5 @@
             }
         }
     ],
-    "sortnum": 7
+    "sortnum": 8
 }

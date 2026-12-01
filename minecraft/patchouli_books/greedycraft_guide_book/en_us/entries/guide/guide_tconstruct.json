@@ -1,5 +1,6 @@
 {
     "name": "§6匠魂指南",
+    "sortnum": 16,
     "icon": "tconstruct:book",
     "category": "patchouli:guide_category",
     "pages": [
@@ -17,6 +18,5 @@
             "recipe2": "tconstruct:materials",
             "text": "新的焦黑砖和高炉砖配方。"
         }
-    ],
-    "sortnum": 16
+    ]
 }

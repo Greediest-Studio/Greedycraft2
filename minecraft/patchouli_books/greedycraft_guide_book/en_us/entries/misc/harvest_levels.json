@@ -1,5 +1,6 @@
 {
     "name": "挖掘等级",
+    "sortnum": 3,
     "icon": "minecraft:iron_pickaxe",
     "category": "patchouli:misc_category",
     "pages": [
@@ -19,6 +20,5 @@
             "type": "text",
             "text": "此外，你是否能挖掘一个方块与你所用的工具有关。挖掘一个方块需要的工具会在屏幕上方显示。工具类别的中英文对照如下：$(li) $(c)Scoop$() : 捕虫网 $(li) $(c)Axe$() : 斧子 $(li) $(c)Sword$() : 剑 $(li) $(c)Shovel$() : 铲子 $(li) $(c)Pickaxe$() : 镐 $(li) $(c)Hoe$() : 锄 $(li) $(c)Shears$() : 剪刀"
         }
-    ],
-    "sortnum": 4
+    ]
 }

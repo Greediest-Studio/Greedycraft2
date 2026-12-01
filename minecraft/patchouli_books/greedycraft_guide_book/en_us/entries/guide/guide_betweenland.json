@@ -1,5 +1,6 @@
 {
     "name": "§1交错次元",
+    "sortnum": 3,
     "icon": "thebetweenlands:swamp_talisman",
     "category": "patchouli:guide_category",
     "pages": [
@@ -12,6 +13,5 @@
             "type": "text",
             "text": "吃$(6)潜地果$()的原因：可以获得短暂的旁观者模式，有助于逃出$(c)BOSS$()视野$(br)PS:可以在进入交错次元前将食物放进午餐盒以防止腐烂。$(br2)更多详情请前往百科搜索$(br)$(9)$(l:https://www.mcmod.cn/class/499.html)§n$(br)$(7)交错次元 百科传送门"
         }
-    ],
-    "sortnum": 3
+    ]
 }

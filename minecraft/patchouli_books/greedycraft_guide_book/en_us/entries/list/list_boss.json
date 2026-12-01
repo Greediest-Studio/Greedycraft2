@@ -390,10 +390,10 @@
             "multiblock": {
                 "pattern": [
                     [
-                        "0"
+                        "A"
                     ],
                     [
-                        "A"
+                        "0"
                     ]
                 ],
                 "mapping": {
@@ -426,7 +426,7 @@
             "type": "crafting",
             "text": "使用$(2)部落号角$()在$(e)末地$()随处右键召唤。$(br)生命值：$(d)12900$()×$(c)5$()$(br)待补充$(br)另见：$(br)$(9)MC百科$()——$(l:https://www.mcmod.cn/item/286338.html)$(5)五色空影兽$()",
             "item": "divinerpg:eden_chunk",
-            "recipe": "divinerpg:horde_horn"
+            "recipe": "crafttweaker:ct_shaped-1891982711"
         },
         {
             "type": "entity",
@@ -884,5 +884,5 @@
             "text": "自然生成于$(6)约顿海姆$()的$(5)独眼巨人洞窟。$(br2)生命值：$(b)1500+$()($(c)受$()$(3)冠军$()$(c)影响$())$()$(br2)待补充$(br2)另见：$(br)$(9)贪婪整合包2wiki$()——$(l:https://greedycraft2.huijiwiki.com/wiki/%E7%8B%AC%E7%9C%BC%E5%B7%A8%E4%BA%BA%E9%A6%96%E9%A2%86)$(5)独眼巨人首领$()\n"
         }
     ],
-    "sortnum": 1
+    "sortnum": 0
 }

@@ -1,5 +1,6 @@
 {
     "name": "地图传送",
+    "sortnum": 6,
     "icon": "waystones:waystone",
     "category": "patchouli:quick_start_category",
     "priority": "false",
@@ -8,10 +9,10 @@
             "type": "text",
             "text": "为了您的游戏体验，本整合包不建议使用小地图路径点传送。$(br2)本整合包提供了大量的传送方式:$(li)放置并激活$(c)指路石$()后可以在所有路径石之间无成本传送。$(li)玩家之间可以使同$(c)虫洞镜$()或者$(c)传送药水$()互传。$(li)使用$(c)传送石$()可以传送到已激活的指路石，但有很长的$(a)冷却时间$()。"
         },
-		{
+        {
             "type": "crafting",
             "recipe": "waystones:waystone",
-			"recipe2": "crafttweaker:auto_gen_918073950"
+            "recipe2": "crafttweaker:auto_gen_918073950"
         }
     ]
 }

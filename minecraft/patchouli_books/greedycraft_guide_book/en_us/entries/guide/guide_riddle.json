@@ -1,5 +1,6 @@
 {
     "name": "秩序谜题",
+    "sortnum": 15,
     "icon": "additions:ordered_bone_key",
     "category": "patchouli:guide_category",
     "pages": [
@@ -32,6 +33,5 @@
             "type": "text",
             "text": "$(br2)恭喜你，你成功破解了秩序谜题！$(br2)$(9)不过好像还差了点什么？"
         }
-    ],
-    "sortnum": 15
+    ]
 }

@@ -1,5 +1,6 @@
 {
     "name": "闪金",
+    "sortnum": 7,
     "icon": "additions:flashite_ingot",
     "category": "patchouli:ore_category",
     "priority": true,
@@ -174,6 +175,5 @@
             "item": "additions:cloudite_ore",
             "text": "生成于$(2)天境$()($(c)Aetherl$())$(br)$(9)0≤Y≤120$()的岛屿中"
         }
-    ],
-    "sortnum": 7
+    ]
 }

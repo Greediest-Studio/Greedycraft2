@@ -1,6 +1,6 @@
 {
-    "name": "音乐",
-    "icon": "ambience:soundnizer",
+    "name": "§m音乐",
+    "icon": "minecraft:noteblock",
     "category": "patchouli:misc_category",
     "pages": [
         {
@@ -12,5 +12,5 @@
             "recipe": "crafttweaker:auto_gen_1438924738"
         }
     ],
-    "sortnum": 6
+    "sortnum": 5
 }

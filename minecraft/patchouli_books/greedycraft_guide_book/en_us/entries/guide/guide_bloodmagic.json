@@ -1,5 +1,6 @@
 {
     "name": "§c血魔法",
+    "sortnum": 4,
     "icon": "bloodmagic:altar",
     "category": "patchouli:guide_category",
     "pages": [
@@ -22,6 +23,5 @@
             "item": "bloodmagic:ritual_diviner:1",
             "text": "$(6)仪式推测仗[薄暮]$()用于搭建血魔法的仪式$(li)$(2)shift+左键/右键$()可切换所搭建的仪式$(li)使用$(6)[虚弱]气血碎片$()右键已搭建完结构的$(6)主仪式石$()激活该仪式（$(c)需给$(6)气血宝珠$()充入LP，将气血宝珠放在$(6)血之祭坛$()中即可吸取LP）"
         }
-    ],
-    "sortnum": 4
+    ]
 }
