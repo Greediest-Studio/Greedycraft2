@@ -1267,5 +1267,15 @@
         "meta": 0
       }
     ]
+  },
+  {
+    "targetID": "additions:gallium_ore",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "moretcon:oregallium",
+        "meta": 0
+      }
+    ]
   }
 ]
