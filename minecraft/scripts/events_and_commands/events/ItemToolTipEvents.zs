@@ -197,6 +197,19 @@ events.register(function(event as ItemTooltipEvent) {
         }
     }
 
+    //寰球词条计数
+    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+        if (TicTool.hasTrait(itemStack, "globiome") || TicTool.hasTrait(itemStack, "globiome_armor")) {
+            if (!isNull(itemStack.tag.globiome)) {
+                val list = itemStack.tag.globiome;
+                val toolTipListLength = event.getToolTip().length;
+                if (event.getToolTip().length >= toolTipListLength - 2) {
+                    event.getToolTip()[0 .. (toolTipListLength - 3)].add("已走过生物群系数量：" + list.length);
+                }
+            }
+        }
+    }
+
     //Imitation Trait Tooltip
     if (!isNull(itemStack) && !isNull(itemStack.definition)) {
         if (TicTool.hasTrait(itemStack, "imitation")) {
