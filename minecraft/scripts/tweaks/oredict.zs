@@ -1279,7 +1279,8 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
     <ore:soulOriginal> : [<additions:original_spirit>],
     <ore:dustFierymetal> : [<moretcon:dustfiery>],
     <ore:itemCompressedOsmium> : [<mekanism_extras:enriched_osmium>],
-    <ore:itemCompressedLead> : [<mekanism_extras:enriched_lead>]
+    <ore:itemCompressedLead> : [<mekanism_extras:enriched_lead>],
+    <ore:sheetHDPE> : [<mekanism:hdpe_sheet>]
 };
 
 var removeMap as IIngredient[][IOreDictEntry] = {
