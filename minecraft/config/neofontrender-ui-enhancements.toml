@@ -616,7 +616,7 @@
 	#Title divider alpha (0-255).
 	dividerAlpha = 176
 	#Draw Minecraft's text shadow.
-	shadow = false
+	shadow = true
 	#ARGB body text color.
 	color = "#FFFFFFFF"
 	#ARGB title text color.
