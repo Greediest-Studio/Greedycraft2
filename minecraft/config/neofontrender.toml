@@ -160,6 +160,13 @@ fixImeInput = true
 	#允许 CJK 换行机会，同时强制执行基本的行首和行尾标点规则。
 	cjkLineBreak = true
 	relaxedObfuscation = true
+	protocolWrap = true
+
+	[fix.protocolWrapScopes]
+		chat = true
+		tooltip = true
+		sign = true
+		other = true
 
 [ui]
 	showMainMenuBranding = true
@@ -237,7 +244,7 @@ fixImeInput = true
 	#常规文本的可变字体 wght 轴值。0=自动，否则为 1-1000。
 	variableWeight = 0
 	#可选的主字体 TTF/OTF/TTC 来源。游戏文件夹中的字体使用便携路径 neofontrender/fonts/...。
-	path = "fontfiles\\font.ttf"
+	path = "neofontrender/fonts/font.ttf"
 	#始终将内置字体（如 Noto Color Emoji）追加到备用字体族中。
 	builtinFallbacks = true
 	#autoBaseline 使用的 Minecraft 空间基线。原版 8px UI 文本的基线约为 7.0。
@@ -247,7 +254,7 @@ fixImeInput = true
 	#在字形光栅化时启用 AWT 抗锯齿。
 	antialias = true
 	#主字体族/显示名称。此字段不存储文件路径。
-	name = "Noto Sans SC"
+	name = "Product Sans + Noto Sans CJK SC + Nowar Sans CN"
 	#光栅化过采样因子。光栅分辨率 = size × oversample；size 为 8.0 时 oversample 为 8.0 即为 64px 字形光栅。
 	oversample = 8.0
 	#字体样式：0=常规、1=粗体、2=斜体、3=粗斜体。
