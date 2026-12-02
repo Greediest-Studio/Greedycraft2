@@ -98,7 +98,7 @@
 
 	[mainMenu.continueGame]
 		#World folder or server address.
-		lastIdentifier = "zp@贪婪"
+		lastIdentifier = ""
 		#Last successful target type.
 		lastType = "singleplayer"
 		#Last multiplayer server address.
@@ -400,7 +400,7 @@
 			#Tooltip text vertical baseline offset for the vanilla renderer.
 			offsetY = 0.0
 			#Tooltip text scale for the vanilla renderer.
-			textScale = 0.85
+			textScale = 0.90000004
 
 	[tooltip.zoomOverlay]
 		#Enlarged item side: auto, left or right.
@@ -616,7 +616,7 @@
 	#Title divider alpha (0-255).
 	dividerAlpha = 176
 	#Draw Minecraft's text shadow.
-	shadow = true
+	shadow = false
 	#ARGB body text color.
 	color = "#FFFFFFFF"
 	#ARGB title text color.
