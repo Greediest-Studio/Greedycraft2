@@ -1098,7 +1098,7 @@
 
 [effects]
 	#Apply the dark overlay to chat screens.
-	gradientChat = true
+	gradientChat = false
 	#Integer Gaussian blur radius (1-16).
 	blurRadius = 5
 	#Draw a four-corner color gradient over the blurred world.
@@ -1106,27 +1106,27 @@
 	#Apply the dark overlay to inventory and container screens.
 	gradientContainers = true
 	#Fade-in and fade-out duration in milliseconds (0-1000).
-	fadeDurationMillis = 300
+	fadeDurationMillis = 0
 	#Use Minecraft's two-pass Gaussian post shader while a screen is open.
 	blur = true
 	#Apply blur to inventory and container screens.
 	blurContainers = true
 	#Replace the in-world GUI background with configurable effects.
-	enabled = false
+	enabled = true
 	#Four ARGB colors: UL, UR, LR, LL.
 	gradientColors = ["#70000000", "#70000000", "#90000000", "#90000000"]
 	#Apply blur to menu screens.
 	blurMenus = true
 	#Fade the background overlay in and out at screen-session boundaries.
-	fade = true
+	fade = false
 	#Animate transitions for menu screens.
-	fadeMenus = true
+	fadeMenus = false
 	#Animate transitions for inventory and container screens.
-	fadeContainers = true
+	fadeContainers = false
 	#Apply the dark overlay to menu screens.
 	gradientMenus = true
 	#Animate transitions for chat screens.
-	fadeChat = true
+	fadeChat = false
 	#Apply blur to chat screens.
 	blurChat = true
 
