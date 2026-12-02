@@ -182,7 +182,7 @@
 	#Legendary resource ownership: auto, uie, legendary, or resource-pack.
 	legendaryOwnership = "auto"
 	#Four ARGB colors: UL, UR, LR, LL.
-	fillColors = ["#D0101018", "#D0101018", "#D0101018", "#D0101018"]
+	fillColors = ["#C6000000", "#C6000000", "#C6000000", "#C6000000"]
 	#Replace Forge 1.12.2 tooltip layout and background.
 	enabled = true
 	#Corner radius in GUI pixels (0-16).
