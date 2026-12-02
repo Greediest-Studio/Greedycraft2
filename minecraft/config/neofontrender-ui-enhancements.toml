@@ -400,7 +400,7 @@
 			#Tooltip text vertical baseline offset for the vanilla renderer.
 			offsetY = 0.0
 			#Tooltip text scale for the vanilla renderer.
-			textScale = 0.9
+			textScale = 0.85
 
 	[tooltip.zoomOverlay]
 		#Enlarged item side: auto, left or right.
