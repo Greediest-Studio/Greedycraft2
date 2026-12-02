@@ -1081,7 +1081,7 @@ order_crystal.craftable = true;
 order_crystal.castable = false;
 order_crystal.representativeItem = <item:gct_additions:order_crystal>;
 order_crystal.addItem(<item:gct_additions:order_crystal>);
-order_crystal.addItem(<item:gct_additions:order_crystal_block>, 9);
+order_crystal.addItem(<item:gct_additions:order_crystal_block>, 1, 1296);
 order_crystal.localizedName = game.localize("greedycraft.tconstruct.material.order_crystal.name");
 order_crystal.addHeadMaterialStats(9600, 28.5, 80.2, 12);
 order_crystal.addHandleMaterialStats(3.2, 1400);
