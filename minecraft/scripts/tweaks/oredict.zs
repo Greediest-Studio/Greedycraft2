@@ -28,7 +28,6 @@ import scripts.util.oredict as OredictUtil;
 <ore:gemSapphire>.remove(<journey:sapphire>);
 <ore:oreSapphire>.remove(<journey:sapphireore>);
 <ore:blockSapphire>.remove(<journey:sapphireblock>);
-<ore:ingotcthulhurite>.remove(<gct_additions:cthulhurite_ingot>);
 <ore:blockEden>.remove(<divinerpg:eden_block>);
 <ore:blockWildwood>.remove(<divinerpg:wildwood_block>);
 <ore:blockApalachia>.remove(<divinerpg:apalachia_block>);
@@ -100,7 +99,6 @@ import scripts.util.oredict as OredictUtil;
 <ore:itemCharcoal>.remove(<minecraft:coal:1>);
 <ore:dirtyDustNaquadah>.remove(<mekanism_extras:dirty_dust_naquadah>);
 
-<ore:ingotCthulhurite>.add(<gct_additions:cthulhurite_ingot>);
 <ore:starlight>.add(<journey:sapphire>);
 
 var oredictMap as IIngredient[][IOreDictEntry] = {
