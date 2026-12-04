@@ -377,6 +377,8 @@
 			offsetY = 0.0
 			#Tooltip text scale for the thaumcraft renderer.
 			textScale = 1.0
+			#Title size multiplier relative to tooltip text size.
+			titleScale = 1.0
 
 		[tooltip.profiles.quark]
 			#Tooltip text horizontal offset for the quark renderer.
@@ -385,6 +387,8 @@
 			offsetY = 0.0
 			#Tooltip text scale for the quark renderer.
 			textScale = 1.0
+			#Title size multiplier relative to tooltip text size.
+			titleScale = 1.0
 
 		[tooltip.profiles.hei]
 			#Tooltip text horizontal offset for the hei renderer.
@@ -393,6 +397,8 @@
 			offsetY = 0.0
 			#Tooltip text scale for the hei renderer.
 			textScale = 1.0
+			#Title size multiplier relative to tooltip text size.
+			titleScale = 1.0
 
 		[tooltip.profiles.vanilla]
 			#Tooltip text horizontal offset for the vanilla renderer.
@@ -401,6 +407,8 @@
 			offsetY = 0.0
 			#Tooltip text scale for the vanilla renderer.
 			textScale = 0.90000004
+			#Title size multiplier relative to tooltip text size.
+			titleScale = 1.0
 
 	[tooltip.zoomOverlay]
 		#Enlarged item side: auto, left or right.
@@ -624,7 +632,7 @@
 
 [audio]
 	#Allow vanilla music scheduling.
-	vanillaEnabled = true
+	vanillaEnabled = false
 	#Play vanilla scene entries in resource order.
 	vanillaOrdered = false
 	#Pause vanilla BGM while independent music is active.
@@ -666,9 +674,9 @@
 
 	[camera.f5Cycle]
 		#Include free-look view in the F5 cycle.
-		freeLook = true
+		freeLook = false
 		#Include cursor-look view in the F5 cycle.
-		cursorLook = true
+		cursorLook = false
 		#Initial F5 mode, including UIE camera modes.
 		defaultMode = "vanilla_first"
 		#Use Shoulder in the vanilla third-person-back slot.
@@ -680,7 +688,7 @@
 		#Insert UIE camera modes into vanilla F5 perspective cycling.
 		enabled = true
 		#Include Drone view in the F5 cycle.
-		drone = true
+		drone = false
 		#Remember the last selected F5 mode.
 		rememberLastPerspective = true
 		#Initial perspective: 0 first, 1 third, 2 front.
@@ -1070,7 +1078,7 @@
 		#Show in spectator mode.
 		spectator = true
 		#Show in ordinary third-person views; Shoulder Surfing is treated separately.
-		thirdPerson = false
+		thirdPerson = true
 		#Keep the crosshair when the vanilla HUD is hidden, where supported by Forge.
 		hiddenGui = true
 
@@ -1138,7 +1146,7 @@
 	#Command template used by the private-message action.
 	privateMessageCommand = "/msg {player}"
 	#Increase vanilla's 100-message chat limit.
-	extendedHistory = false
+	extendedHistory = true
 	#Completion engine for integrated chat: uie or pregenerator. Missing adapters fall back to UIE.
 	commandCompletionEngine = "cleanroom"
 	#Maximum received and sent messages retained (100-32767).
@@ -1146,7 +1154,7 @@
 	#Persist received chat components with formatting and events.
 	persistReceived = false
 	#Master switch for integrated chat enhancements.
-	enabled = false
+	enabled = true
 	#Persist sent-message command history.
 	persistSent = false
 	#Search and filter the current chat history with Ctrl+F.
@@ -1154,7 +1162,7 @@
 	#Show only the first avatar in consecutive server messages.
 	serverHeadGroupFirst = false
 	#Display cached player heads next to chat messages.
-	playerHeads = false
+	playerHeads = true
 	#Draw a one-pixel shadow behind chat heads.
 	playerHeadShadow = false
 	#Show the private command as a removable fixed block in TabbyChat PM inputs.
@@ -1170,11 +1178,11 @@
 	#Write restored historical messages to chat logs. Disabled by default to avoid replay-like log entries.
 	logRestoredHistory = false
 	#Show command completions in Salutation and embedded TabbyChat inputs.
-	commandCompletion = true
+	commandCompletion = false
 	#Display server message avatars independently of player heads.
 	serverHeads = false
 	#Copy chat text by dragging over it while chat is open.
-	copySelection = false
+	copySelection = true
 	#Restore chat for the same world or server across reconnects and game restarts.
 	persistence = false
 	#Independent suggestion display: uie, pregenerator, or hidden. Hidden retains Tab completion.
