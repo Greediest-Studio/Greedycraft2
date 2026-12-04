@@ -1707,6 +1707,11 @@ RecipeUtil.addShaped("season_detector_hatch", <mmce_complement:season_detector_h
     [<sereneseasons:season_sensor_spring>, <modularmachinery:blockcasing>, <sereneseasons:season_sensor_spring>],
     [<ore:ingotModularium>, <sereneseasons:season_sensor_spring>, <ore:ingotModularium>]
 ]);
+RecipeUtil.addShaped("structure_compass_vethea", <structurecompasslegacy:structure_compass>, [
+    [<divinerpg:dark_dream_bricks>, <ore:ingotBronze>, <divinerpg:dark_dream_bricks>],
+    [<ore:ingotBronze>, <divinerpg:firelight>, <ore:ingotBronze>],
+    [<divinerpg:dark_dream_bricks>, <ore:ingotBronze>, <divinerpg:dark_dream_bricks>]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],
