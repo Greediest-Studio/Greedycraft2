@@ -147,8 +147,8 @@ import mods.contenttweaker.Item;
 
 <item:additions:bloody_ancient_stone>.asBlock().definition.hardness = 50.0f;
 
-<item:netherized:ancient_debris>.asBlock().definition.hardness = 50.0f;
-<item:netherized:ancient_debris>.asBlock().definition.setHarvestLevel("pickaxe", 6);
+<item:farmers_future_delight:ancient_debris>.asBlock().definition.hardness = 50.0f;
+<item:farmers_future_delight:ancient_debris>.asBlock().definition.setHarvestLevel("pickaxe", 6);
 
 <item:betterendforge:thallasium_ore>.asBlock().definition.hardness = 20.0f;
 <item:betterendforge:thallasium_ore>.asBlock().definition.setHarvestLevel("pickaxe", 11);

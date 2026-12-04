@@ -680,7 +680,7 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
     <ore:ingotElementium> : [<ore:ingotElvenElementium>],
     <ore:nuggetElementium> : [<ore:nuggetElvenElementium>],
     <ore:blockElementium> : [<botania:storage:2>],
-    <ore:blockCalciumCarbonate> : [<ore:stoneLimestone>, <ore:stoneMarble>, <oe:coquina>, ],
+    <ore:blockCalciumCarbonate> : [<ore:stoneLimestone>, <ore:stoneMarble>],
     <ore:gemManaDiamond> : [<ore:manaDiamond>],
     <ore:gemManaLapis> : [<botanicadds:mana_lapis>],
     <ore:blockManaLapis> : [<botanicadds:mana_lapis_block>],
@@ -1203,7 +1203,7 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
         <modularmachinery:greedy_forge_factory_controller>,
         <modularmachinery:element_forge_factory_controller>
     ],
-    <ore:cobblestone> : [<netherized:blackstone>],
+    <ore:cobblestone> : [<farmers_future_delight:blackstone>],
     <ore:oreCopper> : [<erebus:ore_copper>],
     <ore:oreSilver> : [<erebus:ore_silver>],
     <ore:oreTin> : [<erebus:ore_tin>],

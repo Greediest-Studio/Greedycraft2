@@ -69,6 +69,10 @@
     "targetMeta": 866,
     "matchItems": [
       {
+        "id": "jaopca:mekanism_crystal.cinnabar",
+        "meta": 0
+      },
+      {
         "id": "tiths:mercury_sulfide",
         "meta": 0
       },
@@ -239,7 +243,7 @@
         "meta": 0
       },
       {
-        "id": "futuremc:end_stone_brick_wall",
+        "id": "farmers_future_delight:end_stone_brick_wall",
         "meta": 0
       }
     ]
@@ -301,6 +305,10 @@
       {
         "id": "erebus:materials",
         "meta": 43
+      },
+      {
+        "id": "farmers_future_delight:copper_ingot",
+        "meta": 0
       },
       {
         "id": "forestry:ingot_copper",
@@ -838,7 +846,11 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "netherized:ancient_debris",
+        "id": "farmers_future_delight:ancient_debris",
+        "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:ancient_debris",
         "meta": 0
       }
     ]
@@ -848,7 +860,11 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "netherized:netherite_scrap",
+        "id": "farmers_future_delight:netherite_scrap",
+        "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:netherite_scrap",
         "meta": 0
       }
     ]
@@ -858,7 +874,11 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "netherized:netherite_block",
+        "id": "farmers_future_delight:netherite_block",
+        "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:netherite_block",
         "meta": 0
       }
     ]
@@ -868,7 +888,11 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "netherized:netherite_ingot",
+        "id": "farmers_future_delight:netherite_ingot",
+        "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:netherite_ingot",
         "meta": 0
       }
     ]
@@ -878,7 +902,11 @@
     "targetMeta": 3,
     "matchItems": [
       {
-        "id": "netherized:nether_gold_ore",
+        "id": "farmers_future_delight:nether_gold_ore",
+        "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:nether_gold_ore",
         "meta": 0
       }
     ]
@@ -936,6 +964,10 @@
     "targetMeta": 5,
     "matchItems": [
       {
+        "id": "farmers_future_delight:deepslate_compat_uranium_ore",
+        "meta": 0
+      },
+      {
         "id": "netherendingores:ore_end_modded_1",
         "meta": 12
       },
@@ -989,21 +1021,15 @@
     ]
   },
   {
-    "targetID": "oe:blue_ice",
+    "targetID": "minecraft:air",
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:blue_ice",
+        "id": "farmers_future_delight:blue_ice",
         "meta": 0
-      }
-    ]
-  },
-  {
-    "targetID": "oe:nautilus_shell",
-    "targetMeta": 0,
-    "matchItems": [
+      },
       {
-        "id": "futuremc:nautilus_shell",
+        "id": "farmers_future_delight:nautilus_shell",
         "meta": 0
       }
     ]
@@ -1013,7 +1039,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:brick_wall",
+        "id": "farmers_future_delight:brick_wall",
         "meta": 0
       }
     ]
@@ -1023,7 +1049,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:granite_wall",
+        "id": "farmers_future_delight:granite_wall",
         "meta": 0
       }
     ]
@@ -1033,7 +1059,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:diorite_wall",
+        "id": "farmers_future_delight:diorite_wall",
         "meta": 0
       }
     ]
@@ -1043,7 +1069,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:andesite_wall",
+        "id": "farmers_future_delight:andesite_wall",
         "meta": 0
       }
     ]
@@ -1053,7 +1079,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:sandstone_wall",
+        "id": "farmers_future_delight:sandstone_wall",
         "meta": 0
       }
     ]
@@ -1063,7 +1089,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:red_sandstone_wall",
+        "id": "farmers_future_delight:red_sandstone_wall",
         "meta": 0
       }
     ]
@@ -1077,7 +1103,7 @@
         "meta": 0
       },
       {
-        "id": "futuremc:stone_brick_wall",
+        "id": "farmers_future_delight:stone_brick_wall",
         "meta": 0
       }
     ]
@@ -1087,7 +1113,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:mossy_stone_brick_wall",
+        "id": "farmers_future_delight:mossy_stone_brick_wall",
         "meta": 0
       }
     ]
@@ -1097,7 +1123,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:nether_brick_wall",
+        "id": "farmers_future_delight:nether_brick_wall",
         "meta": 0
       }
     ]
@@ -1107,7 +1133,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:red_nether_brick_wall",
+        "id": "farmers_future_delight:red_nether_brick_wall",
         "meta": 0
       }
     ]
@@ -1117,7 +1143,7 @@
     "targetMeta": 0,
     "matchItems": [
       {
-        "id": "futuremc:prismarine_wall",
+        "id": "farmers_future_delight:prismarine_wall",
         "meta": 0
       }
     ]

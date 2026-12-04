@@ -112,7 +112,6 @@ val localizationMap as string[string][string] = {
         "item.duranite_nugget.name": "耐力金属粒",
         "item.duranite_dust.name": "耐力金属粉",
         "item.duranite_ingot.name": "耐力金属锭",
-        "tile.futuremc.scaffolding.name": "脚手架",
         "tile.metal_brass.name": "黄铜块",
         "item.collector_fragments.name": "集流器碎片",
         "fluid.tconstruct.duranite_fluid.name": "熔融耐力金属",

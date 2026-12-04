@@ -63,53 +63,78 @@ for EntryItem in Entries {
         continue;
     }
     if (EntryItem.getOreDictEntry("ingot").name != JAOPCA.getMaterial("CosmicNeutronium").getOreDictEntry("ingot").name) {
+        var compoundStack = EntryItem.getItemStack("compound");
+
         if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Gold").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.gold>, <gas:gold> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:gold>)) {
+                dissolution.addRecipe(compoundStack, <gas:gold> * 200);
+            }
         } else if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Iron").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.iron>, <gas:iron> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:iron>)) {
+                dissolution.addRecipe(compoundStack, <gas:iron> * 200);
+            }
         } else if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Copper").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.copper>, <gas:copper> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:copper>)) {
+                dissolution.addRecipe(compoundStack, <gas:copper> * 200);
+            }
         } else if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Silver").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.silver>, <gas:silver> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:silver>)) {
+                dissolution.addRecipe(compoundStack, <gas:silver> * 200);
+            }
         } else if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Osmium").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.osmium>, <gas:osmium> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:osmium>)) {
+                dissolution.addRecipe(compoundStack, <gas:osmium> * 200);
+            }
         } else if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Tin").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.tin>, <gas:tin> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:tin>)) {
+                dissolution.addRecipe(compoundStack, <gas:tin> * 200);
+            }
         } else if (EntryItem.getOreDictEntry("ingot").name == JAOPCA.getMaterial("Lead").getOreDictEntry("ingot").name) {
-            dissolution.addRecipe(<jaopca:compound.lead>, <gas:lead> * 200);
+            if (!isNull(compoundStack) && !isNull(<gas:lead>)) {
+                dissolution.addRecipe(compoundStack, <gas:lead> * 200);
+            }
         } else {
-            if (!isNull(mods.mekanism.MekanismHelper.getGas("slurry_" + lowerCase(EntryItem.name)))) {
-                dissolution.addRecipe(EntryItem.getItemStack("compound"), mods.mekanism.MekanismHelper.getGas("slurry_" + lowerCase(EntryItem.name)) * 200);
+            var slurryGas = mods.mekanism.MekanismHelper.getGas("slurry_" + lowerCase(EntryItem.name));
+            if (!isNull(compoundStack) && !isNull(slurryGas)) {
+                dissolution.addRecipe(compoundStack, slurryGas * 200);
             }
         }
-        //Factory Recipe
-        RecipeBuilder.newBuilder("vib_" ~ lowerCase(EntryItem.name), "factory_atomic_vibrator", 40)
-            .addFluidInput(<liquid:neutronium> * 576)
-            .addItemInput(EntryItem.getOreDictEntry("ore"))
-            .addEnergyPerTickInput(10000)
-            .addItemOutput(EntryItem.getItemStack("radiation") * 6)
-            .setMaxThreads(1)
-            .build();
-        RecipeBuilder.newBuilder("vib2_" ~ lowerCase(EntryItem.name), "factory_atomic_vibrator", 8)
-            .addFluidInput(<liquid:neutronium> * 96)
-            .addItemInput(EntryItem.getOreDictEntry("starlight"))
-            .addEnergyPerTickInput(10000)
-            .addItemOutput(EntryItem.getItemStack("radiation"))
-            .setMaxThreads(1)
-            .build();
-        RecipeBuilder.newBuilder("dec_" ~ lowerCase(EntryItem.name), "factory_atomic_decayer", 10)
-            .addItemInput(EntryItem.getOreDictEntry("radiation"))
-            .addEnergyPerTickInput(40000)
-            .addItemOutput(EntryItem.getItemStack("pured"))
-            .setMaxThreads(1)
-            .build();
-        RecipeBuilder.newBuilder("aci_" ~ lowerCase(EntryItem.name), "factory_atomic_acider", 15)
-            .addFluidInput(<liquid:aqua_fluoride> * 100)
-            .addItemInput(EntryItem.getOreDictEntry("pured"))
-            .addEnergyPerTickInput(20000)
-            .addItemOutput(EntryItem.getItemStack("compound"))
-            .setMaxThreads(1)
-            .build();
+
+        var radiationStack = EntryItem.getItemStack("radiation");
+        var puredStack = EntryItem.getItemStack("pured");
+
+        if (!isNull(radiationStack) && !isNull(puredStack) && !isNull(compoundStack)) {
+            RecipeBuilder.newBuilder("vib_" ~ lowerCase(EntryItem.name), "factory_atomic_vibrator", 40)
+                .addFluidInput(<liquid:neutronium> * 576)
+                .addItemInput(EntryItem.getOreDictEntry("ore"))
+                .addEnergyPerTickInput(10000)
+                .addItemOutput(radiationStack * 6)
+                .setMaxThreads(1)
+                .build();
+
+            RecipeBuilder.newBuilder("vib2_" ~ lowerCase(EntryItem.name), "factory_atomic_vibrator", 8)
+                .addFluidInput(<liquid:neutronium> * 96)
+                .addItemInput(EntryItem.getOreDictEntry("starlight"))
+                .addEnergyPerTickInput(10000)
+                .addItemOutput(radiationStack)
+                .setMaxThreads(1)
+                .build();
+
+            RecipeBuilder.newBuilder("dec_" ~ lowerCase(EntryItem.name), "factory_atomic_decayer", 10)
+                .addItemInput(radiationStack)
+                .addEnergyPerTickInput(40000)
+                .addItemOutput(puredStack)
+                .setMaxThreads(1)
+                .build();
+
+            RecipeBuilder.newBuilder("aci_" ~ lowerCase(EntryItem.name), "factory_atomic_acider", 15)
+                .addFluidInput(<liquid:aqua_fluoride> * 100)
+                .addItemInput(puredStack)
+                .addEnergyPerTickInput(20000)
+                .addItemOutput(compoundStack)
+                .setMaxThreads(1)
+                .build();
+        }
     }
 }
 

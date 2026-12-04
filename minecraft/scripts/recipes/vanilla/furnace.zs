@@ -18,7 +18,7 @@ val removedRecipes as IItemStack[] = [
     <theaurorian:scrapumbra>,
     <nuclearcraft:ingot:11>,
     <industrialforegoing:plastic>,
-    <netherized:netherite_scrap>
+    <farmers_future_delight:netherite_scrap>
 ] as IItemStack[];
 
 for input in removedRecipes {

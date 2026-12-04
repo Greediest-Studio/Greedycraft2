@@ -221,3 +221,7 @@
 	IChatTabCompleter = true
 	# neofontrender.addons.mixin.tabbychat.MixinChatTabCompleter
 	MixinChatTabCompleter = true
+	# neofontrender.mixin.MixinGuiIngameForgeOptimizedDebug
+	MixinGuiIngameForgeOptimizedDebug = true
+	# neofontrender.mixin.ForgeDebugOverlayAccess
+	ForgeDebugOverlayAccess = true

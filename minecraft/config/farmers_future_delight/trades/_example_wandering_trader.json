@@ -1,0 +1,38 @@
+{
+  "enabled": true,
+  "replaceDefaults": false,
+  "addAmount": 1,
+  "remove": [],
+  "replace": [],
+  "pools": [
+    {
+      "id": "example_pool",
+      "amount": { "min": 1, "max": 2 },
+      "conditions": [
+        { "type": "mod_loaded", "value": "futuremc" }
+      ],
+      "trades": [
+        {
+          "weight": 2,
+          "buy": { "items": ["minecraft:emerald", "minecraft:gold_ingot"], "count": 2 },
+          "sell": { "id": "minecraft:blue_ice", "count": 1 },
+          "maxUses": 4
+        },
+        {
+          "weight": 1,
+          "buy": { "id": "minecraft:emerald", "count": 4 },
+          "sell": { "ore": "logWood", "count": 8 },
+          "maxUses": 8
+        }
+      ]
+    }
+  ],
+  "add": [
+    {
+      "weight": 1,
+      "buy": { "id": "minecraft:emerald", "count": 3, "meta": [0], "nbt": ["{}"] },
+      "sell": { "id": "minecraft:blue_ice", "count": 1, "meta": [0], "nbt": ["{}"] },
+      "maxUses": 4
+    }
+  ]
+}
