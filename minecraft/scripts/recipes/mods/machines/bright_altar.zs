@@ -20,6 +20,8 @@ import mods.modularmachinery.RecipeCheckEvent;
 import mods.modularmachinery.FactoryRecipeStartEvent;
 import mods.modularmachinery.RecipeModifierBuilder;
 import mods.modularmachinery.MMEvents;
+import mods.modularmachinery.Sync;
+import mods.modularmachinery.IMachineController;
 import mods.modularmachinery.MachineTickEvent;
 import mods.modularmachinery.RecipeTickEvent;
 import mods.modularmachinery.MachineModifier;
@@ -381,6 +383,14 @@ MMEvents.onMachinePreTick("bright_altar", function(event as MachineTickEvent) {
         return;
     }
 
+    // 扫描水晶可能加载相邻区块，必须回到世界主线程。
+    Sync.addSyncTask(function() {
+        updateBrightAltar(ctrl, needPlayUpdate, needParticle, needCrystalScan);
+    });
+});
+
+function updateBrightAltar(ctrl as IMachineController, needPlayUpdate as bool, needParticle as bool, needCrystalScan as bool) as void {
+    val world = ctrl.world;
     var d as IData = ctrl.customData;
     if (needPlayUpdate) {
         val hasPlayers as byte = (world.getPlayers().length != 0) ? (1 as byte) : (0 as byte);
@@ -441,7 +451,7 @@ MMEvents.onMachinePreTick("bright_altar", function(event as MachineTickEvent) {
         speedBonus: bonuses[1],
         parallelBonus: eternalCrystalCount * 2
     });
-});
+}
 
 RecipeBuilder.newBuilder("zodiacite", "bright_altar", 600)
     .addItemInput(<ore:ingotBalancedMatrix> * 1)
