@@ -89,7 +89,8 @@
         "properties": {
           "check_decay": "false",
           "decayable": "true",
-          "variant": "origin"
+          "variant": "origin",
+          "waterlogged": "false"
         }
       }
     }

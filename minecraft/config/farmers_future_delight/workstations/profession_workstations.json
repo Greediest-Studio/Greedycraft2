@@ -1,0 +1,502 @@
+{
+  "existingProfessionMode": 2,
+  "mappings": [
+    {
+      "profession": "minecraft:farmer",
+      "career": "farmer",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:composter"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:farmer",
+      "career": "fisherman",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:barrel"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:farmer",
+      "career": "shepherd",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:loom"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:farmer",
+      "career": "fletcher",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:fletching_table"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:librarian",
+      "career": "librarian",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:lectern"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:librarian",
+      "career": "cartographer",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:cartography_table"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:priest",
+      "career": "cleric",
+      "workstations": [
+        {
+          "block": "minecraft:brewing_stand"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:smith",
+      "career": "armor",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:blast_furnace"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:smith",
+      "career": "weapon",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:grindstone"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:smith",
+      "career": "tool",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:smithing_table"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:butcher",
+      "career": "butcher",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:smoker"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:butcher",
+      "career": "leather",
+      "workstations": [
+        {
+          "block": "minecraft:cauldron"
+        }
+      ]
+    },
+    {
+      "profession": "farmers_future_delight:mason",
+      "career": "mason",
+      "workstations": [
+        {
+          "block": "farmers_future_delight:stonecutter"
+        }
+      ]
+    },
+    {
+      "profession": "minecraft:nitwit",
+      "career": "nitwit",
+      "enabled": false,
+      "workstations": []
+    },
+    {
+      "profession": "tofucraft:tofucook",
+      "career": "tofuCook",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "openblocks:radio",
+      "career": "audiophile",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "iceandfire:fisherman",
+      "career": "fisherman",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "iceandfire:craftsman",
+      "career": "craftsman",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "iceandfire:shaman",
+      "career": "shaman",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "dungeonsmod:traveler",
+      "career": "traveler",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "evilcraft:werewolf_villager",
+      "career": "werewolf_villager",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:guard",
+      "career": "warrior",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:guard",
+      "career": "archer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:guard",
+      "career": "hero",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:bandit",
+      "career": "marauder",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:bandit",
+      "career": "outlaw",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:bandit",
+      "career": "pillager",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:child",
+      "career": "child",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:baker",
+      "career": "baker",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "mca:miner",
+      "career": "miner",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "sakura:wa_profession",
+      "career": "wa_farmer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "sakura:wa_profession",
+      "career": "wa_fisher",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "sakura:wa_profession",
+      "career": "wa_trader",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "sakura:wa_profession",
+      "career": "wine_trader",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "sakura:wa_silk",
+      "career": "wa_silk",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "actuallyadditions:jamguy",
+      "career": "actuallyadditions.jammer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "actuallyadditions:engineer",
+      "career": "actuallyadditions.crystallizer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "actuallyadditions:engineer",
+      "career": "actuallyadditions.engineer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "cyclicmagic:sage",
+      "career": "sage",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "cyclicmagic:druid",
+      "career": "druid",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "forestry:apiarist",
+      "career": "apiarist",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "forestry:arborist",
+      "career": "arborist",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "endreborn:explorer",
+      "career": "endreborn.overworld_explorer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "endreborn:explorer",
+      "career": "endreborn.nether_explorer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "endreborn:explorer",
+      "career": "endreborn.end_explorer",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "extrautils2:alchemist",
+      "career": "alchemist",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "extrautils2:red_mechanic",
+      "career": "red_mechanic",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    },
+    {
+      "profession": "extrautils2:shady_merchant",
+      "career": "shady_merchant",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
+    }
+  ]
+}

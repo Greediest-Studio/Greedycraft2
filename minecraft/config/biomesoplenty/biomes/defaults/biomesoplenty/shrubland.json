@@ -101,7 +101,8 @@
         "properties": {
           "check_decay": "true",
           "decayable": "true",
-          "variant": "oak"
+          "variant": "oak",
+          "waterlogged": "false"
         }
       }
     },
