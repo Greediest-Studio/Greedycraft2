@@ -4,7 +4,7 @@ mouseSensitivity:0.5633803
 fov:0.0
 gamma:1.0
 saturation:0.0
-renderDistance:7
+renderDistance:8
 guiScale:3
 particles:1
 bobView:true
@@ -15,7 +15,7 @@ difficulty:2
 fancyGraphics:false
 ao:1
 renderClouds:false
-resourcePacks:["Minecraft-Mod-Language-Modpack.zip","Dark Mode-2.4.0.zip","Dark Modern GUIs - 1.0.2.zip","GreedyCraft2相关内容.zip","Lycanites Redux 1.12.2-v8.2.1.zip"]
+resourcePacks:["Minecraft-Mod-Language-Modpack.zip","AudioCraft-Lite-GC2.zip","Dark Mode-2.4.0.zip","Dark Modern GUIs - 1.0.2.zip","GreedyCraft2相关内容.zip","Lycanites Redux 1.12.2-v8.2.1.zip"]
 lastServer:127.0.0.1
 lang:zh_cn
 chatVisibility:0
@@ -409,18 +409,18 @@ key_enderio.keybind.fovplus:0
 key_enderio.keybind.fovminus:0
 key_enderio.keybind.fovplusfast:0
 key_enderio.keybind.fovminusfast:0
-soundCategory_master:0.50000006
-soundCategory_music:0.0
+soundCategory_master:0.7
+soundCategory_music:0.75
 soundCategory_record:1.0
-soundCategory_weather:0.0
-soundCategory_block:0.5
-soundCategory_hostile:0.40140846
-soundCategory_neutral:0.70422536
+soundCategory_weather:0.7
+soundCategory_block:0.85
+soundCategory_hostile:0.7
+soundCategory_neutral:0.7
 soundCategory_player:1.0
-soundCategory_ambient:0.0
-soundCategory_voice:0.2535211
-soundCategory_ds_footsteps:0.6056338
-soundCategory_ds_biome:0.0
+soundCategory_ambient:0.75
+soundCategory_voice:0.85
+soundCategory_ds_footsteps:0.6
+soundCategory_ds_biome:0.5
 modelPart_cape:true
 modelPart_jacket:true
 modelPart_left_sleeve:true

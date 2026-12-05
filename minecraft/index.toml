@@ -139,6 +139,12 @@ alias = "mods/AkashicTome-1.2-12.jar"
 metafile = true
 
 [[files]]
+file = "mods/.index/ambientsounds.pw.toml"
+hash = "bb4c776acbd9a17612245bb142040ab3d994bc4e8d0788a9348f67074b276a63"
+alias = "mods/AmbientSounds_v3.1.7_mc1.12.2.jar"
+metafile = true
+
+[[files]]
 file = "mods/.index/angry-pixel-the-betweenlands-mod.pw.toml"
 hash = "4a18c1d32af17b4acb1117107154cb2c60a38e06e24ab33816bf95d247210456"
 alias = "mods/TheBetweenlands-3.9.6-universal.jar"
@@ -1441,6 +1447,12 @@ alias = "mods/MTLib-3.0.7.jar"
 metafile = true
 
 [[files]]
+file = "mods/.index/music-triggers.pw.toml"
+hash = "d712fd7cce1d501eff90624d6130f11f7e8a9debf0538095a1e793826c331755"
+alias = "mods/musictriggers-7.0.4.jar"
+metafile = true
+
+[[files]]
 file = "mods/.index/mutant-creatures-legacy.pw.toml"
 hash = "e08a910ebe7934b8cdc0ade092ae1e8b1a8aff51176d73d9eda6b8f2956c4e36"
 alias = "mods/MutantCreaturesLegacy-1.12.2-1.0.4.jar"
@@ -2161,6 +2173,12 @@ alias = "mods/theaurorian-1.12.2-1.2.jar"
 metafile = true
 
 [[files]]
+file = "mods/.index/the-impossible-library.pw.toml"
+hash = "dbb1b9d8584bb49b9a9ddf5466c84e1eedc6c08b72d15978fbd70666415c3897"
+alias = "mods/theimpossiblelibrary-0.4.4.jar"
+metafile = true
+
+[[files]]
 file = "mods/.index/the-one-probe-community-edition.pw.toml"
 hash = "8247cc6b902e6643aa05082c2fb73258fb14ad2554df078d4c1fe721e8c7656f"
 alias = "mods/TheOneProbe-CE-1.12-1.4.1.jar"
@@ -2535,4 +2553,3 @@ hash = "cad4e08cb939bb260b37059591d0be86149629bdcbb4c3cdbfcac739c79f5a86"
 [[files]]
 file = "shaderpacks/photon_v1.2a.zip"
 hash = "a7134a10138f6e5fe523dafa23bd266ba2e53621ac65a5e23294fe9a125b9d73"
-
