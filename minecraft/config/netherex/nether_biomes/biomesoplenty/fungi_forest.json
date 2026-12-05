@@ -30,12 +30,6 @@
 			"entity": "minecraft:enderman"
 		}, 
 		{
-			"spawnWeight": 60,
-			"minimumGroupCount": 1,
-			"maximumGroupCount": 3,
-			"entity": "bouncy_creepers:bouncy_creeper"
-		}, 
-		{
 			"spawnWeight": 5,
 			"minimumGroupCount": 1,
 			"maximumGroupCount": 2,
