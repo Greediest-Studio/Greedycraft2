@@ -217,6 +217,10 @@
       {
         "id": "endreborn:e_end_bricks_stairs",
         "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:end_stone_brick_stairs",
+        "meta": 0
       }
     ]
   },
@@ -226,6 +230,10 @@
     "matchItems": [
       {
         "id": "endexpansion:end_brick_half",
+        "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:end_stone_brick_slab",
         "meta": 0
       }
     ]
@@ -309,6 +317,10 @@
       {
         "id": "farmers_future_delight:copper_ingot",
         "meta": 0
+      },
+      {
+        "id": "farmers_future_delight:copper_ingot",
+        "meta": 128
       },
       {
         "id": "forestry:ingot_copper",
@@ -848,10 +860,6 @@
       {
         "id": "farmers_future_delight:ancient_debris",
         "meta": 0
-      },
-      {
-        "id": "farmers_future_delight:ancient_debris",
-        "meta": 0
       }
     ]
   },
@@ -859,10 +867,6 @@
     "targetID": "additions:netherite_scrap",
     "targetMeta": 0,
     "matchItems": [
-      {
-        "id": "farmers_future_delight:netherite_scrap",
-        "meta": 0
-      },
       {
         "id": "farmers_future_delight:netherite_scrap",
         "meta": 0
@@ -876,10 +880,6 @@
       {
         "id": "farmers_future_delight:netherite_block",
         "meta": 0
-      },
-      {
-        "id": "farmers_future_delight:netherite_block",
-        "meta": 0
       }
     ]
   },
@@ -890,10 +890,6 @@
       {
         "id": "farmers_future_delight:netherite_ingot",
         "meta": 0
-      },
-      {
-        "id": "farmers_future_delight:netherite_ingot",
-        "meta": 0
       }
     ]
   },
@@ -901,10 +897,6 @@
     "targetID": "netherendingores:ore_nether_vanilla",
     "targetMeta": 3,
     "matchItems": [
-      {
-        "id": "farmers_future_delight:nether_gold_ore",
-        "meta": 0
-      },
       {
         "id": "farmers_future_delight:nether_gold_ore",
         "meta": 0
@@ -1300,6 +1292,214 @@
     "matchItems": [
       {
         "id": "moretcon:oregallium",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:stone_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:cobblestone_mossy_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:mossy_cobblestone_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:cobblestone_mossy_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:mossy_cobblestone_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stonebrick_mossy_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:mossy_stone_brick_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stonebrick_mossy_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:mossy_stone_brick_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_granite_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:granite_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_granite_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:granite_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_diorite_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:diorite_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_diorite_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:diorite_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_andesite_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:andesite_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:stone_andesite_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:andesite_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:prismarine_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:prismarine_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:prismarine_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:prismarine_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:prismarine_bricks_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:prismarine_brick_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:prismarine_bricks_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:prismarine_brick_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:prismarine_dark_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:dark_prismarine_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "quark:prismarine_dark_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:dark_prismarine_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "netherex:red_nether_brick_stairs",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:red_nether_brick_stairs",
+        "meta": 0
+      },
+      {
+        "id": "quark:red_nether_brick_stairs",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "netherex:red_nether_brick_slab",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:red_nether_brick_slab",
+        "meta": 0
+      },
+      {
+        "id": "quark:red_nether_brick_slab",
+        "meta": 0
+      }
+    ]
+  },
+  {
+    "targetID": "thermalfoundation:storage",
+    "targetMeta": 0,
+    "matchItems": [
+      {
+        "id": "farmers_future_delight:copper_block",
         "meta": 0
       }
     ]
