@@ -98,6 +98,7 @@ import scripts.util.oredict as OredictUtil;
 <ore:charcoal>.remove(<minecraft:coal:1>);
 <ore:itemCharcoal>.remove(<minecraft:coal:1>);
 <ore:dirtyDustNaquadah>.remove(<mekanism_extras:dirty_dust_naquadah>);
+<ore:blockAmethyst>.remove(<farmers_future_delight:amethyst_block>);
 
 <ore:starlight>.add(<journey:sapphire>);
 
@@ -680,7 +681,7 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
     <ore:ingotElementium> : [<ore:ingotElvenElementium>],
     <ore:nuggetElementium> : [<ore:nuggetElvenElementium>],
     <ore:blockElementium> : [<botania:storage:2>],
-    <ore:blockCalciumCarbonate> : [<ore:stoneLimestone>, <ore:stoneMarble>],
+    <ore:blockCalciumCarbonate> : [<ore:stoneLimestone>, <ore:stoneMarble>, <ore:stoneCalcite>],
     <ore:gemManaDiamond> : [<ore:manaDiamond>],
     <ore:gemManaLapis> : [<botanicadds:mana_lapis>],
     <ore:blockManaLapis> : [<botanicadds:mana_lapis_block>],

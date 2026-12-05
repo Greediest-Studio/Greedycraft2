@@ -98,7 +98,7 @@
 
 	[mainMenu.continueGame]
 		#World folder or server address.
-		lastIdentifier = ""
+		lastIdentifier = "§e新新实验室"
 		#Last successful target type.
 		lastType = "singleplayer"
 		#Last multiplayer server address.
@@ -375,40 +375,40 @@
 			offsetX = 0.0
 			#Tooltip text vertical baseline offset for the thaumcraft renderer.
 			offsetY = 0.0
-			#Tooltip text scale for the thaumcraft renderer.
-			textScale = 1.0
 			#Title size multiplier relative to tooltip text size.
 			titleScale = 1.0
+			#Tooltip text scale for the thaumcraft renderer.
+			textScale = 1.0
 
 		[tooltip.profiles.quark]
 			#Tooltip text horizontal offset for the quark renderer.
 			offsetX = 0.0
 			#Tooltip text vertical baseline offset for the quark renderer.
 			offsetY = 0.0
-			#Tooltip text scale for the quark renderer.
-			textScale = 1.0
 			#Title size multiplier relative to tooltip text size.
 			titleScale = 1.0
+			#Tooltip text scale for the quark renderer.
+			textScale = 1.0
 
 		[tooltip.profiles.hei]
 			#Tooltip text horizontal offset for the hei renderer.
 			offsetX = 0.0
 			#Tooltip text vertical baseline offset for the hei renderer.
 			offsetY = 0.0
-			#Tooltip text scale for the hei renderer.
-			textScale = 1.0
 			#Title size multiplier relative to tooltip text size.
 			titleScale = 1.0
+			#Tooltip text scale for the hei renderer.
+			textScale = 1.0
 
 		[tooltip.profiles.vanilla]
 			#Tooltip text horizontal offset for the vanilla renderer.
 			offsetX = 0.0
 			#Tooltip text vertical baseline offset for the vanilla renderer.
 			offsetY = 0.0
-			#Tooltip text scale for the vanilla renderer.
-			textScale = 0.90000004
 			#Title size multiplier relative to tooltip text size.
 			titleScale = 1.0
+			#Tooltip text scale for the vanilla renderer.
+			textScale = 0.90000004
 
 	[tooltip.zoomOverlay]
 		#Enlarged item side: auto, left or right.

@@ -25,8 +25,11 @@ ConversionItem.create(<thaumcraft:amber_block>)
     .addMatchItem(<biomesoplenty:gem_block:7>)
     .addMatchItem(<betterendforge:amber_block>).register();ConversionItem.create(<quark:end_bricks_stairs>)
     .addMatchItem(<endexpansion:end_stone_stairs>)
-    .addMatchItem(<endreborn:e_end_bricks_stairs>).register();
-ConversionItem.create(<quark:end_bricks_slab>).addMatchItem(<endexpansion:end_brick_half>).register();
+    .addMatchItem(<endreborn:e_end_bricks_stairs>)
+    .addMatchItem(<farmers_future_delight:end_stone_brick_stairs>).register();
+ConversionItem.create(<quark:end_bricks_slab>)
+    .addMatchItem(<endexpansion:end_brick_half>)
+    .addMatchItem(<farmers_future_delight:end_stone_brick_slab>).register();
 ConversionItem.create(<quark:end_bricks_wall>)
     .addMatchItem(<endexpansion:end_stone_wall>)
     .addMatchItem(<endreborn:e_end_bricks_wall>)
@@ -75,7 +78,6 @@ ConversionItem.create(<additions:ancient_debris>).addMatchItem(<farmers_future_d
 ConversionItem.create(<additions:netherite_scrap>).addMatchItem(<farmers_future_delight:netherite_scrap>).register();
 ConversionItem.create(<additions:netherite_block>).addMatchItem(<farmers_future_delight:netherite_block>).register();
 ConversionItem.create(<additions:netherite_ingot>).addMatchItem(<farmers_future_delight:netherite_ingot>).register();
-ConversionItem.create(<netherendingores:ore_nether_vanilla:3>).addMatchItem(<farmers_future_delight:nether_gold_ore>).register();
 ConversionItem.create(<mekanism:ingot:8>).addMatchItem(<ore:ingotUranium>).register();
 ConversionItem.create(<mekanism:dust:7>).addMatchItem(<ore:dustUranium>).register();
 ConversionItem.create(<mekanism:basicblock2:10>).addMatchItem(<ore:blockUranium>).register();
@@ -97,6 +99,29 @@ ConversionItem.create(<quark:stonebrick_mossy_wall>).addMatchItem(<farmers_futur
 ConversionItem.create(<netherex:nether_brick_wall>).addMatchItem(<farmers_future_delight:nether_brick_wall>).register();
 ConversionItem.create(<netherex:red_nether_brick_wall>).addMatchItem(<farmers_future_delight:red_nether_brick_wall>).register();
 ConversionItem.create(<quark:prismarine_rough_wall>).addMatchItem(<farmers_future_delight:prismarine_wall>).register();
+ConversionItem.create(<quark:stone_stairs>).addMatchItem(<farmers_future_delight:stone_stairs>).register();
+ConversionItem.create(<quark:cobblestone_mossy_stairs>).addMatchItem(<farmers_future_delight:mossy_cobblestone_stairs>).register();
+ConversionItem.create(<quark:cobblestone_mossy_slab>).addMatchItem(<farmers_future_delight:mossy_cobblestone_slab>).register();
+ConversionItem.create(<quark:stonebrick_mossy_stairs>).addMatchItem(<farmers_future_delight:mossy_stone_brick_stairs>).register();
+ConversionItem.create(<quark:stonebrick_mossy_slab>).addMatchItem(<farmers_future_delight:mossy_stone_brick_slab>).register();
+ConversionItem.create(<quark:stone_granite_stairs>).addMatchItem(<farmers_future_delight:granite_stairs>).register();
+ConversionItem.create(<quark:stone_granite_slab>).addMatchItem(<farmers_future_delight:granite_slab>).register();
+ConversionItem.create(<quark:stone_diorite_stairs>).addMatchItem(<farmers_future_delight:diorite_stairs>).register();
+ConversionItem.create(<quark:stone_diorite_slab>).addMatchItem(<farmers_future_delight:diorite_slab>).register();
+ConversionItem.create(<quark:stone_andesite_stairs>).addMatchItem(<farmers_future_delight:andesite_stairs>).register();
+ConversionItem.create(<quark:stone_andesite_slab>).addMatchItem(<farmers_future_delight:andesite_slab>).register();
+ConversionItem.create(<quark:prismarine_stairs>).addMatchItem(<farmers_future_delight:prismarine_stairs>).register();
+ConversionItem.create(<quark:prismarine_slab>).addMatchItem(<farmers_future_delight:prismarine_slab>).register();
+ConversionItem.create(<quark:prismarine_bricks_stairs>).addMatchItem(<farmers_future_delight:prismarine_brick_stairs>).register();
+ConversionItem.create(<quark:prismarine_bricks_slab>).addMatchItem(<farmers_future_delight:prismarine_brick_slab>).register();
+ConversionItem.create(<quark:prismarine_dark_stairs>).addMatchItem(<farmers_future_delight:dark_prismarine_stairs>).register();
+ConversionItem.create(<quark:prismarine_dark_slab>).addMatchItem(<farmers_future_delight:dark_prismarine_slab>).register();
+ConversionItem.create(<netherex:red_nether_brick_stairs>)
+    .addMatchItem(<quark:red_nether_brick_stairs>)
+    .addMatchItem(<farmers_future_delight:red_nether_brick_stairs>).register();
+ConversionItem.create(<netherex:red_nether_brick_slab>)
+    .addMatchItem(<quark:red_nether_brick_slab>)
+    .addMatchItem(<farmers_future_delight:red_nether_brick_slab>).register();
 ConversionItem.create(<appliedenergistics2:material:46>).addMatchItem(<betterendforge:ender_dust>).register();
 ConversionItem.create(<additions:bismuth_ingot>).addMatchItem(<ore:ingotBismuth>).register();
 ConversionItem.create(<gct_additions:saniteore>).addMatchItem(<additions:sanite_ore>).register();
@@ -112,5 +137,7 @@ ConversionItem.create(<additions:finest_control_circuit>).addMatchItem(<mekanism
 ConversionItem.create(<additions:immortal_control_circuit>).addMatchItem(<mekanism_extras:cosmic_control_circuit>).register();
 ConversionItem.create(<additions:novachrome_control_circuit>).addMatchItem(<mekanism_extras:infinite_control_circuit>).register();
 ConversionItem.create(<additions:gallium_ore>).addMatchItem(<moretcon:oregallium>).register();
+ConversionItem.create(<thermalfoundation:storage>).addMatchItem(<farmers_future_delight:copper_block>).register();
+ConversionItem.create(<thermalfoundation:material:128>).addMatchItem(<farmers_future_delight:copper_ingot:128>).register();
 
 // 流体请去config\ooi\ooi_fluid.json中写！！！ 你也不想再出现水变碳化硅吧！
