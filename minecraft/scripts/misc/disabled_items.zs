@@ -968,7 +968,8 @@ var disabledItems as IIngredient[] = [
     <mekanism_extras:qio_drive_gamma>,
     <mekanism_extras:qio_drive_black_hole>,
     <farmers_future_delight:raw_copper>,
-    <farmers_future_delight:raw_copper_block>
+    <farmers_future_delight:raw_copper_block>,
+    <modularmachineryaddons:advancedmachinedisassembler>
 ] as IIngredient[];
 
 val disabledRecipeRegexByMod as string[][string] = {
