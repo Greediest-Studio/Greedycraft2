@@ -99,6 +99,8 @@ import scripts.util.oredict as OredictUtil;
 <ore:itemCharcoal>.remove(<minecraft:coal:1>);
 <ore:dirtyDustNaquadah>.remove(<mekanism_extras:dirty_dust_naquadah>);
 <ore:blockAmethyst>.remove(<farmers_future_delight:amethyst_block>);
+<ore:ingotAncientDebris>.remove(<farmers_future_delight:netherite_scrap>);
+<ore:ingotAncientDebris>.remove(<additions:netherite_scrap>);
 
 <ore:starlight>.add(<journey:sapphire>);
 

@@ -130,7 +130,10 @@ travelerstitles.dimension.uw_void_world=虚空世界
 travelerstitles.dimension.uw_void_world.color=0d0d0d
 travelerstitles.dimension.warped_ruin=扭曲遗址
 travelerstitles.dimension.warped_ruin.color=167d7f
-
+travelerstitles.dimension.farmers_future_delight_deep_caves=深洞
+travelerstitles.dimension.farmers_future_delight_deep_caves.color=1a1a1a
+travelerstitles.dimension.sculk_world=幽匿之境
+travelerstitles.dimension.sculk_world.color=a6ffff
 
 # [群系]
 
@@ -411,6 +414,14 @@ travelerstitles.biome.erebus.volcanic_desert.color=cc4400
 # [evilcraft]
 travelerstitles.biome.evilcraft.biome_degraded=退化之地
 travelerstitles.biome.evilcraft.biome_degraded.color=4a3a3a
+
+# [farmers_future_delight]
+travelerstitles.biome.farmers_future_delight.lush_caves=繁茂洞穴
+travelerstitles.biome.farmers_future_delight.lush_caves.color=647233
+travelerstitles.biome.farmers_future_delight.dripstone_caves=滴水石洞穴
+travelerstitles.biome.farmers_future_delight.dripstone_caves.color=927965
+travelerstitles.biome.farmers_future_delight.deep_dark=深暗之域
+travelerstitles.biome.farmers_future_delight.deep_dark.color=29dfeb
 
 # [gct_additions]
 travelerstitles.biome.gct_additions.darkerrealm=幽暗荒原
@@ -764,15 +775,31 @@ travelerstitles.biome.sakura.bamboo_forest.color=4a8a4a
 travelerstitles.biome.sakura.maple_forest=枫树林
 travelerstitles.biome.sakura.maple_forest.color=cc4400
 
+# [sculks_of_arda]
+travelerstitles.biome.sculks_of_arda.sculk_caverns=幽匿洞窟
+travelerstitles.biome.sculks_of_arda.sculk_caverns.color=066a6d
+travelerstitles.biome.sculks_of_arda.wisterya_forest=紫藤森林
+travelerstitles.biome.sculks_of_arda.wisterya_forest.color=1d8491
+travelerstitles.biome.sculks_of_arda.sculk_deserts=幽匿沙漠
+travelerstitles.biome.sculks_of_arda.sculk_deserts.color=196351
+travelerstitles.biome.sculks_of_arda.black_birch_forest=黑桦森林
+travelerstitles.biome.sculks_of_arda.black_birch_forest.color=494949
+travelerstitles.biome.sculks_of_arda.sculk_woods=幽匿森林
+travelerstitles.biome.sculks_of_arda.sculk_woods.color=00403d
+travelerstitles.biome.sculks_of_arda.mushroom_sculk_forest=幽匿蘑菇森林
+travelerstitles.biome.sculks_of_arda.mushroom_sculk_forest.color=066a6d
+travelerstitles.biome.sculks_of_arda.sculk_plains=幽匿平原
+travelerstitles.biome.sculks_of_arda.sculk_plains.color=009295
+travelerstitles.biome.sculks_of_arda.soul_sculk_plains=幽匿灵魂山谷
+travelerstitles.biome.sculks_of_arda.soul_sculk_plains.color=1a3647
+travelerstitles.biome.sculks_of_arda.radioactive_balsa_forest=辐光轻木森林
+travelerstitles.biome.sculks_of_arda.radioactive_balsa_forest.color=90e205
+
 # [stygian]
 travelerstitles.biome.stygian.acidic_plains=酸性平原
 travelerstitles.biome.stygian.acidic_plains.color=4a6b2a
 travelerstitles.biome.stygian.stygian_growth=冥河荒野
 travelerstitles.biome.stygian.stygian_growth.color=2a3a4a
-
-# [suikecherry]
-travelerstitles.biome.suikecherry.suike_cherry_grove=樱花森林
-travelerstitles.biome.suikecherry.suike_cherry_grove.color=ffb7c5
 
 # [thaumcraft]
 travelerstitles.biome.thaumcraft.eerie=诡异之地

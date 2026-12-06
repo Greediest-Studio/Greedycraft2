@@ -497,6 +497,17 @@
           "block": "minecraft:chest"
         }
       ]
+    },
+    {
+      "profession": "sculks_of_arda:dark_villager",
+      "career": "dark_villager",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
     }
   ]
 }
