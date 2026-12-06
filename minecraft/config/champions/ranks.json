@@ -26,7 +26,7 @@
   {
     "tier": 4,
     "color": 15483002,
-    "affixes": 3,
+    "affixes": 2,
     "growthFactor": 10,
     "chance": 0.1,
     "potions": []
@@ -34,7 +34,7 @@
   {
     "tier": 5,
     "color": 16750592,
-    "affixes": 4,
+    "affixes": 3,
     "growthFactor": 15,
     "chance": 0.1,
     "potions": ["minecraft:regeneration;1"]
@@ -42,121 +42,121 @@
  {
     "tier": 6,
     "color": 16733986,
-    "affixes": 5,
+    "affixes": 4,
     "growthFactor": 20,
     "chance": 0.1,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;1"]
+    "potions": ["minecraft:regeneration;1"]
   },
  {
     "tier": 7,
     "color": 16732754,
-    "affixes": 6,
+    "affixes": 4,
     "growthFactor": 25,
     "chance": 0.1,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;2"]
+    "potions": ["minecraft:regeneration;2"]
   },
  {
     "tier": 8,
     "color": 12986408,
-    "affixes": 7,
+    "affixes": 6,
     "growthFactor": 30,
     "chance": 0.1,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;2"]
+    "potions": ["minecraft:regeneration;2"]
   },
  {
     "tier": 9,
     "color": 6953882,
-    "affixes": 8,
+    "affixes": 6,
     "growthFactor": 40,
     "chance": 0.1,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;3","minecraft:resistance;1"]
+    "potions": ["minecraft:regeneration;3","minecraft:resistance;1"]
   },
  {
     "tier": 10,
     "color": 2171169,
-    "affixes": 8,
+    "affixes": 7,
     "growthFactor": 50,
     "chance": 0.1,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;4","minecraft:resistance;2"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;1"]
   },
   {
     "tier": 11,
     "color": 3289805,
-    "affixes": 9,
+    "affixes": 7,
     "growthFactor": 60,
     "chance": 0.05,
-    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;3"]
+    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2"]
   },
   {
     "tier": 12,
     "color": 9205843,
-    "affixes": 9,
+    "affixes": 7,
     "growthFactor": 75,
     "chance": 0.05,
-    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin","minecraft:fire_resistance;1"]
+    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin"]
   },
   {
     "tier": 13,
     "color": 13734517,
-    "affixes": 9,
+    "affixes": 8,
     "growthFactor": 90,
     "chance": 0.05,
-    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin;1","minecraft:fire_resistance;1","potioncore:strong_magic_shield","minecraft:long_swiftness"]
+    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield","minecraft:long_swiftness"]
   },
   {
     "tier": 14,
     "color": 8855416,
-    "affixes": 9,
+    "affixes": 8,
     "growthFactor": 110,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield;1","minecraft:long_swiftness;1"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield;1","minecraft:long_swiftness;1"]
   },
   {
     "tier": 15,
     "color": 13467442,
-    "affixes": 10,
+    "affixes": 8,
     "growthFactor": 120,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield;1","minecraft:long_swiftness;2"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield;1","minecraft:long_swiftness;2"]
   },
   {
     "tier": 16,
     "color": 15736380,
-    "affixes": 10,
+    "affixes": 9,
     "growthFactor": 150,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin;2","potioncore:strong_magic_shield;1","minecraft:long_swiftness;2"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin;2","potioncore:strong_magic_shield;1","minecraft:long_swiftness;2"]
   },
   {
     "tier": 17,
     "color": 2010192,
-    "affixes": 10,
+    "affixes": 9,
     "growthFactor": 200,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;2","potioncore:strong_magic_shield;2","minecraft:long_swiftness;2"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;2","potioncore:strong_magic_shield;2","minecraft:long_swiftness;2"]
    },
    {
     "tier": 18,
     "color": 2659061,
-    "affixes": 11,
+    "affixes": 10,
     "growthFactor": 250,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;3","potioncore:strong_magic_shield;2","minecraft:long_swiftness;3"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;3","potioncore:strong_magic_shield;2","minecraft:long_swiftness;3"]
    },
    {
     "tier": 19,
     "color": 16158238,
-    "affixes": 11,
+    "affixes": 10,
     "growthFactor": 300,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;3","potioncore:strong_magic_shield;3","minecraft:long_swiftness;3"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;3","potioncore:strong_magic_shield;3","minecraft:long_swiftness;3"]
    },
    {
     "tier": 20,
     "color": 14493916,
-    "affixes": 12,
+    "affixes": 10,
     "growthFactor": 400,
     "chance": 0.05,
-    "potions": ["minecraft:fire_resistance;1","minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;4","potioncore:strong_magic_shield;3","minecraft:long_swiftness;4"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;4","potioncore:strong_magic_shield;3","minecraft:long_swiftness;4"]
   }
 ]
