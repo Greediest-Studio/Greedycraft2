@@ -1713,6 +1713,11 @@ RecipeUtil.addShaped("structure_compass_vethea", <structurecompasslegacy:structu
     [<ore:ingotBronze>, <divinerpg:firelight>, <ore:ingotBronze>],
     [<divinerpg:dark_dream_bricks>, <ore:ingotBronze>, <divinerpg:dark_dream_bricks>]
 ]);
+RecipeUtil.addShaped("miner_range_upgrade", <gctcore:miner_range_upgrade>, [
+    [null, <ore:blockGlass>, null],
+    [<mekanism:hdpe_sheet>, <additions:arcane_control_circuit>, <mekanism:hdpe_sheet>],
+    [null, <ore:blockGlass>, null]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],
