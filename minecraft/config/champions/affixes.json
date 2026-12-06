@@ -154,7 +154,7 @@
     "enabled": true,
     "entityBlacklist": [],
     "alwaysOnEntity": [],
-    "tier": 1
+    "tier": 10
   },
   {
     "identifier": "diffusion",
@@ -168,7 +168,7 @@
     "enabled": true,
     "entityBlacklist": [],
     "alwaysOnEntity": [],
-    "tier": 1
+    "tier": 8
   },
   {
     "identifier": "composure",
