@@ -769,6 +769,7 @@ var disabledItems as IIngredient[] = [
     <projecte:transmutation_table>,
     <projectex:stone_table>,
     <projectex:arcane_tablet>,
+    <projecte:item.pe_mercurial_eye>,
     <projectex:collector>,
     <projecte:relay_mk1>,
     <projecte:relay_mk2>,
