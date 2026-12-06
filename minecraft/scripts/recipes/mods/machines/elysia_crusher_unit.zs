@@ -59,3 +59,4 @@ addCrusherRecipe(8, <iceandfire:dragon_skull:2>, <additions:dragonbone_dust> * 1
 addCrusherRecipe(9, <tiths:broken_bedrock>, <enderio:item_material:20> * 12, 10240, 100);
 addCrusherRecipe(10, <thaumcraft:stone_ancient>, <additions:ancient_sand>, 400, 100);
 addCrusherRecipe(11, <evilcraft:dark_gem>, <evilcraft:dark_gem_crushed>, 60, 100);
+addCrusherRecipe(12, <ore:oreKnightmetal>, <moretcon:dustknightmetal>, 20, 200);
