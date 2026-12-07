@@ -1,3 +1,4 @@
+#reloadable
 #priority 3000
 #sideonly client
 
@@ -94,33 +95,34 @@ function getBrightAltarCrystalTooltip(itemStack as IItemStack) as string {
 }
 
 events.register(function(event as ItemTooltipEvent) {
+
     var itemStack as IItemStack = event.getItemStack().wrapper;
 
-    // 天体共鸣水晶的璀璨祭坛增幅仅在按住 Shift 时显示
-    if (!isNull(itemStack) && !isNull(itemStack.definition) && (itemStack.definition.id == "astralsorcery:blockcelestialcollectorcrystal" || itemStack.definition.id == "gctcore:eternal_collector_crystal")) {
-        if (GuiScreen.isShiftKeyDown()) {
-            val crystalTooltip as string = getBrightAltarCrystalTooltip(itemStack);
-            if (crystalTooltip != "" && event.getToolTip().length >= 2) {
-                var constellationLine as int = -1;
-                var tooltipIndex as int = 0;
-                while (tooltipIndex < event.getToolTip().length) {
-                    if (event.getToolTip()[tooltipIndex] has "收集星能") {
-                        constellationLine = tooltipIndex;
-                        break;
+    if (!isNull(itemStack) && !isNull(itemStack.definition)){
+        // 天体共鸣水晶的璀璨祭坛增幅仅在按住 Shift 时显示
+        if (itemStack.definition.id == "astralsorcery:blockcelestialcollectorcrystal" || itemStack.definition.id == "gctcore:eternal_collector_crystal") {
+            if (GuiScreen.isShiftKeyDown()) {
+                val crystalTooltip as string = getBrightAltarCrystalTooltip(itemStack);
+                if (crystalTooltip != "" && event.getToolTip().length >= 2) {
+                    var constellationLine as int = -1;
+                    var tooltipIndex as int = 0;
+                    while (tooltipIndex < event.getToolTip().length) {
+                        if (event.getToolTip()[tooltipIndex] has "收集星能") {
+                            constellationLine = tooltipIndex;
+                            break;
+                        }
+                        tooltipIndex += 1;
                     }
-                    tooltipIndex += 1;
-                }
-                if (constellationLine >= 0) {
-                    event.getToolTip()[0 .. constellationLine].add(crystalTooltip);
-                } else {
-                    event.getToolTip()[0 .. 1].add(crystalTooltip);
+                    if (constellationLine >= 0) {
+                        event.getToolTip()[0 .. constellationLine].add(crystalTooltip);
+                    } else {
+                        event.getToolTip()[0 .. 1].add(crystalTooltip);
+                    }
                 }
             }
         }
-    }
-    
-    //EIO Capacitor Tooltip
-    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+
+        //EIO Capacitor Tooltip
         if (EIOitemLevelList.keys has itemStack.definition.id) {
             if (GuiScreen.isShiftKeyDown() && event.getToolTip().length >= 2) {
                 event.getToolTip()[0 .. 1].add("§7机器升级\n增加储能和速率/工作范围");
@@ -131,20 +133,16 @@ events.register(function(event as ItemTooltipEvent) {
                 event.getToolTip()[0 .. 3].add(EIOitemLevelList[itemStack.definition.id]);
             }
         }
-    }
 
-    //Crimson Ring Tooltip
-    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+        //Crimson Ring Tooltip
         if (itemStack.definition.id == <contenttweaker:bauble_crimson_ring>.definition.id) {
             if (!isNull(itemStack.tag.crimsonPower) && event.getToolTip().length >= 4) {
                 var crimsonPower as int = itemStack.tag.crimsonPower as int;
                 event.getToolTip()[0 .. 3].add("§7血腥意志：" + crimsonPower as string);
             }
         }
-    }
 
-    //Botania Reward Bag Tooltip
-    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+        //Botania Reward Bag Tooltip
         if (itemStack.definition.id == <additions:reward_bag_funf>.definition.id) {
             if (GuiScreen.isShiftKeyDown() && event.getToolTip().length >= 2) {
                 event.getToolTip()[0 .. 1].add("§7开启后有概率获得以下物品§r\n" +
@@ -167,10 +165,8 @@ events.register(function(event as ItemTooltipEvent) {
                 event.getToolTip()[0 .. 1].add("§7按住§bSHIFT§7显示更多§r");
             }
         }
-    }
 
-    //Hexable Basement Trait Tooltip
-    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+        //Hexable Basement Trait Tooltip
         if (TicTool.hasTrait(itemStack, "hexable_basement") || TicTool.hasTrait(itemStack, "hexable_basement_armor")) {
             var tooltips = event.getToolTip();
             var location as int = -1;
@@ -195,10 +191,8 @@ events.register(function(event as ItemTooltipEvent) {
                 }
             }
         }
-    }
 
-    //寰球词条计数
-    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+        //寰球词条计数
         if (TicTool.hasTrait(itemStack, "globiome") || TicTool.hasTrait(itemStack, "globiome_armor")) {
             if (!isNull(itemStack.tag.globiome)) {
                 val list = itemStack.tag.globiome;
@@ -208,10 +202,8 @@ events.register(function(event as ItemTooltipEvent) {
                 }
             }
         }
-    }
 
-    //Imitation Trait Tooltip
-    if (!isNull(itemStack) && !isNull(itemStack.definition)) {
+        //Imitation Trait Tooltip
         if (TicTool.hasTrait(itemStack, "imitation")) {
             var tooltips = event.getToolTip();
             var location as int = -1;
@@ -254,46 +246,46 @@ events.register(function(event as ItemTooltipEvent) {
                 event.getToolTip().remove(location + 1);
             }
         }
-    }
 
-    //Radiation Trait Tooltip
-    if (!isNull(itemStack) && !isNull(itemStack.definition) && event.getToolTip().length >= 2) {
-        if (TicTool.hasTrait(itemStack, "active_source6")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§c辐射： 192 mRad/t" : "§c辐射： 384 mRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source6_armor")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§6辐射： 96 mRad/t" : "§c辐射： 192 mRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source5")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§6辐射： 9.6 mRad/t" : "§6辐射： 19.2 mRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source5_armor")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§6辐射： 4.8 mRad/t" : "§6辐射： 9.6 mRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source4")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 480 uRad/t" : "§e辐射： 960 uRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source4_armor")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 240 uRad/t" : "§e辐射： 480 uRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source3")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 24 uRad/t" : "§e辐射： 48 uRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source3_armor")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 12 uRad/t" : "§e辐射： 24 uRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source2")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 1.2 uRad/t" : "§e辐射： 2.4 uRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source2_armor")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§f辐射： 600 nRad/t" : "§e辐射： 1.2 uRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§f辐射： 60 nRad/t" : "§f辐射： 120 nRad/t");
-        } else if (TicTool.hasTrait(itemStack, "active_source_armor")) {
-            var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
-            event.getToolTip()[0 .. 1].add(hasSlowdown ? "§f辐射： 30 nRad/t" : "§f辐射： 60 nRad/t");
+        //Radiation Trait Tooltip
+        if (event.getToolTip().length >= 2) {
+            if (TicTool.hasTrait(itemStack, "active_source6")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§c辐射： 192 mRad/t" : "§c辐射： 384 mRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source6_armor")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§6辐射： 96 mRad/t" : "§c辐射： 192 mRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source5")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§6辐射： 9.6 mRad/t" : "§6辐射： 19.2 mRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source5_armor")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§6辐射： 4.8 mRad/t" : "§6辐射： 9.6 mRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source4")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 480 uRad/t" : "§e辐射： 960 uRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source4_armor")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 240 uRad/t" : "§e辐射： 480 uRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source3")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 24 uRad/t" : "§e辐射： 48 uRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source3_armor")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 12 uRad/t" : "§e辐射： 24 uRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source2")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§e辐射： 1.2 uRad/t" : "§e辐射： 2.4 uRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source2_armor")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§f辐射： 600 nRad/t" : "§e辐射： 1.2 uRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§f辐射： 60 nRad/t" : "§f辐射： 120 nRad/t");
+            } else if (TicTool.hasTrait(itemStack, "active_source_armor")) {
+                var hasSlowdown as bool = TicTool.hasTrait(itemStack, "slowdown_armor");
+                event.getToolTip()[0 .. 1].add(hasSlowdown ? "§f辐射： 30 nRad/t" : "§f辐射： 60 nRad/t");
+            }
         }
     }
 });

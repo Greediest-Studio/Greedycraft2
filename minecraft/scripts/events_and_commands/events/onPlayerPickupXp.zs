@@ -3,9 +3,7 @@
  * You may NOT use this script in any other publicly distributed modpack without my permission.
  */
 
-
 #priority 90
-
 import crafttweaker.event.PlayerLoggedInEvent;
 import crafttweaker.event.IPlayerEvent;
 import crafttweaker.event.PlayerRespawnEvent;
@@ -28,21 +26,16 @@ import mods.ctutils.utils.Math;
 import mods.ctutils.world.IGameRules;
 
 events.onPlayerPickupXp(function(event as PlayerPickupXpEvent) {
-if (!event.player.world.remote) {
-    var player as IPlayer = event.player;
-    if (!isNull(player.armorInventory)) {
-        for armor in player.armorInventory {
-            if (!isNull(armor)) {
-                if (!isNull(armor.tag.copy)) {
-                    if (armor.tag.copy as bool == true) {
-                        if (Math.random() < 0.1f) {
-                            var dura as int = Math.ceil(Math.random() * 6 + 4) as int;
-                            armor.mutable().attemptDamageItem(- (dura), player);
-                        }
-                    }
-                }
+    if (!event.player.world.remote) {
+        var player as IPlayer = event.player;
+        var slots = player.getArmorTraitSlots("copy_armor");
+        var equipped = player.armorInventory;
+        for slot in slots {
+            if (Math.random() < 0.1f) {
+                player.sendChat(slot);
+                var dura = Math.ceil(Math.random() * 6 + 4) as int;
+                equipped[slot].mutable().attemptDamageItem(-dura, player);
             }
         }
     }
-}
 });

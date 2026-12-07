@@ -2902,11 +2902,6 @@ val copyTrait = ArmorTraitBuilder.create("copy");
 copyTrait.color = Color.fromHex("ffffff").getIntColor();
 copyTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.copyTrait.name");
 copyTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.copyTrait.desc");
-copyTrait.onArmorTick = function(trait, armor, world, player) {
-    if (isNull(armor.tag.copy)) {
-        armor.mutable().updateTag({copy : true});
-    }
-};
 copyTrait.register();
 
 //黑暗

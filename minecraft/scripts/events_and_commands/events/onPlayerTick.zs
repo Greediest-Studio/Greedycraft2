@@ -268,33 +268,8 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
     }
 
     // Remove the nightvision effect if in betweenlands
-    if (player.isPotionActive(<potion:minecraft:night_vision>) && player.dimension == 20) {
+    if (player.dimension == 20 && player.isPotionActive(<potion:minecraft:night_vision>)) {
         player.removePotionEffect(<potion:minecraft:night_vision>);
-    }
-
-    // Add Leveling Durability traits to Tic armors and traits
-    if (!isNull(player.armorInventory)) {
-        for armor in player.armorInventory {
-            if (!isNull(armor)) {
-                if (TicTool.isArmor(armor)) {
-                    if (!(TicTool.hasTrait(armor, "leveling_durability_armor"))) {
-                        TicTool.applyRegisteredTrait(armor, "leveling_durability_armor", 0xff0000, 1);
-                    }
-                }
-            }
-        }
-    }
-    if (!isNull(player.currentItem)) {
-        var item = player.currentItem;
-        if (TicTool.isTool(item)) {
-            if (!(TicTool.hasTrait(item, "leveling_durability"))) {
-                TicTool.applyRegisteredTrait(item, "leveling_durability", 0xff0000, 1);
-            }
-        } else if (TicTool.isArmor(item)) {
-            if (!(TicTool.hasTrait(item, "leveling_durability_armor"))) {
-                TicTool.applyRegisteredTrait(item, "leveling_durability_armor", 0xff0000, 1);
-            }
-        }
     }
 
     //Astral fix
@@ -313,7 +288,7 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
                 }
             }
         }
-    } 
+    }
     if (player.world.getWorldTime() as long % 20 == 0 && !isNull(player.currentItem)) {
         var item = player.currentItem;
         if (TicTool.isTool(item)) {
