@@ -30,29 +30,34 @@ import mods.zenutils.ftbq.QuestCompletedEvent;
 
 
 events.onCropGrowPre(function(event as CropGrowPreEvent) {
-    var flowerworld as IWorld = event.world;
-    var blockstate as IBlockState = flowerworld.getBlockState(event.position);
+    val flowerWorld as IWorld = event.world;
+    val flowerPositionsData as IData = flowerWorld.getCustomWorldData().agriculturalposstr;
+    if (isNull(flowerPositionsData)) {
+        return;
+    }
 
-    if (!isNull(flowerworld.getCustomWorldData().agriculturalposstr)){
-        var agricultural_flowers_pos as IData = flowerworld.getCustomWorldData();
-        var agricultural_flowers_posstr as string = agricultural_flowers_pos.agriculturalposstr.asString();
-        for a in agricultural_flowers_posstr.split("/"){
-            var pos as IBlockPos = IBlockPos.create(a.split("~")[0] as int, a.split("~")[1] as int, a.split("~")[2] as int);
-            if(isNull(flowerworld.getSubTileEntityInGame(pos))){
-                var str as string = (pos.x as string  + "~" + pos.y as string  + "~" + pos.z as string);
-                val data as IData = {
-                    agriculturalposstr : (agricultural_flowers_posstr.replace(("/" + str), ""))
-                };
-                flowerworld.updateCustomWorldData(data);
-            }else if ((blockstate.getPropertyNames() has "age") && (blockstate.getAllowedValuesForProperty("age").length != 0)) {
-                // var cropage as int = blockstate.getPropertyValue("age") as int;
-                // var cropallage as string[] = blockstate.getAllowedValuesForProperty("age");
-                if(blockstate.getPropertyValue("age") == blockstate.getAllowedValuesForProperty("age")[blockstate.getAllowedValuesForProperty("age").length - 1]){
-                    flowerworld.getSubTileEntityInGame(pos).addMana(350);
-                }else{
-                    flowerworld.getSubTileEntityInGame(pos).addMana(50);
-                }
-            }
+    val blockState as IBlockState = flowerWorld.getBlockState(event.position);
+    var mana as int = 0;
+    if (blockState.getPropertyNames() has "age") {
+        val allowedAges as [string] = blockState.getAllowedValuesForProperty("age");
+        if (allowedAges.length != 0) {
+            mana = (blockState.getPropertyValue("age") == allowedAges[allowedAges.length - 1]) ? 350 : 50;
+        }
+    }
+
+    val flowerPositions as string = flowerPositionsData.asString();
+    for entry in flowerPositions.split("/") {
+        val coordinates as string[] = entry.split("~");
+        val pos as IBlockPos = IBlockPos.create(coordinates[0] as int, coordinates[1] as int, coordinates[2] as int);
+        val flower as SubTileEntityInGame = flowerWorld.getSubTileEntityInGame(pos);
+        if (isNull(flower)) {
+            val positionKey as string = (pos.x as string + "~" + pos.y as string + "~" + pos.z as string);
+            val data as IData = {
+                agriculturalposstr : flowerPositions.replace("/" + positionKey, "")
+            };
+            flowerWorld.updateCustomWorldData(data);
+        } else if (mana > 0) {
+            flower.addMana(mana);
         }
     }
 });
