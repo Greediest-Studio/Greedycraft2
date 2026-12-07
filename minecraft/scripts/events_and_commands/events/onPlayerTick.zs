@@ -474,17 +474,7 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
     }
 
     //Exskeletal Trait
-    var count as int = 8;
-    if (!(isNull(player.armorInventory) || player.armorInventory.length == 0)) {
-        for armor in player.armorInventory {
-            if (!isNull(armor)) {
-                if (TicTool.hasTrait(armor, "exskeletal_armor")) {
-                    count += 1;
-                    continue;
-                }
-            }
-        }
-    }
+    var count as int = player.hasTraitAmount("exskeletal_armor") + 8;
     var maxSlot as int = BaublesApi.getBaublesHandler(player.native).getRealBaubleSlots();
     var ringSlot as int = 0;
     for i in 0 to maxSlot {
