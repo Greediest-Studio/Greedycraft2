@@ -1,0 +1,13 @@
+filename = 'audiofix-1.1.5.jar'
+name = 'AudioFix'
+side = 'client'
+
+[download]
+hash = 'bb14800e74e6658e6460392d5706a33d492f80a3'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update]
+[update.curseforge]
+file-id = 10126250
+project-id = 1860269
