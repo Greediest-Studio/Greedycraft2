@@ -123,7 +123,6 @@ val tooltipMap as string[][IIngredient] = {
     <thaumadditions:mithminite_plate> : [tc_book_incorrect],
     <thaumadditions:adaminite_plate> : [tc_book_incorrect],
     <thaumadditions:mithrillium_plate> : [tc_book_incorrect],
-    <projectex:collector:5> : [game.localize("greedycraft.tooltip.projectex.collector.2")],
     <additions:aeroite_ore> : [game.localize("greedycraft.tooltip.additions.aeroite_ore.1")],
     <tofucraft:ore_tofudiamond> : [game.localize("greedycraft.tooltip.tofucraft.ore_tofudiamond.1")],
     <minecraft:enchanting_table> : [game.localize("greedycraft.tooltip.minecraft.enchanting_table.1")],
@@ -133,7 +132,6 @@ val tooltipMap as string[][IIngredient] = {
     <bloodmagic:sentient_bow> : [sentient_disabled],
     <bloodmagic:sentient_axe> : [sentient_disabled],
     <bloodmagic:sentient_pickaxe> : [sentient_disabled],
-    <bloodmagic:sentient_shovel> : [sentient_disabled],
     <bloodmagic:sentient_shovel> : [sentient_disabled],
     <comforts:sleeping_bag:*> : [cant_set_spawn],
     <comforts:hammock:*> : [cant_set_spawn],
@@ -263,7 +261,19 @@ val tooltipMap as string[][IIngredient] = {
     <botaniverse:morespreader:1> : [game.localize("greedycraft.tooltip.botania.manaspreader.muspelheim")],
     <gctcore:gct_mana_spreader:2> : [game.localize("greedycraft.tooltip.botania.manaspreader.vanaheim")],
     <botaniverse:morespreader:2> : [game.localize("greedycraft.tooltip.botania.manaspreader.helheim")],
-    <botaniverse:morespreader:3> : [game.localize("greedycraft.tooltip.botania.manaspreader.asgard")]
+    <botaniverse:morespreader:3> : [game.localize("greedycraft.tooltip.botania.manaspreader.asgard")],
+    <ore:ingotMirion> : [game.localize("greedycraft.tooltip.constant.abyssal_conquerer_tinkers")],
+    <divinerpg:purple_blaze> : [game.localize("greedycraft.tooltip.divinerpg.purple_blaze_faq"), refer_to_guide],
+    <ore:ingotCthughate> : [game.localize("greedycraft.tooltip.constant.fluid_crafting_faq"), refer_to_guide],
+    <ore:ingotIgnite> : [game.localize("greedycraft.tooltip.constant.fluid_crafting_faq"), refer_to_guide],
+    <additions:manganese_ore> : [game.localize("greedycraft.tooltip.additions.manganese_ore_faq"), refer_to_guide],
+    <minecraft:sponge> : [game.localize("greedycraft.tooltip.constant.minecraft_sponge_faq"), refer_to_guide],
+    <minecraft:sponge:1> : [game.localize("greedycraft.tooltip.constant.minecraft_sponge_faq"), refer_to_guide],
+    <ore:ingotUracilite> : [game.localize("greedycraft.tooltip.additions.uracilite_ingot_faq"), refer_to_guide],
+    <ore:ingotDarkice> : [game.localize("greedycraft.tooltip.additions.darkice_ingot_faq"), refer_to_guide],
+    <ore:ingotHusturite> : [game.localize("greedycraft.tooltip.constant.dust_to_material_faq"), refer_to_guide],
+    <ore:ingotCrimsonite> : [game.localize("greedycraft.tooltip.constant.block_to_material_faq"), refer_to_guide],
+    <ore:ingotEndorium> : [game.localize("greedycraft.tooltip.endreborn.endorium_ingot_faq"), refer_to_guide]
 } as string[][IIngredient];
 
 for ingredient in tooltipMap {
