@@ -62,6 +62,13 @@ for EntryItem in Entries {
     if (banList has EntryItem.name) {
         continue;
     }
+    var oreStack = EntryItem.getItemStack("ore");
+    var infusedStack = EntryItem.getItemStack("infused");
+    var brewedStack = EntryItem.getItemStack("brewed");
+    var starlightStack = EntryItem.getItemStack("starlight");
+    if (isNull(oreStack) || isNull(infusedStack) || isNull(brewedStack) || isNull(starlightStack)) {
+        continue;
+    }
     RecipeBuilder.newBuilder("inf_" + lowerCase(EntryItem.name), "factory_arcanic_infuser", 60)
         .addItemInput(EntryItem.getOreDictEntry("ore"))
         .addAuraInput(512, true)
