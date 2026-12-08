@@ -1,20 +1,20 @@
 {
   "main": {
     "0": {
-      "title": "¡ìb»ñÈ¡µ±Ç°ÄÑ¶È",
+      "title": "ï¿½ï¿½bï¿½ï¿½È¡ï¿½ï¿½Ç°ï¿½Ñ¶ï¿½",
       "icon": {
         "name": "additions:difficulty_changer",
         "damage": 0
       },
       "action": {
-        "command": {
-          "command": "/scalinghealth difficulty get",
-          "clipboard": false
+        "key": {
+          "key": "key.scalinghealth.difficulty_meter_toggle",
+          "toggle": false
         }
       }
     },
     "1": {
-      "title": "¡ìb´ò¿ªÀ©Õ¹ÎïÆ·À¸",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½Õ¹ï¿½ï¿½Æ·ï¿½ï¿½",
       "icon": {
         "name": "minecraft:chest",
         "damage": 0
@@ -27,7 +27,7 @@
       }
     },
     "2": {
-      "title": "¡ìb´ò¿ª±ãÐ¯¹¤×÷Ì¨",
+      "title": "ï¿½ï¿½bï¿½ò¿ª±ï¿½Ð¯ï¿½ï¿½ï¿½ï¿½Ì¨",
       "icon": {
         "name": "minecraft:crafting_table",
         "damage": 0
@@ -40,7 +40,7 @@
       }
     },
     "3": {
-      "title": "¡ìbÇÐ»»·ÉÐÐ¹ßÐÔ",
+      "title": "ï¿½ï¿½bï¿½Ð»ï¿½ï¿½ï¿½ï¿½Ð¹ï¿½ï¿½ï¿½",
       "icon": {
         "name": "minecraft:feather",
         "damage": 0
@@ -53,7 +53,7 @@
       }
     },
     "4": {
-      "title": "¡ìb´ò¿ªÁ¬µãÆ÷",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
       "icon": {
         "name": "minecraft:diamond_sword",
         "damage": 1
@@ -66,7 +66,7 @@
       }
     },
     "5": {
-      "title": "¡ìb´ò¿ªAEÎÞÏßÖÕ¶ËÀ©Õ¹²Ëµ¥",
+      "title": "ï¿½ï¿½bï¿½ï¿½AEï¿½ï¿½ï¿½ï¿½ï¿½Õ¶ï¿½ï¿½ï¿½Õ¹ï¿½Ëµï¿½",
       "icon": {
         "name": "appliedenergistics2:wireless_pattern_terminal",
         "damage": 0
@@ -76,7 +76,7 @@
       }
     },
     "6": {
-      "title": "¡ìbÇåÀíµôÂäÎï",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½",
       "icon": {
         "name": "minecraft:flint_and_steel",
         "damage": 0
@@ -89,7 +89,7 @@
       }
     },
     "7": {
-      "title": "¡ìb´ò¿ª¾«Ãî±³°ü",
+      "title": "ï¿½ï¿½bï¿½ò¿ª¾ï¿½ï¿½î±³ï¿½ï¿½",
       "icon": {
         "name": "retro_sophisticated_backpacks:backpack_diamond",
         "damage": 0
@@ -102,7 +102,7 @@
       }
     },
     "8": {
-      "title": "¡ìb´ò¿ªÀ¬»øÍ°",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Í°",
       "icon": {
         "name": "extrautils2:trashcan",
         "damage": 0
@@ -115,7 +115,7 @@
       }
     },
     "9": {
-      "title": "¡ìb×ÔÉ±(¿ìËÙ»Ø³Ç)",
+      "title": "ï¿½ï¿½bï¿½ï¿½É±(ï¿½ï¿½ï¿½Ù»Ø³ï¿½)",
       "icon": {
         "name": "minecraft:skull",
         "damage": 0
@@ -130,7 +130,7 @@
   },
   "wireless_terminal": {
     "0": {
-      "title": "¡ìb´ò¿ªÎÞÏßÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "appliedenergistics2:wireless_terminal",
         "damage": 0
@@ -143,7 +143,7 @@
       }
     },
     "1": {
-      "title": "¡ìb´ò¿ª»ù´¡À©Õ¹ºÏ³ÉÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ò¿ª»ï¿½ï¿½ï¿½ï¿½ï¿½Õ¹ï¿½Ï³ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "ae2exttable:wireless_basic_crafting_terminal",
         "damage": 0
@@ -156,7 +156,7 @@
       }
     },
     "2": {
-      "title": "¡ìb´ò¿ª¸ß¼¶À©Õ¹ºÏ³ÉÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ò¿ª¸ß¼ï¿½ï¿½ï¿½Õ¹ï¿½Ï³ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "ae2exttable:wireless_advanced_crafting_terminal",
         "damage": 0
@@ -169,7 +169,7 @@
       }
     },
     "3": {
-      "title": "¡ìb´ò¿ª¾«Ó¢À©Õ¹ºÏ³ÉÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ò¿ª¾ï¿½Ó¢ï¿½ï¿½Õ¹ï¿½Ï³ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "ae2exttable:wireless_elite_crafting_terminal",
         "damage": 0
@@ -182,7 +182,7 @@
       }
     },
     "4": {
-      "title": "¡ìb´ò¿ªÖÕ¼«À©Õ¹ºÏ³ÉÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½Õ¼ï¿½ï¿½ï¿½Õ¹ï¿½Ï³ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "ae2exttable:wireless_ultimate_crafting_terminal",
         "damage": 0
@@ -195,7 +195,7 @@
       }
     },
     "5": {
-      "title": "¡ìb´ò¿ªÎÞÏßºÏ³ÉÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ßºÏ³ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "appliedenergistics2:wireless_crafting_terminal",
         "damage": 0
@@ -208,7 +208,7 @@
       }
     },
     "6": {
-      "title": "¡ìb´ò¿ªÎÞÏßÁ÷ÌåÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "appliedenergistics2:wireless_fluid_terminal",
         "damage": 0
@@ -221,7 +221,7 @@
       }
     },
     "7": {
-      "title": "¡ìb´ò¿ªÎÞÏßÑù°åÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "appliedenergistics2:wireless_pattern_terminal",
         "damage": 0
@@ -234,7 +234,7 @@
       }
     },
     "8": {
-      "title": "¡ìb´ò¿ªÎÞÏß½Ó¿ÚÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ß½Ó¿ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "appliedenergistics2:wireless_interface_terminal",
         "damage": 0
@@ -247,7 +247,7 @@
       }
     },
     "9": {
-      "title": "¡ìb´ò¿ªÎÞÏßÁ÷ÌåÑù°åÖÕ¶Ë",
+      "title": "ï¿½ï¿½bï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½ï¿½Õ¶ï¿½",
       "icon": {
         "name": "ae2fc:wireless_fluid_pattern_terminal",
         "damage": 0
