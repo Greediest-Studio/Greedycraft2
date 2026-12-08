@@ -578,6 +578,7 @@ oreOutput.create("尼福尔海姆",43,WAVITE,<gctcore:apathy_ore>,1,0.02);
 
 //永恒星域 寰宇级
 oreOutput.create("永恒星域",80,COSMILITE,<astralsorcery:itemcraftingcomponent>,1,0.05);
+oreOutput.create("永恒星域",80,COSMILITE,<gct_additions:polarisite>,1,0.08);
 oreOutput.create("永恒星域",80,COSMILITE,<additions:star_metal_ore>,1,0.04);
 //永恒星域 终焉级
 oreOutput.create("永恒星域",80,FINALLIUM,<additions:astralmetal_ore>,1,0.02);

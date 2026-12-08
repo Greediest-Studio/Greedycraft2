@@ -46,3 +46,9 @@ MMEvents.onControllerGUIRender("elysia_smelter", function(event as ControllerGUI
 RecipeAdapterBuilder.create("elysia_smelter", "minecraft:furnace")
     .addRecipeTooltip("§d烧炼配方支持模块化电容升级，详情请查询“模块化电容”")
     .build();
+
+RecipeBuilder.newBuilder("valkyrie_nugget", "elysia_smelter", 120)
+    .addItemInput(<aether_legacy:victory_medal>)
+    .addItemOutput(<tinkersaether:valkyrie_nugget>)
+    .addEnergyPerTickInput(20)
+    .build();

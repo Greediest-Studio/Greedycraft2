@@ -146,3 +146,11 @@ RecipeBuilder.newBuilder("winterium_craft", "aura_crafter", 100)
     .addItemOutput(<additions:winterium_ingot>)
     .setMaxThreads(1)
     .build();
+
+RecipeBuilder.newBuilder("gold_leaf_craft", "aura_crafter", 100)
+    .addItemInput(<ore:treeLeaves> * 16)
+    .addItemInput(<naturesaura:gold_fiber>)
+    .addAuraInput(75, true)
+    .addItemOutput(<naturesaura:gold_leaf> * 16)
+    .setMaxThreads(1)
+    .build();
