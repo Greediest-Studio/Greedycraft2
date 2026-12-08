@@ -186,14 +186,30 @@ WaviteUpgrade.buildAndRegister();
 MachineUpgradeHelper.addFixedUpgrade(<additions:upgrade_wavite>, "wavite_loot");
 
 RecipeBuilder.newBuilder("liquid_output_legendite", "loot_creater", 1)
-    .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
+    .addPreCheckHandler(function(event as RecipeCheckEvent) {
+        var controller as IMachineController = event.controller;
+        if (controller.hasModifier("parallelism_bonus")) {
+            controller.removeModifier("parallelism_bonus");
+        }
+        if (!controller.hasModule("legend")) {
+            event.setFailed("没有安装荣耀模块！");
+            return;
+        }
+        if (controller.getLegendCount() <= 0) {
+            event.setFailed("没有足够的荣耀值！");
+            return;
+        }
+    })
+    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
         var controller as IMachineController = event.controller;
         var totalLegend as long = controller.getLegendCount();
-        var consumeLegend as int = Math.min(totalLegend, 2147483647 as long) as int;
-        if (consumeLegend <= 0) event.setFailed(true, "没有足够的荣耀值！");
-        if (!controller.hasModule("legend")) event.setFailed(true, "没有安装荣耀模块！");
+        var consumeLegend as int = Math.min(totalLegend, 100000000 as long) as int;
+        if (consumeLegend <= 0) {
+            event.canceled = true;
+            return;
+        }
         controller.removeLegendCount(consumeLegend as long);
-        if (!controller.hasModifier("parallelism_bonus") && !controller.world.remote) controller.addModifier("parallelism_bonus", RecipeModifierBuilder.create("modularmachinery:fluid", "output", consumeLegend as float, 1, false).build());
+        event.factoryRecipeThread.addModifier("parallelism_bonus", RecipeModifierBuilder.create("modularmachinery:fluid", "output", consumeLegend as float, 1, false).build());
     })
     .addFluidOutput(<liquid:liquidlegend> * 20)
     .addRecipeTooltip("§e1点§6荣耀§e对应20mB§6荣耀浆液")
