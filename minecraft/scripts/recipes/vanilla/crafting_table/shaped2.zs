@@ -1718,6 +1718,11 @@ RecipeUtil.addShaped("miner_range_upgrade", <gctcore:miner_range_upgrade>, [
     [<mekanism:hdpe_sheet>, <additions:arcane_control_circuit>, <mekanism:hdpe_sheet>],
     [null, <ore:blockGlass>, null]
 ]);
+RecipeUtil.addShaped("void_hook", <gctcore:void_hook>, [
+    [<ore:ingotVoid>, <ore:rodBninz>, <extrautils2:angelblock>],
+    [null, <hooked:hook:4>.withTag({}), <ore:rodBninz>],
+    [<ore:ingotVoidEssence>, null, <ore:ingotVoid>]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],

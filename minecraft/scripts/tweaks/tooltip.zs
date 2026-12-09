@@ -81,6 +81,7 @@ val tooltipMap as string[][IIngredient] = {
     <minecraft:obsidian> : [game.localize("greedycraft.tooltip.minecraft.obsidian.1")],
     <extrautils2:chunkloader> : [game.localize("greedycraft.tooltip.extrautils2.chunkloader.1"), game.localize("greedycraft.tooltip.extrautils2.chunkloader.2")],
     <hooked:hook:*> : [game.localize("greedycraft.tooltip.hooked.hook.1")],
+    <gctcore:void_hook> : [game.localize("greedycraft.tooltip.hooked.hook.1")],
     <tconstruct:seared:*> : [game.localize("greedycraft.tooltip.tconstruct.seared.1"), game.localize("greedycraft.tooltip.tconstruct.seared.2")],
     <tconstruct:cleaver> : [blueprint_required],
     <plustic:katana> : [blueprint_required],

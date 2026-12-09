@@ -1059,7 +1059,8 @@ GameStagesUtil.stageChaotic.addIngredients([
     <witherstormmod:tainted_cobblestone>,
     <witherstormmod:tainted_cobblestone_stairs>,
     <witherstormmod:tainted_cobblestone_slab>,
-    <witherstormmod:tainted_cobblestone_wall>
+    <witherstormmod:tainted_cobblestone_wall>,
+    <gctcore:void_hook>
 ], true);
 
 GameStagesUtil.stageStormBreaker.addIngredients([
