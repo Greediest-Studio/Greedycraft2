@@ -1,0 +1,78 @@
+[
+  {
+    "id": "main",
+    "name": "Quick Wheel",
+    "slotCount": 8,
+    "triggerMode": "HOLD_RELEASE",
+    "triggerKeyCode": 19,
+    "triggerModifier": "ALT",
+    "controllerControlId": "",
+    "controllerAxisDirection": 0,
+    "slots": [
+      {
+        "label": "Inventory",
+        "type": "KEY_BINDING",
+        "target": "key.inventory",
+        "iconItem": "",
+        "accentColor": 3718648,
+        "holdToggle": false
+      },
+      {
+        "label": "Advancements",
+        "type": "KEY_BINDING",
+        "target": "key.advancements",
+        "iconItem": "",
+        "accentColor": 3462041,
+        "holdToggle": false
+      },
+      {
+        "label": "Perspective",
+        "type": "KEY_BINDING",
+        "target": "key.togglePerspective",
+        "iconItem": "",
+        "accentColor": 10980346,
+        "holdToggle": false
+      },
+      {
+        "label": "Screenshot",
+        "type": "KEY_BINDING",
+        "target": "key.screenshot",
+        "iconItem": "",
+        "accentColor": 16498468,
+        "holdToggle": false
+      },
+      {
+        "label": "Swap Hands",
+        "type": "KEY_BINDING",
+        "target": "key.swapHands",
+        "iconItem": "",
+        "accentColor": 16478597,
+        "holdToggle": false
+      },
+      {
+        "label": "Player List",
+        "type": "KEY_BINDING",
+        "target": "key.playerlist",
+        "iconItem": "",
+        "accentColor": 6333946,
+        "holdToggle": false
+      },
+      {
+        "label": "Chat",
+        "type": "KEY_BINDING",
+        "target": "key.chat",
+        "iconItem": "",
+        "accentColor": 3003583,
+        "holdToggle": false
+      },
+      {
+        "label": "",
+        "type": "NONE",
+        "target": "",
+        "iconItem": "",
+        "accentColor": 9741240,
+        "holdToggle": false
+      }
+    ]
+  }
+]

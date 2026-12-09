@@ -1,0 +1,20 @@
+{
+  "patterns": [
+    {
+      "id": "example:star",
+      "template": "minecraft:paper",
+      "translationKey": "trim_pattern.example.star",
+      "humanoid": "example:textures/trims/entity/humanoid/star.png",
+      "leggings": "example:textures/trims/entity/humanoid_leggings/star.png"
+    }
+  ],
+  "materials": [
+    {
+      "id": "example:prismarine",
+      "ingredient": "minecraft:prismarine_shard",
+      "translationKey": "trim_material.example.prismarine",
+      "color": "#61DD98",
+      "palette": "example:textures/palettes/trim/prismarine.png"
+    }
+  ]
+}

@@ -225,3 +225,9 @@
 	MixinGuiIngameForgeOptimizedDebug = true
 	# neofontrender.mixin.ForgeDebugOverlayAccess
 	ForgeDebugOverlayAccess = true
+	# neofontrender.addons.mixin.MixinForgeGuiUtilsTooltipStack
+	MixinForgeGuiUtilsTooltipStack = true
+	# neofontrender.addons.mixin.AccessorGuiControls
+	AccessorGuiControls = true
+	# neofontrender.addons.mixin.MixinGuiControlsModularBridge
+	MixinGuiControlsModularBridge = true

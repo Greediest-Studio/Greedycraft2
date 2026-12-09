@@ -1,0 +1,26 @@
+# Migrated automatically from legacy modularui.cfg
+[general]
+	#Amount of pixels scrolled.
+	defaultScrollSpeed = 30
+	#If progress bar should step in texture pixels or screen pixels.
+	smoothProgressBar = true
+	#Default tooltip position around the widget or its panel.
+	tooltipPos = "VERTICAL"
+	#If true, pressing ESC in a text field restores the last text instead of confirming.
+	escRestoreLastText = false
+	#If true and not specified otherwise, screens try to use the 'vanilla_dark' theme.
+	useDarkThemeByDefault = false
+
+[tooltip]
+	#If true, vanilla tooltips are replaced with ModularUI's RichTooltip.
+	replaceVanillaTooltips = false
+	#The format prefix of the mod name tooltip line. Default (Blue and Italic): §9§o
+	modNameFormat = "§9§o"
+
+[debug]
+	#If true, widget outlines and widget information are drawn.
+	guiDebugMode = false
+	#Enables a test block, test item with a test gui and opening a gui by right clicking a diamond.
+	enableTestGuis = false
+	#Enables a test overlay shown on title screen and watermark shown on every GuiContainer.
+	enableTestOverlays = false
