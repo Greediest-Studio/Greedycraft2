@@ -1,0 +1,13 @@
+filename = 'neofontrender-0.9.0-core.jar'
+name = 'Revo Font'
+side = 'client'
+
+[download]
+hash = '85521b96b745c2cde7954f2794bf51bf28e914cb'
+hash-format = 'sha1'
+mode = 'metadata:curseforge'
+
+[update]
+[update.curseforge]
+file-id = 10161856
+project-id = 1617673

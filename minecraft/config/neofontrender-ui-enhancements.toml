@@ -827,6 +827,10 @@
 	latexOversample = 2.0
 	#Render $...$ and $$...$$ formulas through JLaTeXMath.
 	latex = false
+	#Persist rasterized LaTeX, SVG, and local image results to disk across restarts.
+	diskCacheEnabled = true
+	#Maximum disk space used by the UIE inline raster cache (8-1024 MB).
+	diskCacheMaxMegabytes = 64
 
 [zoom]
 	#Zoom mouse adjustment (-100 decreases, 0 preserves, 100 increases).
@@ -1365,3 +1369,11 @@
 	[compat.shoulderSurfing]
 		#Shoulder Surfing crosshair mode: patched, adaptive, static, dual, or off.
 		crosshairMode = "patched"
+
+[controls]
+	#Replace vanilla GuiControls with Revo UI's modern tabbed Controls screen.
+	enabled = false
+	#Show inline controller binding column inside the Keyboard & Mouse tab when controller addon is installed.
+	showControllerColumnInKeyboardTab = false
+	#Enable the in-game radial action wheel overlay.
+	wheelEnabled = false

@@ -15,6 +15,8 @@ fixImeInput = true
 	imeInput = false
 	#为 F3/命令收集高频字体渲染器命中/未命中/淘汰计数器、分段计数器和耗时光栅像素统计信息。正常游戏时请禁用。
 	renderStats = false
+	optimizeOverlay = false
+	overlayRefreshHz = 20
 
 #文字阴影渲染选项。
 [shadow]
@@ -46,6 +48,7 @@ fixImeInput = true
 	coloredRatio = 0.25
 	#在 mask 模式下跳过阴影的字体族列表，用逗号分隔。
 	maskFonts = ""
+	blurBackend = "cpu"
 
 #OpenGL 纹理渲染选项。
 [rendering]
@@ -107,6 +110,8 @@ fixImeInput = true
 	mipmapLodBias = -0.3
 	#允许阴影文本使用平滑过滤的最小有效字体分辨率。
 	smoothShadowThreshold = 24.0
+	gpuGlyphRasterization = false
+	glyphBatchBuffer = "adaptive"
 
 #输入行为调整。
 [input]
@@ -163,10 +168,10 @@ fixImeInput = true
 	protocolWrap = true
 
 	[fix.protocolWrapScopes]
+		other = true
 		chat = true
 		tooltip = true
 		sign = true
-		other = true
 
 [ui]
 	showMainMenuBranding = false
