@@ -1720,7 +1720,7 @@ RecipeUtil.addShaped("miner_range_upgrade", <gctcore:miner_range_upgrade>, [
 ]);
 RecipeUtil.addShaped("void_hook", <gctcore:void_hook>, [
     [<ore:ingotVoid>, <ore:rodBninz>, <extrautils2:angelblock>],
-    [null, <hooked:hook:4>.withTag({}), <ore:rodBninz>],
+    [null, <hooked:hook:4>, <ore:rodBninz>],
     [<ore:ingotVoidEssence>, null, <ore:ingotVoid>]
 ]);
 /*
