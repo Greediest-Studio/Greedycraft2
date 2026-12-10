@@ -590,6 +590,18 @@ addBuilderRecipe(<modularmachinery:arcane_alchemical_pot_factory_controller>, [
     <thaumcraft:stone_arcane> * 96
 ], 3, 4000);
 
+addBuilderRecipe(<modularmachinery:well_of_suffering_factory_controller>, [
+    <additions:logic_processor_2> * 12,
+    <additions:calculation_processor_2> * 24,
+    <additions:engineering_processor_2> * 20,
+    <crazyae:material:17> * 16,
+    <crazyae:material:16> * 12,
+    <tconevo:metal:29> * 16,
+    <additions:final_control_circuit> * 12,
+    <additions:slate_7> * 24,
+
+], 3, 2400);
+
 addBuilderRecipe(<modularmachinery:builder_4_factory_controller>, [
     <additions:logic_processor_2> * 48,
     <additions:calculation_processor_2> * 48,
