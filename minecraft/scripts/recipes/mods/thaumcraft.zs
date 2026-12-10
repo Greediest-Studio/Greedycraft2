@@ -19,12 +19,6 @@ import mods.thaumicconcilium.ChainedRiftRecipe;
 ChainedRiftRecipe.addRecipe("dyaquarium_ingot", "", <additions:dyaquarium_ingot>, <additions:aqualite_ingot>, "victus 6400");
 
 var removedRecipes as IItemStack[] = [
-    <thaumcraft:fortress_helm>,
-    <thaumcraft:fortress_chest>,
-    <thaumcraft:fortress_legs>,
-    <thaumcraft:void_robe_helm>,
-    <thaumcraft:void_robe_chest>,
-    <thaumcraft:void_robe_legs>,
     <thaumadditions:adaminite_sword>,
     <thaumadditions:mithminite_scythe>,
     <thaumadditions:mithminite_blade>,
