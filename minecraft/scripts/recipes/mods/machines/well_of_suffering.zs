@@ -57,7 +57,7 @@ MachineModifier.addControllerMode("well_of_suffering",
         .addMode(1, "输出至模块化祭坛")
         .setControllerButtonVisible(true)
         .setControllerButtonTooltip(
-            "§e按下按钮切换运行模式",
+            "§e切换配方模式",
             "§a当前模式：§f%s"
         )
 );
@@ -169,7 +169,7 @@ MMEvents.onControllerGUIRender("well_of_suffering", function(event as Controller
     if (!isNull(data.pos) && ctrl.world.getBlock(data.pos[0], data.pos[1], data.pos[2]).definition.id == "modularmachinery:blood_altar_factory_controller") {
         info += "§a绑定血之祭坛控制器坐标：§e" ~ data.pos[0] as string ~ ", " ~ data.pos[1] as string ~ ", " ~ data.pos[2] as string;
         info += "§a献祭符文数：§e" ~ (isNull(data.xj) ? 0 : data.xj) as string;
-        info += "§a当前运行模式：§e" ~ modeList[ctrl.getControllerMode("模式")];
+        info += "§a当前模式：§e" ~ modeList[ctrl.getControllerMode("模式")];
         info += "§a耗电倍率：§e" ~ addCommas(isNull(data.xj) ? 1 : (data.xj * data.xj)) as string ~ "x";
         info += "§a单次产出：§e" ~ addCommas(outputValue(data).toStringScale0()) ~ "mB";
     } else {
