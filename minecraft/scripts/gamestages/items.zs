@@ -1815,7 +1815,10 @@ GameStagesUtil.stageEpicWizard.addIngredients([
     <ore:ingotDyaquarium>,
     <ore:nuggetDyaquarium>,
     <ore:blockDyaquarium>,
-    <ore:dustDyaquarium>
+    <ore:dustDyaquarium>,
+    <ore:nuggetVoid>,
+    <ore:dustVoid>,
+    <ore:blockVoid>
 ], false);
 
 GameStagesUtil.stageEnderCharm.addIngredients([
