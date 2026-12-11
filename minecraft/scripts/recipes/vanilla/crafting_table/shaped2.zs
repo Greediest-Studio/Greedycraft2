@@ -1720,8 +1720,18 @@ RecipeUtil.addShaped("miner_range_upgrade", <gctcore:miner_range_upgrade>, [
 ]);
 RecipeUtil.addShaped("void_hook", <gctcore:void_hook>, [
     [<ore:ingotVoid>, <ore:rodBninz>, <extrautils2:angelblock>],
-    [null, <hooked:hook:4>, <ore:rodBninz>],
+    [null, <hooked:hook:4>.withTag({}), <ore:rodBninz>],
     [<ore:ingotVoidEssence>, null, <ore:ingotVoid>]
+]);
+RecipeUtil.addShaped("alloy_controller_tc", <gctcore:alloy_controller>, [
+    [<ore:blockSeared>, <ore:blockRedstone>, <ore:blockSeared>],
+    [<ore:blockRedstone>, <actuallyadditions:item_filter>, <ore:blockRedstone>],
+    [<ore:blockSeared>, <ore:blockRedstone>, <ore:blockSeared>]
+]);
+RecipeUtil.addShaped("alloy_blocker_tc", <gctcore:alloy_blocker>, [
+    [<ore:blockSeared>, <ore:blockSteel>, <ore:blockSeared>],
+    [<ore:blockRedstone>, <enderio:block_industrial_insulation>, <ore:blockRedstone>],
+    [<ore:blockSeared>, <ore:blockSteel>, <ore:blockSeared>]
 ]);
 /*
 RecipeUtil.addShaped("", , [

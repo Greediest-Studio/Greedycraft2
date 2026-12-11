@@ -1,0 +1,29 @@
+{
+	title: "§b一键启停",
+	x: -6.0d,
+	y: 12.0d,
+	description: "合成合金控制器，可以控制冶炼炉合金配方的进行",
+	text: [
+		"当其被红石信号激活时，立即停止炉内所有合金进行"
+	],
+	dependencies: [
+		"518ac07a"
+	],
+	tasks: [{
+		uid: "4ec11e3c",
+		type: "item",
+		items: [{
+			item: "gctcore:alloy_controller"
+		}]
+	}],
+	rewards: [{
+		uid: "c1805812",
+		type: "random",
+		table: 0
+	},
+	{
+		uid: "9400b0ef",
+		type: "xp",
+		xp: 600
+	}]
+}

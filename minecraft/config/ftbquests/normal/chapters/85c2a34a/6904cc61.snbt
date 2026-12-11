@@ -1,0 +1,34 @@
+{
+	title: "§b彩虹炉的救赎",
+	x: -4.0d,
+	y: 12.0d,
+	description: "合成合金屏蔽器，将不想生成的合金标记进去，之后匠魂炉将不再尝试生成这种合金",
+	text: [
+		""
+	],
+	dependencies: [
+		"518ac07a"
+	],
+	tasks: [{
+		uid: "94232029",
+		type: "item",
+		items: [{
+			item: "gctcore:alloy_blocker"
+		}]
+	}],
+	rewards: [{
+		uid: "2f375a4d",
+		type: "item",
+		item: "gctcore:alloy_blocker"
+	},
+	{
+		uid: "c87e615e",
+		type: "random",
+		table: 1
+	},
+	{
+		uid: "4158e9f4",
+		type: "xp",
+		xp: 1000
+	}]
+}
