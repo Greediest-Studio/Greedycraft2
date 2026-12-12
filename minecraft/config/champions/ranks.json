@@ -93,7 +93,7 @@
     "affixes": 7,
     "growthFactor": 75,
     "chance": 0.05,
-    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin"]
+    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2","potioncore:diamond_skin"]
   },
   {
     "tier": 13,
@@ -101,7 +101,7 @@
     "affixes": 8,
     "growthFactor": 90,
     "chance": 0.05,
-    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield","minecraft:long_swiftness"]
+    "potions": ["potioncore:cure","minecraft:regeneration;4","minecraft:resistance;2","potioncore:diamond_skin;1","potioncore:magic_shield","minecraft:speed"]
   },
   {
     "tier": 14,
@@ -109,7 +109,7 @@
     "affixes": 8,
     "growthFactor": 110,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield;1","minecraft:long_swiftness;1"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;2","potioncore:diamond_skin;1","potioncore:magic_shield;1","minecraft:speed;1"]
   },
   {
     "tier": 15,
@@ -117,7 +117,7 @@
     "affixes": 8,
     "growthFactor": 120,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;4","minecraft:resistance;2","potioncore:strong_diamond_skin;1","potioncore:strong_magic_shield;1","minecraft:long_swiftness;2"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;2","potioncore:diamond_skin;1","potioncore:magic_shield;1","minecraft:speed;2"]
   },
   {
     "tier": 16,
@@ -125,7 +125,7 @@
     "affixes": 9,
     "growthFactor": 150,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;4","minecraft:resistance;3","potioncore:strong_diamond_skin;2","potioncore:strong_magic_shield;1","minecraft:long_swiftness;2"]
+    "potions": ["minecraft:regeneration;4","minecraft:resistance;3","potioncore:diamond_skin;2","potioncore:magic_shield;1","minecraft:speed;2"]
   },
   {
     "tier": 17,
@@ -133,7 +133,7 @@
     "affixes": 9,
     "growthFactor": 200,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;2","potioncore:strong_magic_shield;2","minecraft:long_swiftness;2"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:diamond_skin;2","potioncore:magic_shield;2","minecraft:speed;2"]
    },
    {
     "tier": 18,
@@ -141,7 +141,7 @@
     "affixes": 10,
     "growthFactor": 250,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;3","potioncore:strong_magic_shield;2","minecraft:long_swiftness;3"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:diamond_skin;3","potioncore:magic_shield;2","minecraft:speed;3"]
    },
    {
     "tier": 19,
@@ -149,7 +149,7 @@
     "affixes": 10,
     "growthFactor": 300,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;3","potioncore:strong_magic_shield;3","minecraft:long_swiftness;3"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:diamond_skin;3","potioncore:magic_shield;3","minecraft:speed;3"]
    },
    {
     "tier": 20,
@@ -157,6 +157,6 @@
     "affixes": 10,
     "growthFactor": 400,
     "chance": 0.05,
-    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:strong_diamond_skin;4","potioncore:strong_magic_shield;3","minecraft:long_swiftness;4"]
+    "potions": ["minecraft:regeneration;5","minecraft:resistance;3","potioncore:diamond_skin;4","potioncore:magic_shield;3","minecraft:speed;4"]
   }
 ]
