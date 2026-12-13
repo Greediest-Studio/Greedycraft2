@@ -1,4 +1,19 @@
+effect.tconevo.true_strike=精准打击
+potion.effect.tconevo.true_strike=精确药水
+splash_potion.effect.tconevo.true_strike=喷溅型精确药水
+lingering_potion.effect.tconevo.true_strike=滞留型精确药水
+
 modifier.tconevo.bulwark_armor.desc=§o我挡！§r\n这件盔甲会将大于2点的伤害降低2点，但是玩家所受到的伤害最低为2点。
+modifier.tconevo.megaflip_armor.name=爆破腾跃
+modifier.tconevo.megaflip_armor.desc=§o“不，不，不，不！”速通玩家在最后一刻意识到自己的失误时喊道。§r\n这件盔甲会抵消爆炸伤害，并以击退冲力释放所吸收的能量。
+modifier.tconevo.accuracy.name=精准
+modifier.tconevo.accuracy.desc=§o我绝不会失手！§r\n这件武器有一定概率无视闪避。
+modifier.tconevo.accuracy.extra=命中率：%s
+modifier.tconevo.true_strike.name=精准打击
+modifier.tconevo.true_strike.desc=§o这招管用。§r\n这件武器的完全蓄力攻击可以无视闪避。
+modifier.tconevo.vampiric.name=血族
+modifier.tconevo.vampiric.desc=§o还在与人类结盟？§r\n这件器械会从敌人身上榨取生命能量来滋养其持握者。
+modifier.tconevo.vampiric.extra=生命窃取：+%s
 
 item.tconevo:metal15.name=蕴魔元始锭
 item.tconevo:metal16.name=蕴魔元始粉
@@ -17,3 +32,12 @@ material.pink_metal.name=粉色金属
 
 fluid.tconevo.essence_metal.name=熔融蕴魔元始
 fluid.tconevo.pink_metal.name=熔融粉色金属
+
+attribute.name.tconevo.damageDealt=造成伤害
+attribute.name.tconevo.accuracy=命中率
+attribute.name.tconevo.healingReceived=受到的治疗
+
+tconevo.subtitles.entity.evasion_dodge=攻击被闪避
+tconevo.subtitles.item.meat_ingot.eat=吃下肉锭
+tconevo.subtitles.tool.sceptre.fire=法杖发射
+tconevo.subtitles.tool.sceptre.hit_missile=奥术飞弹命中

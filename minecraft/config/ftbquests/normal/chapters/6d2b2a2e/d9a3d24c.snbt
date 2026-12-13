@@ -1,0 +1,38 @@
+{
+	title: "§b瘟疫化",
+	x: 13.0d,
+	y: 14.0d,
+	description: "从远境裂隙中提取远境能量，并合成远境转化台",
+	text: [
+		"远境能量类似元动能量，将提取器放在被激活的裂缝附近即可吸收能量，右键可查看容量。",
+		"你可以直接将远境转化台贴着远境能量提取器摆放，这样就不需要做远程传输了。",
+		"不过我还是建议你做一下，因为远境能量的需求量并不小。"
+	],
+	dependencies: [
+		"6207494d"
+	],
+	tasks: [{
+		uid: "52fe4fa2",
+		type: "item",
+		items: [{
+			item: "gct_additions:far_realm_energy_extractor"
+		}]
+	},
+	{
+		uid: "96f7e949",
+		type: "item",
+		items: [{
+			item: "gct_additions:far_realm_converter"
+		}]
+	}],
+	rewards: [{
+		uid: "a373b27e",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "af02f507",
+		type: "xp",
+		xp: 25000
+	}]
+}

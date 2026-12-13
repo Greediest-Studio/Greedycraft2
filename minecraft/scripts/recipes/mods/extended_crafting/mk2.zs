@@ -606,3 +606,26 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <mmce_complement:me_pattern_pro
 	[<ore:ingotEcoBasicAlloy>, <ore:ingotEcoBasicAlloy>, <ore:compressed1xModularium>, <ore:ingotEcoBasicAlloy>, <ore:ingotEcoBasicAlloy>]
 ]);
 
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_relay>, [
+	[<gct_additions:plagued_warprack>, <gct_additions:plague_spine_rock>, <ore:ingotNefrathite>, <gct_additions:plague_spine_rock>, <gct_additions:plagued_warprack>], 
+	[<gct_additions:plague_spine_rock>, null, <gct_additions:plague_crystal_shard>, null, <gct_additions:plague_spine_rock>], 
+	[<ore:ingotNefrathite>, <gct_additions:plague_crystal_shard>, <gct_additions:plague_crystal_shard>, <gct_additions:plague_crystal_shard>, <ore:ingotNefrathite>], 
+	[<gct_additions:plague_spine_rock>, null, <gct_additions:plague_crystal_shard>, null, <gct_additions:plague_spine_rock>], 
+	[<gct_additions:plagued_warprack>, <gct_additions:plague_spine_rock>, <ore:ingotNefrathite>, <gct_additions:plague_spine_rock>, <gct_additions:plagued_warprack>]
+]);
+
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_energy_receiver> * 2, [
+	[null, null, null, null, null], 
+	[<gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plague_crystal_shard>, <ore:ingotSanite>, <gct_additions:plagued_warprack>], 
+	[<ore:ingotSanite>, <gct_additions:plagued_warprack>, <ore:gemRemnant>, <gct_additions:plagued_warprack>, <ore:ingotSanite>], 
+	[<gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plague_crystal_shard>, <ore:ingotSanite>, <gct_additions:plagued_warprack>], 
+	[null, null, null, null, null]
+]);
+
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_energy_transmitter> * 2, [
+	[null, null, null, null, null], 
+	[<gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plagued_warprack>], 
+	[<ore:ingotSanite>, <gct_additions:plague_crystal_shard>, <ore:blockAdaminite>, <gct_additions:plague_crystal_shard>, <ore:ingotSanite>], 
+	[<gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plagued_warprack>], 
+	[null, null, null, null, null]
+]);

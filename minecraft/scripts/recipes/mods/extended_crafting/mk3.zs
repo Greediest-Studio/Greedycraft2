@@ -418,3 +418,44 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <mmce_complement:configurable_b
 	[<ore:compressed1xModularium>, <ore:ingotCompressite>, <ore:ingotCompressite>, <ore:ingotCompressite>, <ore:ingotTwilightCrystal>, <ore:ingotTwilightCrystal>, <ore:compressed1xModularium>], 
 	[<ore:compressed2xModularium>, <ore:compressed1xModularium>, <ore:ingotCompressite>, <ore:ingotTwilightCrystal>, <ore:ingotTwilightCrystal>, <ore:compressed1xModularium>, <ore:compressed2xModularium>]
 ]);
+
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:arcane_bomb>, [
+	[<ore:ingotBotanicalAwakened>, <ore:ingotCursium>, null, null, null, <ore:ingotAbyssine>, <ore:ingotBotanicalAwakened>], 
+	[<ore:ingotAbyssine>, <ore:ingotDawnstone>, <ore:blockUnstable>, <ore:blockUnstable>, <ore:blockUnstable>, <ore:ingotDawnstone>, <ore:ingotCursium>], 
+	[null, <ore:blockUnstable>, <projecte:nova_cataclysm>, <gct_additions:further_soul>, <projecte:nova_cataclysm>, <ore:blockUnstable>, null], 
+	[null, <ore:blockUnstable>, <gct_additions:further_soul>, <witherstormmod:formidibomb>, <gct_additions:further_soul>, <ore:blockUnstable>, null], 
+	[null, <ore:blockUnstable>, <projecte:nova_cataclysm>, <gct_additions:further_soul>, <projecte:nova_cataclysm>, <ore:blockUnstable>, null], 
+	[<ore:ingotCursium>, <ore:ingotDawnstone>, <ore:blockUnstable>, <ore:blockUnstable>, <ore:blockUnstable>, <ore:ingotDawnstone>, <ore:ingotAbyssine>], 
+	[<ore:ingotBotanicalAwakened>, <ore:ingotAbyssine>, null, null, null, <ore:ingotCursium>, <ore:ingotBotanicalAwakened>]
+]);
+
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_energy_extractor>, [
+	[null, null, null, <gct_additions:plague_crystal_shard>, null, null, null], 
+	[null, <ore:ingotBlackholeAlloy>, <ore:demonshard>, <gct_additions:plague_crystal_shard>, <ore:demonshard>, <ore:ingotBlackholeAlloy>, null], 
+	[null, <ore:ingotBlackholeAlloy>, <ore:ingotAbyssine>, <ore:ingotAbyssine>, <ore:ingotAbyssine>, <ore:ingotBlackholeAlloy>, null], 
+	[null, null, <ore:ingotMithminite>, <ore:ingotAbyssine>, <ore:ingotMithminite>, null, null], 
+	[null, null, <ore:ingotMithminite>, <thaumicaugmentation:impetus_drainer>, <ore:ingotMithminite>, null, null], 
+	[null, <ore:blockSanite>, <ore:blockSanite>, <gct_additions:warped_eye>, <ore:blockSanite>, <ore:blockSanite>, null], 
+	[<gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>]
+]);
+
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_converter>, [
+	[null, <ore:blockPrimordialExtended>, <ore:blockPrimordialExtended>, <ore:ingotBloodySpironium>, <ore:blockPrimordialExtended>, <ore:blockPrimordialExtended>, null], 
+	[<gct_additions:plagued_warprack>, <bloodmagic:arcane_ashes>, <bloodmagic:arcane_ashes>, <additions:energy_matter_core>, <bloodmagic:arcane_ashes>, <bloodmagic:arcane_ashes>, <gct_additions:plagued_warprack>], 
+	[null, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <ore:ingotBloodySpironium>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, null], 
+	[null, null, <ore:ingotMithminite>, <gct_additions:plague_crystal_shard>, <ore:ingotMithminite>, null, null], 
+	[null, null, <ore:ingotMithminite>, <gct_additions:eye_of_abyss>, <ore:ingotMithminite>, null, null], 
+	[null, <ore:blockSanite>, <ore:blockSanite>, <gct_additions:plague_crystal_shard>, <ore:blockSanite>, <ore:blockSanite>, null], 
+	[<gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>, <gct_additions:plagued_warprack>]
+]);
+
+mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_portal_diffuser>, [
+	[null, null, null, <gct_additions:plague_crystal_shard>, null, null, null], 
+	[null, null, <gct_additions:plague_crystal_shard>, <gct_additions:plague_crystal_shard>, <gct_additions:plague_crystal_shard>, null, null], 
+	[<extendedcrafting:trimmed:4>, <ore:gemRemnant>, <ore:ingotAbyssine>, <gct_additions:plague_crystal_shard>, <ore:ingotAbyssine>, <ore:gemRemnant>, <extendedcrafting:trimmed:4>], 
+	[<extendedcrafting:trimmed:4>, null, <ore:ingotAbyssine>, <astralsorcery:blockritualpedestal>, <ore:ingotAbyssine>, null, <extendedcrafting:trimmed:4>], 
+	[<extendedcrafting:trimmed:4>, null, <ore:ingotAbyssine>, <ore:blockGlistenQuartzProcessed>, <ore:ingotAbyssine>, null, <extendedcrafting:trimmed:4>], 
+	[null, <gct_additions:plagued_farstone>, <gct_additions:spellscarred_crystal>, <gct_additions:spellscarred_crystal>, <gct_additions:spellscarred_crystal>, <gct_additions:plagued_farstone>, null], 
+	[<gct_additions:plagued_farstone>, <gct_additions:plagued_farstone>, <gct_additions:plagued_farstone>, <gct_additions:plagued_farstone>, <gct_additions:plagued_farstone>, <gct_additions:plagued_farstone>, <gct_additions:plagued_farstone>]
+]);
+

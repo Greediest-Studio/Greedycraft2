@@ -1,0 +1,34 @@
+{
+	title: "§b半开门",
+	x: 11.0d,
+	y: 14.0d,
+	description: "制作疫焰珍珠，可用来激活不稳定的远境裂隙",
+	text: [
+		""
+	],
+	dependencies: [
+		"9fcacc78"
+	],
+	tasks: [{
+		uid: "fe38e2f0",
+		type: "item",
+		items: [{
+			item: "gct_additions:plagueflame_pearl"
+		}]
+	}],
+	rewards: [{
+		uid: "4bfce52a",
+		type: "item",
+		item: "gct_additions:plagueflame_pearl"
+	},
+	{
+		uid: "0764c28b",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "e7f12f88",
+		type: "xp",
+		xp: 12000
+	}]
+}

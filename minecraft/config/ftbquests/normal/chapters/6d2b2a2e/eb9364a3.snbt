@@ -1,0 +1,39 @@
+{
+	title: "§b另一个世界的故事",
+	x: 7.0d,
+	y: 12.0d,
+	description: "使用超精密生物质计算机解析遥远之灵，获得这本书",
+	text: [
+		"——以下灵感来自《龙与地下城-被遗忘的国度》",
+		"§c注意：此配方为概率配方"
+	],
+	dependencies: [
+		"b0904562"
+	],
+	tasks: [{
+		uid: "b168ba4c",
+		type: "item",
+		items: [{
+			item: "gct_additions:spellplague_origins"
+		}],
+		ignore_damage: 1b,
+		ignore_nbt: 1b
+	}],
+	rewards: [{
+		uid: "6882bd91",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "299a00fb",
+		type: "xp",
+		xp: 16000
+	},
+	{
+		uid: "e29fa203",
+		type: "gamestage",
+		team_reward: 0b,
+		auto: "no_toast",
+		stage: "far_realm"
+	}]
+}

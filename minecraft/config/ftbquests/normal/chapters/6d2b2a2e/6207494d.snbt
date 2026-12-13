@@ -1,0 +1,35 @@
+{
+	title: "§b感染水晶",
+	x: 12.0d,
+	y: 16.0d,
+	description: "击碎瘟疫水晶，获得瘟疫水晶碎片",
+	text: [
+		"建议你最好不要两个都拆……"
+	],
+	dependencies: [
+		"0fd12bd0"
+	],
+	tasks: [{
+		uid: "559df4ec",
+		type: "item",
+		items: [{
+			item: "gct_additions:plague_crystal_shard"
+		}]
+	}],
+	rewards: [{
+		uid: "3869d59f",
+		type: "item",
+		item: "gct_additions:plague_crystal_shard",
+		count: 4
+	},
+	{
+		uid: "23ba2b1f",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "1c984b0e",
+		type: "xp",
+		xp: 11000
+	}]
+}

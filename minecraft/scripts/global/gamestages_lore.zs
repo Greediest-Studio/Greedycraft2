@@ -661,8 +661,20 @@ global gameStagesLore as string[][string][string][string] = {
                 "埃拉西亚计划的真相逐步揭开",
                 "恐怖生物！！！"
             ]
+        },
+        far_realm: {
+            alias: ["远域之力"],
+            lore: [
+                "你发现了一个名为“遥远之国”的存在……"
+            ],
+            unlocks: [
+                "掌控蓝焰",
+                "制造一场人为的魔法爆炸！",
+                "可以踏入遥远之国传送门"
+            ]
         }
     },
     en_us: {
     }
 };
+

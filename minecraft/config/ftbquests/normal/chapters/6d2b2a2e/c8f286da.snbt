@@ -1,0 +1,29 @@
+{
+	title: "§b凶神恶煞",
+	x: 10.0d,
+	y: 16.0d,
+	description: "击杀一只疫变魔口，获得巨口之牙",
+	text: [
+		"将激活过的远境裂缝左右的瘟疫水晶都打掉，裂缝坍缩后必定生成一只疫变魔口"
+	],
+	dependencies: [
+		"0fd12bd0"
+	],
+	tasks: [{
+		uid: "89426f2a",
+		type: "item",
+		items: [{
+			item: "gct_additions:maw_tooth"
+		}]
+	}],
+	rewards: [{
+		uid: "d1752f35",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "1ca281f3",
+		type: "xp",
+		xp: 10000
+	}]
+}

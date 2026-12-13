@@ -1,0 +1,31 @@
+{
+	title: "§b别盯着我！",
+	x: 9.0d,
+	y: 14.0d,
+	description: "击杀疫变群系的两种诺斯怪，获得扭曲之眼",
+	text: [
+		"掉落概率与凋灵骷髅头颅相当，支持抢夺",
+		"奥术爆弹会把扭曲遗址的生物群系转化为疫变群系",
+		"因此你需要在扭曲遗址激活它"
+	],
+	dependencies: [
+		"f3d84bb4"
+	],
+	tasks: [{
+		uid: "afcf6106",
+		type: "item",
+		items: [{
+			item: "gct_additions:warped_eye"
+		}]
+	}],
+	rewards: [{
+		uid: "f965bd60",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "9dd41829",
+		type: "xp",
+		xp: 15000
+	}]
+}

@@ -139,5 +139,6 @@ ConversionItem.create(<additions:novachrome_control_circuit>).addMatchItem(<meka
 ConversionItem.create(<additions:gallium_ore>).addMatchItem(<moretcon:oregallium>).register();
 ConversionItem.create(<thermalfoundation:storage>).addMatchItem(<farmers_future_delight:copper_block>).register();
 ConversionItem.create(<thermalfoundation:material:128>).addMatchItem(<farmers_future_delight:copper_ingot:128>).register();
+ConversionItem.create(<additions:dawnium_ore>).addMatchItem(<gct_additions:dawnium_ore>).register();
 
 // 流体请去config\ooi\ooi_fluid.json中写！！！ 你也不想再出现水变碳化硅吧！

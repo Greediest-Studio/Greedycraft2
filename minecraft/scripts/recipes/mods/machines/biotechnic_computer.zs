@@ -186,6 +186,24 @@ RecipeBuilder.newBuilder("decode_remnant", "biotechnic_computer", 200)
     .setJEICategory("recipe", "§bLV5 - 超精密生物质计算机 - 解析")
     .build();
 
+RecipeBuilder.newBuilder("decode_spellplague", "biotechnic_computer", 200)
+    .addItemInput(<gct_additions:further_soul>)
+    .addItemInput(<minecraft:book>)
+    .addItemOutput(<gct_additions:spellplague_origins>).setChance(0.5f)
+    .addEnergyPerTickInput(1048576)
+    .setParallelized(false)
+    .setThreadName("解码模块")
+    .addFactoryPostTickHandler(function(event as FactoryRecipeTickEvent) {
+        var controller as IMachineController = event.controller;
+        if (controller.getNutrition() > 0) {
+            controller.removeNutrition(1);
+        } else {
+            controller.addEntropy(2);
+        }
+    })
+    .setJEICategory("recipe", "§bLV5 - 超精密生物质计算机 - 解析")
+    .build();
+
 RecipeBuilder.newBuilder("decode_orderdice", "biotechnic_computer", 200)
     .addItemInput(<additions:ordered_bone_key_dice>).setNBTChecker(function(controller as IMachineController, stack as IItemStack) {
         if (!isNull(stack.tag.coordinateData)) {

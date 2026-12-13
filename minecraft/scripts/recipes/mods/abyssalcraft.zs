@@ -16,10 +16,15 @@ import mods.abyssalcraft.Rituals;
 import mods.abyssalcraft.necronomicon.internal;
 import mods.abyssalcraft.Materializer;
 import mods.acremnanttweaker.Remnant;
+import mods.gct_additions.FarRealmConverter;
 
 Remnant.addTrade("butcher", <additions:abyss_remnant_coin> * 15, <abyssalcraft:dreadcloth> * 8, <additions:nefrath_cloth> * 2);
 Remnant.addTrade("blacksmith", <additions:abyss_remnant_coin> * 15, <abyssalcraft:shadowgem> * 8, <additions:remnant_gem>);
 Remnant.addTrade("librarian", <additions:remnant_data>, <abyssalcraft:eldercoin> * 25, <additions:remnant_data> * 3);
+Remnant.addTrade("farmer", <additions:abyss_remnant_coin>, <gct_additions:remnant_cookie> * 8);
+
+FarRealmConverter.addRecipe("plaguefame_soul", <gct_additions:warped_soul>, <gct_additions:plagued_soul>, 400);
+FarRealmConverter.addRecipe("plaguescarred_crystal", <gct_additions:order_crystal>, <gct_additions:spellscarred_crystal>, 6000);
 
 Transmutator.removeTransmutationOutput(<abyssalcraft:solidlava>);
 

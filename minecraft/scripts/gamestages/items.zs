@@ -391,7 +391,8 @@ GameStagesUtil.stageAwakened.addIngredients([
     <ore:dustNiobiumTitanium>,
     <moretcon:blockcobbledbedrock>,
     <moretcon:blockreforgestation>,
-    <gct_additions:everite_machine_frame>
+    <gct_additions:everite_machine_frame>,
+    <gct_additions:atlantis>
 ], true);
 
 GameStagesUtil.stageNether.addIngredients([
@@ -853,7 +854,19 @@ GameStagesUtil.stageWarped.addIngredients([
     <ore:ingotAbyssine>,
     <ore:nuggetAbyssine>,
     <ore:blockAbyssine>,
-    <ore:dustAbyssine>
+    <ore:dustAbyssine>,
+    <gct_additions:essence_of_warped_ruin>,
+    <gct_additions:warped_soul>,
+    <gct_additions:further_soul>,
+    <gct_additions:soul_stealer_scroll>,
+    <gct_additions:azathothium_block>,
+    <gct_additions:nyarlathotepium_block>,
+    <gct_additions:yogsothothium_block>,
+    <gct_additions:shubniggurathium_block>,
+    <gct_additions:nyarlathotepium_ingot>,
+    <gct_additions:yogsothothium_ingot>,
+    <gct_additions:shubniggurathium_ingot>,
+    <gct_additions:azathothium_ingot>
 ], false);
 
 GameStagesUtil.stageOrder.addIngredients([
@@ -2292,14 +2305,6 @@ GameStagesUtil.stageGatekeeper.addIngredients([
     <ore:dustCthulhurite>,
     <gct_additions:cthulhurite_block>,
     <gct_additions:cthulhurite_ingot>,
-    <gct_additions:azathothium_block>,
-    <gct_additions:nyarlathotepium_block>,
-    <gct_additions:yogsothothium_block>,
-    <gct_additions:shubniggurathium_block>,
-    <gct_additions:nyarlathotepium_ingot>,
-    <gct_additions:yogsothothium_ingot>,
-    <gct_additions:shubniggurathium_ingot>,
-    <gct_additions:azathothium_ingot>,
     <ore:ingotPe>,
     <gct_additions:solid_pot_energy>,
     <ore:dustPe>,
@@ -2309,7 +2314,17 @@ GameStagesUtil.stageGatekeeper.addIngredients([
     <additions:cthughate_ingot>,
     <gct_additions:sanite_ingot>,
     <gct_additions:sanite_block>,
-    <additions:living_fire>
+    <additions:living_fire>,
+    <gct_additions:sanity_altar>,
+    <gct_additions:essenceofdarkerrealm>,
+    <gct_additions:ancientmud>,
+    <gct_additions:shoggothtancale>,
+    <gct_additions:shoggoth_tancale_soup>,
+    <gct_additions:shoggothtooth>,
+    <gct_additions:keyofdark>,
+    <gct_additions:shadownuclear>,
+    <gct_additions:door_key_empty>,
+    <gct_additions:essenceofdarkrealm>
 ], true);
 
 GameStagesUtil.stageFinal.addIngredients([
@@ -2521,7 +2536,20 @@ GameStagesUtil.stageFinal.addIngredients([
     <betterendforge:terminite_block>,
     <betterendforge:terminite_nugget>,
     <ore:dustTerminite>,
-    <ore:plateTerminite>
+    <ore:plateTerminite>,
+    <gct_additions:eye_of_abyss>,
+    <gct_additions:abyss_wand>,
+    <gct_additions:shoggoth_complex_crystal>,
+    <gct_additions:shoggy_slime>,
+    <gct_additions:shoggy_slime_purified>,
+    <gct_additions:muddy_flesh>,
+    <gct_additions:ancient_shoggoth_mud>,
+    <gct_additions:shoggoth_slimeball>,
+    <gct_additions:sanity_observer>,
+    <gct_additions:fruit_of_mind>,
+    <gct_additions:fruit_of_mind_enchanted>,
+    <gct_additions:remnant_cookie>,
+    <gct_additions:sanite_siphon>
 ], false);
 
 GameStagesUtil.stageDeepDream.addIngredients([
@@ -2716,7 +2744,24 @@ GameStagesUtil.stageWakeUp.addIngredients([
     <ore:blockSeasonite>,
     <ore:nuggetSeasonite>,
     <ore:dustSeasonite>,
-    <ore:plateSeasonite>
+    <ore:plateSeasonite>,
+    <gct_additions:spellplague_origins>
+], false);
+
+GameStagesUtil.stageFarRealm.addIngredients([
+    <gct_additions:plagued_soul>,
+    <gct_additions:warped_eye>,
+    <gct_additions:maw_tooth>,
+    <gct_additions:maw_horn>,
+    <gct_additions:plagueflame_pearl>,
+    <gct_additions:plague_crystal_shard>,
+    <gct_additions:far_realm_energy_extractor>,
+    <gct_additions:far_realm_converter>,
+    <gct_additions:far_realm_portal_diffuser>,
+    <gct_additions:far_realm_energy_transmitter>,
+    <gct_additions:far_realm_energy_receiver>,
+    <gct_additions:far_realm_relay>,
+    <gct_additions:arcane_bomb>
 ], false);
 
 GameStagesUtil.stageMindShock.addIngredients([

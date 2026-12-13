@@ -1,0 +1,52 @@
+{
+	title: "§b远境能量网络",
+	x: 14.0d,
+	y: 16.0d,
+	description: "制作其他的远境能量传输部件",
+	text: [
+		"。远境中继单元的缓存量为500,000，相当于5个收集器的量。",
+		"除中继单元可吸附多个发射器外，其余远境能量容器只能有1个发射器起效。",
+		"使用§b灵渊法杖§r潜行右键连接发射器，再普通右键连接接收器，即可绑定。",
+		"一个发射器只能对应一个接收器，但一个接收器可以同时接受多个来自发射器的传输。"
+	],
+	dependencies: [
+		"6207494d"
+	],
+	tasks: [{
+		uid: "932c1c93",
+		type: "item",
+		items: [{
+			item: "gct_additions:far_realm_relay"
+		}]
+	},
+	{
+		uid: "efedbf43",
+		type: "item",
+		items: [{
+			item: "gct_additions:far_realm_energy_receiver"
+		}]
+	},
+	{
+		uid: "55c7918e",
+		type: "item",
+		items: [{
+			item: "gct_additions:far_realm_energy_transmitter"
+		}]
+	}],
+	rewards: [{
+		uid: "dfe80a2f",
+		type: "item",
+		item: "gct_additions:plague_crystal_shard",
+		count: 8
+	},
+	{
+		uid: "4b2439f3",
+		type: "random",
+		table: 3
+	},
+	{
+		uid: "d8c4f426",
+		type: "xp",
+		xp: 12000
+	}]
+}

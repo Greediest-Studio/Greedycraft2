@@ -935,7 +935,6 @@ var disabledItems as IIngredient[] = [
     <cells:part:5>,
     <plustic:centrifuge>,
     <plustic:centrifuge:1>,
-    <gct_additions:creepy_witherstorm_doll>,
     <mekanism:qio_drive_array>,
     <mekanism:qio_dashboard>,
     <mekanism:portable_qio_dashboard>,

@@ -72,6 +72,7 @@ static stageEpicEngineer as Stage = ZenStager.initStage("epic_engineer");
 static stageTinkeringBlueprint as Stage = ZenStager.initStage("tinkering_blueprint");
 static stageShieldBlueprint as Stage = ZenStager.initStage("shield_blueprint");
 static stageWarped as Stage = ZenStager.initStage("warped");
+static stageFarRealm as Stage = ZenStager.initStage("far_realm");
 
 static zenStageMap as Stage[string] = ZenStager.getStageMap();
 static modStageMap as Stage[string] = {};

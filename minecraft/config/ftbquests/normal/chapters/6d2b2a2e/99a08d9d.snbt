@@ -1,15 +1,21 @@
 {
 	title: "§b奥法瘟疫",
-	x: 16.5d,
-	y: 11.0d,
+	x: 15.5d,
+	y: 12.0d,
 	shape: "pentagon",
-	description: "通过神秘时代灵识学分支获得巨口之角",
+	description: "通过遥远之国支线获得巨口之角",
 	text: [
 		""
 	],
+	dependencies: [
+		"23f64faa"
+	],
 	tasks: [{
-		uid: "69e3139c",
-		type: "custom"
+		uid: "7745d726",
+		type: "item",
+		items: [{
+			item: "gct_additions:maw_horn"
+		}]
 	}],
 	rewards: [{
 		uid: "033f2597",

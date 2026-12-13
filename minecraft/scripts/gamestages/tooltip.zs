@@ -51,6 +51,7 @@ tieredtooltips.colorStage("deep_dream", "b5000000", "f02f8989", "f0350000");
 tieredtooltips.colorStage("wake_up", "b5000000", "f0ff9933", "f06290ab");
 tieredtooltips.colorStage("mind_shock", "b5000000", "f06f9886", "f0515356");
 tieredtooltips.colorStage("waving", "b5000000", "f0c2fdff", "f0ffbfe5");
+tieredtooltips.colorStage("far_realm", "b5000000", "f02050cc", "f039d1ff");
 
 tieredtooltips.colorStage("challenger_a", "b5000000", "f0ff8008", "f0ffc837");
 tieredtooltips.colorStage("challenger_b", "b5000000", "f0ff8008", "f0ffc837");
