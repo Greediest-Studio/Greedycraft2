@@ -217,6 +217,12 @@ alias = "mods/Atlas-Lib-1.12.2-1.1.11.jar"
 metafile = true
 
 [[files]]
+file = "mods/.index/audiofix.pw.toml"
+hash = "55bbe51cb9fb5e801473ab98e5eca66d11d8743a10ce3e10e7ecc4cf4348b91f"
+alias = "mods/audiofix-1.1.5.jar"
+metafile = true
+
+[[files]]
 file = "mods/.index/auraddons.pw.toml"
 hash = "7007a9fb8d916d04a56c2c46ba869eda2f183b03886d4464300dbe246fcf0a75"
 alias = "mods/Auraddons-1.7.2-NAr14.jar"
@@ -296,7 +302,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/better-battle-towers.pw.toml"
-hash = "822a2a5a1e0a3fa855cd4e71dd5847dde325282292113c164697d21534f817d0"
+hash = "526572aeacb6e2401e0fba4a69b96e92dd1d91334506f7d9f26c4d6aba6da294"
 alias = "mods/battletowersfix-1.0.4.jar"
 metafile = true
 
@@ -638,7 +644,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/cyclopstek.pw.toml"
-hash = "6b0b2fd1c73824943bc0e4b7fc385f14af99c8c1e10f0ea1a85ac5f58b4f6709"
+hash = "732aa1df8696989ab2304867e425f8f9ac631c443a391e90ade7fd7bbfe9a3ea"
 alias = "mods/cyclopstek-1.0.34.jar"
 metafile = true
 
@@ -854,8 +860,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/farmer-s-future-delight-future-version-backports.pw.toml"
-hash = "23fa947a7b4e28dd672b6cb332172dbef512781c555f099fe3f070c3529fdca5"
-alias = "mods/farmers-future-delight-1.7.3.jar"
+hash = "d38c4e8f4aa40a5657ad3c10cf89e1141ff4a31abeb88cea9896a5252c66cdd8"
+alias = "mods/farmers-future-delight-1.7.4.jar"
 metafile = true
 
 [[files]]
@@ -1034,8 +1040,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/had-enough-items.pw.toml"
-hash = "7bc7c5f63b85d9de98b95f40f817e514139a5aa8eb5f7c0205945745985015ea"
-alias = "mods/HadEnoughItems_1.12.2-4.38.1.jar"
+hash = "98e9a4daf2b8e439d263849ae2f74d790e39dc4e3cfe3a47b4f68c78beb11db8"
+alias = "mods/HadEnoughItems_1.12.2-4.39.0.jar"
 metafile = true
 
 [[files]]
@@ -1184,7 +1190,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/just-enough-magiculture.pw.toml"
-hash = "0704a968f31e9c70faf921c372bd6e8f3737cd1d173baec08c63e2d8575a4313"
+hash = "cf99e58fcc12f76ad55fe7db13e37f78ab19a94139250d204fa4daf07811d1e3"
 alias = "mods/justenoughmagiculture-1.12.2-1.2.2.jar"
 metafile = true
 
@@ -1388,7 +1394,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/modtweaker-community-edition.pw.toml"
-hash = "dc7189f5fbcdab2b5bdbd0a9f9c80ad801014028478944983e6cd75c4361857a"
+hash = "f9d44cb323b9d6dc5decf6dfa4517bda10d5a0d58fc6225675bc013e877c61f2"
 alias = "mods/modtweaker-5.0.010.jar"
 metafile = true
 
@@ -1414,6 +1420,12 @@ metafile = true
 file = "mods/.index/modularmachinery-terminal.pw.toml"
 hash = "becf416d01c08ef6c453de21b00c06335b2e965cbb6003cf98b78a9e40db04b9"
 alias = "mods/modularmachinery_terminal-1.0.5.jar"
+metafile = true
+
+[[files]]
+file = "mods/.index/modularui-uf.pw.toml"
+hash = "97178cbdc3a17eb77b7138f988489a1fa3ac47ca92f386145f62bc781b8119e3"
+alias = "mods/modularui-3.3.0.jar"
 metafile = true
 
 [[files]]
@@ -1550,7 +1562,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/no-tooltip-id.pw.toml"
-hash = "c8fda9f6647dd264eca61bb933700c382d36221126fbcf79e340a223c466e9ef"
+hash = "17423309acc1cfe93fbdb99ed6bb420c7e49d0f673e6172704551d71c17566ff"
 alias = "mods/NoTooltipId-1.12.2-1.0.0.jar"
 metafile = true
 
@@ -1909,6 +1921,18 @@ alias = "mods/Retro-Sophisticated-Backpacks-1.1.7.jar"
 metafile = true
 
 [[files]]
+file = "mods/.index/revo-font.pw.toml"
+hash = "85d064f6a46906bd281c81b1157364e01d76693639f543c0752beadaa6b01d29"
+alias = "mods/neofontrender-0.9.0-core.jar"
+metafile = true
+
+[[files]]
+file = "mods/.index/revo-ui.pw.toml"
+hash = "6f77f7c13e8eb0490c80622eb59863d8289eca1602a51a21c9587956b580ffcb"
+alias = "mods/neofontrender-ui-enhancements-0.9.0.jar"
+metafile = true
+
+[[files]]
 file = "mods/.index/rftools-control.pw.toml"
 hash = "aaf9b70b0d1291f64177cd7aa4e6a27f397d180e0e70a6f286832a2523726af6"
 alias = "mods/rftoolsctrl-1.12-2.0.2.jar"
@@ -2072,7 +2096,7 @@ metafile = true
 
 [[files]]
 file = "mods/.index/thaumcraft-aspect-annotations.pw.toml"
-hash = "3ac694ff22ec27ec8ea9cb34ff62c3fcab57af902d2f9a09a8ff30a662402392"
+hash = "d49b92732baf91c7e71a68216f95983bd19a8c9ed695b363eca322fa047671fb"
 alias = "mods/thaumcraftaspectannotations-1.0.0.jar"
 metafile = true
 
