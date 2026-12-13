@@ -106,3 +106,4 @@ recipe(1010 , <tiths:ingot_decurrium> * 6, [<ore:ingotEucite> * 3, <ore:ingotCor
 recipe(1011 , <gct_additions:everite_ingot>, [<ore:ingotTerraAlloy>, <ore:ingotSkyAlloy>, <ore:ingotFireAlloy>, <ore:ingotIceAlloy>], 51200, 10.0f);
 recipe(1012 , <plustic:mirioningot> * 4, [<botania:manaresource:4> * 1, <botania:manaresource> * 1, <botania:manaresource:7> * 1, <ore:ingotCobalt> * 1, <minecraft:glass> * 1], 51200, 10.0f);
 recipe(1013 , <nuclearcraft:alloy:15> * 16, [<ore:ingotSteel> * 13, <ore:ingotNiobiumTitanium> * 1, <ore:ingotVanadium> * 1, <ore:ingotAluminum> * 1], 51200, 10.0f);
+recipe(1014 , <additions:chroma_alloy_ingot> * 4, [<ore:ingotEnderium> * 4, <ore:ingotSignalum> * 4, <ore:ingotLumium> * 4, <ore:ingotFusionMatrix> * 1], 51200, 10.0f);

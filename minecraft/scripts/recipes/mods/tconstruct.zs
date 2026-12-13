@@ -162,6 +162,7 @@ Alloy.addRecipe(<liquid:zircaloy> * 8, [<liquid:zirconium> * 7, <liquid:tin>]);
 Alloy.addRecipe(<liquid:hastelloy> * 4, [<liquid:nichrome> * 3, <liquid:molybdenum>]);
 Alloy.addRecipe(<liquid:nichrome> * 2, [<liquid:nickel>, <liquid:chromium>]);
 Alloy.addRecipe(<liquid:h_s_l_a_steel> * 16, [<liquid:steel> * 13, <liquid:niobium_titanium>, <liquid:vanadium>, <liquid:aluminum>]);
+Alloy.addRecipe(<liquid:chroma_alloy> * 4, [<liquid:enderium> * 4, <liquid:signalum> * 4, <liquid:lumium> * 4, <liquid:fusion_matrix>]);
 
 MoreTCon.removeCatalyzedAlloy(<moretcon:catalystrunic>, <liquid:liquidrunesteel>);
 

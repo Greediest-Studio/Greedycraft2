@@ -241,7 +241,12 @@ GameStagesUtil.stageFusionMatrix.addIngredients([
     <moretcon:ingotrunesteel>,
     <moretcon:nuggetrunesteel>,
     <moretcon:dustrunesteel>,
-    <gct_additions:awakened_draconium_dust>
+    <gct_additions:awakened_draconium_dust>,
+    <ore:ingotChromaAlloy>,
+    <ore:nuggetChromaAlloy>,
+    <ore:blockChromaAlloy>,
+    <ore:dustChromaAlloy>,
+    <ore:plateChromaAlloy>
 ], true);
 
 
@@ -2221,7 +2226,12 @@ GameStagesUtil.stageEpicEngineer.addIngredients([
     <ore:dustBenzenediazoniumTetrafluoroborate>,
     <ore:oreZirconium>,
     <additions:pit_cf253>,
-    <additions:pit_es254>
+    <additions:pit_es254>,
+    <ore:ingotChromaAlloyActivated>,
+    <ore:nuggetChromaAlloyActivated>,
+    <ore:blockChromaAlloyActivated>,
+    <ore:dustChromaAlloyActivated>,
+    <ore:plateChromaAlloyActivated>
 ], true);
 
 GameStagesUtil.stageChallenger1.addIngredients([

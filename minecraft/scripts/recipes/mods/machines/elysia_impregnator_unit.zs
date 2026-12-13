@@ -66,3 +66,12 @@ RecipeBuilder.newBuilder("zirfon", "elysia_impregnator", 400)
     .addItemOutput(<nuclearcraft:part:19>)
     .setMaxThreads(1)
     .build();
+
+RecipeBuilder.newBuilder("chroma_alloy", "elysia_impregnator", 400)
+    .addRecipeTooltip("§d渗透配方支持模块化电容升级，详情请查询“模块化电容”")
+    .addItemInput(<ore:ingotChromaAlloy>)
+    .addFluidInput(<liquid:heavyalloy> * 576)
+    .addEnergyPerTickInput(2400000)
+    .addItemOutput(<additions:activated_chroma_alloy_ingot>)
+    .setMaxThreads(1)
+    .build();
