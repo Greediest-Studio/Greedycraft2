@@ -2661,6 +2661,30 @@ molten_eco_basic_alloy.stillLocation = "base:fluids/molten";
 molten_eco_basic_alloy.flowingLocation = "base:fluids/molten_flowing";
 molten_eco_basic_alloy.register();
 
+val molten_chroma_alloy = mods.contenttweaker.VanillaFactory.createFluid("chroma_alloy", Color.fromHex("b1a08e").getIntColor());
+molten_chroma_alloy.material = <blockmaterial:lava>;
+molten_chroma_alloy.viscosity = 3000;
+molten_chroma_alloy.density = 6500;
+molten_chroma_alloy.colorize = true;
+molten_chroma_alloy.temperature = 1000;
+molten_chroma_alloy.luminosity = 10;
+molten_chroma_alloy.color = Color.fromHex("b1a08e").getIntColor();
+molten_chroma_alloy.stillLocation = "base:fluids/molten";
+molten_chroma_alloy.flowingLocation = "base:fluids/molten_flowing";
+molten_chroma_alloy.register();
+
+val molten_chroma_alloy_activated = mods.contenttweaker.VanillaFactory.createFluid("chroma_alloy_activated", Color.fromHex("fcbbd7").getIntColor());
+molten_chroma_alloy_activated.material = <blockmaterial:lava>;
+molten_chroma_alloy_activated.viscosity = 3000;
+molten_chroma_alloy_activated.density = 6500;
+molten_chroma_alloy_activated.colorize = true;
+molten_chroma_alloy_activated.temperature = 1000;
+molten_chroma_alloy_activated.luminosity = 10;
+molten_chroma_alloy_activated.color = Color.fromHex("fcbbd7").getIntColor();
+molten_chroma_alloy_activated.stillLocation = "base:fluids/molten";
+molten_chroma_alloy_activated.flowingLocation = "base:fluids/molten_flowing";
+molten_chroma_alloy_activated.register();
+
 val molten_calculus = mods.contenttweaker.VanillaFactory.createFluid("calculus", Color.fromHex("ffd700").getIntColor());
 molten_calculus.material = <blockmaterial:lava>;
 molten_calculus.viscosity = 2000;

@@ -1,0 +1,35 @@
+{
+	title: "§b炫钢（误）",
+	x: -8.0d,
+	y: 1.0d,
+	description: "合成活化彩钢锭",
+	text: [
+		""
+	],
+	dependencies: [
+		"518ac07a"
+	],
+	tasks: [{
+		uid: "100f63bc",
+		type: "item",
+		items: [{
+			item: "additions:activated_chroma_alloy_ingot"
+		}]
+	}],
+	rewards: [{
+		uid: "364e2ee2",
+		type: "item",
+		item: "additions:activated_chroma_alloy_ingot",
+		count: 2
+	},
+	{
+		uid: "565ab206",
+		type: "random",
+		table: 2
+	},
+	{
+		uid: "c86b1ece",
+		type: "xp",
+		xp: 10000
+	}]
+}

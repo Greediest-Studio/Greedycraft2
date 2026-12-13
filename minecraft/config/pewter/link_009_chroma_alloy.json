@@ -1,0 +1,86 @@
+{
+  "name": "chroma_alloy",
+  "tool": {
+    "head": {
+      "attackDamage": 12.5,
+      "speed": 11.5,
+      "durability": 4500,
+      "harvestLevel": 6
+    },
+    "handle": {
+      "modifier": 2.45,
+      "durability": 850
+    },
+    "extra": {
+      "durability": 475
+    },
+    "bow": {
+      "speed": 0.36,
+      "range": 1.5,
+      "bonusDamage": 6
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 225,
+      "defense": 30.5
+    },
+    "plates": {
+      "modifier": 4.1,
+      "durability": 105,
+      "toughness": 7.5
+    },
+    "trim": {
+      "extraDurability": 60
+    }
+  },
+  "color": "#b1a08e",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 1360,
+  "looks": {
+    "shininess": 0.3,
+    "brightness": 0,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 3000,
+    "density": 6500,
+    "temperature": 1000,
+    "luminosity": 10
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Chroma Alloy",
+    "zh_cn": "彩钢"
+  },
+  "smeltingItems": {
+    "ingot": ["additions:chroma_alloy_ingot"],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["tconevo.relentless", "tconevo.luminiferous", "enderference", "construct_technological_reassembly"],
+    "HANDLE": ["tconevo.relentless", "tconevo.luminiferous", "enderference", "construct_technological_reassembly"],
+    "EXTRA": ["tconevo.relentless", "tconevo.luminiferous", "enderference", "construct_technological_reassembly"],
+    "BOW": ["tconevo.relentless", "tconevo.luminiferous", "enderference", "construct_technological_reassembly"],
+    "CORE": ["invigorating_armor", "tconevo.radiant_armor", "vengeful_armor", "construct_technological_reassembly_armor"],
+    "PLATES": ["invigorating_armor", "tconevo.radiant_armor", "vengeful_armor", "construct_technological_reassembly_armor"],
+    "TRIM": ["invigorating_armor", "tconevo.radiant_armor", "vengeful_armor", "construct_technological_reassembly_armor"]
+  }
+}

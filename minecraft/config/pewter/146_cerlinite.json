@@ -1,0 +1,86 @@
+{
+  "name": "cerlinite",
+  "tool": {
+    "head": {
+      "attackDamage": 181,
+      "speed": 20.5,
+      "durability": 6200,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 1.9,
+      "durability": 1450
+    },
+    "extra": {
+      "durability": 1750
+    },
+    "bow": {
+      "speed": 0.32,
+      "range": 3.4,
+      "bonusDamage": 129
+    }
+  },
+  "color": "#00fae3",
+  "craftable": true,
+  "madeInToolForge": false,
+  "createMeltingRecipes": false,
+  "meltingTemperature": 300,
+  "looks": {
+    "shininess": 0.3,
+    "brightness": 0.1,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Cerlinite",
+    "zh_cn": "苍灵石"
+  },
+  "smeltingItems": {
+    "ingot": ["additions:cerlinite"],
+    "block": ["jaopca:block.cerlinite"],
+    "nugget": ["jaopca:nugget.cerlinite"],
+    "ore": [],
+    "dust": ["jaopca:dust.cerlinite"],
+    "plate": ["jaopca:plate.cerlinite"],
+    "gear": ["jaopca:gear.cerlinite"]
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "armor": {
+    "core": {
+      "durability": 520,
+      "defense": 188
+    },
+    "plates": {
+      "modifier": 4.2,
+      "durability": 400,
+      "toughness": 14
+    },
+    "trim": {
+      "extraDurability": 380
+    }
+  },
+  "specificTraits": {
+    "HEAD": ["soul_sharing", "botanist", "tconevo.mana_infused"],
+    "HANDLE": ["soul_sharing", "botanist", "tconevo.mana_infused"],
+    "EXTRA": ["soul_sharing", "botanist", "tconevo.mana_infused"],
+    "BOW": ["soul_sharing", "botanist", "tconevo.mana_infused"],
+    "CORE": ["mistveil_armor", "botanist_armor", "tconevo.mana_infused_armor"],
+    "PLATES": ["mistveil_armor", "botanist_armor", "tconevo.mana_infused_armor"],
+    "TRIM": ["mistveil_armor", "botanist_armor", "tconevo.mana_infused_armor"]
+  }
+}

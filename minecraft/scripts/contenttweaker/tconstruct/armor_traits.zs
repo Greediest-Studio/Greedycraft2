@@ -80,6 +80,8 @@ import native.java.math.BigDecimal;
 import native.java.math.MathContext;
 import native.java.math.RoundingMode;
 
+import scripts.contenttweaker.tconstruct.tool_traits as ToolTraits;
+
 val HachimiBinding as KeyBinding = KeyBinding.createSyncable("greedycraft.keybinding.hachimi_roar", ConflictContext.IN_GAME, Modifier.NONE, Keys.KEY_S, "greedycraft.keycategory");
 val HachimiActive as KeyBinding = KeyBinding.createSyncable("greedycraft.keybinding.hachimi_active", ConflictContext.IN_GAME, Modifier.NONE, Keys.KEY_W, "greedycraft.keycategory");
 val phaseRushActive as KeyBinding = KeyBinding.createSyncable("greedycraft.keybinding.phaserush_active", ConflictContext.IN_GAME, Modifier.NONE, Keys.KEY_X, "greedycraft.keycategory");
@@ -5354,3 +5356,15 @@ brandTrait.onDamaged = function(trait, armor, player, source, damage, newDamage,
     return newDamage;
 };
 brandTrait.register();
+
+val botanistTrait = ArmorTraitBuilder.create("botanist");
+botanistTrait.color = Color.fromHex("ffffff").getIntColor();
+botanistTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.botanistTrait.name");
+botanistTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.botanistTrait.desc");
+botanistTrait.onDamaged = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (!isNull(player) && ToolTraits.botanistHasSurfacePlants(player.world.native.getBiome(player.position.native))) {
+        return newDamage * 0.6f;
+    }
+    return newDamage;
+};
+botanistTrait.register();

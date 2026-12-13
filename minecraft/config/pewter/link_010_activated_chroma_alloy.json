@@ -1,0 +1,131 @@
+{
+  "name": "chroma_alloy_activated",
+  "tool": {
+    "head": {
+      "attackDamage": 158,
+      "speed": 19,
+      "durability": 9000,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 4.1,
+      "durability": 3200
+    },
+    "extra": {
+      "durability": 2200
+    },
+    "bow": {
+      "speed": 0.33,
+      "range": 3.2,
+      "bonusDamage": 112
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 700,
+      "defense": 185
+    },
+    "plates": {
+      "modifier": 22,
+      "durability": 720,
+      "toughness": 25
+    },
+    "trim": {
+      "extraDurability": 475
+    }
+  },
+  "color": "#fcbbd7",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 1500,
+  "looks": {
+    "shininess": 0.3,
+    "brightness": 0,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 6000,
+    "density": 2000,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Activated Chroma Alloy",
+    "zh_cn": "活化彩钢"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "additions:activated_chroma_alloy_ingot"
+    ],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": [
+      "tconevo.energized2",
+      "thermal_coating",
+      "pyroelectric",
+      "construct_technological_reassembly"
+    ],
+    "HANDLE": [
+      "tconevo.energized2",
+      "thermal_coating",
+      "pyroelectric",
+      "construct_technological_reassembly"
+    ],
+    "EXTRA": [
+      "tconevo.energized2",
+      "thermal_coating",
+      "pyroelectric",
+      "construct_technological_reassembly"
+    ],
+    "BOW": [
+      "tconevo.energized2",
+      "thermal_coating",
+      "pyroelectric",
+      "construct_technological_reassembly"
+    ],
+    "CORE": [
+      "tconevo.energized2_armor",
+      "thermaldefense_armor",
+      "electric_shock_armor",
+      "construct_technological_reassembly_armor"
+    ],
+    "PLATES": [
+      "tconevo.energized2_armor",
+      "thermaldefense_armor",
+      "electric_shock_armor",
+      "construct_technological_reassembly_armor"
+    ],
+    "TRIM": [
+      "tconevo.energized2_armor",
+      "thermaldefense_armor",
+      "electric_shock_armor",
+      "construct_technological_reassembly_armor"
+    ]
+  }
+}

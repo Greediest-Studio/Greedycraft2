@@ -81,7 +81,13 @@ import native.nc.capability.radiation.source.IRadiationSource;
 
 import native.net.minecraft.server.MinecraftServer;
 import native.net.minecraft.util.math.BlockPos;
+import native.net.minecraft.world.biome.Biome;
+import native.net.minecraft.world.biome.BiomeDecorator;
 import native.net.minecraftforge.fml.common.FMLCommonHandler;
+import native.biomesoplenty.api.biome.BOPBiomes;
+import native.biomesoplenty.api.biome.IExtendedBiome;
+import native.biomesoplenty.api.generation.GeneratorStage;
+import native.biomesoplenty.common.biome.BOPBiome;
 
 import native.java.math.BigDecimal;
 import native.java.math.MathContext;
@@ -6025,3 +6031,81 @@ venge_attractionTrait.calcDamage = function(trait, tool, attacker, target, origi
     return newDamage;
 };
 venge_attractionTrait.register();
+
+val soul_sharingTrait = ToolTraitBuilder.create("soul_sharing");
+soul_sharingTrait.color = Color.fromHex("ffffff").getIntColor();
+soul_sharingTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.soul_sharingTrait.name");
+soul_sharingTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.soul_sharingTrait.desc");
+soul_sharingTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (!target.world.remote && Math.random() < 0.5f) {
+        for effect in attacker.activePotionEffects {
+            val copy as IPotionEffect = effect.potion.makePotionEffect(effect.duration, effect.amplifier, effect.isAmbient, effect.doesShowParticles);
+            copy.isPotionDurationMax = effect.isPotionDurationMax;
+            target.addPotionEffect(copy);
+        }
+        return newDamage * 1.4f;
+    }
+    return newDamage;
+};
+soul_sharingTrait.register();
+
+function botanistHasSurfacePlants(biome as Biome) as bool {
+    val extendedBiome as IExtendedBiome = BOPBiomes.REG_INSTANCE.getExtendedBiome(biome);
+    if (!isNull(extendedBiome)) {
+        val manager = extendedBiome.getGenerationManager();
+        val plantStages as GeneratorStage[] = [GeneratorStage.TREE, GeneratorStage.FLOWERS, GeneratorStage.GRASS,
+            GeneratorStage.CACTUS, GeneratorStage.DEAD_BUSH, GeneratorStage.REED, GeneratorStage.LILYPAD, GeneratorStage.PUMPKIN];
+        for stage in plantStages {
+            if (manager.getGeneratorsForStage(stage).size() > 0) {
+                return true;
+            }
+        }
+    }
+
+    if (biome instanceof BOPBiome) {
+        return false;
+    }
+
+    val biomeId as string = biome.getRegistryName().toString();
+    if (biomeId == "minecraft:hell" || biomeId == "minecraft:sky" || biomeId == "minecraft:void") {
+        return false;
+    }
+
+    val decorator as BiomeDecorator = biome.decorator;
+    return decorator.treesPerChunk > 0 || (decorator.treesPerChunk == 0 && decorator.extraTreeChance > 0.0f)
+        || decorator.flowersPerChunk > 0 || decorator.grassPerChunk > 0 || decorator.deadBushPerChunk > 0
+        || decorator.cactiPerChunk > 0 || decorator.reedsPerChunk > 0 || decorator.waterlilyPerChunk > 0;
+}
+
+val botanistTrait = ToolTraitBuilder.create("botanist");
+botanistTrait.color = Color.fromHex("ffffff").getIntColor();
+botanistTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.botanistTrait.name");
+botanistTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.botanistTrait.desc");
+botanistTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (attacker instanceof IPlayer) {
+        val player as IPlayer = attacker;
+        val biome as Biome = player.world.native.getBiome(player.position.native);
+        if (botanistHasSurfacePlants(biome)) {
+            return newDamage * 1.3f;
+        }
+    }
+    return newDamage;
+};
+botanistTrait.register();
+
+val burnoutTrait = ToolTraitBuilder.create("burnout");
+burnoutTrait.color = Color.fromHex("ffffff").getIntColor();
+burnoutTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.burnoutTrait.name");
+burnoutTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.burnoutTrait.desc");
+burnoutTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (isCritical && !target.world.remote && target.isBurning) {
+        val remainingFireTicks as int = target.nbt.Fire as int;
+        target.extinguish();
+        val remainingFireSeconds as float = (remainingFireTicks as float) / 20.0f;
+        val bonusPercent as float = Math.min(remainingFireSeconds * 5.0f, 500.0f) as float;
+        return newDamage * (1.0f + bonusPercent / 100.0f);
+    }
+    return newDamage;
+};
+burnoutTrait.register();
+
