@@ -1,0 +1,148 @@
+{
+    "name": "梦魇世界(未完成)",
+    "category": "patchouli:guide_category",
+    "icon": "additions:vethea_token",
+    "sortnum": 19,
+    "pages": [
+        {
+            "type": "text",
+            "text": "$(5)提示$()：$(4)梦魇世界$()相关内容为获取$(2)增殖之星$()的$(2)支线流程$()，请自行选择是否游玩。$(br2)该维度的常规流程$(5)魔改幅度较大$()，你仍需要发展$(3)匠魂$()以获取装备。$(br2)另见：$(br)$()$(9)MC百科$()→$(l:https://www.mcmod.cn/item/322039.html)$(4)梦魇世界$()",
+            "title": ""
+        },
+        {
+            "type": "text",
+            "text": "$(li)流程概述$(li)独有魔改配方$(li)BOSS图鉴$(li)……？",
+            "title": "本章目录"
+        },
+        {
+            "type": "text",
+            "text": "",
+            "title": "流程概述"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "entity",
+            "text": "自然生成于$(4)梦魇世界$(3)一层$()的结构内。重要交易：$(br)$(c)20$(2)光亮的珍珠$()→$(2)梦魇打火石$()$(br)$(c)40$()$(2)闪亮的珍珠$()→$(2)原始之钟$()",
+            "entity": "divinerpg:the_hunger"
+        },
+        {
+            "type": "text",
+            "text": "",
+            "multiblock": {
+                "pattern": [],
+                "mapping": {}
+            }
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "title": "",
+            "entity": "divinerpg:the_hunger",
+            "recipe": "crafttweaker:vethea_crafting_table",
+            "recipe2": "crafttweaker:wood_pattern"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "crafttweaker:tooltables1",
+            "recipe2": "crafttweaker:tooltables2"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "crafttweaker:toolstation",
+            "recipe2": "crafttweaker:armorstation"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "crafttweaker:ct_shaped-1618966834",
+            "recipe2": "crafttweaker:ct_shaped-192155168"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "crafttweaker:ct_shaped-1566255276",
+            "recipe2": "crafttweaker:ct_shaped206669986"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "crafttweaker:ct_shaped110900362",
+            "recipe2": "crafttweaker:ct_shaped-1700357413"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "entity": "divinerpg:the_hunger",
+            "recipe": "crafttweaker:ct_shaped1618090959",
+            "recipe2": "crafttweaker:ct_shaped-1654573998"
+        },
+        {
+            "type": "crafting",
+            "text": "",
+            "recipe": "crafttweaker:structure_compass_vethea",
+            "recipe2": "crafttweaker:ct_shaped-1964462229"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "divinerpg:hive_queen"
+        },
+        {
+            "type": "text",
+            "text": "自然生成于$(4)梦魇世界$(3)二层$()的$(5)蜂巢$()中，右键$(2)蜂巢卵$()方可挑战。$(br2)生命值：$(b)2250$()+($(c)受$()$(3)冠军$()$(c)影响$())"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "divinerpg:quadro"
+        },
+        {
+            "type": "text",
+            "text": "位于$(4)梦魇世界$()$(3)三层$()的$(5)夸德罗哨站$()，消耗$(2)梦魇打火石$()在$(2)四相祭坛$()上召唤。$(br2)生命值：$(3)6000$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()→$(l:)$(5)$()"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "divinerpg:karos"
+        },
+        {
+            "type": "text",
+            "text": "位于$(4)梦魇世界$()$(3)三层$()的$(5)卡洛斯疯人院$()，消耗$(2)梦魇打火石$()在$(2)卡洛斯祭坛$()上召唤。$(br2)生命值：$(3)6000$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()→$(l:)$(5)$()"
+        },
+        {
+            "type": "entity",
+            "text": "",
+            "entity": "divinerpg:wreck"
+        },
+        {
+            "type": "text",
+            "text": "位于$(4)梦魇世界$(3)四层$()的$(5)毁灭大厅$()最深处，消耗$(2)梦魇打火石$()在$(2)毁灭者祭坛$()上召唤。$(br2)生命值：$(3)7500$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()→$(l:)$(5)$()"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "text",
+            "text": "位于$(4)梦魇世界$(3)四层$()的$(5)拉格洛克密室$()最深处，消耗$(2)梦魇打火石$()在$(2)炎魔祭坛$()上召唤。$(br2)生命值：$(3)7500$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()→$(l:)$(5)$()"
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "text",
+            "text": "位于$(4)梦魇世界$(3)四层$()的$(5)永恒花园$()，消耗$(2)原始之钟$()在$(2)亡魂祭坛$()上召唤。$(br2)生命值：$(3)12000$()+($(c)受$()$(3)冠军$()$(c)影响$())$(br2)待补充$(br2)另见：$(br)$(9)MC百科$()→$(l:)$(5)$()"
+        },
+        {
+            "type": "text",
+            "text": "尽管$(4)梦魇世界$()的防护程序固然强大，但$(b)埃拉西亚程序$()本身的$(2)兼容性$()却并非面面俱到。若无$(c)外力介入$()，由$(3)核心程序$()「$(2)Minecraft$()」所延伸出的各类$(3)子程序$()之间常常无法保证$(c)相互影响$()的准确性。$(br2)举例来说，$(7)交错$(8)次元$()程序中的$(1)食物腐烂机制$()便无法影响$(2)午餐盒$()程序所提供的额外数据空间。$(br2)我在想如果#$@?……$(o)[纸页的下半部分被粗暴地扯下了。]",
+            "title": "……？"
+        }
+    ]
+}

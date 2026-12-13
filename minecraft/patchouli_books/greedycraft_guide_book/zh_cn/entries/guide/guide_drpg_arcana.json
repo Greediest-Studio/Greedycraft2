@@ -1,0 +1,68 @@
+{
+    "name": "秘界",
+    "category": "patchouli:guide_category",
+    "icon": "divinerpg:wizards_book",
+    "sortnum": 18,
+    "pages": [
+        {
+            "type": "spotlight",
+            "text": "$(3)秘界$()是$(3)神圣RPG$()模组的一个迷宫维度，你会在$(9)冒险·叁$()章节首次进入该维度。$(br2)本章内容主要$(br2)另见：$(br)$(c)贪婪整合包手册$()→$(l:list/list_world)各类图鉴/维度图鉴$()$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/204832.html)$(5)秘界$()",
+            "item": "divinerpg:arcana_portal_frame"
+        },
+        {
+            "type": "spotlight",
+            "text": "$(2)魔幻原质$()自然生成于$(3)秘界$()的$(5)各类门$()之后的小房间内，这类门需要使用$(5)地牢构造者$()掉落的$(2)对应钥匙$()才能开启…吗？$(br2)事实上，使用$(c)红石信号$()同样可以打开这些门。诸如$(2)潜地果$()的$(5)穿墙工具$()也同样可行。$(br2)在这之后，你可以建造装有$(3)模块化电容-恒钢$()的$(6)模块化采掘机$()以量产$(2)魔幻原质$()。",
+            "item": "divinerpg:raw_arcanium"
+        },
+        {
+            "type": "spotlight",
+            "text": "$(o)没有足够的空间以建造$(6)模块化采掘机$()$(o)？$()$(br2)使用$(2)脱离魔杖$()或$(2)潜地果$()以前往迷宫顶的基岩层！$(br2)也可使用挖掘等级大于等于$(c)$(l)神话$()$(7)($()$(c)$(l)X$()$(7))$()的镐以破坏迷宫的组成方块。",
+            "title": "",
+            "item": "cyclicmagic:tool_elevate"
+        },
+        {
+            "type": "spotlight",
+            "text": "$(o)找不到贩卖$(2)$(o)巫师之书$()$(o)的“$(5)$(o)秘界商人$()$(o)”?$()$(br)你需要的NPC名称为$(5)瓦力克$()，在地图上默认显示为$(c)红帽紫眼$()的头像。$(br)你也可以按$(5)M$()键将$(6)世界地图设置$()→$(c)小地图设置$()→$(6)实体雷达设置$()→$(c)显示名称$()调整为$(5)显示名称：总是$()以更方便地寻找该实体。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/item/286301.html)$(5)瓦提库斯领主$()\n",
+            "item": "divinerpg:wizards_book"
+        },
+        {
+            "type": "spotlight",
+            "text": "$(o)迷惑于$(2)$(o)秘界提取器$()$(o)的自动化？$()$(br2)类比$(2)原版熔炉$()，你只需$(6)顶面输入原料$()、$(c)侧面输入燃料$()、$(6)底面输出产物$()即可轻松自动化。$(br2)若无法直接点击$(2)秘界提取器$()顶面以放置$(2)漏斗$()或$(3)管道$()，请尝试在周围放置其他方块协助放置。",
+            "item": "divinerpg:collector",
+            "title": ""
+        },
+        {
+            "type": "multiblock",
+            "text": "如图，你应从上面$(3)钻石箱子$()输入$(2)魔幻源质$()，任意侧面$(6)金箱子$()输入$(2)集流器$()，底面$(1)橡木箱子$()输出$(2)魔物$()。",
+            "multiblock": {
+                "pattern": [
+                    [
+                        " EF"
+                    ],
+                    [
+                        "DB "
+                    ],
+                    [
+                        "BC "
+                    ],
+                    [
+                        " B "
+                    ],
+                    [
+                        " 0A"
+                    ]
+                ],
+                "mapping": {
+                    "0": "minecraft:chest",
+                    "A": "divinerpg:arcanium_block",
+                    "B": "minecraft:hopper",
+                    "C": "divinerpg:arcanium_extractor",
+                    "D": "ironchest:iron_chest[variant=diamond]",
+                    "E": "ironchest:iron_chest[variant=gold]",
+                    "F": "divinerpg:raw_arcanium"
+                }
+            },
+            "name": "简易秘界提取器自动化示意图"
+        }
+    ]
+}

@@ -1,11 +1,11 @@
 {
     "name": "深渊国度",
-    "icon": "abyssalcraft:abyssalnomicon",
+    "icon": "abyssalcraft:oc",
     "category": "patchouli:guide_category",
     "pages": [
         {
             "type": "spotlight",
-            "item": "abyssalcraft:oc",
+            "item": "abyssalcraft:abyssalnomicon",
             "text": "本章节注重给出一些$(2)萌新常问问题的答案$()。$(br2)如需获知具体有关$(3)深渊国度$()的信息，你应该优先查询$(c)当前等级的$(2)死灵之书$()或$(9)MC百科$()。$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/class/508.html)$(3)深渊国度$()\n"
         },
         {
@@ -164,5 +164,5 @@
             "title": "整合包独有魔改"
         }
     ],
-    "sortnum": 0
+    "sortnum": 4
 }
