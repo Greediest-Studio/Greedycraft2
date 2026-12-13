@@ -1,14 +1,9 @@
-#  Global header!
-#  Line 2
-
-toggles_path = "toggles"
-
-[channels]
+# GreedyCraft 2 - Music Triggers 7.0.4 Global Configuration
 
 [debug]
 	allow_timestamps = false
 	block_sound_effects = false
-	blocked_sound_categories = [ ]
+	blocked_sound_categories = []
 	client_only = false
 	enable_debug_info = false
 	enable_discs = true
@@ -28,5 +23,7 @@ toggles_path = "toggles"
 	show_trigger_info = false
 	slow_tick_factor = 5.0
 	tick_rate = 20
-	write_default_values = [ ]
+	write_default_values = []
 
+# The optional music pack supplies the main channel.
+[channels]
