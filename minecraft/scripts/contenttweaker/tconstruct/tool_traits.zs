@@ -6109,3 +6109,61 @@ burnoutTrait.calcDamage = function(trait, tool, attacker, target, originalDamage
 };
 burnoutTrait.register();
 
+val vicious_bladeTrait = ToolTraitBuilder.create("vicious_blade");
+vicious_bladeTrait.color = Color.fromHex("ffffff").getIntColor();
+vicious_bladeTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.vicious_bladeTrait.name");
+vicious_bladeTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.vicious_bladeTrait.desc");
+vicious_bladeTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (attacker.world.remote) {
+        return newDamage;
+    }
+    if (attacker instanceof IPlayer) {
+        val player as IPlayer = attacker;
+        for slot in 0 to player.inventorySize {
+            val book as IItemStack = player.getInventoryStack(slot);
+            if (isNull(book)) {
+                continue;
+            }
+            val id as string = book.definition.id;
+            if (id != "abyssalcraft:necronomicon" && id != "abyssalcraft:necronomicon_cor"
+                && id != "abyssalcraft:necronomicon_dre" && id != "abyssalcraft:necronomicon_omt"
+                && id != "abyssalcraft:abyssalnomicon") {
+                continue;
+            }
+            if (isNull(book.tag) || isNull(book.tag.PotEnergy)) {
+                continue;
+            }
+            val energy as float = book.tag.PotEnergy as float;
+            if (energy >= 2500.0f) {
+                val remaining as float = energy - 2500.0f;
+                book.mutable().updateTag({PotEnergy : remaining});
+                if ((player.getInventoryStack(slot).tag.PotEnergy as float) == remaining) {
+                    return newDamage * 1.9f;
+                }
+                return newDamage * 0.8f;
+            }
+        }
+    }
+    return newDamage * 0.8f;
+};
+vicious_bladeTrait.register();
+
+val plague_retreatTrait = ToolTraitBuilder.create("plague_retreat");
+plague_retreatTrait.color = Color.fromHex("ffffff").getIntColor();
+plague_retreatTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.plague_retreatTrait.name");
+plague_retreatTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.plague_retreatTrait.desc");
+plague_retreatTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    var multiplier as float = 1.0f;
+    if (target.isPotionActive(<potion:abyssalcraft:cplague>)) {
+        multiplier *= 1.4f;
+    }
+    if (target.isPotionActive(<potion:abyssalcraft:dplague>) || target.isPotionActive(<potion:abyssalcraft:dplague_long>)) {
+        multiplier *= 1.4f;
+    }
+    if (target.isPotionActive(<potion:gct_additions:abyssplague>)) {
+        multiplier *= 1.4f;
+    }
+    return newDamage * multiplier;
+};
+plague_retreatTrait.register();
+

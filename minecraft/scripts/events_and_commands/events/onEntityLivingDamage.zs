@@ -11,6 +11,8 @@ import crafttweaker.player.IPlayer;
 import crafttweaker.item.IItemStack;
 import crafttweaker.damage.IDamageSource;
 import crafttweaker.data.IData;
+import crafttweaker.potions.IPotion;
+import crafttweaker.potions.IPotionEffect;
 
 import mods.ctutils.utils.Math;
 import mods.zenutils.DataUpdateOperation.OVERWRITE;
@@ -19,6 +21,47 @@ import mods.zenutils.DataUpdateOperation.MERGE;
 import mods.zenutils.DataUpdateOperation.REMOVE;
 import mods.zenutils.DataUpdateOperation.BUMP;
 import mods.ticlib.TicTool;
+
+import native.slimeknights.tconstruct.library.utils.ToolHelper;
+
+function applyPlagueBearer(event as EntityLivingDamageEvent, player as IPlayer) as void {
+    if (event.amount <= 0.0f || !(event.damageSource.getTrueSource() instanceof IEntityLivingBase)) {
+        return;
+    }
+
+    var hasTrait as bool = false;
+    for armor in player.armorInventory {
+        if (!isNull(armor) && TicTool.hasTrait(armor, "plague_bearer_armor") && !ToolHelper.isBroken(armor.native)) {
+            hasTrait = true;
+            break;
+        }
+    }
+    if (!hasTrait) {
+        return;
+    }
+
+    val attacker as IEntityLivingBase = event.damageSource.getTrueSource();
+    val plagues as IPotion[] = [<potion:abyssalcraft:cplague>, <potion:abyssalcraft:dplague>,
+        <potion:abyssalcraft:dplague_long>, <potion:gct_additions:abyssplague>];
+    var infected as bool = false;
+    for plague in plagues {
+        if (attacker.isPotionActive(plague)) {
+            infected = true;
+            val effect as IPotionEffect = attacker.getActivePotionEffect(plague);
+            val duration as int = Math.min(effect.duration, 3000) as int * 2;
+            if (duration != effect.duration) {
+                val replacement as IPotionEffect = plague.makePotionEffect(duration, effect.amplifier, effect.isAmbient, effect.doesShowParticles);
+                if (duration < effect.duration) {
+                    attacker.removePotionEffect(plague);
+                }
+                attacker.addPotionEffect(replacement);
+            }
+        }
+    }
+    if (infected) {
+        event.amount = event.amount * 0.3f;
+    }
+}
 
 events.onEntityLivingDamage(function(event as EntityLivingDamageEvent) {
 
@@ -62,6 +105,7 @@ events.onEntityLivingDamage(function(event as EntityLivingDamageEvent) {
         if (pass) {
             event.amount = 0.0f;
         }
+        applyPlagueBearer(event, player);
         
     }
 

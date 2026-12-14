@@ -5368,3 +5368,23 @@ botanistTrait.onDamaged = function(trait, armor, player, source, damage, newDama
     return newDamage;
 };
 botanistTrait.register();
+
+val abyssfallTrait = ArmorTraitBuilder.create("abyssfall");
+abyssfallTrait.color = Color.fromHex("ffffff").getIntColor();
+abyssfallTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.abyssfallTrait.name");
+abyssfallTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.abyssfallTrait.desc");
+abyssfallTrait.onArmorTick = function(trait, armor, world, player) {
+    if (!isNull(player) && !world.remote) {
+        val data = player.native.getEntityData();
+        if (data.getFloat("sanityAbyss") > 20.0f) {
+            data.setFloat("sanityAbyss", 20.0f);
+        }
+    }
+};
+abyssfallTrait.register();
+
+val plague_bearerTrait = ArmorTraitBuilder.create("plague_bearer");
+plague_bearerTrait.color = Color.fromHex("ffffff").getIntColor();
+plague_bearerTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.name");
+plague_bearerTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.desc");
+plague_bearerTrait.register();
