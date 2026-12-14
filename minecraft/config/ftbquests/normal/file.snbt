@@ -12,6 +12,9 @@
 	},
 	{
 		item: "additions:dragon_kicker"
+	},
+	{
+		item: "gctcore:full_gc_trigger"
 	}],
 	emergency_items_cooldown: "1m",
 	drop_loot_crates: 0b,
