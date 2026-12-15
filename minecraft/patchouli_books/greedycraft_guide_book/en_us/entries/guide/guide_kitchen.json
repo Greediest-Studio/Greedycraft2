@@ -1,6 +1,5 @@
 {
     "name": "多方块厨房",
-    "sortnum": 12,
     "icon": "cookingforblockheads:fridge",
     "category": "patchouli:guide_category",
     "pages": [
@@ -22,5 +21,6 @@
             "recipe": "cookingforblockheads:cooking_table",
             "recipe2": "cookingforblockheads:tool_rack"
         }
-    ]
+    ],
+    "sortnum": 11
 }

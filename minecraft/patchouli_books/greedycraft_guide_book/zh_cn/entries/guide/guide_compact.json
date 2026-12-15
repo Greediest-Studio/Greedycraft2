@@ -6,11 +6,11 @@
         {
             "type": "spotlight",
             "item": "compactmachines3:psd",
-            "text": "压缩合成的教程在此书中，请自行前往查找$(br)$(li)需要$(5)注意$()的是，待合成表搭建完成后，将右下角的$(b)催化剂$()仍入合成空间即可开始压缩合成$(br2)以下是部分复杂合成结构的投影，可以将它们放置在世界中进行搭建"
+            "text": "压缩合成的教程在此书中，请自行前往查找$(br)$(li)需要$(5)注意$()的是，待合成表搭建完成后，将右下角的$(b)催化剂$()仍入合成空间即可开始压缩合成$(br2)以下是部分复杂合成结构的投影，可以将它们放置在世界中进行搭建$(br2)另见：$(br)$(9)MC百科$()→$(l:https://www.mcmod.cn/class/712.html)$(3)[CM]更多空间/压缩空间$()\n"
         },
         {
             "type": "multiblock",
-            "text": "",
+            "text": "$(o)繁星下许愿$()$(br2)$(c)注意$()：$(2)屏障$()应放置于顶层$(2)炽星块$()内部的$(c)3×3$()空间内",
             "symmertrical": true,
             "multiblock": {
                 "mapping": {
@@ -118,13 +118,151 @@
             "name": "星辉投影仪"
         },
         {
-            "type": "text",
-            "text": ""
+            "type": "multiblock",
+            "text": "$(o)感觉不如$(2)可复用生物球$()",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "AAAAA",
+                        "AAAAA",
+                        "AAAAA",
+                        "AAAAA",
+                        "AAAAA"
+                    ],
+                    [
+                        "ABBBA",
+                        "B   B",
+                        "B   B",
+                        "B   B",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "B   B",
+                        "B   B",
+                        "B   B",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "B   B",
+                        "B   B",
+                        "B   B",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "BCDCB",
+                        "BD DB",
+                        "BCDCB",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "BD DB",
+                        "B E B",
+                        "BD DB",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "BCDCB",
+                        "BD DB",
+                        "BCDCB",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "B   B",
+                        "B   B",
+                        "B   B",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "B   B",
+                        "B   B",
+                        "B   B",
+                        "ABBBA"
+                    ],
+                    [
+                        "ABBBA",
+                        "B   B",
+                        "B   B",
+                        "B   B",
+                        "ABBBA"
+                    ],
+                    [
+                        "AAAAA",
+                        "AAAAA",
+                        "AA0AA",
+                        "AAAAA",
+                        "AAAAA"
+                    ]
+                ],
+                "mapping": {
+                    "0": "abyssalcraft:darkethaxiumbrick",
+                    "A": "abyssalcraft:darkethaxiumbrick",
+                    "B": "abyssalcraft:abyssalsandglass",
+                    "C": "thaumadditions:adaminite_block",
+                    "D": "jaopca:block.putrallium",
+                    "E": "additions:abyssine_block"
+                }
+            },
+            "name": "灭神容器（空）"
         },
         {
-            "type": "text",
-            "text": ""
+            "type": "multiblock",
+            "text": "$(o)这预览的玻璃看得我眼花……$()",
+            "multiblock": {
+                "pattern": [
+                    [
+                        "AAAAA",
+                        "AAAAA",
+                        "AAAAA",
+                        "AAAAA",
+                        "AAAAA"
+                    ],
+                    [
+                        "AAAAA",
+                        "A E A",
+                        "AEBEA",
+                        "A E A",
+                        "AAAAA"
+                    ],
+                    [
+                        "AAAAA",
+                        "AEBEA",
+                        "ABBBA",
+                        "AEBEA",
+                        "AAAAA"
+                    ],
+                    [
+                        "AAAAA",
+                        "A E A",
+                        "AEBEA",
+                        "A E A",
+                        "AAAAA"
+                    ],
+                    [
+                        "DDDDD",
+                        "DCCCD",
+                        "DC0CD",
+                        "DCCCD",
+                        "DDDDD"
+                    ]
+                ],
+                "mapping": {
+                    "0": "minecraft:obsidian",
+                    "A": "minecraft:glass",
+                    "B": "jaopca:block.terrasteel_poisonous",
+                    "C": "minecraft:obsidian",
+                    "D": "draconicevolution:infused_obsidian",
+                    "E": "botania:elfglass"
+                }
+            },
+            "name": "精灵信标"
         }
     ],
-    "sortnum": 6
+    "sortnum": 0
 }

@@ -1,26 +1,18 @@
 {
-    "name": "§9召唤台",
+    "name": "§9召唤台§r与§c刷怪蛋(ing)",
     "icon": "journey:summoningtable",
     "category": "patchouli:guide_category",
     "pages": [
         {
-            "type": "text",
-            "text": "$(li)$(2)召唤台$()是光明之旅·神之本质模组的多方块结构，用于制作本模组的$(c)BOSS召唤物。$(li)$()你会在冒险·叁一章首次搭建此结构。"
+            "type": "spotlight",
+            "text": "$(2)召唤台$()是$(3)光明之旅·神之本质$()模组的多方块结构，用于制作该模组的$(c)BOSS召唤物$()。$(br2)你会在$(3)冒险·叁$()一章首次搭建此结构。$(br2)如BOSS召唤物配方内出现$(5)稀有掉落物$()，你应优先在JEI内查询对应生物的$(2)刷怪蛋$()是否可以合成。$(br2)翻至下一页以查看全部$(2)刷怪蛋$()配方。",
+            "item": "journey:summoningtable"
         },
         {
             "type": "multiblock",
-            "text": "如图为必需的召唤台结构，组成方块有血岩 * 13、符文血岩 * 4、血岩柱 * 8、血岩砖 * 21、錾制血岩砖 * 4、方尖碑 * 1、召唤台 * 1",
+            "text": "如图为必需的召唤台结构，组成方块有$(6)血岩砖$() * 21、$(c)血岩$() * 13、$(6)血岩柱$() * 8、$(c)符文血岩$() * 4、$(6)錾制血岩砖$() * 4、$(c)方尖碑$() * 1、$(6)召唤台$() * 1",
             "symmertrical": true,
             "multiblock": {
-                "mapping": {
-                    "B": "journey:bloodrock",
-                    "R": "journey:bloodrune",
-                    "P": "journey:bloodpillar",
-                    "0": "journey:summoningtable",
-                    "I": "journey:bloodbricks",
-                    "C": "journey:obelisk",
-                    "O": "journey:carvedbloodrock"
-                },
                 "pattern": [
                     [
                         "     ",
@@ -46,20 +38,38 @@
                     [
                         "P   P",
                         "     ",
-                        "  0  ",
+                        "  Q  ",
                         "     ",
                         "P   P"
                     ],
                     [
                         " BRB ",
                         "B B B",
-                        "RBBBR",
+                        "RB0BR",
                         "B B B",
                         " BRB "
                     ]
-                ]
+                ],
+                "mapping": {
+                    "0": "journey:bloodrock",
+                    "Q": "journey:summoningtable",
+                    "B": "journey:bloodrock",
+                    "R": "journey:bloodrune",
+                    "P": "journey:bloodpillar",
+                    "I": "journey:bloodbricks",
+                    "C": "journey:obelisk",
+                    "O": "journey:carvedbloodrock"
+                }
             }
+        },
+        {
+            "type": "text",
+            "text": ""
+        },
+        {
+            "type": "text",
+            "text": ""
         }
     ],
-    "sortnum": 11
+    "sortnum": 10
 }
