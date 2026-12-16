@@ -119,7 +119,7 @@ events.onPlayerTick(function(event as PlayerTickEvent) {
                     attribute.applyModifier(modifier);
                 } else if (skillName == "farming") {
                     var attribute as AttributeInstance = player.getAttribute("generic.maxHealth");
-                    var amount as double = 2.0 * getLevel(level);
+                    var amount as double = 4.0 * getLevel(level);
                     var modifier as AttributeModifier = AttributeModifier.createModifier("reskillable_skill_boost_" + skillName, amount, 0, uuid);
                     if (!isNull(attribute.getModifier(uuid))) {
                         attribute.removeModifier(uuid);
