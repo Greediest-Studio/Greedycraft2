@@ -59,7 +59,12 @@ static allticitem as IItemStack[] = [
     <item:tt2:scout_helmet>,
     <item:tt2:scout_chestplate>,
     <item:tt2:scout_leggings>,
-    <item:tt2:scout_boots>
+    <item:tt2:scout_boots>,
+    <item:tcongreedyaddon:arcane_cape>,
+    <item:tcongreedyaddon:arcane_gloves>,
+    <item:tcongreedyaddon:arcane_shield>,
+    <item:tcongreedyaddon:arcane_necklace>,
+    <item:tcongreedyaddon:trident>
 ];
 
 $expand IItemStack$removeTicTrait(traitid as string) as bool{
