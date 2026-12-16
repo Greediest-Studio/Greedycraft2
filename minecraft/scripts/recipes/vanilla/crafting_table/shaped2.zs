@@ -813,6 +813,11 @@ RecipeUtil.addShaped("sink_caesium", <nuclearcraft:solid_fission_sink_cesium>, [
     [<ore:ingotCaesium>, <nuclearcraft:part:14>, <ore:ingotCaesium>],
     [null, <ore:ingotCaesium>, null]
 ]);
+RecipeUtil.addShaped("sink_everite", <nuclearcraft:solid_fission_sink_everite>, [
+    [null, <ore:ingotEverite>, null],
+    [<ore:ingotEverite>, <nuclearcraft:part:14>, <ore:ingotEverite>],
+    [null, <ore:ingotEverite>, null]
+]);
 RecipeUtil.addShaped("mechanical_teraplate", <crazyae:mechanical_teraplate>, [
     [<ore:ingotOrichalcos>, <ore:blockMythsteel>, <ore:ingotOrichalcos>],
     [<crazyae:crafting_accelerator_1024x>, <botania:terraplate>, <crazyae:crafting_accelerator_1024x>],

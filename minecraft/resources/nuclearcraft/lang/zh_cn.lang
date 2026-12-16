@@ -7789,6 +7789,7 @@ tile.nuclearcraft.solid_fission_sink_sodium.name=钠裂变散热器
 tile.nuclearcraft.solid_fission_sink_potassium.name=钾裂变散热器
 tile.nuclearcraft.solid_fission_sink_rubidium.name=铷裂变散热器
 tile.nuclearcraft.solid_fission_sink_cesium.name=铯裂变散热器
+tile.nuclearcraft.solid_fission_sink_everite.name=万化裂变散热器
 
 nc.sf.sodium_sink0=%s有效的钠散热器
 nc.sf.sodium_sink1=%s个有效的钠裂变散热器
@@ -7798,6 +7799,8 @@ nc.sf.rubidium_sink0=%s有效的铷散热器
 nc.sf.rubidium_sink1=%s个有效的铷裂变散热器
 nc.sf.cesium_sink0=%s有效的铯散热器
 nc.sf.cesium_sink1=%s个有效的铯裂变散热器
+nc.sf.everite_sink0=%s有效的万化散热器
+nc.sf.everite_sink1=%s个有效的万化裂变散热器
 
 tile.nuclearcraft.fission_source_actinium.name=锕-铍裂变中子源
 tile.nuclearcraft.fission_source_curium244.name=锔-铍裂变中子源
