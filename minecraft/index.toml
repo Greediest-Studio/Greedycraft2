@@ -14,8 +14,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/actinium-1-12-2-optimization.pw.toml"
-hash = "d703dc0c8ef951c7703e0f240f2f401677fa07077b9643ac587e0b7bbdd1e8b6"
-alias = "mods/Actinium-beta-0.1.1.jar"
+hash = "0c97916f967a4b3d51748f0f8de85ad1d3640f01de899570d847a522398ac23f"
+alias = "mods/Actinium-beta-0.2.0.jar"
 metafile = true
 
 [[files]]
@@ -860,8 +860,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/farmer-s-future-delight-future-version-backports.pw.toml"
-hash = "d38c4e8f4aa40a5657ad3c10cf89e1141ff4a31abeb88cea9896a5252c66cdd8"
-alias = "mods/farmers-future-delight-1.7.4.jar"
+hash = "9433eec61324f6e44795f308c843761b1a0b198fbc931ba1cb3bfc3f3109e5c8"
+alias = "mods/farmers-future-delight-1.8.1.jar"
 metafile = true
 
 [[files]]
@@ -1040,8 +1040,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/had-enough-items.pw.toml"
-hash = "98e9a4daf2b8e439d263849ae2f74d790e39dc4e3cfe3a47b4f68c78beb11db8"
-alias = "mods/HadEnoughItems_1.12.2-4.39.0.jar"
+hash = "f7abbe4fd1d869676de3ad07633ebc8aee5ae5715dfbce2f1558b5edad4d4a64"
+alias = "mods/HadEnoughItems_1.12.2-4.39.1.jar"
 metafile = true
 
 [[files]]
@@ -1984,6 +1984,12 @@ metafile = true
 file = "mods/.index/scavenge.pw.toml"
 hash = "a8e9b46bf4d3fb0c9de6e5a7600a59c68f71ef06e78976f6c2eb5082a73fe77d"
 alias = "mods/Scavenge V1.12-1.8.3.2.jar"
+metafile = true
+
+[[files]]
+file = "mods/.index/sculk-core.pw.toml"
+hash = "d92d2ae88b780aa81deddaccf2e2cb1c035b32c5f47c2e1162682c924f1070d5"
+alias = "mods/sculk_core-1.0.1.jar"
 metafile = true
 
 [[files]]
