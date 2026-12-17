@@ -440,10 +440,10 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <industrialforegoing:ore_fermen
 
 mods.extendedcrafting.TableCrafting.addShaped(0, <embers:tinker_hammer>, [
 	[<ore:blockBlackiron>, <ore:blockHeavyalloy>, <ore:blockHeavyalloy>, <ore:blockHeavyalloy>, <ore:blockBlackiron>], 
-	[<ore:blockBlackiron>, <ore:blockHeavyalloy>, <ore:stickHDPE>, <ore:blockHeavyalloy>, <ore:blockBlackiron>], 
-	[null, null, <ore:stickHDPE>, null, null], 
-	[null, null, <ore:stickHDPE>, null, null], 
-	[null, null, <ore:stickHDPE>, null, null]
+	[<ore:blockBlackiron>, <ore:blockHeavyalloy>, <mekanism:hdpe_stick>, <ore:blockHeavyalloy>, <ore:blockBlackiron>], 
+	[null, null, <mekanism:hdpe_stick>, null, null], 
+	[null, null, <mekanism:hdpe_stick>, null, null], 
+	[null, null, <mekanism:hdpe_stick>, null, null]
 ]);
 
 mods.extendedcrafting.TableCrafting.addShaped(0, <embers:geo_separator>, [
