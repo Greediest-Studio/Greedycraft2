@@ -343,7 +343,8 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
         <tt2:nunchaku>,
         <tt2:doppelhander>,
         <tt2:maraca>,
-        <tt2:spear>
+        <tt2:spear>,
+        <tcongreedyaddon:trident>
     ],
     <ore:armorTiC> : [
         <conarm:helmet>,
@@ -353,7 +354,11 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
         <tt2:scout_helmet>,
         <tt2:scout_chestplate>,
         <tt2:scout_leggings>,
-        <tt2:scout_boots>
+        <tt2:scout_boots>,
+        <tcongreedyaddon:arcane_cape>,
+        <tcongreedyaddon:arcane_gloves>,
+        <tcongreedyaddon:arcane_shield>,
+        <tcongreedyaddon:arcane_necklace>
     ],
     <ore:dungeonLootTier1> : [
         <additions:medkit_small>,

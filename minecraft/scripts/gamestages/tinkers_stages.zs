@@ -55,10 +55,15 @@ val toolTypeStages as string[string] = {
     "tconstruct:cleaver": "tactic_blueprint",
     "tconstruct:shuriken": "shuriken_blueprint",
     "tcongreedyaddon:battleaxe": "tinkering_blueprint",
+    "tcongreedyaddon:trident": "trident_blueprint",
     "moretcon:ring": "ring_blueprint",
     "tcongreedyaddon:greatblade": "awakened",
     "tcongreedyaddon:allinonetool": "awakened",
-    "moretcon:bomb": "awakened"
+    "moretcon:bomb": "awakened",
+    "tcongreedyaddon:arcane_necklace": "novice_wizard",
+    "tcongreedyaddon:arcane_gloves": "skilled_wizard",
+    "tcongreedyaddon:arcane_cape": "master_wizard",
+    "tcongreedyaddon:arcane_shield": "epic_wizard",
 } as string[string];
 
 TinkerStages.addModifierStage("hardmode", "mending_moss");

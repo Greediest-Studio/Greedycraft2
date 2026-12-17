@@ -53,7 +53,12 @@ static allticitem as IItemStack[] = [
     <item:tt2:scout_helmet>,
     <item:tt2:scout_chestplate>,
     <item:tt2:scout_leggings>,
-    <item:tt2:scout_boots>
+    <item:tt2:scout_boots>,
+    <item:tcongreedyaddon:arcane_cape>,
+    <item:tcongreedyaddon:arcane_gloves>,
+    <item:tcongreedyaddon:arcane_shield>,
+    <item:tcongreedyaddon:arcane_necklace>,
+    <item:tcongreedyaddon:trident>
 ];
 
 $expand IItemStack$isTicTool() as bool {
@@ -95,7 +100,8 @@ $expand IItemStack$isTicTool() as bool {
     <item:tt2:nunchaku>,
     <item:tt2:doppelhander>,
     <item:tt2:maraca>,
-    <item:tt2:spear>
+    <item:tt2:spear>,
+    <item:tcongreedyaddon:trident>
 ];
 
     for i in tictool{
@@ -123,7 +129,11 @@ $expand IItemStack$isTicArmor() as bool {
     <item:tt2:scout_helmet>,
     <item:tt2:scout_chestplate>,
     <item:tt2:scout_leggings>,
-    <item:tt2:scout_boots>
+    <item:tt2:scout_boots>,
+    <item:tcongreedyaddon:arcane_cape>,
+    <item:tcongreedyaddon:arcane_gloves>,
+    <item:tcongreedyaddon:arcane_shield>,
+    <item:tcongreedyaddon:arcane_necklace>
 ];
 
     for i in ticarmor{
