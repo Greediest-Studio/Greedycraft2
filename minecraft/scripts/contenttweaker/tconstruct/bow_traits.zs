@@ -110,6 +110,7 @@ val bloody_arrow2Trait = BowTraitBuilder.create("bloody_arrow2");
 bloody_arrow2Trait.color = Color.fromHex("ffffff").getIntColor();
 bloody_arrow2Trait.localizedName = game.localize("greedycraft.tconstruct.bow_trait.bloody_arrow2Trait.name");
 bloody_arrow2Trait.localizedDescription = game.localize("greedycraft.tconstruct.bow_trait.bloody_arrow2Trait.desc");
+bloody_arrow2Trait.lowerTrait = ["bloody_arrow"];
 bloody_arrow2Trait.register();
 
 val frightened_trait = BowTraitBuilder.create("frightened");

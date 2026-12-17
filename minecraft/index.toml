@@ -2305,6 +2305,12 @@ alias = "mods/tinkers_sort-1.0.3.jar"
 metafile = true
 
 [[files]]
+file = "mods/.index/tinkers-tactical-toughness.pw.toml"
+hash = "09e9664243d6c110ef466f71f91ad1e4a93c60c5c065aa923b707f1da20ac494"
+alias = "mods/TinkersTacticalToughness-1.9.8.jar"
+metafile = true
+
+[[files]]
 file = "mods/.index/tinkerstages.pw.toml"
 hash = "d32829d06eba9cc242216521724b566442618e7f19aece7c9b234a22a262d179"
 alias = "mods/TinkerStages-1.12.2-2.0.17.jar"
@@ -2330,8 +2336,8 @@ metafile = true
 
 [[files]]
 file = "mods/.index/too-many-tinker.pw.toml"
-hash = "e9a15dbb11ca4f34e343102c1c14541d44856750ab982b285c951e4998f1cb0a"
-alias = "mods/Too Many Tinkers-1.1.0-alpha.9.jar"
+hash = "49a3b41c79ead32df1093817ee4081a96358346c0fbd98e08ada670706fef99d"
+alias = "mods/TooManyTinkers-1.1.1.jar"
 metafile = true
 
 [[files]]
