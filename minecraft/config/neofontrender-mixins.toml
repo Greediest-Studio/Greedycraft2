@@ -182,7 +182,7 @@
 	# neofontrender.addons.mixin.MixinGuiButtonExtHover
 	MixinGuiButtonExtHover = true
 	# neofontrender.addons.mixin.MixinGuiOptionsWorldOptions
-	MixinGuiOptionsWorldOptions = true
+	MixinGuiOptionsWorldOptions = false
 	# neofontrender.addons.mixin.AccessorChunkProviderClient
 	AccessorChunkProviderClient = true
 	# neofontrender.addons.mixin.MixinCustomGuiButtonNavigationCapture
