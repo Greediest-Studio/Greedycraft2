@@ -1,13 +1,12 @@
-filename = 'QuarkRotN-r1.6-192.jar'
-name = 'Quark: RotN Edition'
-side = 'both'
+name = "Quark: RotN Edition"
+filename = "QuarkRotN-r1.6-194.jar"
+side = "both"
 
 [download]
-hash = '6a7f4bb505a0791817d6a67d4e62713abffe5155'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "91c29f86de390f07cb51b042ffb79d3ce421310a"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 8223948
+file-id = 9801951
 project-id = 417392
