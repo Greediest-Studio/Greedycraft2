@@ -4,9 +4,6 @@
 	hide_tooltip: 1b,
 	use_title: 1b,
 	rewards: [{
-		item: "tconstruct:materials 1 50"
-	},
-	{
 		item: "tinymobfarm:inferno_farm"
 	},
 	{
@@ -108,9 +105,6 @@
 	{
 		item: "draconicevolution:awakened_core",
 		random_bonus: 6
-	},
-	{
-		item: "tconstruct:materials 1 50"
 	},
 	{
 		item: "projecte:item.pe_matter 1 1",
