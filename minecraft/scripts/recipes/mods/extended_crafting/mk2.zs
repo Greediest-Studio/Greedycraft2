@@ -629,3 +629,10 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <gct_additions:far_realm_energy
 	[<gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plagued_warprack>, <ore:ingotSanite>, <gct_additions:plagued_warprack>], 
 	[null, null, null, null, null]
 ]);
+mods.extendedcrafting.TableCrafting.addShaped(0, <enderio:block_powered_spawner>, [
+	[<additions:creative_shard>, <enderio:block_alloy:7>, <enderio:block_alloy:7>, <enderio:block_alloy:7>, <additions:creative_shard>], 
+	[<actuallyadditions:item_misc:20>, <ore:coreChaotic>, <additions:creative_shard>, <ore:coreChaotic>, <actuallyadditions:item_misc:20>], 
+	[<actuallyadditions:item_misc:20>, <ore:coreChaotic>, <enderio:item_material:55>, <ore:coreChaotic>, <actuallyadditions:item_misc:20>], 
+	[<actuallyadditions:item_misc:20>, <ore:coreChaotic>, <additions:creative_shard>, <ore:coreChaotic>, <actuallyadditions:item_misc:20>], 
+	[<additions:creative_shard>, <enderio:block_alloy:7>, <enderio:block_alloy:7>, <enderio:block_alloy:7>, <additions:creative_shard>]
+]);
