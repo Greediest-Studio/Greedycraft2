@@ -1,0 +1,26 @@
+{
+  "name": "§e腐竹的“土豆”",
+  "tooltip": [
+    "§b腐竹是什么？§e能吃吗？",
+    "§e听说这玩意是用土豆做的！",
+    "§a不知道吃起来怎么样？",
+    "§6可以试试看！",
+    "§7§o赞助者物品 by 蟹蟹"
+  ],
+  "hunger": 2,
+  "saturation": 0.3,
+  "eaten_effects": [
+    {
+      "potion": {
+        "name": "minecraft:poison",
+        "duration": 80,
+        "amplifier": 0,
+        "ambient": false,
+        "show_particles": true
+      },
+      "chance": 0.6,
+      "type": "additions:potion"
+    }
+  ],
+  "type": "additions:food"
+}
