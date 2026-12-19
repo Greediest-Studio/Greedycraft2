@@ -154,3 +154,11 @@ RecipeBuilder.newBuilder("gold_leaf_craft", "aura_crafter", 100)
     .addItemOutput(<naturesaura:gold_leaf> * 16)
     .setMaxThreads(1)
     .build();
+    
+RecipeBuilder.newBuilder("spirit_fragment_craft", "aura_crafter", 100)
+    .addItemInput(<extrabotany:spiritfuel> * 48)
+    .addItemInput(<extrabotany:terrasteelhammer>)
+    .addAuraInput(480, true)
+    .addItemOutput(<extrabotany:material> * 48)
+    .setMaxThreads(1)
+    .build();

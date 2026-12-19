@@ -268,3 +268,17 @@ RecipeBuilder.newBuilder("steamium", "elysia_grinder", 100)
     )
     .setMaxThreads(1)
     .build();
+    
+RecipeBuilder.newBuilder("legendite", "elysia_grinder", 100)
+    .addFluidInputs([
+        <liquid:liquidlegend> * 1000,
+        <liquid:glass> * 2000,
+        <liquid:chromasteel> * 72
+    ])
+    .addRecipeTooltip("§d搅拌配方支持模块化电容升级，详情请查询“模块化电容”")
+    .addEnergyPerTickInput(2000)
+    .addFluidOutput(
+        <liquid:legendite> * 144
+    )
+    .setMaxThreads(1)
+    .build();

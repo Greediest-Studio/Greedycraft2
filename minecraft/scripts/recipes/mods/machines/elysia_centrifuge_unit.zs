@@ -434,3 +434,15 @@ RecipeBuilder.newBuilder("centrifuge_amber", "elysia_centrifuge", 20)
     .addRecipeTooltip("§d离心配方支持模块化电容升级，详情请查询“模块化电容”")
     .setMaxThreads(1)
     .build();    
+    
+RecipeBuilder.newBuilder("centrifuge_pandora", "elysia_centrifuge", 400)
+    .addItemInput(<extrabotany:treasurebox>)
+    .addEnergyPerTickInput(4000)
+    .addItemOutput(<extrabotany:material:3>)
+    .addItemOutput(<extrabotany:rewardbag> * 20)
+    .addItemOutput(<extrabotany:rewardbag:1> * 12)
+    .addItemOutput(<extrabotany:rewardbag:2> * 9)
+    .addItemOutput(<extrabotany:rewardbag:3> * 9)
+    .addRecipeTooltip("§d离心配方支持模块化电容升级，详情请查询“模块化电容”")
+    .setMaxThreads(1)
+    .build();    
