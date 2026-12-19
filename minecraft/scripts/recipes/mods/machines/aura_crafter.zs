@@ -162,3 +162,11 @@ RecipeBuilder.newBuilder("spirit_fragment_craft", "aura_crafter", 100)
     .addItemOutput(<extrabotany:material> * 48)
     .setMaxThreads(1)
     .build();
+    
+RecipeBuilder.newBuilder("gilded_potato_craft", "aura_crafter", 100)
+    .addItemInput(<extrabotany:material:2> * 16)
+    .addItemInput(<extrabotany:ultimatehammer>).setChance(0.0f)
+    .addAuraInput(160, true)
+    .addItemOutput(<extrabotany:gildedmashedpotato> * 16)
+    .setMaxThreads(1)
+    .build();
