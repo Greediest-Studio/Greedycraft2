@@ -435,6 +435,8 @@ oreOutput.create("恐惧之地",51,AEONSTEEL,<additions:adeninite_ore>,1,0.012);
 oreOutput.create("恐惧之地",51,FINALLIUM,<additions:togrium_ore>,1,0.004);
 oreOutput.create("恐惧之地",51,FINALLIUM,<additions:antimony_ore>,1,0.004);
 
+//奥穆索 恒钢级
+oreOutput.create("奥穆索",52,AEONSTEEL,<abyssalcraft:stone:6>,1,0.01);
 //奥穆索 寰宇级
 oreOutput.create("奥穆索",52,COSMILITE,<additions:mistium_ore>,1,0.008);
 //奥穆索 终焉级
