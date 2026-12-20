@@ -118,6 +118,20 @@
     {
         "dimension": 43,
         "biome": [
+            "gctcore:rimefang_mountains"
+        ],
+        "mobs": [
+            {
+                "mob": "twilightforest:winter_wolf",
+                "weight": 1,
+                "groupcountmin": 4,
+                "groupcountmax": 6
+            }
+        ]
+    },
+    {
+        "dimension": 43,
+        "biome": [
             "gctcore:soul_ember_plains",
             "gctcore:glimmering_hollow"
         ],
