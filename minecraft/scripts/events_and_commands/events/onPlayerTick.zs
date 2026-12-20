@@ -120,13 +120,6 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
         player.addPotionEffect(<potion:minecraft:resistance>.makePotionEffect(time, 3, ambient, particle));
     }
 
-    // Prevent saturation overdose
-    if (!player.creative && player.isPotionActive(<potion:minecraft:saturation>) && player.getActivePotionEffect(<potion:minecraft:saturation>).duration > 1) {
-        var effect as IPotionEffect = player.getActivePotionEffect(<potion:minecraft:saturation>);
-        player.removePotionEffect(<potion:minecraft:saturation>);
-        player.addPotionEffect(<potion:minecraft:saturation>.makePotionEffect(1, effect.amplifier, effect.isAmbient, effect.doesShowParticles));
-    }
-
     // Hint while trying to go to disallowed dimensions
     if (player.world.getWorldTime() as long % 20 == 0) {
         if (player.world.getBlock(player.position).definition.id == "minecraft:portal" && !player.hasGameStageSilent("twilight_shield")) {
