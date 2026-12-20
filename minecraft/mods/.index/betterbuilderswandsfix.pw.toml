@@ -1,13 +1,12 @@
-filename = 'BetterBuildersWandsFix-1.2.9.jar'
-name = 'BetterBuildersWandsFix'
-side = 'both'
+name = "BetterBuildersWandsFix"
+filename = "BetterBuildersWandsFix-1.2.10.jar"
+side = "both"
 
 [download]
-hash = '9d3eda45a6c9895f1904435fe4ad6f4d7b3841cd'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "58b4840cf192e963ae881c3558c096f394c80e03"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 7672041
+file-id = 9606479
 project-id = 1198068

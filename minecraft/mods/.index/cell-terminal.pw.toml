@@ -1,13 +1,12 @@
-name = 'Cell Terminal'
-filename = 'cell-terminal-1.6.7.jar'
-side = 'both'
+name = "Cell Terminal"
+filename = "cell-terminal-1.6.8.jar"
+side = "both"
 
 [download]
-hash-format = 'sha1'
-hash = 'faf29c2a521a2bc0f3dbd7240ede7f1451c550da'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "491e2d69e9aafc155828ecb1c23200978fe1978d"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 8536875
+file-id = 9410230
 project-id = 1443615

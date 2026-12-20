@@ -1,13 +1,12 @@
-name = 'Ender IO Conduit Replacer'
-filename = 'enderio-conduit-replacer-1.1.0.jar'
-side = 'both'
+name = "Ender IO Conduit Replacer"
+filename = "enderio-conduit-replacer-1.1.1.jar"
+side = "both"
 
 [download]
-hash-format = 'sha1'
-hash = '45f87b51a8ca0fd7ca0cc8241ff594978cfd223b'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "2c1c9965253e6daf9f0fd2eef4fdb487933fa7f1"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 7528561
+file-id = 9084131
 project-id = 1422026

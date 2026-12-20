@@ -1,13 +1,12 @@
-filename = 'Actinium-beta-0.2.0.jar'
-name = 'Actinium -  Vintage Optimization'
-side = 'client'
+name = "Actinium -  Vintage Optimization"
+filename = "Actinium-beta-0.2.1.jar"
+side = "client"
 
 [download]
-hash = 'aac2c1f7c3683371b9047601fe39460feff38377'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "8a5d291533501e9816afff43c6c01b58732db350"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 10278462
+file-id = 10444252
 project-id = 1650442
