@@ -433,14 +433,6 @@
 						},
 						Damage: 0s,
 						id: "guideapi:bloodmagic-guide"
-					},
-					rustic: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "rustic"
-						},
-						Damage: 0s,
-						id: "rustic:book"
 					}
 				}
 			}

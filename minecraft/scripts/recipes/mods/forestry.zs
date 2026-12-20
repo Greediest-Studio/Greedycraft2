@@ -85,11 +85,6 @@ val seedRecipes as IIngredient[][][IItemStack] = {
         [essence[3], base[3], essence[3]], 
         [<ore:gemCoralium>, essence[3], <ore:gemCoralium>]
     ],
-    <mysticalagriculture:slate_seeds> : [
-        [<rustic:slate>, essence[2], <rustic:slate>], 
-        [essence[2], base[2], essence[2]], 
-        [<rustic:slate>, essence[2], <rustic:slate>]
-    ],
     <mysticalagriculture:saltpeter_seeds> : [
         [<ore:dustSaltpeter>, essence[3], <ore:dustSaltpeter>], 
         [essence[3], base[3], essence[3]], 
