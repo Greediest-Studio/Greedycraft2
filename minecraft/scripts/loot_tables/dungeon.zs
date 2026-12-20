@@ -102,6 +102,7 @@ LootUtil.addItem(<additions:poop>, 8, 1, 1, 2);
 LootUtil.addItem(<additions:experience_transporter>, 1, 1, 1, 1);
 LootUtil.addItem(<additions:blueprint_laser_gun>, 1, 1, 1, 1);
 LootUtil.addItem(<additions:blueprint_ring>, 1, 1, 1, 1);
+LootUtil.addItem(<additions:blueprint_trident>, 1, 1, 1, 1);
 LootUtil.addItem(<actuallyadditions:block_treasure_chest>, 9, 1, 1, 1);
 LootUtil.addItem(<additions:skill_reset_scroll>, 1, 1, 1, 1);
 LootUtil.addItem(<additions:plate_of_honor>, 1, 1, 1, 1);
