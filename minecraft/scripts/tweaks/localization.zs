@@ -389,6 +389,7 @@ val localizationMap as string[string][string] = {
         "fluid.eco_basic_alloy": "熔融ECO基础合金",
         "fluid.chroma_alloy": "熔融彩钢",
         "fluid.chroma_alloy_activated": "熔融活化彩钢",
+        "fluid.nefrathite": "熔融亵渎",
         "fluid.calculus": "熔融微积分金属",
         "fluid.hexacite": "六元凝聚流质",
         "fluid.tidalium": "熔融碎浪",

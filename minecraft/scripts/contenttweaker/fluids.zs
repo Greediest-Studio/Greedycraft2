@@ -2685,6 +2685,18 @@ molten_chroma_alloy_activated.stillLocation = "base:fluids/molten";
 molten_chroma_alloy_activated.flowingLocation = "base:fluids/molten_flowing";
 molten_chroma_alloy_activated.register();
 
+val molten_nefrathite = mods.contenttweaker.VanillaFactory.createFluid("nefrathite", Color.fromHex("1a50c9").getIntColor());
+molten_nefrathite.material = <blockmaterial:lava>;
+molten_nefrathite.viscosity = 8000;
+molten_nefrathite.density = 1500;
+molten_nefrathite.colorize = true;
+molten_nefrathite.temperature = 1000;
+molten_nefrathite.luminosity = 8;
+molten_nefrathite.color = Color.fromHex("1a50c9").getIntColor();
+molten_nefrathite.stillLocation = "base:fluids/molten";
+molten_nefrathite.flowingLocation = "base:fluids/molten_flowing";
+molten_nefrathite.register();
+
 val molten_calculus = mods.contenttweaker.VanillaFactory.createFluid("calculus", Color.fromHex("ffd700").getIntColor());
 molten_calculus.material = <blockmaterial:lava>;
 molten_calculus.viscosity = 2000;
