@@ -401,6 +401,7 @@ val firstGuard2Trait = ArmorTraitBuilder.create("first_guard2");
 firstGuard2Trait.color = Color.fromHex("f44336").getIntColor();
 firstGuard2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.firstGuard2Trait.name");
 firstGuard2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.firstGuardTrait.desc");
+firstGuard2Trait.lowerTrait = ["first_guard_armor"];
 firstGuard2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player) && (player.maxHealth - player.health) as float < 1.0f) {
         return (newDamage * 0.55f) as float;
@@ -414,6 +415,7 @@ levelingdefenseTrait.color = Color.fromHex("7e57c2").getIntColor();
 levelingdefenseTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.levelingdefenseTrait.name");
 levelingdefenseTrait.addItem(<ore:plateHonor>);
 levelingdefenseTrait.maxLevel = 1;
+levelingdefenseTrait.modifierTable = true;
 levelingdefenseTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.levelingdefenseTrait.desc");
 levelingdefenseTrait.extraInfo = function(thisTrait, item, tag) {
     if (isNull(tag) || isNull(tag.memberGet("Modifiers"))) {
@@ -499,6 +501,7 @@ val purifying2Trait = ArmorTraitBuilder.create("purifying2");
 purifying2Trait.color = Color.fromHex("ffffff").getIntColor(); 
 purifying2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.purifying2Trait.name");
 purifying2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.purifyingTrait.desc");
+purifying2Trait.lowerTrait = ["purifying_armor"];
 purifying2Trait.onAbility = function(trait, level, world, player) {
     if (!isNull(player)) {
         if (player.isPotionActive(<potion:minecraft:wither>)) {
@@ -785,6 +788,7 @@ val geneticevolution2Trait = ArmorTraitBuilder.create("geneticevolution2");
 geneticevolution2Trait.color = Color.fromHex("ffffff").getIntColor();
 geneticevolution2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.geneticevolutionTrait2.name");
 geneticevolution2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.geneticevolutionTrait2.desc");
+geneticevolution2Trait.lowerTrait = ["geneticevolution_armor"];
 geneticevolution2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (Math.random() < 0.15f) {
         return newDamage * 0 as int;
@@ -822,6 +826,7 @@ val twilightarmor2Trait = ArmorTraitBuilder.create("twilight_armor2");
 twilightarmor2Trait.color = Color.fromHex("ffffff").getIntColor();
 twilightarmor2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.twilightarmor2Trait.name");
 twilightarmor2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.twilightarmorTrait.desc");
+twilightarmor2Trait.lowerTrait = ["twilight_armor1_armor"];
 twilightarmor2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (player.getDimension() == 420||player.getDimension() == 421||player.getDimension() == 422||player.getDimension() == 423||player.getDimension() == 424) {
         return newDamage * 0.9f;
@@ -834,6 +839,7 @@ val twilightarmor3Trait = ArmorTraitBuilder.create("twilight_armor3");
 twilightarmor3Trait.color = Color.fromHex("ffffff").getIntColor();
 twilightarmor3Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.twilightarmor3Trait.name");
 twilightarmor3Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.twilightarmorTrait.desc");
+twilightarmor3Trait.lowerTrait = ["twilight_armor1_armor", "twilight_armor2_armor"];
 twilightarmor3Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (player.getDimension() == 420||player.getDimension() == 421||player.getDimension() == 422||player.getDimension() == 423||player.getDimension() == 424) {
         return newDamage * 0.85f;
@@ -846,6 +852,7 @@ val twilightarmor4Trait = ArmorTraitBuilder.create("twilight_armor4");
 twilightarmor4Trait.color = Color.fromHex("ffffff").getIntColor();
 twilightarmor4Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.twilightarmor4Trait.name");
 twilightarmor4Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.twilightarmorTrait.desc");
+twilightarmor4Trait.lowerTrait = ["twilight_armor1_armor", "twilight_armor2_armor", "twilight_armor3_armor"];
 twilightarmor4Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (player.getDimension() == 420||player.getDimension() == 421||player.getDimension() == 422||player.getDimension() == 423||player.getDimension() == 424) {
         return newDamage * 0.8f;
@@ -858,6 +865,7 @@ val twilightarmor5Trait = ArmorTraitBuilder.create("twilight_armor5");
 twilightarmor5Trait.color = Color.fromHex("ffffff").getIntColor();
 twilightarmor5Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.twilightarmor5Trait.name");
 twilightarmor5Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.twilightarmorTrait.desc");
+twilightarmor5Trait.lowerTrait = ["twilight_armor1_armor", "twilight_armor2_armor", "twilight_armor3_armor", "twilight_armor4_armor"];
 twilightarmor5Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (player.getDimension() == 420||player.getDimension() == 421||player.getDimension() == 422||player.getDimension() == 423||player.getDimension() == 424) {
         return newDamage * 0.75f;
@@ -980,6 +988,7 @@ val old_ones_barrier2Trait = ArmorTraitBuilder.create("old_ones_barrier2");
 old_ones_barrier2Trait.color = Color.fromHex("ffeb3b").getIntColor();
 old_ones_barrier2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.old_ones_barrierTrait2.name");
 old_ones_barrier2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.old_ones_barrierTrait.desc");
+old_ones_barrier2Trait.lowerTrait = ["old_ones_barrier_armor"];
 old_ones_barrier2Trait.onAbility = function(trait, level, world, player) {
     if (!isNull(player)) {
         player.addPotionEffect(<potion:potioncore:diamond_skin>.makePotionEffect(20, 11, false, false));
@@ -1021,19 +1030,130 @@ electric_shockTrait.onHurt = function(trait, armor, player, source, damage, newD
 };
 electric_shockTrait.register();
 
-for i in 2 to 11 {
-    ArmorTraitBuilder.create("lighting" + i).color = Color.fromHex("ffffff").getIntColor(); 
-    ArmorTraitBuilder.create("lighting" + i).localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait" + i + ".name");
-    ArmorTraitBuilder.create("lighting" + i).localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
-    ArmorTraitBuilder.create("lighting" + i).onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
-        if (player.getDimension() < 830 && player.getDimension() > 819) {
-            var amp = (1 - (Math.log(i as double) / Math.log(10 as double))) as float;
-            return newDamage * amp;
-        }
-        return newDamage;
-    };
-    ArmorTraitBuilder.create("lighting" + i).register();
-}
+val lighting2Trait = ArmorTraitBuilder.create("lighting2");
+lighting2Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait2.name");
+lighting2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(2 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting2Trait.register();
+
+val lighting3Trait = ArmorTraitBuilder.create("lighting3");
+lighting3Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting3Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait3.name");
+lighting3Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting3Trait.lowerTrait = ["lighting2_armor"];
+lighting3Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(3 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting3Trait.register();
+
+val lighting4Trait = ArmorTraitBuilder.create("lighting4");
+lighting4Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting4Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait4.name");
+lighting4Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting4Trait.lowerTrait = ["lighting2_armor", "lighting3_armor"];
+lighting4Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(4 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting4Trait.register();
+
+val lighting5Trait = ArmorTraitBuilder.create("lighting5");
+lighting5Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting5Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait5.name");
+lighting5Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting5Trait.lowerTrait = ["lighting2_armor", "lighting3_armor", "lighting4_armor"];
+lighting5Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(5 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting5Trait.register();
+
+val lighting6Trait = ArmorTraitBuilder.create("lighting6");
+lighting6Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting6Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait6.name");
+lighting6Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting6Trait.lowerTrait = ["lighting2_armor", "lighting3_armor", "lighting4_armor", "lighting5_armor"];
+lighting6Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(6 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting6Trait.register();
+
+val lighting7Trait = ArmorTraitBuilder.create("lighting7");
+lighting7Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting7Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait7.name");
+lighting7Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting7Trait.lowerTrait = ["lighting2_armor", "lighting3_armor", "lighting4_armor", "lighting5_armor", "lighting6_armor"];
+lighting7Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(7 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting7Trait.register();
+
+val lighting8Trait = ArmorTraitBuilder.create("lighting8");
+lighting8Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting8Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait8.name");
+lighting8Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting8Trait.lowerTrait = ["lighting2_armor", "lighting3_armor", "lighting4_armor", "lighting5_armor", "lighting6_armor", "lighting7_armor"];
+lighting8Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(8 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting8Trait.register();
+
+val lighting9Trait = ArmorTraitBuilder.create("lighting9");
+lighting9Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting9Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait9.name");
+lighting9Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting9Trait.lowerTrait = ["lighting2_armor", "lighting3_armor", "lighting4_armor", "lighting5_armor", "lighting6_armor", "lighting7_armor", "lighting8_armor"];
+lighting9Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(9 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting9Trait.register();
+
+val lighting10Trait = ArmorTraitBuilder.create("lighting10");
+lighting10Trait.color = Color.fromHex("ffffff").getIntColor();
+lighting10Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait10.name");
+lighting10Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.lightingTrait.desc");
+lighting10Trait.lowerTrait = ["lighting2_armor", "lighting3_armor", "lighting4_armor", "lighting5_armor", "lighting6_armor", "lighting7_armor", "lighting8_armor", "lighting9_armor"];
+lighting10Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (player.getDimension() < 830 && player.getDimension() > 819) {
+        var amp = (1 - (Math.log(10 as double) / Math.log(10 as double))) as float;
+        return newDamage * amp;
+    }
+    return newDamage;
+};
+lighting10Trait.register();
 
 val unstableTrait = ArmorTraitBuilder.create("unstable");
 unstableTrait.color = Color.fromHex("ffeb3b").getIntColor();
@@ -1074,6 +1194,7 @@ val IAmetal2Trait = ArmorTraitBuilder.create("ia_metals2");
 IAmetal2Trait.color = Color.fromHex("ffeb3b").getIntColor();
 IAmetal2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.IAmetalTrait2.name");
 IAmetal2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.IAmetalTrait.desc");
+IAmetal2Trait.lowerTrait = ["ia_metals_armor"];
 IAmetal2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(source.getTrueSource()) && source.getTrueSource() instanceof IEntityLivingBase) {
         var attacker as IEntityLivingBase = source.getTrueSource();
@@ -1109,6 +1230,7 @@ val active_source2Trait = ArmorTraitBuilder.create("active_source2");
 active_source2Trait.color = Color.fromHex("ffffff").getIntColor(); 
 active_source2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.active_source2Trait.name");
 active_source2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.active_sourceTrait.desc");
+active_source2Trait.lowerTrait = ["active_source_armor"];
 active_source2Trait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
         var slowdown as float = 1.0f;
@@ -1123,6 +1245,7 @@ val active_source3Trait = ArmorTraitBuilder.create("active_source3");
 active_source3Trait.color = Color.fromHex("ffffff").getIntColor(); 
 active_source3Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.active_source3Trait.name");
 active_source3Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.active_sourceTrait.desc");
+active_source3Trait.lowerTrait = ["active_source_armor", "active_source2_armor"];
 active_source3Trait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
         var slowdown as float = 1.0f;
@@ -1137,6 +1260,7 @@ val active_source4Trait = ArmorTraitBuilder.create("active_source4");
 active_source4Trait.color = Color.fromHex("ffffff").getIntColor(); 
 active_source4Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.active_source4Trait.name");
 active_source4Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.active_sourceTrait.desc");
+active_source4Trait.lowerTrait = ["active_source_armor", "active_source2_armor", "active_source3_armor"];
 active_source4Trait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
         var slowdown as float = 1.0f;
@@ -1151,6 +1275,7 @@ val active_source5Trait = ArmorTraitBuilder.create("active_source5");
 active_source5Trait.color = Color.fromHex("ffffff").getIntColor(); 
 active_source5Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.active_source5Trait.name");
 active_source5Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.active_sourceTrait.desc");
+active_source5Trait.lowerTrait = ["active_source_armor", "active_source2_armor", "active_source3_armor", "active_source4_armor"];
 active_source5Trait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
         var slowdown as float = 1.0f;
@@ -1165,6 +1290,7 @@ val active_source6Trait = ArmorTraitBuilder.create("active_source6");
 active_source6Trait.color = Color.fromHex("ffffff").getIntColor(); 
 active_source6Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.active_source6Trait.name");
 active_source6Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.active_sourceTrait.desc");
+active_source6Trait.lowerTrait = ["active_source_armor", "active_source2_armor", "active_source3_armor", "active_source4_armor", "active_source5_armor"];
 active_source6Trait.onArmorTick = function(trait, armor, world, player) {
     if (!isNull(player)) {
         var slowdown as float = 1.0f;
@@ -1249,6 +1375,7 @@ val healthshield2Trait = ArmorTraitBuilder.create("health_shield2");
 healthshield2Trait.color = Color.fromHex("ffffff").getIntColor();
 healthshield2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.healthshield2Trait.name");
 healthshield2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.healthshield2Trait.desc");
+healthshield2Trait.lowerTrait = ["health_shield"];
 healthshield2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player)) {
         if (player.soulNetwork.currentEssence >= (damage * 2000)) {
@@ -2081,6 +2208,7 @@ val nucleus_of_betweenland2Trait = ArmorTraitBuilder.create("nucleus_of_betweenl
 nucleus_of_betweenland2Trait.color = Color.fromHex("ffffff").getIntColor();
 nucleus_of_betweenland2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.nucleus_of_betweenland2Trait.name");
 nucleus_of_betweenland2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.nucleus_of_betweenland2Trait.desc");
+nucleus_of_betweenland2Trait.lowerTrait = ["nucleus_of_betweenland"];
 nucleus_of_betweenland2Trait.onArmorTick = function(trait, armor, world, player) {
     if (player.getDimension() == 20) {
         player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(1, 0, false, false));
@@ -4053,6 +4181,7 @@ star_orbitTrait.register();
 val dubhe_nightTrait = ArmorTraitBuilder.create("dubhe_night");
 dubhe_nightTrait.color = Color.fromHex("660099").getIntColor();
 dubhe_nightTrait.addItem(<item:contenttweaker:bauble_dubhe_night_clown>);
+dubhe_nightTrait.modifierTable = true;
 dubhe_nightTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.dubhe_nightTrait.name");
 dubhe_nightTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.dubhe_nightTrait.desc");
 dubhe_nightTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
@@ -4075,6 +4204,7 @@ dubhe_nightTrait.register();
 val dubhe_lightTrait = ArmorTraitBuilder.create("dubhe_light");
 dubhe_lightTrait.color = Color.fromHex("ffff66").getIntColor();
 dubhe_lightTrait.addItem(<item:contenttweaker:bauble_dubhe_light_clown>);
+dubhe_lightTrait.modifierTable = true;
 dubhe_lightTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.dubhe_lightTrait.name");
 dubhe_lightTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.dubhe_lightTrait.desc");
 dubhe_lightTrait.onArmorTick = function(trait, armor, world, player) {
@@ -4186,6 +4316,7 @@ val ecological2Trait = ArmorTraitBuilder.create("ecological2");
 ecological2Trait.color = Color.fromHex("ffffff").getIntColor();
 ecological2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.ecological2Trait.name");
 ecological2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.ecological2Trait.desc");
+ecological2Trait.lowerTrait = ["ecological_armor"];
 ecological2Trait.onUpdate = function(trait, armor, world, owner, itemSlot, isSelected) {
     var gears as int[] = [100, 101, 102, 103];
     if (owner instanceof IPlayer && !(gears has itemSlot)) {

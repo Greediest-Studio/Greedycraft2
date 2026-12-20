@@ -8,7 +8,10 @@
 
 import crafttweaker.item.IItemStack;
 import crafttweaker.world.IWorld;
+import crafttweaker.world.IBlockPos;
+import crafttweaker.world.IRayTraceResult;
 import crafttweaker.player.IPlayer;
+import crafttweaker.potions.IPotion;
 
 import crafttweaker.event.PlayerRightClickItemEvent;
 import crafttweaker.event.PlayerTickEvent;
@@ -18,6 +21,8 @@ import mods.ctutils.utils.Math;
 
 import native.net.minecraft.entity.player.EntityPlayerMP;
 import native.net.minecraft.util.text.TextComponentString;
+
+<additions:sponsor2-sanitater>.definition.setNoRepair();
 
 events.onPlayerRightClickItem(function(event as PlayerRightClickItemEvent) {
     if (!event.world.remote && !isNull(event.item) && !isNull(event.item.definition)) {
@@ -131,6 +136,86 @@ events.onPlayerRightClickItem(function(event as PlayerRightClickItemEvent) {
             item.mutable().shrink(1);
             player.addPotionEffect(<potion:extrabotany:eternity>.makePotionEffect(200, 0, true, false));
             player.addPotionEffect(<potion:minecraft:haste>.makePotionEffect(200, 9, true, false));
+        } else if (item.definition.id == "additions:sponsor2-illusion_dream") {
+            if (player.getCooldown(item) > 0) {
+                return;
+            }
+            if (player.dimension == 0) {
+                var spawnPos as IBlockPos = player.bedLocation;
+                if (isNull(spawnPos)) {
+                    spawnPos = world.provider.spawnPoint;
+                }
+                if (!isNull(spawnPos)) {
+                    server.commandManager.executeCommandSilent(server, "tp " + player.name + " " + (spawnPos.x as double + 0.5d) + " " + (spawnPos.y as double + 0.5d) + " " + (spawnPos.z as double + 0.5d));
+                }
+            } else {
+                player.sendChat("§3仅在主世界可传送回重生点。§r");
+            }
+            player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(200, 3));
+            player.addPotionEffect(<potion:minecraft:saturation>.makePotionEffect(200, 3));
+            item.mutable().damageItem(1, player);
+            player.setCooldown(item, 20);
+        } else if (item.definition.id == "additions:sponsor2-sanitater") {
+            if (player.getCooldown(item) > 0) {
+                return;
+            }
+            var roll as double = Math.random();
+            if (roll < 0.333) {
+                var positivePotions as IPotion[] = [
+                    <potion:minecraft:speed>,
+                    <potion:minecraft:haste>,
+                    <potion:minecraft:strength>,
+                    <potion:minecraft:regeneration>,
+                    <potion:minecraft:resistance>,
+                    <potion:minecraft:fire_resistance>,
+                    <potion:minecraft:absorption>,
+                    <potion:minecraft:luck>
+                ];
+                var idx as int = Math.floor(Math.random() * (positivePotions.length as double)) as int;
+                if (idx >= positivePotions.length) {
+                    idx = positivePotions.length - 1;
+                }
+                player.addPotionEffect(positivePotions[idx].makePotionEffect(600, 1));
+                player.sendChat("§a大夫施展了神奇的医术！§r");
+            } else if (roll < 0.667) {
+                world.performExplosion(player, player.x, player.y, player.z, 3.5f, false, false);
+                player.sendChat("§c庸医把手术台炸了！§r");
+            } else {
+                player.health = player.maxHealth;
+                var negativePotions as IPotion[] = [
+                    <potion:minecraft:slowness>,
+                    <potion:minecraft:mining_fatigue>,
+                    <potion:minecraft:nausea>,
+                    <potion:minecraft:blindness>,
+                    <potion:minecraft:hunger>,
+                    <potion:minecraft:weakness>,
+                    <potion:minecraft:poison>
+                ];
+                var idx as int = Math.floor(Math.random() * (negativePotions.length as double)) as int;
+                if (idx >= negativePotions.length) {
+                    idx = negativePotions.length - 1;
+                }
+                player.addPotionEffect(negativePotions[idx].makePotionEffect(300, 1));
+                player.sendChat("§e大夫把你治好了，但似乎留下了些后遗症……§r");
+            }
+            item.mutable().damageItem(1, player);
+            player.setCooldown(item, 20);
+        } else if (item.definition.id == "additions:sponsor2-cruel_sun") {
+            if (player.getCooldown(item) > 0) {
+                return;
+            }
+            var rayTrace as IRayTraceResult = player.getRayTrace(32.0d, 1.0f);
+            var targetX as double = player.x + player.lookingDirection.x * 12.0d;
+            var targetY as double = player.y + player.eyeHeight + player.lookingDirection.y * 12.0d;
+            var targetZ as double = player.z + player.lookingDirection.z * 12.0d;
+            if (!isNull(rayTrace) && rayTrace.isBlock && !isNull(rayTrace.blockPos)) {
+                targetX = rayTrace.blockPos.x as double + 0.5d;
+                targetY = rayTrace.blockPos.y as double + 0.5d;
+                targetZ = rayTrace.blockPos.z as double + 0.5d;
+            }
+            world.performExplosion(player, targetX, targetY, targetZ, 10.0f, true, true);
+            item.mutable().damageItem(1, player);
+            player.setCooldown(item, 20);
         }
     }
 });

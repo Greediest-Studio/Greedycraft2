@@ -1,13 +1,12 @@
-filename = 'packagedautowireless-1.0.1.jar'
-name = 'PackagedAuto Wireless'
-side = 'both'
+name = "PackagedAuto Wireless"
+filename = "packagedautowireless-1.0.2.jar"
+side = "both"
 
 [download]
-hash = '803966cb4572199785333401b76981fa894efbf4'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "e792fd03eef8c0c3e4cfaff54a4a539078f91200"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 8704276
+file-id = 8869453
 project-id = 1607678

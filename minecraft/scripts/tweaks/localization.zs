@@ -104,6 +104,8 @@ val localizationMap as string[string][string] = {
         "modifier.tantrum_changed.name": "暴躁",
         "modifier.tconevo.opportunist.name": "机会主义",
         "material.prometheum.name": "普罗姆",
+        "gctcore:ant_invasion.victory": "蚁群入侵 - 胜利",
+        "gctcore:ant_invasion.defeat": "蚁群入侵 - 失败",
         "tile.prometheum_block.name": "普罗姆块",
         "tile.prometheum_ore.name": "普罗姆矿石",
         "item.prometheum_nugget.name": "普罗姆粒",

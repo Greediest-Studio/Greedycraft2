@@ -1,13 +1,12 @@
-filename = 'OpenBlocksReopened-1.12.2-1.8.3.1.jar'
-name = 'OpenBlocks Reopened'
-side = 'both'
+name = "OpenBlocks Reopened"
+filename = "OpenBlocksReopened-1.12.2-1.8.4.jar"
+side = "both"
 
 [download]
-hash = '9d26e0ee0a0b9cf7f0ee0c49e4b10801d14d587b8'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "c1b61e967112cb98f6589b5a63c5fb8656ccf3a7"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 7294306
+file-id = 9106076
 project-id = 1342654

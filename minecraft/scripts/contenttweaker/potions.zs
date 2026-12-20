@@ -62,13 +62,6 @@ createTconPotion("spirit_possession", 0x999999, true, true).register();
 createTconPotion("superposition", 0xFFFFFF, false, true).register();
 createTconPotion("trapped", 0x006600, false, false).register();
 
-var pure as IPotion = VanillaFactory.createPotion("pure", 0xFFFFFF);
-pure.shouldRender = false;
-pure.shouldRenderHUD = false;
-pure.badEffectIn = false;
-pure.beneficial = true;
-pure.register();
-
 var worldguard as IPotion = VanillaFactory.createPotion("worldguard", 0xA3DAF8);
 worldguard.shouldRender = false;
 worldguard.shouldRenderHUD = false;

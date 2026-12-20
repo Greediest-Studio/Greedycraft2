@@ -1,13 +1,12 @@
 name = "OnlyOneItem"
-filename = "+only_one_item-1.3.5.jar"
+filename = "00_only_one_item-1.3.6.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "4ace10817c1178fa98865aa6be690f17095efb61"
+hash = "ce008c3543e5f2aab5bb7ac235b15b4f0fa3d955"
 mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 8876561
+file-id = 10153315
 project-id = 1321528

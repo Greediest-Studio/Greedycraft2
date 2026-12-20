@@ -1,13 +1,12 @@
 name = "PackagedExCrafting"
-filename = "PackagedExCrafting-1.12.2-1.0.3.33.jar"
+filename = "PackagedExCrafting-1.12.2-1.0.3.34.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "c590527fdd7a4336ec47064f503ee20204080d16"
+hash = "492f1e8d5edba1075f3d5b09ae9c269568e9425c"
 mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 6928168
+file-id = 9776397
 project-id = 322861

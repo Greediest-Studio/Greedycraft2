@@ -1,0 +1,12 @@
+name = "Sculk Core"
+filename = "sculk_core-1.0.1.jar"
+side = "both"
+
+[download]
+hash-format = "sha1"
+hash = "30ea1f607d0009a82b6f4097915ac450b1608f9c"
+mode = "metadata:curseforge"
+
+[update.curseforge]
+file-id = 10378535
+project-id = 1858665

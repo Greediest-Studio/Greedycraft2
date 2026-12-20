@@ -159,25 +159,11 @@ events.onEntityLivingHurt(function(event as EntityLivingHurtEvent) {
         }
     }
 
-    // More boss damage
-    if (!isNull(event.damageSource.getTrueSource()) && event.damageSource.getTrueSource() instanceof IEntityLivingBase) {
-        if (event.damageSource.getTrueSource().isBoss) {
-            if (!(damageScalingBlacklist has event.damageSource.getTrueSource().definition.id)) {
-                dmg *= (1.0 + 0.0016 * player.shDiff) as double;
-            }
-        }
-    }
-    
     // Prevents damage overflow from Eldrich Guardian
     if (!isNull(event.damageSource.getTrueSource()) && event.damageSource.getTrueSource() instanceof IEntityLivingBase && !isNull(event.damageSource.getTrueSource().definition) && event.damageSource.getTrueSource().definition.id == <entity:thaumcraft:eldritchguardian>.id) {
         if (dmg > player.maxHealth * 0.15) {
             dmg = player.maxHealth * 0.15;
         }
-    }
-
-    // Potion effect: Pure
-    if (player.isPotionActive(<potion:contenttweaker:pure>)) {
-        dmg *= 5.0f;
     }
 
     // Potion effect: Atum Protection
@@ -228,6 +214,5 @@ events.onEntityLivingHurt(function(event as EntityLivingHurtEvent) {
             }
         }
     }
-    
     event.amount = dmg;
 });

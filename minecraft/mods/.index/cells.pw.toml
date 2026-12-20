@@ -1,13 +1,12 @@
-name = 'C.E.L.L.S.'
-filename = 'cells-0.6.7-beta2.jar'
-side = 'both'
+name = "C.E.L.L.S"
+filename = "cells-0.6.10-hotfix.jar"
+side = "both"
 
 [download]
-hash-format = 'sha1'
-hash = '7507d550de7fe066ffc344a9cdb4a47ca3f9b5f7'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "58588a63bce5516be44c10f4f5943c828811abaf"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 8634093
+file-id = 9457900
 project-id = 1470965
