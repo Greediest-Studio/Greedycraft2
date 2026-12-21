@@ -511,6 +511,18 @@ Melter.addRecipe(<gct_additions:tonitruium_dust>, <liquid:tonitruium> * 250);
 Melter.addRecipe(<gct_additions:lumixeium_dust>, <liquid:lumixeium> * 250);
 Melter.addRecipe(<gct_additions:noxexeum_dust>, <liquid:noxexeum> * 250);
 
+Melter.addRecipe(<additions:pruified_matter>, <liquid:pruified> * 72);
+Melter.addRecipe(<additions:evilblood_slime_block>, <liquid:evilblood_fluid> * 100);
+Melter.addRecipe(<betterendforge:ancient_emerald_ice>, <liquid:darkice> * 8);
+Melter.addRecipe(<additions:unshapable_matter>, <liquid:unshapable_liquid> * 1000);
+Melter.addRecipe(<thebetweenlands:items_misc:45>, <liquid:liquidember> * 18);
+Melter.addRecipe(<moretcon:itemancientscrap>, <liquid:liquidancientalloy> * 36);
+Melter.addRecipe(<ore:blockReditritecobble>, <liquid:reditrite> * 288);
+Melter.addRecipe(<ore:blockObsidioritecobble>, <liquid:obsidiorite_fluid> * 288);
+Melter.addRecipe(<ore:blockMeteoritecobble>, <liquid:meteorite_fluid> * 288);
+Melter.addRecipe(<botania:livingrock>, <liquid:livingrock> * 144);
+Melter.addRecipe(<ore:ingotRotiron>, <liquid:liquidrotiron> * 144);
+
 AlloyFurnace.removeRecipeWithOutput(<ore:ingotBrass> * 4);
 AlloyFurnace.removeRecipeWithOutput(<ore:blockBrass> * 4);
 AlloyFurnace.removeRecipeWithOutput(<ore:nuggetBrass> * 4);
