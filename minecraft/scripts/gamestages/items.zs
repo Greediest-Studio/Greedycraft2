@@ -328,7 +328,11 @@ GameStagesUtil.stageWyvern.addIngredients([
     <gctcore:basic_extended_pattern_terminal>,
     <gctcore:advanced_extended_pattern_terminal>,
     <gctcore:elite_extended_pattern_terminal>,
-    <gctcore:ultimate_extended_pattern_terminal>
+    <gctcore:ultimate_extended_pattern_terminal>,
+    <extrautils2:rainbowgenerator:2>,
+    <extrautils2:rainbowgenerator:1>,
+    <extrautils2:rainbowgenerator>,
+    <gctcore:rainbow_generator_voucher>
 ], true);
 
 GameStagesUtil.stageAwakened.addIngredients([
@@ -1406,9 +1410,6 @@ GameStagesUtil.stageInfinity.addIngredients([
     <additions:infinity_block_block_block>,
     <additions:difficulty_changer>,
     <draconicevolution:draconic_staff_of_power>,
-    <extrautils2:rainbowgenerator:2>,
-    <extrautils2:rainbowgenerator:1>,
-    <extrautils2:rainbowgenerator>,
     <solarflux:solar_panel_infinity>,
     <actuallyadditions:item_growth_ring>
 ], true);
