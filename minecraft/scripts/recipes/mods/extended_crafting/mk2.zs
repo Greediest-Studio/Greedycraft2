@@ -640,6 +640,6 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <gctcore:rainbow_generator_vouc
 	[<botania:bifrostperm>, <divinerpg:rainbow_wool>, <extrautils2:ingredients:16>, <divinerpg:rainbow_wool>, <botania:bifrostperm>], 
 	[<divinerpg:rainbow_wool>, <additions:aurora_heart>, <extrautils2:rainbowgenerator:2>, <additions:aurora_heart>, <divinerpg:rainbow_wool>], 
 	[<extrautils2:ingredients:16>, <ore:shardCreative>, <ore:blockWyvernMetal>, <ore:shardCreative>, <extrautils2:ingredients:16>], 
-	[<divinerpg:rainbow_wool>, <additions:aurora_heart>, <extrautils2:rainbowgenerator:1>, <additions:aurora_heart>, <divinerpg:rainbow_wool>], 
+	[<divinerpg:rainbow_wool>, <mysticalagriculture:crafting:10>, <extrautils2:rainbowgenerator:1>, <mysticalagriculture:crafting:10>, <divinerpg:rainbow_wool>], 
 	[<botania:bifrostperm>, <divinerpg:rainbow_wool>, <extrautils2:ingredients:16>, <divinerpg:rainbow_wool>, <botania:bifrostperm>]
 ]);
