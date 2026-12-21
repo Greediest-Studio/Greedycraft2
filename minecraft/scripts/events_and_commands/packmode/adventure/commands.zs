@@ -42,7 +42,8 @@ events.onCommand(function (event as CommandEvent) {
 
     if (event.commandSender instanceof IPlayer) {
         val player as IPlayer = event.commandSender;
-        if (((player.name != "TCreopargh") && !isNull(event.parameters[2]) && (event.parameters[2] == "iswuss" || event.parameters[2] == "truehero")) || ((player.name != "TCreopargh") && !isNull(event.parameters[1]) && (event.parameters[1] == "all"))) {
+        val args = event.parameters;
+        if (player.name != "TCreopargh" && ((args.length >= 3 && (args[2] == "iswuss" || args[2] == "truehero")) ||(args.length >= 2 && args[1] == "all"))) {
             event.cancel();
             player.sendRichTextMessage(ITextComponent.fromTranslation("greedycraft.event.anticheat.wtf"));
         }
