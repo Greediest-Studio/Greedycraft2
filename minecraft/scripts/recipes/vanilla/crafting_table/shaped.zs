@@ -566,11 +566,6 @@ RecipeUtil.addShaped("auto_gen_-893381298", <draconicevolution:grinder>, [
     [<draconicevolution:awakened_core>, <tconevo:metal_block:2>, <draconicevolution:awakened_core>],
     [<minecraft:iron_block>, <draconicevolution:awakened_core>, <minecraft:iron_block>]
 ]);
-RecipeUtil.addShaped("auto_gen_-1988060210", <extrautils2:rainbowgenerator>, [
-    [<additions:aurora_heart>, <extrautils2:rainbowgenerator:2>, <additions:aurora_heart>],
-    [<ore:soulCreative>, <ore:blockChromasteel>, <ore:soulCreative>],
-    [<additions:aurora_heart>, <extrautils2:rainbowgenerator:1>, <additions:aurora_heart>]
-]);
 RecipeUtil.addShaped("auto_gen_-360710734", <extrautils2:chickenring>, [
     [<ore:feather>, <minecraft:iron_ingot>, <ore:feather>],
     [<minecraft:iron_ingot>, <thaumicaugmentation:elytra_harness>, <minecraft:iron_ingot>],

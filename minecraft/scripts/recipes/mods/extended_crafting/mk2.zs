@@ -636,3 +636,10 @@ mods.extendedcrafting.TableCrafting.addShaped(0, <enderio:block_powered_spawner>
 	[<actuallyadditions:item_misc:20>, <ore:coreChaotic>, <additions:creative_shard>, <ore:coreChaotic>, <actuallyadditions:item_misc:20>], 
 	[<additions:creative_shard>, <enderio:block_alloy:7>, <enderio:block_alloy:7>, <enderio:block_alloy:7>, <additions:creative_shard>]
 ]);
+mods.extendedcrafting.TableCrafting.addShaped(0, <gctcore:rainbow_generator_voucher>, [
+	[<botania:bifrostperm>, <divinerpg:rainbow_wool>, <extrautils2:ingredients:16>, <divinerpg:rainbow_wool>, <botania:bifrostperm>], 
+	[<divinerpg:rainbow_wool>, <additions:aurora_heart>, <extrautils2:rainbowgenerator:2>, <additions:aurora_heart>, <divinerpg:rainbow_wool>], 
+	[<extrautils2:ingredients:16>, <ore:shardCreative>, <ore:blockWyvernMetal>, <ore:shardCreative>, <extrautils2:ingredients:16>], 
+	[<divinerpg:rainbow_wool>, <additions:aurora_heart>, <extrautils2:rainbowgenerator:1>, <additions:aurora_heart>, <divinerpg:rainbow_wool>], 
+	[<botania:bifrostperm>, <divinerpg:rainbow_wool>, <extrautils2:ingredients:16>, <divinerpg:rainbow_wool>, <botania:bifrostperm>]
+]);
