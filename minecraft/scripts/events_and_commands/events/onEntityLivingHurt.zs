@@ -140,11 +140,11 @@ events.onEntityLivingHurt(function(event as EntityLivingHurtEvent) {
 
     // Scales explosion damage
     if (event.damageSource.isExplosion()) {
-        if (player.hasGameStageSilent("nether")) {
+        if (player.hasGameStage("nether")) {
             dmg *= 1.25f;
         }
         
-        if (player.hasGameStageSilent("hardmode")) {
+        if (player.hasGameStage("hardmode")) {
             dmg *= 1.5f;
         }
     }

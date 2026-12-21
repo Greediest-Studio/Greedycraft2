@@ -5,6 +5,4 @@
 
 #priority 45
 
-import scripts.util.gamestages as GameStagesUtil;
-
-GameStagesUtil.buildAllStages();
+// Registration now runs directly in the individual stage scripts.

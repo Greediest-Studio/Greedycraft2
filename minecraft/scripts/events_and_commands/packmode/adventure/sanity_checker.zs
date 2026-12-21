@@ -26,8 +26,6 @@ import crafttweaker.text.ITextComponent;
 
 import mods.ctutils.utils.Math;
 import mods.ctutils.world.IGameRules;
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
 import mods.ItemStages;
 import mods.jei.JEI;
 

@@ -54,50 +54,28 @@
 
 #priority 910
 
+import mods.DimensionStages;
 import crafttweaker.item.IItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
 import mods.ItemStages;
 
 import scripts.util.gamestages as GameStagesUtil;
 
-GameStagesUtil.stageTwilightShield.addDimension(-1);
-GameStagesUtil.stageEnderCharm.addDimension(1);
-GameStagesUtil.stageFearlessMan.addDimension(51);
-GameStagesUtil.stageHardmode.addDimension(52);
-GameStagesUtil.stageNether.addDimension(4);
-GameStagesUtil.stageNether.addDimension(425);
-GameStagesUtil.stageNether.addDimension(645);
-GameStagesUtil.stageHardmode.addDimension(-11325);
-GameStagesUtil.stageWitherSlayer.addDimension(822);
-GameStagesUtil.stageWitherSlayer.addDimension(823);
-GameStagesUtil.stageWitherSlayer.addDimension(426);
-GameStagesUtil.stageHardmode.addDimension(420);
-GameStagesUtil.stageHardmode.addDimension(421);
-GameStagesUtil.stageHardmode.addDimension(422);
-GameStagesUtil.stageHardmode.addDimension(423);
-GameStagesUtil.stageHardmode.addDimension(424);
-GameStagesUtil.stageFusionMatrix.addDimension(76);
-GameStagesUtil.stageFusionMatrix.addDimension(77);
-GameStagesUtil.stageFusionMatrix.addDimension(820);
-GameStagesUtil.stageFusionMatrix.addDimension(821);
-GameStagesUtil.stageFusionMatrix.addDimension(824);
-GameStagesUtil.stageFusionMatrix.addDimension(69);
-GameStagesUtil.stageWyvern.addDimension(827);
-GameStagesUtil.stageWyvern.addDimension(826);
-GameStagesUtil.stageWyvern.addDimension(829);
-GameStagesUtil.stageChaotic.addDimension(78);
-GameStagesUtil.stageChaotic.addDimension(100);
-GameStagesUtil.stageChaotic.addDimension(101);
-GameStagesUtil.stageChaotic.addDimension(54);
-GameStagesUtil.stageChaotic.addDimension(324987);
-GameStagesUtil.stageGaiaDeleter.addDimension(42);
-GameStagesUtil.stageBetweenlandTraveller.addDimension(20);
-GameStagesUtil.stageWarped.addDimension(55);
-GameStagesUtil.stageWarped.addDimension(102);
-GameStagesUtil.stageFinal.addDimension(2);
-GameStagesUtil.stageDeepDream.addDimension(66);
-GameStagesUtil.stageDeepDream.addDimension(17);
+DimensionStages.addDimensionStage(GameStagesUtil.stageTwilightShield, -1);
+DimensionStages.addDimensionStage(GameStagesUtil.stageEnderCharm, 1);
+DimensionStages.addDimensionStage(GameStagesUtil.stageFearlessMan, 51);
+DimensionStages.addDimensionStage(GameStagesUtil.stageHardmode, 52);
+DimensionStages.addDimensionStages(GameStagesUtil.stageNether, [4, 425, 645] as int[]);
+DimensionStages.addDimensionStage(GameStagesUtil.stageHardmode, -11325);
+DimensionStages.addDimensionStages(GameStagesUtil.stageWitherSlayer, [822, 823, 426] as int[]);
+DimensionStages.addDimensionStages(GameStagesUtil.stageHardmode, [420, 421, 422, 423, 424] as int[]);
+DimensionStages.addDimensionStages(GameStagesUtil.stageFusionMatrix, [76, 77, 820, 821, 824, 69] as int[]);
+DimensionStages.addDimensionStages(GameStagesUtil.stageWyvern, [827, 826, 829] as int[]);
+DimensionStages.addDimensionStages(GameStagesUtil.stageChaotic, [78, 100, 101, 54, 324987] as int[]);
+DimensionStages.addDimensionStage(GameStagesUtil.stageGaiaDeleter, 42);
+DimensionStages.addDimensionStage(GameStagesUtil.stageBetweenlandTraveller, 20);
+DimensionStages.addDimensionStages(GameStagesUtil.stageWarped, [55, 102] as int[]);
+DimensionStages.addDimensionStage(GameStagesUtil.stageFinal, 2);
+DimensionStages.addDimensionStages(GameStagesUtil.stageDeepDream, [66, 17] as int[]);
