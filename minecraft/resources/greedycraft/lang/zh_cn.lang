@@ -996,6 +996,8 @@ greedycraft.tconstruct.armor_trait.abyssfallTrait.name=渊落
 greedycraft.tconstruct.armor_trait.abyssfallTrait.desc=§o永远疯狂。\n§r穿戴时，你的理智值高于20时会被降至20。
 greedycraft.tconstruct.armor_trait.plague_bearerTrait.name=瘟疫使者
 greedycraft.tconstruct.armor_trait.plague_bearerTrait.desc=§o这就是不切断传播途径的后果\n§r感染珊瑚瘟疫、恐惧瘟疫或深渊瘟疫的实体对你造成的伤害乘以0.3。受到其伤害时，它身上的这些瘟疫剩余时间翻倍，最长为5分钟。
+greedycraft.tconstruct.armor_trait.supercoldTrait.name=寒冽
+greedycraft.tconstruct.armor_trait.supercoldTrait.desc=§o太冷了……\n§r群系温度从0.0升至2.0时，每件带有此词条的护甲提供的护甲值加成从0%升至5%。受到寒冷类效果时，每件直接提供5%。多件加算，四件最多提高20%。
 #工具词条
 greedycraft.tconstruct.tool_trait.venge_attractionTrait.name=寻仇
 greedycraft.tconstruct.tool_trait.venge_attractionTrait.desc=§o你瞅啥？\n§r你对仇恨不在你的目标造成的伤害翻倍。

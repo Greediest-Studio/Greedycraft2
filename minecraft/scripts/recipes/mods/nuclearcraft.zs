@@ -517,7 +517,7 @@ Melter.addRecipe(<betterendforge:ancient_emerald_ice>, <liquid:darkice> * 8);
 Melter.addRecipe(<additions:unshapable_matter>, <liquid:unshapable_liquid> * 1000);
 Melter.addRecipe(<thebetweenlands:items_misc:45>, <liquid:liquidember> * 18);
 Melter.addRecipe(<moretcon:itemancientscrap>, <liquid:liquidancientalloy> * 36);
-Melter.addRecipe(<ore:blockReditritecobble>, <liquid:reditrite> * 288);
+Melter.addRecipe(<gct_additions:reditrite_cobblestone>, <liquid:reditrite> * 288);
 Melter.addRecipe(<ore:blockObsidioritecobble>, <liquid:obsidiorite_fluid> * 288);
 Melter.addRecipe(<ore:blockMeteoritecobble>, <liquid:meteorite_fluid> * 288);
 Melter.addRecipe(<botania:livingrock>, <liquid:livingrock> * 144);

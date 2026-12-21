@@ -25,6 +25,7 @@ import crafttweaker.text.ITextComponent;
 import crafttweaker.world.IBiome;
 import crafttweaker.world.IBiomeType;
 import crafttweaker.world.IWorld;
+import crafttweaker.potions.IPotion;
 import crafttweaker.item.IItemStack;
 import crafttweaker.item.IIngredient;
 import crafttweaker.entity.IEntityEquipmentSlot;
@@ -50,6 +51,7 @@ import native.net.minecraft.entity.player.EntityPlayerMP;
 import native.net.minecraft.inventory.Container;
 import native.net.minecraft.world.WorldProvider;
 import native.net.minecraft.item.ItemStack;
+import native.slimeknights.tconstruct.library.utils.ToolHelper;
 import native.baubles.api.BaublesApi;
 import native.baubles.api.inv.SlotDefinition;
 import native.baubles.common.init.SlotDefinitions;
@@ -98,6 +100,49 @@ function grantAdvancement(player as IPlayer, advancementId as string) {
     } 
 }
 
+static supercoldModifierId as string = "a5d5a378-6483-4888-941c-3a410ea5ee29";
+static supercoldEffects as IPotion[] = [
+    <potion:twilightforest:frosted>, <potion:netherex:frozen>, <potion:netherex:frostbitten>,
+    <potion:gaiapro:forst>, <potion:mowziesmobs:frozen>, <potion:farmers_future_delight:freezing>,
+    <potion:lycanitesmobs:freezeaura>
+];
+
+function updateSupercoldArmor(player as IPlayer) as void {
+    var pieces as int = 0;
+    for armor in player.armorInventory {
+        if (!isNull(armor) && TicTool.hasTrait(armor, "supercold_armor") && !ToolHelper.isBroken(armor.native)) {
+            pieces += 1;
+        }
+    }
+
+    var bonus as double = 0.0d;
+    if (pieces > 0) {
+        val temperature as double = player.world.getBiome(player.position).temperature as double;
+        var perPiece as double = Math.min(2.0d, Math.max(0.0d, temperature)) * 0.025d;
+        for effect in supercoldEffects {
+            if (player.isPotionActive(effect)) {
+                perPiece = 0.05d;
+                break;
+            }
+        }
+        bonus = perPiece * (pieces as double);
+    }
+
+    val armorAttribute = player.getAttribute("generic.armor");
+    val oldModifier = armorAttribute.getModifier(supercoldModifierId);
+    if (!isNull(oldModifier)) {
+        if (oldModifier.amount == bonus) {
+            return;
+        }
+        armorAttribute.removeModifier(supercoldModifierId);
+    }
+    if (bonus > 0.0d) {
+        val modifier = AttributeModifier.createModifier("supercold", bonus, 2, supercoldModifierId);
+        modifier.saved = false;
+        armorAttribute.applyModifier(modifier);
+    }
+}
+
 events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
 
     if (event.phase != "END" || event.side != "SERVER") {
@@ -105,6 +150,7 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
     }
 
     var player = event.player;
+    updateSupercoldArmor(player);
 
     // Prevent Night Vision flash
     if (player.isPotionActive(<potion:minecraft:night_vision>) && player.getActivePotionEffect(<potion:minecraft:night_vision>).duration <= 200) {

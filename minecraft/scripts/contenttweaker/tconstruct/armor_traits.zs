@@ -5534,3 +5534,9 @@ plague_bearerTrait.color = Color.fromHex("ffffff").getIntColor();
 plague_bearerTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.name");
 plague_bearerTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.desc");
 plague_bearerTrait.register();
+
+val supercoldTrait = ArmorTraitBuilder.create("supercold");
+supercoldTrait.color = Color.fromHex("86dbff").getIntColor();
+supercoldTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.name");
+supercoldTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.desc");
+supercoldTrait.register();

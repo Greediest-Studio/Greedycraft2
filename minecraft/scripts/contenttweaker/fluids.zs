@@ -2697,6 +2697,18 @@ molten_nefrathite.stillLocation = "base:fluids/molten";
 molten_nefrathite.flowingLocation = "base:fluids/molten_flowing";
 molten_nefrathite.register();
 
+val molten_draugr = mods.contenttweaker.VanillaFactory.createFluid("draugr", Color.fromHex("295759").getIntColor());
+molten_draugr.material = <blockmaterial:lava>;
+molten_draugr.viscosity = 8000;
+molten_draugr.density = 1500;
+molten_draugr.colorize = true;
+molten_draugr.temperature = 1000;
+molten_draugr.luminosity = 0;
+molten_draugr.color = Color.fromHex("295759").getIntColor();
+molten_draugr.stillLocation = "base:fluids/molten";
+molten_draugr.flowingLocation = "base:fluids/molten_flowing";
+molten_draugr.register();
+
 val molten_calculus = mods.contenttweaker.VanillaFactory.createFluid("calculus", Color.fromHex("ffd700").getIntColor());
 molten_calculus.material = <blockmaterial:lava>;
 molten_calculus.viscosity = 2000;
