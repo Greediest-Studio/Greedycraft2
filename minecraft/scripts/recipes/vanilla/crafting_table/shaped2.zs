@@ -1823,6 +1823,31 @@ RecipeUtil.addShaped("exp_generator", <modularmachinery:exp_power_generator_fact
     [<ore:gearExperience>, <modularmachinery:blockcontroller>, <ore:gearExperience>],
     [<ore:ingotElementium>, <appliedenergistics2:material:38>, <ore:ingotElementium>]
 ]);
+RecipeUtil.addShaped("mek_arcane_tier_installer", <mekanism_extras:arcane_tier_installer>, [
+    [<ore:alloyArcane>, <ore:circuitArcane>, <ore:alloyArcane>],
+    [<ore:gemLapis>, <ore:plankWood>, <ore:gemLapis>],
+    [<ore:alloyArcane>, <ore:circuitArcane>, <ore:alloyArcane>]
+]);
+RecipeUtil.addShaped("mek_absolute_tier_installer", <mekanism_extras:absolute_tier_installer>, [
+    [<ore:alloyImitate>, <ore:circuitDreamic>, <ore:alloyImitate>],
+    [<minecraft:redstone_block>, <ore:plankWood>, <minecraft:redstone_block>],
+    [<ore:alloyImitate>, <ore:circuitDreamic>, <ore:alloyImitate>]
+]);
+RecipeUtil.addShaped("mek_supreme_tier_installer", <mekanism_extras:supreme_tier_installer>, [
+    [<mekanism_extras:alloy_thermonuclear>, <ore:circuitFinest>, <mekanism_extras:alloy_thermonuclear>],
+    [<ore:ingotNetherite>, <ore:plankWood>, <ore:ingotNetherite>],
+    [<mekanism_extras:alloy_thermonuclear>, <ore:circuitFinest>, <mekanism_extras:alloy_thermonuclear>]
+]);
+RecipeUtil.addShaped("mek_cosmic_tier_installer", <mekanism_extras:cosmic_tier_installer>, [
+    [<mekanism_extras:alloy_shining>, <ore:circuitImmortal>, <mekanism_extras:alloy_shining>],
+    [<ore:ingotRefinedObsidian>, <ore:plankWood>, <ore:ingotRefinedObsidian>],
+    [<mekanism_extras:alloy_shining>, <ore:circuitImmortal>, <mekanism_extras:alloy_shining>]
+]);
+RecipeUtil.addShaped("mek_infinite_tier_installer", <mekanism_extras:infinite_tier_installer>, [
+    [<mekanism_extras:alloy_spectrum>, <ore:circuitNovachrome>, <mekanism_extras:alloy_spectrum>],
+    [<ore:PlutoniumPellet>, <ore:plankWood>, <ore:PoloniumPellet>],
+    [<mekanism_extras:alloy_spectrum>, <ore:circuitNovachrome>, <mekanism_extras:alloy_spectrum>]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],

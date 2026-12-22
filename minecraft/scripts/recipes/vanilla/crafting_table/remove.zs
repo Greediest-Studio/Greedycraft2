@@ -446,7 +446,12 @@ val removedRecipes as IIngredient[] = [
     <botaniverse:morespreader:2>,
     <botaniverse:morespreader:3>,
     <mmce_advanced_builder_tool:advanced_builder_tool>,
-    <witherstormmod:formidibomb>
+    <witherstormmod:formidibomb>,
+    <mekanism_extras:arcane_tier_installer>,
+    <mekanism_extras:absolute_tier_installer>,
+    <mekanism_extras:supreme_tier_installer>,
+    <mekanism_extras:cosmic_tier_installer>,
+    <mekanism_extras:infinite_tier_installer>
 ];
 
 val removedRecipeNames as string[] = [
