@@ -38,7 +38,7 @@ RecipeBuilder.newBuilder(regName + "_general", regName, speed, 0)
 MMEvents.onControllerGUIRender("exp_power_generator", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§a///经验发电机控制面板///",
-        "§a机器名称：§eLV1 - 经验发电机"
+        "§a机器名称：§eLV0 - 经验发电机"
     ];
     event.extraInfo = info;
 });
