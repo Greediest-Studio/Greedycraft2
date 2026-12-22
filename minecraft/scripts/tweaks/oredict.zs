@@ -1109,13 +1109,13 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
         <modularmachinery:mek_changer_factory_controller>,
         <modularmachinery:builder_1_factory_controller>,
         <modularmachinery:vethea_enchanter_factory_controller>,
-        <modularmachinery:simple_miner_factory_controller>
+        <modularmachinery:simple_miner_factory_controller>,
+        <modularmachinery:exp_power_generator_factory_controller>
     ],
     <ore:controllerLevel1> : [
         <modularmachinery:durasteel_forge_factory_controller>,
         <modularmachinery:blood_altar_factory_controller>,
         <modularmachinery:basic_miner_factory_controller>,
-        <modularmachinery:exp_power_generator_factory_controller>,
         <modularmachinery:gas_power_generator_factory_controller>,
         <modularmachinery:empowerer_factory_controller>,
         <modularmachinery:loot_power_generator_factory_controller>,

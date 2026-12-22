@@ -146,18 +146,6 @@ addBuilderRecipe(<modularmachinery:basic_miner_factory_controller>, [
     <ore:ingotBalancite> * 4
 ], 1, 4800);
 
-addBuilderRecipe(<modularmachinery:exp_power_generator_factory_controller>, [
-    <appliedenergistics2:material:22> * 10,
-    <appliedenergistics2:material:23> * 10,
-    <appliedenergistics2:material:24> * 8,
-    <crazyae:material:48> * 2,
-    <ore:ingotExperience> * 64,
-    <ore:ingotModularium> * 24,
-    <ore:ingotElvenElementium> * 16,
-    <ore:ingotGermanium> * 8,
-    <ore:itemSilicon> * 32
-], 1, 3600);
-
 addBuilderRecipe(<modularmachinery:loot_power_generator_factory_controller>, [
     <appliedenergistics2:material:22> * 6,
     <appliedenergistics2:material:23> * 14,

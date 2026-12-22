@@ -1733,6 +1733,11 @@ RecipeUtil.addShaped("alloy_blocker_tc", <gctcore:alloy_blocker>, [
     [<ore:blockRedstone>, <enderio:block_industrial_insulation>, <ore:blockRedstone>],
     [<ore:blockSeared>, <ore:blockSteel>, <ore:blockSeared>]
 ]);
+RecipeUtil.addShaped("exp_generator", <modularmachinery:exp_power_generator_factory_controller>, [
+    [<ore:ingotModularium>, <ore:blockModularium>, <ore:ingotModularium>],
+    [<ore:gearExperience>, <modularmachinery:blockcontroller>, <ore:gearExperience>],
+    [<ore:ingotElementium>, <appliedenergistics2:material:38>, <ore:ingotElementium>]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],
