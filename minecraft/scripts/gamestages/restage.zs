@@ -73,7 +73,16 @@ ItemStages.unstageItems([
     <da:glow_berry>,
     <ore:ingotShibuichi>,
     <ore:ingotTinSilver>,
-    <ore:ingotLeadPlatinum>
+    <ore:ingotLeadPlatinum>,
+    <aether_legacy:lore_book>,
+    <astralsorcery:itemjournal>,
+	<bloodmagic:sanguine_book>,
+	<cyclicmagic:tool_trade>,
+	<draconicevolution:info_tablet>,
+	<extendedcrafting:guide>,
+	<mekanism:dictionary>,
+	<projecte:item.pe_manual>,
+	<thebetweenlands:manual_hl>
 ] as IIngredient[]);
 
 ItemStages.restageItems("wielder_of_infinity", [
