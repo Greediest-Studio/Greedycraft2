@@ -818,6 +818,91 @@ RecipeUtil.addShaped("sink_everite", <nuclearcraft:solid_fission_sink_everite>, 
     [<ore:ingotEverite>, <nuclearcraft:part:14>, <ore:ingotEverite>],
     [null, <ore:ingotEverite>, null]
 ]);
+RecipeUtil.addShaped("sink_chalcocite", <nuclearcraft:solid_fission_sink_chalcocite>, [
+    [null, <ore:ingotSwinium>, null],
+    [<ore:ingotSwinium>, <nuclearcraft:part:14>, <ore:ingotSwinium>],
+    [null, <ore:ingotSwinium>, null]
+]);
+RecipeUtil.addShaped("sink_durasteel", <nuclearcraft:solid_fission_sink_durasteel>, [
+    [null, <ore:ingotDurasteel>, null],
+    [<ore:ingotDurasteel>, <nuclearcraft:part:14>, <ore:ingotDurasteel>],
+    [null, <ore:ingotDurasteel>, null]
+]);
+RecipeUtil.addShaped("sink_aeonsteel", <nuclearcraft:solid_fission_sink_aeonsteel>, [
+    [null, <ore:ingotAeonsteel>, null],
+    [<ore:ingotAeonsteel>, <nuclearcraft:part:14>, <ore:ingotAeonsteel>],
+    [null, <ore:ingotAeonsteel>, null]
+]);
+RecipeUtil.addShaped("sink_chromasteel", <nuclearcraft:solid_fission_sink_chromasteel>, [
+    [null, <ore:ingotChromasteel>, null],
+    [<ore:ingotChromasteel>, <nuclearcraft:part:14>, <ore:ingotChromasteel>],
+    [null, <ore:ingotChromasteel>, null]
+]);
+RecipeUtil.addShaped("sink_cosmilite", <nuclearcraft:solid_fission_sink_cosmilite>, [
+    [null, <ore:ingotCosmilite>, null],
+    [<ore:ingotCosmilite>, <nuclearcraft:part:14>, <ore:ingotCosmilite>],
+    [null, <ore:ingotCosmilite>, null]
+]);
+RecipeUtil.addShaped("sink_finallium", <nuclearcraft:solid_fission_sink_finallium>, [
+    [null, <ore:ingotFinallium>, null],
+    [<ore:ingotFinallium>, <nuclearcraft:part:14>, <ore:ingotFinallium>],
+    [null, <ore:ingotFinallium>, null]
+]);
+RecipeUtil.addShaped("sink_neutronium", <nuclearcraft:solid_fission_sink_neutronium>, [
+    [null, <ore:ingotNeutronium>, null],
+    [<ore:ingotNeutronium>, <nuclearcraft:part:14>, <ore:ingotNeutronium>],
+    [null, <ore:ingotNeutronium>, null]
+]);
+RecipeUtil.addShaped("sink_reactor_conductor", <nuclearcraft:solid_fission_sink_reactor_conductor>, [
+    [null, <nuclearcraft:fission_conductor>, null],
+    [<nuclearcraft:fission_conductor>, <nuclearcraft:part:14>, <nuclearcraft:fission_conductor>],
+    [null, <nuclearcraft:fission_conductor>, null]
+]);
+RecipeUtil.addShaped("sink_manyullyn", <nuclearcraft:solid_fission_sink_manyullyn>, [
+    [null, <ore:ingotManyullyn>, null],
+    [<ore:ingotManyullyn>, <nuclearcraft:part:14>, <ore:ingotManyullyn>],
+    [null, <ore:ingotManyullyn>, null]
+]);
+RecipeUtil.addShaped("sink_draconium", <nuclearcraft:solid_fission_sink_draconium>, [
+    [null, <ore:ingotDraconium>, null],
+    [<ore:ingotDraconium>, <nuclearcraft:part:14>, <ore:ingotDraconium>],
+    [null, <ore:ingotDraconium>, null]
+]);
+RecipeUtil.addShaped("sink_osmium", <nuclearcraft:solid_fission_sink_osmium>, [
+    [null, <ore:ingotOsmium>, null],
+    [<ore:ingotOsmium>, <nuclearcraft:part:14>, <ore:ingotOsmium>],
+    [null, <ore:ingotOsmium>, null]
+]);
+RecipeUtil.addShaped("sink_osmium_glowstone_obsidian", <nuclearcraft:solid_fission_sink_osmium_glowstone_obsidian>, [
+    [null, <ore:ingotOsgloglas>, null],
+    [<ore:ingotOsgloglas>, <nuclearcraft:part:14>, <ore:ingotOsgloglas>],
+    [null, <ore:ingotOsgloglas>, null]
+]);
+RecipeUtil.addShaped("sink_cobalt", <nuclearcraft:solid_fission_sink_cobalt>, [
+    [null, <ore:ingotCobalt>, null],
+    [<ore:ingotCobalt>, <nuclearcraft:part:14>, <ore:ingotCobalt>],
+    [null, <ore:ingotCobalt>, null]
+]);
+RecipeUtil.addShaped("sink_ardite", <nuclearcraft:solid_fission_sink_ardite>, [
+    [null, <ore:ingotArdite>, null],
+    [<ore:ingotArdite>, <nuclearcraft:part:14>, <ore:ingotArdite>],
+    [null, <ore:ingotArdite>, null]
+]);
+RecipeUtil.addShaped("sink_flashite", <nuclearcraft:solid_fission_sink_flashite>, [
+    [null, <ore:ingotFlashite>, null],
+    [<ore:ingotFlashite>, <nuclearcraft:part:14>, <ore:ingotFlashite>],
+    [null, <ore:ingotFlashite>, null]
+]);
+RecipeUtil.addShaped("sink_overlaite", <nuclearcraft:solid_fission_sink_overlaite>, [
+    [null, <ore:ingotOverlaite>, null],
+    [<ore:ingotOverlaite>, <nuclearcraft:part:14>, <ore:ingotOverlaite>],
+    [null, <ore:ingotOverlaite>, null]
+]);
+RecipeUtil.addShaped("sink_balance_matrix", <nuclearcraft:solid_fission_sink_balance_matrix>, [
+    [null, <ore:ingotBalancedMatrix>, null],
+    [<ore:ingotBalancedMatrix>, <nuclearcraft:part:14>, <ore:ingotBalancedMatrix>],
+    [null, <ore:ingotBalancedMatrix>, null]
+]);
 RecipeUtil.addShaped("mechanical_teraplate", <crazyae:mechanical_teraplate>, [
     [<ore:ingotOrichalcos>, <ore:blockMythsteel>, <ore:ingotOrichalcos>],
     [<crazyae:crafting_accelerator_1024x>, <botania:terraplate>, <crazyae:crafting_accelerator_1024x>],
