@@ -9,14 +9,11 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
 import mods.ItemStages;
 import mods.jei.JEI;
 
 import scripts.util.recipes as RecipeUtil;
 import scripts.util.lang as LangUtil;
-import scripts.util.gamestages as GameStagesUtil;
 import crafttweaker.recipes.ICraftingRecipe;
 
 var disabledItems as IIngredient[] = [
@@ -661,6 +658,12 @@ var disabledItems as IIngredient[] = [
     <mekanism:machineblock:7>.withTag({recipeType: 4}),
     <mekanism:machineblock3:7>.withTag({recipeType: 4}),
     <mekanism:machineblock3:8>.withTag({recipeType: 4}),
+    <mekanism_extras:final_combining_factory>,
+    <mekanism_extras:arcane_combining_factory>,
+    <mekanism_extras:cosmic_combining_factory>,
+    <mekanism_extras:supreme_combining_factory>,
+    <mekanism_extras:absolute_combining_factory>,
+    <mekanism_extras:infinite_combining_factory>,
     <divinerpg:arksiane_hammer>,
     <journey:boilingblade>,
     <journey:depthsdarksword>,
@@ -1057,8 +1060,9 @@ if (loadedMods has "mekanismqioprocessing") {
     }
 }
 
+ItemStages.restageItems("disabled", disabledItems);
 for ingredient in disabledItems {
-    GameStagesUtil.disableItemStage(ingredient, disabledItemName);
+    ItemStages.setUnfamiliarName(disabledItemName, ingredient);
     for item in ingredient.items {
         JEI.removeAndHide(item);
         item.addTooltip(disabledItemTooltip);

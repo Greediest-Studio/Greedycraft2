@@ -17,5 +17,15 @@
 		items: [{
 			item: "cyclopstek:cyclops_eye"
 		}]
+	}],
+	rewards: [{
+		uid: "a213261b",
+		type: "random",
+		table: 4
+	},
+	{
+		uid: "e5e1486b",
+		type: "xp",
+		xp: 65000
 	}]
 }

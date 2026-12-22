@@ -407,14 +407,6 @@ global omnipedia as IItemStack = <akashictome:tome>.withTag({
 			},
 			Damage: 1 as short
 		},
-		rustic: {
-			id: "rustic:book",
-			Count: 1 as byte,
-			tag: {
-				"akashictome:definedMod": "rustic"
-			},
-			Damage: 0 as short
-		},
 		bloodmagic1: {
 			id: "guideapi:bloodmagic-guide",
 			Count: 1 as byte,

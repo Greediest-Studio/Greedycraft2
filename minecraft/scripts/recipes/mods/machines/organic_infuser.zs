@@ -99,7 +99,6 @@ val crops as IItemStack[][] = [
     [<mysticalagriculture:grains_of_infinity_seeds>, <mysticalagriculture:grains_of_infinity_essence>],
     [<mysticalagriculture:apatite_seeds>, <mysticalagriculture:apatite_essence>],
     [<mysticalagriculture:basalt_seeds>, <mysticalagriculture:basalt_essence>],
-    [<mysticalagriculture:slate_seeds>, <mysticalagriculture:slate_essence>],
     [<mysticalagriculture:brass_seeds>, <mysticalagriculture:brass_essence>],
     [<mysticalagriculture:bronze_seeds>, <mysticalagriculture:bronze_essence>],
     [<mysticalagriculture:glowstone_seeds>, <mysticalagriculture:glowstone_essence>],

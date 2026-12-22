@@ -102,6 +102,7 @@ AlloySmelter.addRecipe(<moretcon:ingotirradium> * 2, [<ore:ingotIridium>, <ore:i
 AlloySmelter.addRecipe(<additions:blueprint_laser_gun>, [<ore:ingotPhotonium>, <additions:blueprint>, <ore:ingotCrystalMatrix>], 800000, 400.0f);
 AlloySmelter.addRecipe(<additions:blueprint_ring>, [<ore:ingotValkyrie>, <additions:blueprint>, <ore:ingotEverite>], 1600000, 600.0f);
 AlloySmelter.addRecipe(<additions:blueprint_shield>, [<farmers_future_delight:crying_obsidian> * 4, <additions:blueprint>, <draconicevolution:infused_obsidian>], 2000000, 600.0f);
+AlloySmelter.addRecipe(<additions:blueprint_trident>, [<minecraft:sponge:1> * 16, <additions:blueprint>, <farmers_future_delight:trident>], 1200000, 600.0f);
 AlloySmelter.addRecipe(<additions:ascensionite_ingot> * 2, [<ore:ingotLimonite> * 4, <ore:ingotRosite> * 2, <ore:ingotEmberstone> * 1], 4000, 10.0f);
 AlloySmelter.addRecipe(<additions:heavyalloy_ingot> * 2, [<ore:ingotLead> * 9, <ore:ingotThallium> * 2, <ore:ingotBismuth> * 4], 3000, 10.0f);
 AlloySmelter.addRecipe(<additions:zincargentum_ingot> * 3, [<ore:ingotZinc> * 2, <ore:ingotSilver>], 2000, 10.0f);
@@ -119,6 +120,7 @@ AlloySmelter.addRecipe(<nuclearcraft:alloy:8> * 4, [<ore:ingotTin> * 3, <ore:ing
 AlloySmelter.addRecipe(<tiths:ingot_oraclium>, [<ore:ingotPolarium>, <ore:ingotAltairium>], 10000, 10.0f);
 AlloySmelter.addRecipe(<nuclearcraft:alloy:9>, [<ore:ingotLead> * 3, <ore:ingotPlatinum>], 5000, 10.0f);
 AlloySmelter.addRecipe(<moretcon:ingotrunesteel> * 5, [<ore:ingotFlairium>, <ore:ingotApocalypsium> * 4, <ore:ingotFusionMatrix>], 80000, 100.0f);
+AlloySmelter.addRecipe(<tiths:ingot_solita> * 3, [<ore:ingotReditrite> * 16, <ore:ingotSoularium>, <ore:ingotAdaminite>], 8000, 10.0f);
 
 SagMill.removeRecipe(<minecraft:coal>);
 SagMill.addRecipe([<actuallyadditions:item_dust:7> * 4], [100 as float], <ore:blockQuartzBlack> as IIngredient, "CHANCE_ONLY", 400, [100 as float]);

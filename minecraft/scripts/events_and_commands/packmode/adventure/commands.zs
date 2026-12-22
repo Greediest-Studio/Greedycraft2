@@ -30,7 +30,7 @@ import scripts.util.lang as LangUtil;
 import scripts.util.versions as VersionUtil;
 
 function isWuss(player as IPlayer) as bool {
-    return (player.creative || player.hasGameStageSilent("iswuss"));
+    return (player.creative || player.hasGameStage("iswuss"));
 }
 
 events.onCommand(function (event as CommandEvent) {
@@ -42,7 +42,8 @@ events.onCommand(function (event as CommandEvent) {
 
     if (event.commandSender instanceof IPlayer) {
         val player as IPlayer = event.commandSender;
-        if (((player.name != "TCreopargh") && !isNull(event.parameters[2]) && (event.parameters[2] == "iswuss" || event.parameters[2] == "truehero")) || ((player.name != "TCreopargh") && !isNull(event.parameters[1]) && (event.parameters[1] == "all"))) {
+        val args = event.parameters;
+        if (player.name != "TCreopargh" && ((args.length >= 3 && (args[2] == "iswuss" || args[2] == "truehero")) ||(args.length >= 2 && args[1] == "all"))) {
             event.cancel();
             player.sendRichTextMessage(ITextComponent.fromTranslation("greedycraft.event.anticheat.wtf"));
         }
@@ -127,13 +128,13 @@ events.onPlayerTick(function (event as PlayerTickEvent) {
     server.commandManager.executeCommand(server, "/scoreboard players reset " + LangUtil.translate("greedycraft.scoreboard.creative_mode"));
     server.commandManager.executeCommand(server, "/scoreboard players reset " + LangUtil.translate("greedycraft.scoreboard.cheat_mode"));
     server.commandManager.executeCommand(server, "/scoreboard players reset " + LangUtil.format("greedycraft.scoreboard.true_hero", player.name));
-    if (player.hasGameStageSilent("iswuss")) {
+    if (player.hasGameStage("iswuss")) {
         if (player.creative) {
             server.commandManager.executeCommand(server, "/scoreboard players set " + LangUtil.translate("greedycraft.scoreboard.creative_mode") + " title 1");
         } else {
             server.commandManager.executeCommand(server, "/scoreboard players set " + LangUtil.translate("greedycraft.scoreboard.cheat_mode") + " title 1");
         }
-    } else if (player.hasGameStageSilent("truehero")) {
+    } else if (player.hasGameStage("truehero")) {
         server.commandManager.executeCommand(server, "/scoreboard players set " + LangUtil.format("greedycraft.scoreboard.true_hero", player.name) + " title 1");
     }
 });

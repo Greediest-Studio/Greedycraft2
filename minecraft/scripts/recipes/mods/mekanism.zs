@@ -15,6 +15,7 @@ import mods.mekanism.purification;
 import mods.mekanism.separator;
 import mods.mekanism.GasConversion;
 import mods.mekanism.reaction;
+import mods.mekanism.combiner;
 import mods.mekanism.chemical.oxidizer as chemicalOxidizer;
 import mods.mekanism.chemical.infuser as chemicalInfuser;
 import mods.mekanism.chemical.dissolution as chemicalDissolution;
@@ -78,3 +79,5 @@ reaction.removeRecipe(<mekanism:hdpe_pellet>, <gas:oxygen> * 5, <mekanism:substr
 
 reaction.addRecipe(<mekanism:biofuel> * 8, <liquid:lava> * 50, <gas:hydrogen> * 100, <mekanism:scrap>, <gas:water> * 10, 1000, 100);
 reaction.addRecipe(<mekanism:substrate>, <liquid:liquidethene> * 125, <gas:oxygen> * 10, <mekanism:hdpe_pellet>, <gas:oxygen> * 5, 50000, 200);
+
+combiner.removeAllRecipes();

@@ -9,13 +9,10 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
 import mods.ItemStages;
 
-import scripts.util.gamestages as GameStagesUtil;
 
-GameStagesUtil.removeItemStages([
+ItemStages.unstageItems([
     <extrabotany:candybag>,
     <extrabotany:candy:*>,
     <ore:rock>,
@@ -76,10 +73,19 @@ GameStagesUtil.removeItemStages([
     <da:glow_berry>,
     <ore:ingotShibuichi>,
     <ore:ingotTinSilver>,
-    <ore:ingotLeadPlatinum>
+    <ore:ingotLeadPlatinum>,
+    <aether_legacy:lore_book>,
+    <astralsorcery:itemjournal>,
+	<bloodmagic:sanguine_book>,
+	<cyclicmagic:tool_trade>,
+	<draconicevolution:info_tablet>,
+	<extendedcrafting:guide>,
+	<mekanism:dictionary>,
+	<projecte:item.pe_manual>,
+	<thebetweenlands:manual_hl>
 ] as IIngredient[]);
 
-GameStagesUtil.restageItems("wielder_of_infinity", [
+ItemStages.restageItems("wielder_of_infinity", [
     <avaritia:infinity_sword>,
     <avaritia:infinity_bow>,
     <avaritia:infinity_pickaxe>,
@@ -94,33 +100,33 @@ GameStagesUtil.restageItems("wielder_of_infinity", [
     <ore:blockInfinity>,
     <bloodmagic:sacrificial_dagger:1>,
     <thermalcultivation:watering_can:32000>
-]);
+] as IIngredient[]);
 
-GameStagesUtil.restageItems("warped", [
+ItemStages.restageItems("warped", [
     <gct_additions:key_of_warped>,
     <gct_additions:key_of_warped_active>
-]);
+] as IIngredient[]);
 
-GameStagesUtil.restageItem("awakened", <draconicevolution:chaos_shard>);
-GameStagesUtil.restageItem("chaotic_dominator", <draconicevolution:chaotic_core>);
-GameStagesUtil.restageItem("quardstate", <draconicevolution:awakened_core>);
-GameStagesUtil.restageItems("chaotic", [
+ItemStages.restageItem("awakened", <draconicevolution:chaos_shard>);
+ItemStages.restageItem("chaotic_dominator", <draconicevolution:chaotic_core>);
+ItemStages.restageItem("quardstate", <draconicevolution:awakened_core>);
+ItemStages.restageItems("chaotic", [
     <mekanism:machineblock2:14>,
     <avaritia:resource:5>,
     <draconicevolution:reactor_component>
-]);
-GameStagesUtil.restageItems("master_engineer", [
+] as IIngredient[]);
+ItemStages.restageItems("master_engineer", [
     <enderio:block_killer_joe>,
     <cyclicmagic:block_user>,
     <ore:alloyUltimate>,
     <ore:circuitUltimate>
-]);
-GameStagesUtil.restageItems("wither_slayer", [
+] as IIngredient[]);
+ItemStages.restageItems("wither_slayer", [
     <enderio:block_reinforced_obsidian>, 
     <enderio:item_alloy_endergy_ingot:3>
-]);
-GameStagesUtil.restageItem("awakened", <cyclicmagic:glowing_chorus>);
-GameStagesUtil.restageItems("getting_started", [
+] as IIngredient[]);
+ItemStages.restageItem("awakened", <cyclicmagic:glowing_chorus>);
+ItemStages.restageItems("getting_started", [
     <cyclicmagic:crafting_food>,
     <cyclicmagic:sandstone_pickaxe>,
     <cyclicmagic:sandstone_axe>,
@@ -139,8 +145,8 @@ GameStagesUtil.restageItems("getting_started", [
     <ore:ingotInvar>,
     <ore:ingotConstantan>,
     <ore:ingotSignalum>
-]);
-GameStagesUtil.restageItems("nether", [
+] as IIngredient[]);
+ItemStages.restageItems("nether", [
     <industrialforegoing:pink_slime_ingot>,
     <industrialforegoing:pink_slime>,
     <da:change_block>,
@@ -151,8 +157,8 @@ GameStagesUtil.restageItems("nether", [
     <da:fire_stone_lit>,
     <da:fire_stone_stairs>,
     <da:fire_stone_wall>
-]);
-GameStagesUtil.restageItems("fusion_matrix", [ 
+] as IIngredient[]);
+ItemStages.restageItems("fusion_matrix", [ 
     <ore:dustDraconium>,
     <draconicevolution:wyvern_core>,
     <draconicevolution:draconic_core>,
@@ -167,23 +173,23 @@ GameStagesUtil.restageItems("fusion_matrix", [
     <ore:nuggetDraconium>,
     <draconicevolution:draconium_chest>,
     <mysticalagriculture:draconium_essence>
-]);
-GameStagesUtil.restageItems("wyvern", [
+] as IIngredient[]);
+ItemStages.restageItems("wyvern", [
     <avaritia:neutron_collector>, 
     <avaritia:resource:2>,
     <ore:nuggetCosmicNeutronium>,
     <ore:ingotCosmicNeutronium>,
     <ore:blockCosmicNeutronium>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("cosmic", [
+ItemStages.restageItems("cosmic", [
     <additions:antimony_ingot>,
     <additions:antimony_ore>,
     <ore:blockAntimony>,
     <ore:nuggetAntimony>,
     <ore:dustAntimony>
 ] as IIngredient[]);
-GameStagesUtil.restageItem("awakened", <avaritia:neutronium_compressor>);
-GameStagesUtil.restageItems("hardmode", [
+ItemStages.restageItem("awakened", <avaritia:neutronium_compressor>);
+ItemStages.restageItems("hardmode", [
     <cyclicmagic:block_disenchanter>,
     <extendedcrafting:storage:2>,
     <nuclearcraft:ingot_block2:1>,
@@ -193,15 +199,15 @@ GameStagesUtil.restageItems("hardmode", [
     <da:gem_end_stone_stairs>,
     <da:gem_end_stone_wall>,
     <da:gem_chisled_end_stone>
-]);
-GameStagesUtil.restageItems("graduated", [
+] as IIngredient[]);
+ItemStages.restageItems("graduated", [
     <cyclicmagic:battery_infinite>,
     <projecte:item.pe_harvest_god>,
     <draconicevolution:draconium_capacitor:2>,
     <projectex:final_star>,
     <draconicevolution:creative_exchanger>
-]);
-GameStagesUtil.restageItems("master_engineer", [
+] as IIngredient[]);
+ItemStages.restageItems("master_engineer", [
     <cyclicmagic:harvester_block>,
     <nuclearcraft:centrifuge>,
     <nuclearcraft:manufactory>,
@@ -240,7 +246,7 @@ GameStagesUtil.restageItems("master_engineer", [
     <ore:ingotTough>,
     <ore:ingotHardCarbon>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("master_wizard", [
+ItemStages.restageItems("master_wizard", [
     <astralsorcery:blockstarlightinfuser>,
     <astralsorcery:blockattunementaltar>,
     <astralsorcery:blockaltar:3>,
@@ -248,7 +254,7 @@ GameStagesUtil.restageItems("master_wizard", [
     <astralsorcery:itemshiftingstar>,
     <astralsorcery:itemcraftingcomponent:4>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("energy_matter_core", [
+ItemStages.restageItems("energy_matter_core", [
     <projectex:stone_table>,
     <projectex:arcane_tablet>,
     <projecte:transmutation_table>,
@@ -258,20 +264,20 @@ GameStagesUtil.restageItems("energy_matter_core", [
     <projecte:condenser_mk1>,
     <projecte:condenser_mk2>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("epic_engineer", [
+ItemStages.restageItems("epic_engineer", [
     <mekanismgenerators:generator:10>,
     <mekanismgenerators:generator:11>,
     <mekanismgenerators:generator:12>,
     <mekanismgenerators:generator:7>,
     <mekanismgenerators:turbineblade>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("skilled_engineer", [
+ItemStages.restageItems("skilled_engineer", [
     <nuclearcraft:alloy:9>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("noob_engineer", [
+ItemStages.restageItems("noob_engineer", [
     <ore:itemSilicon>,
     <ore:dustQuartz>
 ] as IIngredient[]);
-GameStagesUtil.restageItems("ender_charm", [
+ItemStages.restageItems("ender_charm", [
     <cyclicmagic:ender_lightning>
 ] as IIngredient[]);

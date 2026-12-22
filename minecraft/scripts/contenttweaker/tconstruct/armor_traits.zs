@@ -4382,6 +4382,21 @@ coraliumplagueTrait.onHurt = function(trait, armor, player, source, damage, newD
 };
 coraliumplagueTrait.register();
 
+val abyssplagueTrait = ArmorTraitBuilder.create("abyssplague");
+abyssplagueTrait.color = Color.fromHex("ffffff").getIntColor();
+abyssplagueTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.abyssplagueTrait.name");
+abyssplagueTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.abyssplagueTrait.desc");
+abyssplagueTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (!isNull(player)) {
+        if (!isNull(source.getTrueSource()) && source.getTrueSource() instanceof IEntityLivingBase) {
+            var attacker as IEntityLivingBase = source.getTrueSource();
+            attacker.addPotionEffect(<potion:gct_additions:abyssplague>.makePotionEffect(100, 0, true, true));
+        }
+    }
+    return newDamage;
+};
+abyssplagueTrait.register();
+
 val warpTrait = ArmorTraitBuilder.create("warp");
 warpTrait.color = Color.fromHex("ffffff").getIntColor();
 warpTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.warpTrait.name");
@@ -5519,3 +5534,9 @@ plague_bearerTrait.color = Color.fromHex("ffffff").getIntColor();
 plague_bearerTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.name");
 plague_bearerTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.desc");
 plague_bearerTrait.register();
+
+val supercoldTrait = ArmorTraitBuilder.create("supercold");
+supercoldTrait.color = Color.fromHex("86dbff").getIntColor();
+supercoldTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.name");
+supercoldTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.desc");
+supercoldTrait.register();

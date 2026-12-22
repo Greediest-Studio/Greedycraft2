@@ -1,0 +1,86 @@
+{
+  "name": "draugr",
+  "tool": {
+    "head": {
+      "attackDamage": 242,
+      "speed": 25,
+      "durability": 7000,
+      "harvestLevel": 14
+    },
+    "handle": {
+      "modifier": 1.8,
+      "durability": 1600
+    },
+    "extra": {
+      "durability": 1800
+    },
+    "bow": {
+      "speed": 0.30,
+      "range": 3.8,
+      "bonusDamage": 180
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 650,
+      "defense": 225
+    },
+    "plates": {
+      "modifier": 4.8,
+      "durability": 480,
+      "toughness": 20
+    },
+    "trim": {
+      "extraDurability": 450
+    }
+  },
+  "color": "#295759",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 1000,
+  "looks": {
+    "shininess": 0.1,
+    "brightness": 0.05,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 0
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Draugr",
+    "zh_cn": "霜生"
+  },
+  "smeltingItems": {
+    "ingot": ["da:draugr_ingot"],
+    "block": ["da:frostborn_block"],
+    "nugget": ["da:draugr_shard"],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["frost_freeze", "tconevo.mana_infused", "freezed"],
+    "HANDLE": ["frost_freeze", "tconevo.mana_infused", "freezed"],
+    "EXTRA": ["frost_freeze", "tconevo.mana_infused", "freezed"],
+    "BOW": ["frost_freeze", "tconevo.mana_infused", "freezed"],
+    "CORE": ["supercold_armor", "tconevo.mana_infused_armor", "cryonic_armor"],
+    "PLATES": ["supercold_armor", "tconevo.mana_infused_armor", "cryonic_armor"],
+    "TRIM": ["supercold_armor", "tconevo.mana_infused_armor", "cryonic_armor"]
+  }
+}

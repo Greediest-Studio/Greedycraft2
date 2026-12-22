@@ -333,11 +333,6 @@ RecipeUtil.addShaped("machine_assembler2", <additions:basic_assembler>, [
     [null, <ore:ingotAluminum>, null],
     [null, <ore:stickWood>, null]
 ]);
-RecipeUtil.addShaped("machine_disassembler", <modularmachineryaddons:advancedmachinedisassembler>, [
-    [<ore:ingotManyullyn>, <ore:ingotManyullyn>, <ore:ingotManyullyn>],
-    [null, <ore:stickWood>, null],
-    [null, <ore:stickWood>, null]
-]);
 RecipeUtil.addShaped("efficiency_rune", <bloodmagic:blood_rune:2>, [
     [<bloodmagic:blood_rune>, <ore:ingotBoundMetal>, <bloodmagic:blood_rune>],
     [<ore:fragmentTime>, <bloodmagic:slate:4>, <ore:fragmentTime>], 

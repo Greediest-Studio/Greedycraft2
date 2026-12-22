@@ -9,8 +9,6 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
 import mods.ItemStages;
 import mods.jei.JEI;
 

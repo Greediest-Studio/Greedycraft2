@@ -39,6 +39,22 @@
 						Damage: 0s,
 						id: "forestry:book_forester"
 					},
+					thaumcraft: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "thaumcraft"
+						},
+						Damage: 0s,
+						id: "thaumcraft:thaumonomicon"
+					},
+					rftools1: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "rftools1"
+						},
+						Damage: 0s,
+						id: "rftools:rftools_shape_manual"
+					},
 					tconstruct: {
 						Count: 1b,
 						tag: {
@@ -46,6 +62,43 @@
 						},
 						Damage: 0s,
 						id: "tconstruct:book"
+					},
+					rftoolscontrol: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "rftoolscontrol"
+						},
+						Damage: 0s,
+						id: "rftoolscontrol:rftoolscontrol_manual"
+					},
+					patchouli: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "patchouli",
+							"patchouli:book": "patchouli:the_elysia_project"
+						},
+						Damage: 0s,
+						id: "patchouli:guide_book"
+					},
+					botania: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "botania",
+							knowledge.relic: 1b,
+							knowledge.dream: 1b,
+							knowledge.minecraft: 1b,
+							knowledge.alfheim: 1b
+						},
+						Damage: 0s,
+						id: "botania:lexicon"
+					},
+					hammercore: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "hammercore"
+						},
+						Damage: 0s,
+						id: "hammercore:manual"
 					},
 					cookingforblockheads: {
 						Count: 1b,
@@ -55,6 +108,14 @@
 						Damage: 0s,
 						id: "cookingforblockheads:recipe_book"
 					},
+					solcarrot: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "solcarrot"
+						},
+						Damage: 0s,
+						id: "solcarrot:food_book"
+					},
 					cyclicmagic: {
 						Count: 1b,
 						tag: {
@@ -62,6 +123,38 @@
 						},
 						Damage: 0s,
 						id: "guideapi:cyclicmagic-guide"
+					},
+					blue_skies: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "blue_skies"
+						},
+						Damage: 0s,
+						id: "blue_skies:blue_lore"
+					},
+					mekanism: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "mekanism"
+						},
+						Damage: 0s,
+						id: "mekanism:dictionary"
+					},
+					cyclicmagic1: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "cyclicmagic1"
+						},
+						Damage: 0s,
+						id: "cyclicmagic:tool_trade"
+					},
+					compactmachines3: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "compactmachines3"
+						},
+						Damage: 0s,
+						id: "compactmachines3:psd"
 					},
 					patchouli1: {
 						Count: 1b,
@@ -80,6 +173,14 @@
 						Damage: 0s,
 						id: "conarm:book"
 					},
+					openblocks: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "openblocks"
+						},
+						Damage: 0s,
+						id: "openblocks:info_book"
+					},
 					thebetweenlands: {
 						Count: 1b,
 						tag: {
@@ -87,6 +188,55 @@
 						},
 						Damage: 0s,
 						id: "thebetweenlands:manual_hl"
+					},
+					theaurorian: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "theaurorian",
+							"patchouli:book": "theaurorian:the_aurorian_guide"
+						},
+						Damage: 0s,
+						id: "patchouli:guide_book"
+					},
+					rftools2: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "rftools2"
+						},
+						Damage: 0s,
+						id: "rftools:developers_delight"
+					},
+					extrautils2: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "extrautils2"
+						},
+						Damage: 0s,
+						id: "extrautils2:book"
+					},
+					draconicevolution: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "draconicevolution"
+						},
+						Damage: 0s,
+						id: "draconicevolution:info_tablet"
+					},
+					theoneprobe: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "theoneprobe"
+						},
+						Damage: 0s,
+						id: "theoneprobe:probenote"
+					},
+					endexpansion: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "endexpansion"
+						},
+						Damage: 0s,
+						id: "endexpansion:end_info_book"
 					},
 					actuallyadditions: {
 						Count: 1b,
@@ -96,6 +246,56 @@
 						Damage: 0s,
 						id: "actuallyadditions:item_booklet"
 					},
+					bloodarsenal: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "bloodarsenal"
+						},
+						Damage: 0s,
+						id: "guideapi:bloodarsenal-guide"
+					},
+					twilightforest: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "twilightforest",
+							"patchouli:book": "twilightforest:guide"
+						},
+						Damage: 0s,
+						id: "patchouli:guide_book"
+					},
+					xnet: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "xnet"
+						},
+						Damage: 0s,
+						id: "xnet:xnet_manual"
+					},
+					cfm: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "cfm"
+						},
+						Damage: 0s,
+						id: "cfm:item_recipe_book"
+					},
+					cookingforblockheads2: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "cookingforblockheads2"
+						},
+						Damage: 2s,
+						id: "cookingforblockheads:recipe_book"
+					},
+					naturesaura: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "naturesaura",
+							"patchouli:book": "naturesaura:book"
+						},
+						Damage: 0s,
+						id: "patchouli:guide_book"
+					},
 					astralsorcery: {
 						Count: 1b,
 						tag: {
@@ -103,6 +303,15 @@
 						},
 						Damage: 0s,
 						id: "astralsorcery:itemjournal"
+					},
+					sakura: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "sakura",
+							"patchouli:book": "sakura:sakura_guide"
+						},
+						Damage: 0s,
+						id: "patchouli:guide_book"
 					},
 					abyssalcraft: {
 						Count: 1b,
@@ -193,6 +402,14 @@
 						Damage: 0s,
 						id: "patchouli:guide_book"
 					},
+					cookingforblockheads1: {
+						Count: 1b,
+						tag: {
+							"akashictome:definedMod": "cookingforblockheads1"
+						},
+						Damage: 1s,
+						id: "cookingforblockheads:recipe_book"
+					},
 					extendedcrafting: {
 						Count: 1b,
 						tag: {
@@ -209,223 +426,6 @@
 						Damage: 0s,
 						id: "forestry:catalogue"
 					},
-					thaumcraft: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "thaumcraft"
-						},
-						Damage: 0s,
-						id: "thaumcraft:thaumonomicon"
-					},
-					rftools1: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "rftools1"
-						},
-						Damage: 0s,
-						id: "rftools:rftools_shape_manual"
-					},
-					rftoolscontrol: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "rftoolscontrol"
-						},
-						Damage: 0s,
-						id: "rftoolscontrol:rftoolscontrol_manual"
-					},
-					hammercore: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "hammercore"
-						},
-						Damage: 0s,
-						id: "hammercore:manual"
-					},
-					botania: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "botania",
-							knowledge.relic: 1b,
-							knowledge.dream: 1b,
-							knowledge.minecraft: 1b,
-							knowledge.alfheim: 1b
-						},
-						Damage: 0s,
-						id: "botania:lexicon"
-					},
-					patchouli: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "patchouli",
-							"patchouli:book": "patchouli:the_elysia_project"
-						},
-						Damage: 0s,
-						id: "patchouli:guide_book"
-					},
-					blue_skies: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "blue_skies"
-						},
-						Damage: 0s,
-						id: "blue_skies:blue_lore"
-					},
-					solcarrot: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "solcarrot"
-						},
-						Damage: 0s,
-						id: "solcarrot:food_book"
-					},
-					mekanism: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "mekanism"
-						},
-						Damage: 0s,
-						id: "mekanism:dictionary"
-					},
-					cyclicmagic1: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "cyclicmagic1"
-						},
-						Damage: 0s,
-						id: "cyclicmagic:tool_trade"
-					},
-					compactmachines3: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "compactmachines3"
-						},
-						Damage: 0s,
-						id: "compactmachines3:psd"
-					},
-					openblocks: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "openblocks"
-						},
-						Damage: 0s,
-						id: "openblocks:info_book"
-					},
-					theaurorian: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "theaurorian",
-							"patchouli:book": "theaurorian:the_aurorian_guide"
-						},
-						Damage: 0s,
-						id: "patchouli:guide_book"
-					},
-					endexpansion: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "endexpansion"
-						},
-						Damage: 0s,
-						id: "endexpansion:end_info_book"
-					},
-					theoneprobe: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "theoneprobe"
-						},
-						Damage: 0s,
-						id: "theoneprobe:probenote"
-					},
-					naturesaura: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "naturesaura",
-							"patchouli:book": "naturesaura:book"
-						},
-						Damage: 0s,
-						id: "patchouli:guide_book"
-					},
-					cookingforblockheads2: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "cookingforblockheads2"
-						},
-						Damage: 2s,
-						id: "cookingforblockheads:recipe_book"
-					},
-					cfm: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "cfm"
-						},
-						Damage: 0s,
-						id: "cfm:item_recipe_book"
-					},
-					sakura: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "sakura",
-							"patchouli:book": "sakura:sakura_guide"
-						},
-						Damage: 0s,
-						id: "patchouli:guide_book"
-					},
-					xnet: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "xnet"
-						},
-						Damage: 0s,
-						id: "xnet:xnet_manual"
-					},
-					twilightforest: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "twilightforest",
-							"patchouli:book": "twilightforest:guide"
-						},
-						Damage: 0s,
-						id: "patchouli:guide_book"
-					},
-					bloodarsenal: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "bloodarsenal"
-						},
-						Damage: 0s,
-						id: "guideapi:bloodarsenal-guide"
-					},
-					draconicevolution: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "draconicevolution"
-						},
-						Damage: 0s,
-						id: "draconicevolution:info_tablet"
-					},
-					extrautils2: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "extrautils2"
-						},
-						Damage: 0s,
-						id: "extrautils2:book"
-					},
-					rftools2: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "rftools2"
-						},
-						Damage: 0s,
-						id: "rftools:developers_delight"
-					},
-					cookingforblockheads1: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "cookingforblockheads1"
-						},
-						Damage: 1s,
-						id: "cookingforblockheads:recipe_book"
-					},
 					bloodmagic1: {
 						Count: 1b,
 						tag: {
@@ -433,14 +433,6 @@
 						},
 						Damage: 0s,
 						id: "guideapi:bloodmagic-guide"
-					},
-					rustic: {
-						Count: 1b,
-						tag: {
-							"akashictome:definedMod": "rustic"
-						},
-						Damage: 0s,
-						id: "rustic:book"
 					}
 				}
 			}

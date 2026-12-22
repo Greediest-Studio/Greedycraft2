@@ -28,7 +28,7 @@ import mods.jei.JEI;
 
 import scripts.util.machines as MMUtil;
 
-MachineModifier.setMaxThreads("solar_power_generator", 36);
+MachineModifier.setMaxThreads("solar_power_generator", 1);
 MachineModifier.setInternalParallelism("solar_power_generator", 36);
 MachineModifier.setMaxParallelism("solar_power_generator", 36);
 
@@ -64,7 +64,7 @@ MMEvents.onMachinePreTick("solar_power_generator", function(event as MachineTick
         } else if (ctrl.getBlocksInPattern(IBlockStateMatcher.create(<blockstate:jaopca:block.cadmium_chalcogenide>)) == 36) {
             solarLevel = 4;
         }
-        var efficiency as float = (panelLight as float / 36.0f) * worldBrightness * solarLevel * solarLevel;
+        var efficiency as float = (panelLight as float / 36.0f) * worldBrightness * solarLevel;
         ctrl.customData = ctrl.customData.update({
             solarPanelLight: panelLight as int,
             solarWorldBrightness: worldBrightness as float,
@@ -90,30 +90,30 @@ $expand IMachineController$checkPanelLight() as int {
 }
 
 val solarPanelList as long[IItemStack] = {
-    <solarflux:solar_panel_1> : 1,
-    <solarflux:solar_panel_2> : 4,
-    <solarflux:solar_panel_3> : 8,
-    <solarflux:solar_panel_4> : 16,
-    <solarflux:solar_panel_5> : 64,
-    <solarflux:solar_panel_6> : 128,
-    <solarflux:solar_panel_7> : 512,
-    <solarflux:solar_panel_8> : 2048,
-    <solarflux:custom_solar_panel_solar_panel_9> : 8192,
-    <solarflux:custom_solar_panel_solar_panel_10> : 32768,
-    <solarflux:custom_solar_panel_solar_panel_11> : 131072,
-    <solarflux:custom_solar_panel_solar_panel_12> : 524288,
+    <solarflux:solar_panel_1> : 8,
+    <solarflux:solar_panel_2> : 24,
+    <solarflux:solar_panel_3> : 64,
+    <solarflux:solar_panel_4> : 128,
+    <solarflux:solar_panel_5> : 256,
+    <solarflux:solar_panel_6> : 512,
+    <solarflux:solar_panel_7> : 1024,
+    <solarflux:solar_panel_8> : 3072,
+    <solarflux:custom_solar_panel_solar_panel_9> : 12288,
+    <solarflux:custom_solar_panel_solar_panel_10> : 49152,
+    <solarflux:custom_solar_panel_solar_panel_11> : 163840,
+    <solarflux:custom_solar_panel_solar_panel_12> : 655360,
     <solarflux:custom_solar_panel_solar_panel_13> : 2097152,
     <solarflux:custom_solar_panel_solar_panel_14> : 8388608,
-    <solarflux:solar_panel_wyvern> : 16384,
-    <solarflux:solar_panel_draconic> : 32768,
-    <solarflux:solar_panel_chaotic> : 131072,
-    <solarflux:custom_solar_panel_solar_panel_order> : 1048576,
+    <solarflux:solar_panel_wyvern> : 8192,
+    <solarflux:solar_panel_draconic> : 24576,
+    <solarflux:solar_panel_chaotic> : 81920,
+    <solarflux:custom_solar_panel_solar_panel_order> : 327680,
     <solarflux:solar_panel_neutronium> : 268435456000,
     <solarflux:solar_panel_infinity> : 8796093022208,
-    <solarflux:solar_panel_alchemical> : 16,
-    <solarflux:solar_panel_alchemical_brass> : 32,
-    <solarflux:solar_panel_thaumium> : 64,
-    <solarflux:solar_panel_void_metal> : 256
+    <solarflux:solar_panel_alchemical> : 32,
+    <solarflux:solar_panel_alchemical_brass> : 64,
+    <solarflux:solar_panel_thaumium> : 192,
+    <solarflux:solar_panel_void_metal> : 512
 };
 
 function addSolarPanelRecipe(panel as IItemStack, baseRF as long) {
@@ -122,18 +122,17 @@ function addSolarPanelRecipe(panel as IItemStack, baseRF as long) {
         .addEnergyPerTickOutput(baseRF)
         .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
             var parallel as int = event.activeRecipe.parallelism;
-            var parallelBonus as float = 0.8f + (parallel as float * 0.08f);
-            if (parallelBonus > 3.68f) {
-                parallelBonus = 3.68f;
+            var parallelBonus as float = 0.96f + (parallel as float * 0.04f);
+            if (parallelBonus > 2.40f) {
+                parallelBonus = 2.40f;
             }
             var efficiency as float = isNull(event.controller.customData.solarEfficiency) ? 0.0f : event.controller.customData.solarEfficiency as float;
-            var upgBonus as float = event.controller.hasMachineUpgrade("generation_upg") ? 1.6f : 1.0f;
-            event.factoryRecipeThread.addModifier("solar_generation_bonus", RecipeModifierBuilder.create("modularmachinery:energy", "output", parallelBonus * efficiency * upgBonus, 1, false).build());
+            event.factoryRecipeThread.addModifier("solar_generation_bonus", RecipeModifierBuilder.create("modularmachinery:energy", "output", parallelBonus * efficiency, 1, false).build());
         })
         .setMaxThreads(1)
-        .addRecipeTooltip("§b实际发电量拥有§c并行奖赏§b机制，其单位输出电量将乘以(0.8+0.08×并行数)")
-        .addRecipeTooltip("§b发电量还将乘以当前半导体等级的平方作为§c等级奖赏")
-        .addRecipeTooltip("§b该机器的最大并行数和最大线程数均为§e36")
+        .addRecipeTooltip("§b实际发电量拥有§c并行奖赏§b机制，其单位输出电量将乘以(0.96+0.04×并行数)")
+        .addRecipeTooltip("§b发电量还将乘以当前半导体等级（1/2/3/4）作为§c等级奖赏")
+        .addRecipeTooltip("§b该机器的最大并行数为§e36§b，最大线程数为§e1")
         .build();
 }
 

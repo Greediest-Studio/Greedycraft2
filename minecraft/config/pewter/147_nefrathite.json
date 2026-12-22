@@ -1,0 +1,86 @@
+{
+  "name": "nefrathite",
+  "tool": {
+    "head": {
+      "attackDamage": 220,
+      "speed": 23.5,
+      "durability": 3600,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 1.7,
+      "durability": 1050
+    },
+    "extra": {
+      "durability": 1000
+    },
+    "bow": {
+      "speed": 0.33,
+      "range": 3.4,
+      "bonusDamage": 156
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 350,
+      "defense": 195
+    },
+    "plates": {
+      "modifier": 4.4,
+      "durability": 255,
+      "toughness": 25.5
+    },
+    "trim": {
+      "extraDurability": 230
+    }
+  },
+  "color": "#1A50C9",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 3542,
+  "looks": {
+    "shininess": 0.1,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Nefrathite",
+    "zh_cn": "亵渎"
+  },
+  "smeltingItems": {
+    "ingot": ["additions:nefrathite_ingot"],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["abysscalling2", "vicious_blade", "plague_retreat"],
+    "HANDLE": ["abysscalling2", "plague_retreat", "depth_abyss"],
+    "EXTRA": ["abysscalling2", "plague_retreat", "depth_abyss"],
+    "BOW": ["abysscalling2", "vicious_blade", "plague_retreat"],
+    "CORE": ["pe_infusion_armor", "abyssfall_armor", "plague_bearer_armor"],
+    "PLATES": ["pe_infusion_armor", "abyssfall_armor", "abyssplague_armor"],
+    "TRIM": ["pe_infusion_armor", "abyssfall_armor", "abyssplague_armor"]
+  }
+}

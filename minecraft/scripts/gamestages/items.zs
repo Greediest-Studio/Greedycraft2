@@ -5,13 +5,11 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
 import mods.ItemStages;
 
 import scripts.util.gamestages as GameStagesUtil;
 
-GameStagesUtil.stageQuardstate.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageQuardstate, [
     <ore:ingotInfernium>,
     <ore:nuggetInfernium>,
     <ore:blockInfernium>,
@@ -40,13 +38,13 @@ GameStagesUtil.stageQuardstate.addIngredients([
     <gct_additions:freezite_nugget>,
     <additions:dullium_ingot>,
     <gct_additions:relifed_core>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageVetheaBreaker.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageVetheaBreaker, [
     <additions:proliferation_star>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChaoticDominator.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChaoticDominator, [
     <additions:death_coin>,
     <scalinghealth:difficultychanger:*>,
     <additions:difficulty_changer>,
@@ -98,9 +96,9 @@ GameStagesUtil.stageChaoticDominator.addIngredients([
     <betterendforge:thallasium_ore>,
     <ore:dustThallasium>,
     <gctcore:diamond_dungeon_key>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageGettingStarted.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageGettingStarted, [
     <ore:workbench>,
     <ore:plankWood>,
     <ore:chest>,
@@ -137,9 +135,9 @@ GameStagesUtil.stageGettingStarted.addIngredients([
     <divinerpg:jungle_stone>,
     <divinerpg:terran_stone>,
     <divinerpg:jungle_shards>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageGettingStarted.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageGettingStarted, [
     <ore:ingotIron>,
     <ore:ingotGold>,
     <ore:nuggetIron>,
@@ -148,9 +146,9 @@ GameStagesUtil.stageGettingStarted.addIngredients([
     <ore:dustGold>,
     <ore:blockIron>,
     <ore:blockGold>,
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageFusionMatrix.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageFusionMatrix, [
     <zensummoning:altar>,
     <mysticalagriculture:fusion_matrix_essence>,
     <mysticalagriculture:witherium_essence>,
@@ -247,10 +245,10 @@ GameStagesUtil.stageFusionMatrix.addIngredients([
     <ore:blockChromaAlloy>,
     <ore:dustChromaAlloy>,
     <ore:plateChromaAlloy>
-], true);
+] as IIngredient[]);
 
 
-GameStagesUtil.stageWyvern.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageWyvern, [
     <ore:ingotWyvernMetal>,
     <ore:blockWyvernMetal>,
     <ore:nuggetWyvernMetal>,
@@ -329,9 +327,9 @@ GameStagesUtil.stageWyvern.addIngredients([
     <gctcore:advanced_extended_pattern_terminal>,
     <gctcore:elite_extended_pattern_terminal>,
     <gctcore:ultimate_extended_pattern_terminal>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageAwakened.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageAwakened, [
     <iceandfire:ambrosia>,
     <gct_additions:relifed_metal_ingot>,
     <gct_additions:relifed_metal_block>,
@@ -398,9 +396,9 @@ GameStagesUtil.stageAwakened.addIngredients([
     <moretcon:blockreforgestation>,
     <gct_additions:everite_machine_frame>,
     <gct_additions:atlantis>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageNether.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageNether, [
     <ore:oreLimonite>,
     <ore:ingotLimonite>,
     <ore:nuggetLimonite>,
@@ -565,17 +563,17 @@ GameStagesUtil.stageNether.addIngredients([
     <additions:gem_of_sing>,
     <additions:balancite_ingot>,
     <additions:balancite_block>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageNether.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageNether, [
     <ore:nitor>,
     <ore:ingotHolysteel>,
     <journey:firestoneclump>,
     <journey:firestoneore>,
     <additions:mana_firestone>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageCosmic.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageCosmic, [
     <gct_additions:ruled_draconium_ingot>,
     <gct_additions:ruled_draconium_block>,
     <gct_additions:ruled_draconium_dust>,
@@ -747,9 +745,9 @@ GameStagesUtil.stageCosmic.addIngredients([
     <ore:blockArkFaded>,
     <ore:dustArkFaded>,
     <mmce_complement:blockcasing>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageBalancedMatrix.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageBalancedMatrix, [
     <additions:betweenland_rune>,
     <ore:ingotEugardite>,
     <ore:blockEugardite>,
@@ -800,9 +798,9 @@ GameStagesUtil.stageBalancedMatrix.addIngredients([
     <additions:reagent_godness>,
     <additions:unshapable_matter>,
     <ometweaks:creative_capacitor>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageBetweenlandTraveller.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageBetweenlandTraveller, [
     <ore:ingotBetwnite>,
     <ore:blockBetwnite>,
     <ore:nuggetBetwnite>,
@@ -847,9 +845,9 @@ GameStagesUtil.stageBetweenlandTraveller.addIngredients([
     <additions:trichromadentium_frame>,
     <additions:between_essence>,
     <additions:dirtshape>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageWarped.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageWarped, [
     <gct_additions:door_key_of_orderland>,
     <gct_additions:order_crystal_ore>,
     <gct_additions:ordered_fusion_core>,
@@ -872,9 +870,9 @@ GameStagesUtil.stageWarped.addIngredients([
     <gct_additions:yogsothothium_ingot>,
     <gct_additions:shubniggurathium_ingot>,
     <gct_additions:azathothium_ingot>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageOrder.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageOrder, [
     <gct_additions:ordered_metal_ingot>,
     <gct_additions:ordered_metal_nugget>,
     <gct_additions:ordered_metal_block>,
@@ -887,9 +885,9 @@ GameStagesUtil.stageOrder.addIngredients([
     <contenttweaker:ordered_energy_core>,
     <gctcore:ordered_flux_capacitor>,
     <gctcore:ordered_flux_capacitor>.withTag({EnergyL: 4096000000 as long})
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageChaotic.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChaotic, [
     <ore:ingotChaoticMetal>,
     <ore:blockChaoticMetal>,
     <ore:nuggetChaoticMetal>,
@@ -1079,21 +1077,21 @@ GameStagesUtil.stageChaotic.addIngredients([
     <witherstormmod:tainted_cobblestone_slab>,
     <witherstormmod:tainted_cobblestone_wall>,
     <gctcore:void_hook>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageStormBreaker.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageStormBreaker, [
     <gct_additions:stormy_core>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageStormy.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageStormy, [
     <gct_additions:stormy_metal_ingot>,
     <gct_additions:stormy_metal_block>,
     <gct_additions:stormy_metal_nugget>,
     <gct_additions:stormy_metal_dust>,
     <additions:stormy_crystal_gem>    
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageNoviceEngineer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageNoviceEngineer, [
     <actuallyadditions:block_battery_box>,
     <actuallyadditions:block_item_viewer_hopping>,
     <actuallyadditions:block_bio_reactor>,
@@ -1130,9 +1128,9 @@ GameStagesUtil.stageNoviceEngineer.addIngredients([
     <tiths:ore_broken_bedrock>,
     <tiths:broken_bedrock>,
     <ometweaks:clock_capacitor>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageHardmode.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageHardmode, [
     <additions:basic_fusion_core>,
     <ore:itemCompressedOsgloglas>,
     <ore:essenceTier6>,
@@ -1384,9 +1382,9 @@ GameStagesUtil.stageHardmode.addIngredients([
     <gct_additions:orichalcos_machine_frame>,
     <additions:amberwood_composite>,
     <moretcon:compositeenderexamite>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageInfinity.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageInfinity, [
     <thaumcraft:thaumonomicon:1>,
     <additions:pioneer_medal>,
     <additions:greedy_medal>,
@@ -1411,9 +1409,9 @@ GameStagesUtil.stageInfinity.addIngredients([
     <extrautils2:rainbowgenerator>,
     <solarflux:solar_panel_infinity>,
     <actuallyadditions:item_growth_ring>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageGraduated.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageGraduated, [
     <extrautils2:itemcreativedestructionwand>,
     <draconicevolution:draconium_capacitor:2>,
     <appliedenergistics2:creative_storage_cell>,
@@ -1426,17 +1424,17 @@ GameStagesUtil.stageGraduated.addIngredients([
     <randomthings:spectrecoil_genesis>,
     <additions:ocd_certificate>,
     <iceandfire:creative_dragon_meal>
-]);
+] as IIngredient[]);
 
-GameStagesUtil.stageAbyssalConquerer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageAbyssalConquerer, [
     <minecraft:nether_star>.withTag({display:{Name:"North Star"}}),
     <ore:netherStar>,
     <ore:skullWitherSkeleton>,
     <ore:ingotMirion>,
     <ore:blockMirion>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageWitherSlayer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageWitherSlayer, [
     <botanicadds:gaiasteel_ingot>,
     <botanicadds:gaiasteel_block>,
     <gct_additions:gaia_steel_machine_frame>,
@@ -1542,9 +1540,9 @@ GameStagesUtil.stageWitherSlayer.addIngredients([
     <tiths:block_decurrium>,
     <tiths:nugget_decurrium>,
     <ore:dustDecurrium>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageGaiaDeleter.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageGaiaDeleter, [
     <godagglomerationplate:godagglomerationplate>,
     <gct_additions:reserver>,
     <gct_additions:orichalcos_dreamwood>,
@@ -1593,14 +1591,14 @@ GameStagesUtil.stageGaiaDeleter.addIngredients([
     <ore:runeRaphaelB>,
     <ore:runeGabrielB>,
     <ore:runeSandalphonB>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageNoobWizard.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageNoobWizard, [
     <additions:star_metal_ore>,
     <additions:star_metal_block>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageNoviceWizard.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageNoviceWizard, [
     <thaumcraft:infusion_matrix>,
     <thaumcraft:plate:2>,
     <thaumcraft:ingot>,
@@ -1690,18 +1688,18 @@ GameStagesUtil.stageNoviceWizard.addIngredients([
     <gctcore:soul_gem:8>.withTag({souls: 2147483647.0, demonWillType: "steadfast"}),
     <gctcore:soul_gem:8>.withTag({souls: 2147483647.0}),
     <forbiddenmagicre:eldritch_orb>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageSkilledWizard.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageSkilledWizard, [
     <ore:blockCrimsonite>,
     <ore:ingotCrimsonite>,
     <ore:blockSky>,
     <ore:dustSky>,
     <ore:nuggetSky>,
     <additions:fabric_of_nature>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageMasterWizard.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageMasterWizard, [
     <thaumadditions:void_thaumometer>,
     <thaumadditions:crystal_bore>,
     <thaumcraft:matrix_speed>,
@@ -1762,9 +1760,9 @@ GameStagesUtil.stageMasterWizard.addIngredients([
     <ore:nuggetTellurium>,
     <ore:blockTellurium>,
     <ore:dustTellurium>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageEpicWizard.addIngredients([ 
+ItemStages.addItemStages(GameStagesUtil.stageEpicWizard, [ 
     <thaumcraft:primordial_pearl>,
     <additions:purifying_pill>,
     <additions:energy_matter_core>,
@@ -1837,9 +1835,9 @@ GameStagesUtil.stageEpicWizard.addIngredients([
     <ore:nuggetVoid>,
     <ore:dustVoid>,
     <ore:blockVoid>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageEnderCharm.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageEnderCharm, [
     <minecraft:end_rod>,
     <minecraft:end_bricks>,
     <minecraft:end_portal_frame>,
@@ -1860,9 +1858,9 @@ GameStagesUtil.stageEnderCharm.addIngredients([
     <journey:enderilliumdust>,
     <journey:enderilliumore>,
     <journey:enderilliumshard>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageNoobEngineer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageNoobEngineer, [
     <ore:ingotSilicon>,
     <ore:nuggetSilicon>,
     <ore:blockSilicon>,
@@ -1872,9 +1870,9 @@ GameStagesUtil.stageNoobEngineer.addIngredients([
     <ore:nuggetGlowingSignalum>,
     <ore:gemGlowing>,
     <ore:blockGlowing>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageSkilledEngineer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageSkilledEngineer, [
     <ore:ingotIridium>,
     <ore:nuggetIridium>,
     <ore:blockIridium>,
@@ -1925,9 +1923,9 @@ GameStagesUtil.stageSkilledEngineer.addIngredients([
     <ore:blockPolonium>,
     <ore:nuggetPolonium>,
     <ore:dustPolonium>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageMasterEngineer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageMasterEngineer, [
     <actuallyadditions:block_directional_breaker>,
     <extrautils2:quarry>,
     <extrautils2:quarryproxy>,
@@ -1967,9 +1965,9 @@ GameStagesUtil.stageMasterEngineer.addIngredients([
     <ore:dustPhosphorus>,
     <ore:nuggetPhosphorus>,
     <ore:blockPhosphorus>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageEpicEngineer.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageEpicEngineer, [
     <ore:ingotUranium>,
     <ore:nuggetUranium>,
     <ore:dustUranium>,
@@ -2232,77 +2230,77 @@ GameStagesUtil.stageEpicEngineer.addIngredients([
     <ore:blockChromaAlloyActivated>,
     <ore:dustChromaAlloyActivated>,
     <ore:plateChromaAlloyActivated>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger1.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger1, [
     <ore:seedsTier1>,
     <ore:essenceInferium>,
     <ore:ingotInferium>,
     <tinymobfarm:stone_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger2.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger2, [
     <ore:seedsTier2>,
     <ore:essencePrudentium>,
     <ore:ingotPrudentium>,
     <tinymobfarm:iron_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger3.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger3, [
     <ore:seedsTier3>,
     <ore:essenceIntermedium>,
     <ore:ingotIntermedium>,
     <tinymobfarm:gold_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger4.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger4, [
     <ore:seedsTier4>,
     <ore:essenceSuperium>,
     <ore:ingotSuperium>,
     <tinymobfarm:diamond_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger5.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger5, [
     <ore:seedsTier5>,
     <ore:essenceSupremium>,
     <ore:ingotSupremium>,
     <tinymobfarm:emerald_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger6.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger6, [
     <ore:seedsTier6>,
     <ore:essenceInsanium>,
     <ore:ingotInsanium>,
     <tinymobfarm:inferno_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger7.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger7, [
     <ore:seedsTier7>,
     <additions:extremium_essence>,
     <additions:extremium_ingot>,
     <tinymobfarm:ultimate_farm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger8.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger8, [
     <ore:seedsTier8>,
     <additions:godlikeum_essence>,
     <additions:godlikeum_ingot>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageChallenger9.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageChallenger9, [
     <ore:seedsTier9>,
     <additions:nonenium_essence>,
     <additions:nonenium_ingot>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageFearlessMan.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageFearlessMan, [
     <abyssalcraft:dreadkey>,
     <abyssalcraft:gatewaykeydl>,
     <abyssalcraft:dreadshard>,
     <ore:ingotDreadium>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageGatekeeper.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageGatekeeper, [
     <additions:sanite_ore>,
     <ore:ingotSanite>,
     <ore:nuggetSanite>,
@@ -2335,9 +2333,9 @@ GameStagesUtil.stageGatekeeper.addIngredients([
     <gct_additions:shadownuclear>,
     <gct_additions:door_key_empty>,
     <gct_additions:essenceofdarkrealm>
-], true);
+] as IIngredient[]);
 
-GameStagesUtil.stageFinal.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageFinal, [
     <ore:essenceTier8>,
     <gct_additions:shalloite>,
     <ore:oreArimite>,
@@ -2560,9 +2558,9 @@ GameStagesUtil.stageFinal.addIngredients([
     <gct_additions:fruit_of_mind_enchanted>,
     <gct_additions:remnant_cookie>,
     <gct_additions:sanite_siphon>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageDeepDream.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageDeepDream, [
     <contenttweaker:malevolent_fruit>,
     <ore:oreRotiron>,
     <contenttweaker:bauble_source_of_swamp>,
@@ -2646,9 +2644,9 @@ GameStagesUtil.stageDeepDream.addIngredients([
     <ore:dustPhantasm>,
     <ore:blockPhantasm>,
     <ore:nuggetPhantasm>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageWakeUp.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageWakeUp, [
     <ore:ingotTcreoparghiumFake>,
     <ore:nuggetTcreoparghiumFake>,
     <ore:blockTcreoparghiumFake>,
@@ -2756,9 +2754,9 @@ GameStagesUtil.stageWakeUp.addIngredients([
     <ore:dustSeasonite>,
     <ore:plateSeasonite>,
     <gct_additions:spellplague_origins>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageFarRealm.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageFarRealm, [
     <gct_additions:plagued_soul>,
     <gct_additions:warped_eye>,
     <gct_additions:maw_tooth>,
@@ -2772,9 +2770,9 @@ GameStagesUtil.stageFarRealm.addIngredients([
     <gct_additions:far_realm_energy_receiver>,
     <gct_additions:far_realm_relay>,
     <gct_additions:arcane_bomb>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageMindShock.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageMindShock, [
     <gctcore:frostburn_flux_capacitor>,
     <gctcore:frostburn_flux_capacitor>.withTag({EnergyL: 16384000000 as long}),
     <contenttweaker:frostburn_energy_core>,
@@ -2820,13 +2818,13 @@ GameStagesUtil.stageMindShock.addIngredients([
     <ore:blockWavite>,
     <ore:nuggetWavite>,
     <ore:dustWavite>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageWaving.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageWaving, [
     <mmce_complement:blockcasing:2>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.stageLegendWizard.addIngredients([
+ItemStages.addItemStages(GameStagesUtil.stageLegendWizard, [
     <ore:gemSolarys>,
     <ore:oreSolarys>,
     <ore:nuggetSolarys>,
@@ -2840,32 +2838,30 @@ GameStagesUtil.stageLegendWizard.addIngredients([
     <ore:nuggetHafnium>,
     <ore:blockHafnium>,
     <ore:dustHafnium>
-], false);
+] as IIngredient[]);
 
-GameStagesUtil.registerModIds(GameStagesUtil.stageSkilledEngineer, ["mekanism", "mekanismgenerators", "mekceumoremachine", "mekeng"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageHardmode, ["avaritia", "draconicevolution", "extrabotany", "projecte", "projectex", "taiga"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageNether, ["aether_legacy", "cyclicmagic", "aeble", "theaurorian", "lost_aether"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageNoobWizard, ["astralsorcery"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageNoviceWizard, ["bloodmagic", "bloodarsenal", "animus", "evilcraft", "thaumicrestoration"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageSkilledWizard, ["naturesaura", "auraddons"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageMasterWizard, ["thaumicenergistics"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageNoobEngineer, ["thermaldynamics", "thermalexpansion", "appliedenergistics2", "ae2wut", "ae_chisel", "ae2exttable", "extendedae", "threng", "cellterminal", "cells", "ae2_utilix"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageNoviceEngineer, ["enderio"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageMasterEngineer, ["mekanism_extras"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageWyvern, ["extendedcrafting"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageEpicEngineer, ["nuclearcraft", "industrialforegoing", "teslacorelib", "trinity"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageBetweenlandTraveller, ["thebetweenlands"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageWitherSlayer, ["crazyae", "nae2", "ecoaeextension", "eco_expand", "flux_applied", "botania_applie"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageEnderCharm, ["elementalend"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageDeepDream, ["erebus", "atum"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageLegendWizard, ["embers", "soot"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageFinal, ["da"]);
-GameStagesUtil.registerModIds(GameStagesUtil.stageWakeUp, ["gaiapro"]);
+ItemStages.stageModItems(GameStagesUtil.stageSkilledEngineer, ["mekanism", "mekanismgenerators", "mekceumoremachine", "mekeng"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageHardmode, ["avaritia", "draconicevolution", "extrabotany", "projecte", "projectex", "taiga"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageNether, ["aether_legacy", "cyclicmagic", "aeble", "theaurorian", "lost_aether"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageNoobWizard, ["astralsorcery"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageNoviceWizard, ["bloodmagic", "bloodarsenal", "animus", "evilcraft", "thaumicrestoration"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageSkilledWizard, ["naturesaura", "auraddons"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageMasterWizard, ["thaumicenergistics"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageNoobEngineer, ["thermaldynamics", "thermalexpansion", "appliedenergistics2", "ae2wut", "ae_chisel", "ae2exttable", "extendedae", "threng", "cellterminal", "cells", "ae2_utilix"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageNoviceEngineer, ["enderio"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageMasterEngineer, ["mekanism_extras"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageWyvern, ["extendedcrafting"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageEpicEngineer, ["nuclearcraft", "industrialforegoing", "teslacorelib", "trinity"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageBetweenlandTraveller, ["thebetweenlands"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageWitherSlayer, ["crazyae", "nae2", "ecoaeextension", "eco_expand", "flux_applied", "botania_applie"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageEnderCharm, ["elementalend"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageDeepDream, ["erebus", "atum"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageLegendWizard, ["embers", "soot"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageFinal, ["da"] as string[]);
+ItemStages.stageModItems(GameStagesUtil.stageWakeUp, ["gaiapro"] as string[]);
 
-GameStagesUtil.addModIgnore("appliedenergistics2", <appliedenergistics2:facade:*>);
-GameStagesUtil.addModIgnore("enderio", <enderio:item_broken_spawner:*>);
-
-GameStagesUtil.stageGettingStarted.addRecipeName("tinkersurvival:cobblestone");
+ItemStages.excludeModItem(<appliedenergistics2:facade:*>);
+ItemStages.excludeModItem(<enderio:item_broken_spawner:*>);
 
 val nuclearItems as string[] = [
     "thorium",
@@ -2903,7 +2899,7 @@ val nuclearItems as string[] = [
 for item in loadedMods["contenttweaker"].items {
     for keyWord in nuclearItems {
         if (item.definition.id has keyWord) {
-            GameStagesUtil.stageEpicEngineer.addIngredient(item, true);
+            ItemStages.addItemStage(GameStagesUtil.stageEpicEngineer, item);
             break;
         }
     }

@@ -9,18 +9,13 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.zenstages.ZenStager;
-import mods.zenstages.Stage;
+import crafttweaker.liquid.ILiquidStack;
 import mods.ItemStages;
 
 import scripts.util.gamestages as GameStagesUtil;
 
-GameStagesUtil.stageInfinity.addLiquid(<liquid:infinity_metal>);
-GameStagesUtil.stageHardmode.addLiquid(<liquid:osmiridium>);
-GameStagesUtil.stageHardmode.addLiquid(<liquid:osgloglas>);
-GameStagesUtil.stageAwakened.addLiquid(<liquid:terra_alloy>);
-GameStagesUtil.stageAwakened.addLiquid(<liquid:fire_alloy>);
-GameStagesUtil.stageAwakened.addLiquid(<liquid:sky_alloy>);
-GameStagesUtil.stageAwakened.addLiquid(<liquid:ice_alloy>);
-GameStagesUtil.stageFusionMatrix.addLiquid(<liquid:draconium>);
-GameStagesUtil.stageDisabled.addLiquid(<liquid:sakura.hot_spring_water>);
+ItemStages.stageLiquid(GameStagesUtil.stageInfinity, <liquid:infinity_metal>);
+ItemStages.stageLiquids(GameStagesUtil.stageHardmode, [<liquid:osmiridium>, <liquid:osgloglas>] as ILiquidStack[]);
+ItemStages.stageLiquids(GameStagesUtil.stageAwakened, [<liquid:terra_alloy>, <liquid:fire_alloy>, <liquid:sky_alloy>, <liquid:ice_alloy>] as ILiquidStack[]);
+ItemStages.stageLiquid(GameStagesUtil.stageFusionMatrix, <liquid:draconium>);
+ItemStages.stageLiquid(GameStagesUtil.stageDisabled, <liquid:sakura.hot_spring_water>);
