@@ -1,13 +1,13 @@
-filename = 'tinkers_sort-1.0.3.jar'
+filename = 'tinkers_sort-1.0.4.jar'
 name = "Tinker's Sort"
 side = 'client'
 
 [download]
-hash = 'b939a0c51a9328237350f8f855f89a0751cd4900'
+hash = 'e9661a3bbffad43fb4c1d1277988436a2fcbacb2'
 hash-format = 'sha1'
 mode = 'metadata:curseforge'
 
 [update]
 [update.curseforge]
-file-id = 9944612
+file-id = 10522684
 project-id = 1692298
