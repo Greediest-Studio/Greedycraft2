@@ -218,6 +218,7 @@ oreOutput.create("主世界",0,BASIC,<minecraft:redstone>,1,0.045);
 oreOutput.create("主世界",0,BASIC,<minecraft:dye:4>,1,0.035);
 oreOutput.create("主世界",0,BASIC,<minecraft:diamond>,1,0.008);
 oreOutput.create("主世界",0,BASIC,<minecraft:emerald>,1,0.003);
+oreOutput.create("主世界",0,BASIC,<appliedenergistics2:sky_stone_block>,1,0.15);
 //主世界 不锈钢级
 oreOutput.create("主世界",0,STAINLESS,<astralsorcery:blockmarble>,1,0.03);
 oreOutput.create("主世界",0,STAINLESS,<netherex:basalt>,1,0.03);
