@@ -5540,3 +5540,15 @@ supercoldTrait.color = Color.fromHex("86dbff").getIntColor();
 supercoldTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.name");
 supercoldTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.desc");
 supercoldTrait.register();
+
+val indifferenceTrait = ArmorTraitBuilder.create("indifference");
+indifferenceTrait.color = Color.fromHex("91a8bb").getIntColor();
+indifferenceTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.indifferenceTrait.name");
+indifferenceTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.indifferenceTrait.desc");
+indifferenceTrait.register();
+
+val insulationTrait = ArmorTraitBuilder.create("insulation");
+insulationTrait.color = Color.fromHex("edbb83").getIntColor();
+insulationTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.insulationTrait.name");
+insulationTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.insulationTrait.desc");
+insulationTrait.register();

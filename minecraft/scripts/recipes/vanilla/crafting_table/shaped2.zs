@@ -813,7 +813,7 @@ RecipeUtil.addShaped("sink_everite", <nuclearcraft:solid_fission_sink_everite>, 
     [<ore:ingotEverite>, <nuclearcraft:part:14>, <ore:ingotEverite>],
     [null, <ore:ingotEverite>, null]
 ]);
-RecipeUtil.addShaped("sink_chalcocite", <nuclearcraft:solid_fission_sink_chalcocite>, [
+RecipeUtil.addShaped("sink_swinium", <nuclearcraft:solid_fission_sink_swinium>, [
     [null, <ore:ingotSwinium>, null],
     [<ore:ingotSwinium>, <nuclearcraft:part:14>, <ore:ingotSwinium>],
     [null, <ore:ingotSwinium>, null]
@@ -868,7 +868,7 @@ RecipeUtil.addShaped("sink_osmium", <nuclearcraft:solid_fission_sink_osmium>, [
     [<ore:ingotOsmium>, <nuclearcraft:part:14>, <ore:ingotOsmium>],
     [null, <ore:ingotOsmium>, null]
 ]);
-RecipeUtil.addShaped("sink_osmium_glowstone_obsidian", <nuclearcraft:solid_fission_sink_osmium_glowstone_obsidian>, [
+RecipeUtil.addShaped("sink_osgloglas", <nuclearcraft:solid_fission_sink_osgloglas>, [
     [null, <ore:ingotOsgloglas>, null],
     [<ore:ingotOsgloglas>, <nuclearcraft:part:14>, <ore:ingotOsgloglas>],
     [null, <ore:ingotOsgloglas>, null]
@@ -893,7 +893,7 @@ RecipeUtil.addShaped("sink_overlaite", <nuclearcraft:solid_fission_sink_overlait
     [<ore:ingotOverlaite>, <nuclearcraft:part:14>, <ore:ingotOverlaite>],
     [null, <ore:ingotOverlaite>, null]
 ]);
-RecipeUtil.addShaped("sink_balance_matrix", <nuclearcraft:solid_fission_sink_balance_matrix>, [
+RecipeUtil.addShaped("sink_balanced_matrix", <nuclearcraft:solid_fission_sink_balanced_matrix>, [
     [null, <ore:ingotBalancedMatrix>, null],
     [<ore:ingotBalancedMatrix>, <nuclearcraft:part:14>, <ore:ingotBalancedMatrix>],
     [null, <ore:ingotBalancedMatrix>, null]

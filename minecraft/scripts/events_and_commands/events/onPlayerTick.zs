@@ -100,6 +100,7 @@ function grantAdvancement(player as IPlayer, advancementId as string) {
     } 
 }
 
+static insulationModifierId as string = "74600a1d-29f4-4cf8-b97f-a6b138b0811c";
 static supercoldModifierId as string = "a5d5a378-6483-4888-941c-3a410ea5ee29";
 static supercoldEffects as IPotion[] = [
     <potion:twilightforest:frosted>, <potion:netherex:frozen>, <potion:netherex:frostbitten>,
@@ -145,11 +146,44 @@ function updateSupercoldArmor(player as IPlayer) as void {
 
 events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
 
-    if (event.phase != "END" || event.side != "SERVER") {
+    if (event.side != "SERVER") {
         return;
     }
 
     var player = event.player;
+
+    if (event.phase == "START") {
+        //Insulation Trait
+        // Update before GCT-Core accumulates erosion at END.
+        val erosionAttribute = player.getAttribute("gctcore.erosion_resistance");
+        if (!isNull(erosionAttribute)) {
+            var isInsulation as bool = false;
+            for armor in player.armorInventory {
+                if (!isNull(armor) && TicTool.hasTrait(armor, "insulation_armor") && !ToolHelper.isBroken(armor.native)) {
+                    isInsulation = true;
+                    break;
+                }
+            }
+
+            val insulationModifier = erosionAttribute.getModifier(insulationModifierId);
+            if (isInsulation) {
+                if (isNull(insulationModifier)) {
+                    val modifier = AttributeModifier.createModifier("insulation", -0.75d, 2, insulationModifierId);
+                    modifier.saved = false;
+                    erosionAttribute.applyModifier(modifier);
+                }
+            } else if (!isNull(insulationModifier)) {
+                erosionAttribute.removeModifier(insulationModifierId);
+            }
+        }
+        return;
+    }
+
+    if (event.phase != "END") {
+        return;
+    }
+
+    //Supercold Trait
     updateSupercoldArmor(player);
 
     // Prevent Night Vision flash

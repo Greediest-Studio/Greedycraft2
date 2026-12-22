@@ -286,7 +286,7 @@ tile.nuclearcraft.fission_heater_port2.arsenic.name=砷裂变冷却剂加热器�
 tile.nuclearcraft.fission_heater_port2.liquid_nitrogen.name=液氮裂变冷却剂加热器端口
 tile.nuclearcraft.fission_heater_port2.liquid_helium.name=液氦裂变冷却剂加热器端口
 tile.nuclearcraft.fission_heater_port2.enderium.name=末影裂变冷却剂加热器端口
-tile.nuclearcraft.fission_heater_port2.cryotheum.name=极寒之极寒之凛冰裂变冷却剂加热器端口
+tile.nuclearcraft.fission_heater_port2.cryotheum.name=极寒之凛冰裂变冷却剂加热器端口
 
 tile.nuclearcraft.fission_source_manager.name=裂变中子源管理器
 tile.nuclearcraft.fission_shield_manager.name=裂变中子防护屏管理器
@@ -346,7 +346,7 @@ tile.nuclearcraft.solid_fission_sink2.arsenic.name=砷裂变散热器
 tile.nuclearcraft.solid_fission_sink2.liquid_nitrogen.name=液氮裂变散热器
 tile.nuclearcraft.solid_fission_sink2.liquid_helium.name=液氦裂变散热器
 tile.nuclearcraft.solid_fission_sink2.enderium.name=末影裂变散热器
-tile.nuclearcraft.solid_fission_sink2.cryotheum.name=极寒之极寒之凛冰裂变散热器
+tile.nuclearcraft.solid_fission_sink2.cryotheum.name=极寒之凛冰裂变散热器
 
 tile.nuclearcraft.solid_fission_sink.cooling_rate=散热速率：
 
@@ -385,7 +385,7 @@ tile.nuclearcraft.salt_fission_heater2.arsenic.name=砷裂变冷却剂加热器
 tile.nuclearcraft.salt_fission_heater2.liquid_nitrogen.name=液氮裂变冷却剂加热器
 tile.nuclearcraft.salt_fission_heater2.liquid_helium.name=液氦裂变冷却剂加热器
 tile.nuclearcraft.salt_fission_heater2.enderium.name=末影裂变冷却剂加热器
-tile.nuclearcraft.salt_fission_heater2.cryotheum.name=极寒之极寒之凛冰裂变冷却剂加热器
+tile.nuclearcraft.salt_fission_heater2.cryotheum.name=极寒之凛冰裂变冷却剂加热器
 
 tile.nuclearcraft.salt_fission_heater.cooling_rate=冷却速率：
 
@@ -7821,7 +7821,7 @@ tile.contenttweaker.yttriumhydride_mod.name=氢化钇减速剂
 tile.contenttweaker.cf_neutron_multiplier.name=锎中子反射器（增殖器）
 tile.contenttweaker.gold_reflector.name=金-碳中子反射器
 
-tile.nuclearcraft.solid_fission_sink_chalcocite.name=辉铜裂变散热器
+tile.nuclearcraft.solid_fission_sink_swinium.name=辉铜裂变散热器
 tile.nuclearcraft.solid_fission_sink_durasteel.name=耐钢裂变散热器
 tile.nuclearcraft.solid_fission_sink_aeonsteel.name=恒钢裂变散热器
 tile.nuclearcraft.solid_fission_sink_chromasteel.name=炫钢裂变散热器
@@ -7832,9 +7832,9 @@ tile.nuclearcraft.solid_fission_sink_reactor_conductor.name=反应堆导体裂�
 tile.nuclearcraft.solid_fission_sink_manyullyn.name=玛玉灵裂变散热器
 tile.nuclearcraft.solid_fission_sink_draconium.name=龙裂变散热器
 tile.nuclearcraft.solid_fission_sink_osmium.name=锇裂变散热器
-tile.nuclearcraft.solid_fission_sink_osmium_glowstone_obsidian.name=锇荧黑曜石裂变散热器
+tile.nuclearcraft.solid_fission_sink_osgloglas.name=锇荧黑曜合金裂变散热器
 tile.nuclearcraft.solid_fission_sink_cobalt.name=钴裂变散热器
 tile.nuclearcraft.solid_fission_sink_ardite.name=阿迪特裂变散热器
 tile.nuclearcraft.solid_fission_sink_flashite.name=闪金裂变散热器
 tile.nuclearcraft.solid_fission_sink_overlaite.name=叠金裂变散热器
-tile.nuclearcraft.solid_fission_sink_balance_matrix.name=平衡矩阵裂变散热器
+tile.nuclearcraft.solid_fission_sink_balanced_matrix.name=平衡矩阵裂变散热器

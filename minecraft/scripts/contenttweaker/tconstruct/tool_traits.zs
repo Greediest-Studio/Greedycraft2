@@ -6311,3 +6311,16 @@ plague_retreatTrait.calcDamage = function(trait, tool, attacker, target, origina
 };
 plague_retreatTrait.register();
 
+val insensibleTrait = ToolTraitBuilder.create("insensible");
+insensibleTrait.color = Color.fromHex("91a8bb").getIntColor();
+insensibleTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.insensibleTrait.name");
+insensibleTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.insensibleTrait.desc");
+insensibleTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (attacker instanceof IPlayer && !isNull(target)
+        && target.motionX == 0.0d && target.motionY == 0.0d && target.motionZ == 0.0d) {
+        return newDamage * 1.9f;
+    }
+    return newDamage;
+};
+insensibleTrait.register();
+
