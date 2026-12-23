@@ -27,7 +27,7 @@
 	#List of materials that should be dusts.
 	dust = ["Redstone"]
 	#List of materials that should be gems.
-	gem = ["Coal", "Diamond", "Emerald", "Lapis", "Prismarine", "Quartz"]
+	gem = ["Coal", "Diamond", "Emerald", "Lapis", "Prismarine", "Quartz", "AncientDebris"]
 #Configurations related to item selection.
 [itemSelection]
 	#List of mods that are preferred when selecting items in recipes.
