@@ -1922,7 +1922,8 @@ ItemStages.addItemStages(GameStagesUtil.stageSkilledEngineer, [
     <ore:ingotPolonium>,
     <ore:blockPolonium>,
     <ore:nuggetPolonium>,
-    <ore:dustPolonium>
+    <ore:dustPolonium>,
+    <gctcore:thermal_evaporation_block>
 ] as IIngredient[]);
 
 ItemStages.addItemStages(GameStagesUtil.stageMasterEngineer, [

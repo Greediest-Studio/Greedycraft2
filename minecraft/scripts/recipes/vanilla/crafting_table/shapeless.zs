@@ -567,3 +567,9 @@ RecipeUtil.addShapeless("bnatuz_dust", <gct_additions:bnatuz_dust> * 2, [
 RecipeUtil.addShapeless("bthdz_dust", <gct_additions:bthdz_dust> * 2, [
     [<gct_additions:bthdz_rod>]
 ]);
+RecipeUtil.addShapeless("evoporation_block_change", <gctcore:thermal_evaporation_block>, [
+    [<mekanism:basicblock2>]
+]);
+RecipeUtil.addShapeless("evoporation_block_change_reverse", <mekanism:basicblock2>, [
+    [<gctcore:thermal_evaporation_block>]
+]);
