@@ -94,5 +94,6 @@ global furnaceRecipes as IItemStack[IIngredient] = {
     <actuallyadditions:item_misc:20> : <minecraft:iron_ingot> * 2,
     <ore:clusterIron> : <minecraft:iron_ingot> * 2,
     <sakura:iron_sand> : <minecraft:iron_ingot>,
-    <ore:dustPolonium> : <additions:polonium_ingot>
+    <ore:dustPolonium> : <additions:polonium_ingot>,
+    <ore:dustAncientDebris> : <additions:netherite_scrap>,
 } as IItemStack[IIngredient];
