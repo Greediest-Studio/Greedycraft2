@@ -161,12 +161,12 @@ Infusion.registerRecipe("mithrillium_ingot", "TAR_MITHRILLIUM", <thaumadditions:
     <aspect:instrumentum> * 100
 ], <additions:aeonsteel_ingot>, [
     <thaumcraft:primordial_pearl>,
-    <thaumicwonders:alchemist_stone>,
+    <thaumicwonders:alchemist_stone:*>.anyDamage(),
     <thaumictinkerer:energetic_nitor>,
     <botania:manaresource:22>,
     <thaumcraft:curio:1>,
     <thaumcraft:primordial_pearl>,
-    <thaumicwonders:alchemist_stone>,
+    <thaumicwonders:alchemist_stone:*>.anyDamage(),
     <thaumictinkerer:energetic_nitor>,
     <botania:manaresource:22>,
     <thaumcraft:curio:1>
