@@ -167,6 +167,48 @@ RecipeBuilder.newBuilder("bauble_horseshoe_balloon" , "empowerer" , "40")
     .addItemOutput(<contenttweaker:bauble_horseshoe_balloon> * 1)
     .build();
 
+RecipeBuilder.newBuilder("primordial_pearl_charge_1", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:1> * 1)
+    .addEnergyPerTickInput(5000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
+RecipeBuilder.newBuilder("primordial_pearl_charge_2", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:2> * 1)
+    .addEnergyPerTickInput(10000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
+RecipeBuilder.newBuilder("primordial_pearl_charge_3", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:3> * 1)
+    .addEnergyPerTickInput(15000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
+RecipeBuilder.newBuilder("primordial_pearl_charge_4", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:4> * 1)
+    .addEnergyPerTickInput(20000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
+RecipeBuilder.newBuilder("primordial_pearl_charge_5", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:5> * 1)
+    .addEnergyPerTickInput(25000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
+RecipeBuilder.newBuilder("primordial_pearl_charge_6", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:6> * 1)
+    .addEnergyPerTickInput(30000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
+RecipeBuilder.newBuilder("primordial_pearl_charge_7", "empowerer", 40)
+    .addItemInput(<thaumcraft:primordial_pearl:7> * 1)
+    .addEnergyPerTickInput(35000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
 MMEvents.onControllerGUIRender("empowerer", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§a///快速充能台控制面板///",
