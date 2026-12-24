@@ -167,6 +167,12 @@ RecipeBuilder.newBuilder("bauble_horseshoe_balloon" , "empowerer" , "40")
     .addItemOutput(<contenttweaker:bauble_horseshoe_balloon> * 1)
     .build();
 
+RecipeBuilder.newBuilder("primordial_pearl" , "empowerer" , "40")
+    .addItemInput(<thaumcraft:primordial_pearl:*>)
+    .addEnergyPerTickInput(100000)
+    .addItemOutput(<thaumcraft:primordial_pearl> * 1)
+    .build();
+
 MMEvents.onControllerGUIRender("empowerer", function(event as ControllerGUIRenderEvent) {
     var info as string[] = [
         "§a///快速充能台控制面板///",

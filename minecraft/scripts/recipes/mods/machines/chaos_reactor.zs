@@ -20,7 +20,6 @@ import mods.modularmachinery.FactoryRecipeTickEvent;
 import mods.modularmachinery.FactoryRecipeFinishEvent;
 import mods.modularmachinery.RecipeModifierBuilder;
 import mods.modularmachinery.SmartInterfaceUpdateEvent;
-import mods.modularmachinery.Sync;
 
 import mods.modularmachinery.MMEvents;
 import mods.modularmachinery.ControllerGUIRenderEvent;
@@ -31,9 +30,12 @@ import mods.modularmachinery.SmartInterfaceData;
 import mods.modularmachinery.MachineModifier;
 import mods.modularmachinery.SmartInterfaceType;
 import mods.modularmachinery.FactoryRecipeThread;
+import mods.modularmachinery.ControllerMode;
 
 import mods.modularmachinery.GeoMachineModel;
 import mods.modularmachinery.ControllerModelAnimationEvent;
+
+import mods.mmce_complement.RedstoneInterface;
 
 mods.modularmachinery.GeoMachineModel.registerGeoMachineModel(
     "chaos_reactor",
@@ -53,6 +55,21 @@ MMEvents.onControllerModelAnimation("chaos_reactor", function(event as Controlle
     }
 });
 
+MachineModifier.addControllerMode("chaos_reactor",
+    ControllerMode.create("模式", 0)
+        .addMode(0, "稳定模式")
+        .addMode(1, "失稳模式")
+        .setControllerButtonVisible(true)
+        .setControllerButtonTooltip(
+            "§e按下按钮切换运行模式",
+            "§a当前模式：§f%s"
+        )
+);
+
+function cut(value as float) as float {
+    return (value * 10.0f) as int as float / 10.0f;
+}
+
 //数据接口
 MachineModifier.addSmartInterfaceType("chaos_reactor", 
     SmartInterfaceType.create("速度调节", 1.0f)
@@ -62,189 +79,185 @@ MachineModifier.addSmartInterfaceType("chaos_reactor",
         .setFooterInfo("§e/////////////////")
 );
 
-//线程
-val ReactThead = FactoryRecipeThread.createCoreThread("混沌能量汲取系统");
-val FuelThead = FactoryRecipeThread.createCoreThread("混沌注入系统");
-val Coolingdown = FactoryRecipeThread.createCoreThread("混沌调律系统");
-val CraftingThead = FactoryRecipeThread.createCoreThread("混沌秩序化系统");
-val SpeedThead = FactoryRecipeThread.createCoreThread("混沌同步系统");
+MachineModifier.addCoreThread("chaos_reactor", FactoryRecipeThread.createCoreThread("混沌汲能模块"));
+MachineModifier.addCoreThread("chaos_reactor", FactoryRecipeThread.createCoreThread("混沌稳定模块"));
+MachineModifier.addCoreThread("chaos_reactor", FactoryRecipeThread.createCoreThread("混沌注入模块"));
 
-MachineModifier.setMaxThreads("chaos_reactor", 0 as int);
-MachineModifier.addCoreThread("chaos_reactor", ReactThead);
-MachineModifier.addCoreThread("chaos_reactor", FuelThead);
-MachineModifier.addCoreThread("chaos_reactor", Coolingdown);
-MachineModifier.addCoreThread("chaos_reactor", SpeedThead);
-MachineModifier.setMaxParallelism("chaos_reactor",1);
+MachineModifier.setMaxThreads("chaos_reactor", 0);
+MachineModifier.setInternalParallelism("chaos_reactor", 2147483647);
+MachineModifier.setMaxParallelism("chaos_reactor", 2147483647);
 
-//燃料表
-val Fuelmap as float[IOreDictEntry]   = {
-    <ore:coreOrdered> : 75000000.0,
-    <ore:coreEpic> : 3500000.0,
-    <ore:coreSuperior> : 1500000.0
-};
+RedstoneInterface.newRedstone("modularmachinery:chaos_reactor", "已存储燃料所占比例").build();
+RedstoneInterface.newRedstone("modularmachinery:chaos_reactor", "已存储冷却剂所占比例").build();
 
-//冷却表
-val Coolingmap as float[ILiquidStack] = {
-    <liquid:water>           : 10.0,
-    <liquid:cryotheum>       : 5000.0,
-    <liquid:hecryo_liquid>   : 30000.0
-};
+val modeList = [
+    "稳定模式",
+    "失稳模式"
+];
 
-//控制器信息
-MMEvents.onControllerGUIRender("chaos_reactor" , function(event as ControllerGUIRenderEvent) {
+val fuelMaxValue = 600000;
+val coolantMaxValue = 150000;
+val outputEnergy = 100000;
+
+//燃料
+val fuelType = [
+    <ore:coreBasic>,
+    <ore:coreExcellent>,
+    <ore:coreSuperior>,
+    <ore:coreEpic>,
+    <ore:coreOrdered>
+];
+val fuelValue as float[] = [
+    1.0f,
+    10.0f,
+    100.0f,
+    1000.0f,
+    10000.0f
+];
+//冷却剂
+val coolantName = [
+    "水",
+    "碎冰",
+    "极寒之凛冰",
+    "极寒金属",
+    "凛冰-液氦溶液"
+];
+val coolantType = [
+    <liquid:water>,
+    <liquid:ice>,
+    <liquid:cryotheum>,
+    <liquid:cryonium>,
+    <liquid:hecryo_liquid>
+];
+val coolantValue as double[] = [
+    1,
+    1.2,
+    2,
+    2.5,
+    3
+];
+
+MMEvents.onControllerGUIRender("chaos_reactor", function(event as ControllerGUIRenderEvent) {
     val ctrl = event.controller;
-    val map = ctrl.customData.asMap();
-    val cooling = isNull(map["cool"]) ? 0 : map["cool"].asFloat();
-    val fuel = isNull(map["fuel"]) ? 0 : map["fuel"].asFloat();
-    val speed = isNull(map["speed"]) ? 1.0f : map["speed"].asFloat();
     var info as string[] = [
         "§a///混沌汲能反应堆控制面板///",
-        "§a机器名称：§eLV4 - 混沌汲能反应堆",
-        "§a调律强度：§e" + cooling ,
-        "§a燃料储备：§e" + fuel + "mL",
-        "§a反应速率：§e" + speed + "x",
-        "§e提示：调律场降到0时将使燃料全部逸散至混沌"
+        "§a机器名称：§eLV4 - 混沌汲能反应堆"
     ];
-    if (fuel <= 10000.0f) {
-        info += "§c燃料储备过低！";
+    val mode = modeList[ctrl.getControllerMode("模式")];
+    var speed = cut(isNull(ctrl.getSmartInterfaceData("速度调节")) ? 1.0f : ctrl.getSmartInterfaceData("速度调节").value as float);
+    if (speed < 1.0f) {
+        speed = 1.0f;
     }
-    if (cooling <= 10000.0f) {
-        info += "§c调律场充能强度过低，混沌能量汲取系统处于亚稳态！";
-    }
+    val fuelLevel = isNull(ctrl.customData.fuelLevel) ? "§e无燃料" : "§a燃料等级：§e" ~ (ctrl.customData.fuelLevel + 1);
+    val fuelAmount = isNull(ctrl.customData.fuelAmount) ? 0 : ctrl.customData.fuelAmount as int;
+    val coolantLevel = isNull(ctrl.customData.coolantLevel) ? "§e无冷却剂" : "§a冷却剂：§e" ~ coolantName[ctrl.customData.coolantLevel];
+    val coolantAmount = isNull(ctrl.customData.coolantAmount) ? 0 : ctrl.customData.coolantAmount as int;
+
+    info += "§a运行模式：§e" ~ mode;
+    info += "§a反应速率：§e" ~ speed ~ "x";
+    info += fuelLevel;
+    info += "§a燃料数量：§e" ~ fuelAmount ~ " / " ~ fuelMaxValue;
+    info += coolantLevel;
+    info += "§a冷却剂数量：§e" ~ coolantAmount ~ " / " ~ coolantMaxValue;
     event.extraInfo = info;
 });
 
-//反应函数
-function react(event as FactoryRecipeTickEvent) {
+MMEvents.onMachinePreTick("chaos_reactor", function(event as MachineTickEvent) {
     val ctrl = event.controller;
     val data = ctrl.customData;
-    val map = data.asMap();
-    var speed = isNull(map["speed"]) ? 1 as float : map["speed"].asFloat();
-    var cool = isNull(map["cool"]) ? 0.0f : map["cool"].asFloat();
-    var fuel = isNull(map["fuel"]) ? 0.0f : map["fuel"].asFloat();
-    if (fuel > 0.0f) {
-        map["fuel"] = fuel - (speed * 3);
-        map["cool"] = cool - (speed * 7);
-    }
-    else {event.setFailed(false,"燃料不足");}
-    ctrl.customData = data;
-}
 
-//检查速度&冷却剂
-function speedcheck(event as FactoryRecipeStartEvent) {
-    val ctrl = event.controller;
-    var data = ctrl.customData;
-    var map = data.asMap();
-    var speedget = ctrl.getSmartInterfaceData("速度调节");
-    var speed = isNull(speedget) ? 1 as float : speedget.value;
-    if (speed < 0.0001f || speed > 100000000.0f) {
-        speedget.value = 1 as float;
-    }
-    map["speed"] = speed;
-    ctrl.customData = data;
-}
+    val fuelsignal = isNull(data.fuelAmount) ? 0 : (data.fuelAmount as int) * 15 / fuelMaxValue;
+    val coolantsignal = isNull(data.coolantAmount) ? 0 : (data.coolantAmount as int) * 15 / coolantMaxValue;
+    ctrl.setRedstone("已存储燃料所占比例", fuelsignal);
+    ctrl.setRedstone("已存储冷却剂所占比例", coolantsignal);
+});
 
-function coolingcheck(event as FactoryRecipeTickEvent) {
-    val ctrl = event.controller;
-    var data = ctrl.customData;
-    var map = data.asMap();
-    var fuel = isNull(map["fuel"]) ? 0.0f : map["fuel"].asFloat();
-    var cooling as float = isNull(map["cool"]) ? 0.0f : map["cool"].asFloat();
-    if (cooling <= 0.0f) {
-        map["fuel"] = 0.0f;
-        ctrl.customData = data;
-    }
-}
-
-//添加
-function addfuel(event as FactoryRecipeFinishEvent,amount as float) {
-    val ctrl = event.controller;
-    var data = ctrl.customData;
-    var map = data.asMap();
-    val fuel = isNull(map["fuel"]) ? 0.0f : map["fuel"].asFloat();
-    map["fuel"] = fuel + amount;
-    ctrl.customData = data;
-}
-
-function addcool(event as FactoryRecipeFinishEvent,amount as float) {
-    val ctrl = event.controller;
-    var data = ctrl.customData;
-    var map = data.asMap();
-    var cool = isNull(map["cool"]) ? 0.0f : map["cool"].asFloat();
-    map["cool"] = cool + amount;
-    ctrl.customData = data;
-}
-
-var r as int = 1;
-for fuel , amount in Fuelmap {
-    RecipeBuilder.newBuilder("fueladd" + r ,"chaos_reactor",10,1)
-        .addItemInput(fuel)
-        .addPreCheckHandler(function(event as RecipeCheckEvent) {
-            val ctrl = event.controller;
-            var data = ctrl.customData;
-            var map = data.asMap();
-            val fuel = isNull(map["fuel"]) ? 0.0f : map["fuel"].asFloat();
-            if (fuel > 1000000000.0f) {event.setFailed("燃料储备已满");}
-        })
+for i, input in fuelType {
+    RecipeBuilder.newBuilder("fuel" ~ i, "chaos_reactor", 1)
+        .addItemInput(input)
         .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-            addfuel(event,amount);
-        })
-        .addRecipeTooltip("§e为混沌注入系统增加" ~ amount ~ "§e点燃料值")
-        .setThreadName("混沌注入系统")
-        .setJEICategory("fuel", "§6LV4 - 混沌汲能反应堆 - 燃料")
-        .build();
-    r += 1;
-}
-
-for cool , amount in Coolingmap {
-    RecipeBuilder.newBuilder("cooladd" + r ,"chaos_reactor",5,2)
-        .addFluidInput(cool * 50)
-        .addPreCheckHandler(function(event as RecipeCheckEvent) {
             val ctrl = event.controller;
-            var data = ctrl.customData;
-            var map = data.asMap();
-            val cool = isNull(map["cool"]) ? 0.0f : map["cool"].asFloat();
-            if (cool > 1000000000.0f) {event.setFailed("调律场充能已满");}
+            if (isNull(ctrl.customData.fuelLevel) || ctrl.customData.fuelLevel != i) {
+                ctrl.customData = ctrl.customData.update({fuelLevel : i, fuelAmount : 6000});
+            } else {
+                ctrl.customData = ctrl.customData.update({fuelAmount : (ctrl.customData.fuelAmount + 6000 > fuelMaxValue ? fuelMaxValue : ctrl.customData.fuelAmount + 6000)});
+            }
         })
-        .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
-            addcool(event,amount);
-        })
-        .addRecipeTooltip("§e为混沌调律系统增加" ~ amount ~ "§e点充能值")
-        .setThreadName("混沌调律系统")
-        .setJEICategory("cooling", "§6LV4 - 混沌汲能反应堆 - 冷却剂")
+        .addRecipeTooltip("§9燃料等级：§e" ~ (i + 1))
+        .addRecipeTooltip("§9添加6,000点燃料值")
+        .addRecipeTooltip("§9发电倍率：§e" ~ fuelValue[i] ~ "x")
+        .setThreadName("混沌注入模块")
+        .setParallelized(false)
         .build();
-    r += 1;
 }
 
-//写入速度&判断
-RecipeBuilder.newBuilder("speedwrite","chaos_reactor",20,3)
-    .addSmartInterfaceDataInput("速度调节",0.00001,100000000.0)
-    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
-        speedcheck(event);
-    })
-    .addRecipeTooltip("§e同步秩序与混沌")
-    .setThreadName("混沌同步系统")
-    .setParallelized(false)
-    .setLoadJEI(false)
-    .build();
+for i, input in coolantType {
+    RecipeBuilder.newBuilder("coolant" ~ i, "chaos_reactor", 1)
+        .addFluidInput(input * 1000)
+        .addFactoryFinishHandler(function(event as FactoryRecipeFinishEvent) {
+            val ctrl = event.controller;
+            val bx = event.activeRecipe.parallelism;
+            if (isNull(ctrl.customData.coolantLevel) || ctrl.customData.coolantLevel != i) {
+                ctrl.customData = ctrl.customData.update({coolantLevel : i, coolantAmount : (1000 * bx)});
+            } else {
+                ctrl.customData = ctrl.customData.update({coolantAmount : (ctrl.customData.coolantAmount + (1000 * bx) > coolantMaxValue ? coolantMaxValue : ctrl.customData.coolantAmount + (1000 * bx))});
+            }
+        })
+        .addRecipeTooltip("§9冷却剂等级：§e" ~ (i + 1))
+        .addRecipeTooltip("§9添加1000点冷却剂值")
+        .addRecipeTooltip("§9冷却剂倍率：§e" ~ coolantValue[i] ~ "x")
+        .setThreadName("混沌稳定模块")
+        .build();
+}
 
-//反应
-RecipeBuilder.newBuilder("chaosreacting","chaos_reactor",10,0)
-    .addItemInput(<mekanism:configurator>).setChance(0.0f)
-    .addFactoryPreTickHandler(function(event as FactoryRecipeTickEvent) {
-        coolingcheck(event);
-        react(event);
-    })
-    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
-        val thread = event.factoryRecipeThread;
+RecipeBuilder.newBuilder("react", "chaos_reactor", 20)
+    .addItemInput(<mekanism:configurator>).setChance(0)
+    .addEnergyPerTickOutput(outputEnergy)
+    .addPreCheckHandler(function(event as RecipeCheckEvent) {
         val ctrl = event.controller;
         val data = ctrl.customData;
-        val map = data.asMap();
-        val num = isNull(map["speed"]) ? 1.0f : map["speed"];
-        thread.addPermanentModifier("rf", RecipeModifierBuilder.create("modularmachinery:energy", "output", num, 1, false).build());
+
+        if (isNull(data.fuelAmount) || data.fuelAmount <= 0) {
+            event.setFailed("燃料不足");
+        }
     })
-    .addEnergyPerTickOutput(10000000)
-    .addRecipeTooltip("§e1倍产出")
-    .setThreadName("混沌能量汲取系统")
-    .setJEICategory("react", "§6LV4 - 混沌汲能反应堆 - 产出")
+    .addFactoryStartHandler(function(event as FactoryRecipeStartEvent) {
+        val ctrl = event.controller;
+        val data = ctrl.customData;
+        val thread = event.factoryRecipeThread;
+        val fuelLevel = isNull(data.fuelLevel) ? 1 : data.fuelLevel as int;
+        val coolantLevel = isNull(data.coolantLevel) ? 1 : data.coolantLevel as int;
+        val fuelAmount = isNull(data.fuelAmount) ? 0 : data.fuelAmount as int;
+        val coolantAmount = isNull(data.coolantAmount) ? 0 : data.coolantAmount as int;
+        val speed = cut(isNull(ctrl.getSmartInterfaceData("速度调节")) ? 1.0f : ctrl.getSmartInterfaceData("速度调节").value as float);
+        var mul = 1.0f;
+
+        val fuelCost = (speed * 20) as int;
+        val coolantCost = fuelCost * 10 * fuelLevel;
+
+        if (isNull(data.coolantAmount) || data.coolantAmount <= 0) {
+            ctrl.customData = data.update({fuelAmount : 0});
+            event.activeRecipe.tick = 20;
+        } else  {
+            if (data.coolantAmount < coolantCost) {
+                ctrl.customData = data.update({fuelAmount : 0, coolantAmount : 0});
+                event.activeRecipe.tick = 20;
+            }
+        }
+        
+        //冷却剂乘数
+        if (ctrl.getControllerMode("模式") == 1) {
+            mul = -0.00003f * coolantAmount + 5.0f;
+            mul += coolantValue[coolantLevel] as float;
+        }
+
+        ctrl.customData = data.update({
+            fuelAmount : (fuelAmount - fuelCost < 0 ? 0 : fuelAmount - fuelCost),
+            coolantAmount : (coolantAmount - coolantCost < 0 ? 0 : coolantAmount - coolantCost)
+        });
+
+        thread.addPermanentModifier("rf", RecipeModifierBuilder.create("modularmachinery:energy", "output", mul * speed * fuelValue[fuelLevel], 1, false).build());
+    })
+    .setThreadName("混沌汲能模块")
     .build();
+    
