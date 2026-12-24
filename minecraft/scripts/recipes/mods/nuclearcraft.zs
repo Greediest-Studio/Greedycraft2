@@ -522,6 +522,12 @@ Melter.addRecipe(<ore:blockObsidioritecobble>, <liquid:obsidiorite_fluid> * 288)
 Melter.addRecipe(<ore:blockMeteoritecobble>, <liquid:meteorite_fluid> * 288);
 Melter.addRecipe(<botania:livingrock>, <liquid:livingrock> * 144);
 Melter.addRecipe(<ore:ingotRotiron>, <liquid:liquidrotiron> * 144);
+Melter.addRecipe(<ore:itemBioblendRich>, <liquid:organic_fluid> * 115);
+Melter.addRecipe(<mysticalagriculture:mystical_fertilizer>, <liquid:organic_fluid> * 150);
+Melter.addRecipe(<ore:itemBiomass>, <liquid:organic_fluid> * 25);
+Melter.addRecipe(<ore:itemBiomassRich>, <liquid:organic_fluid> * 45);
+Melter.addRecipe(<ore:itemBioblend>, <liquid:organic_fluid> * 90);
+Melter.addRecipe(<mysticalagriculture:fertilized_essence>, <liquid:organic_fluid> * 100);
 
 AlloyFurnace.removeRecipeWithOutput(<ore:ingotBrass> * 4);
 AlloyFurnace.removeRecipeWithOutput(<ore:blockBrass> * 4);
