@@ -25,6 +25,9 @@ import mods.thermalexpansion.Extruder;
 Transposer.addFillRecipe(<thermalfoundation:fertilizer:1>, <thermalfoundation:fertilizer:0>, <liquid:resin> * 200, 20);
 
 Crucible.addRecipe(<liquid:hellstone> * 144, <divinerpg:hellstone_ingot>, 50);
+Crucible.addRecipe(<liquid:experience> * 16, <additions:experience_nugget>, 300);
+Crucible.addRecipe(<liquid:experience> * 144, <additions:experience_ingot>, 2700);
+Crucible.addRecipe(<liquid:experience> * 1296, <additions:experience_block>, 24300);
 
 InductionSmelter.removeRecipe(<thermalfoundation:material:768>, <thermalfoundation:material>);
 InductionSmelter.removeRecipe(<thermalfoundation:material:769>, <thermalfoundation:material>);
