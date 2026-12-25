@@ -684,7 +684,10 @@ val blueprintDesc as string[] = [
     "item.tconstruct.shuriken.desc",
     "item.tconevo:tool_sceptre.desc",
     "item.katana.desc",
-    "item.laser_gun.desc"
+    "item.laser_gun.desc",
+    "item.battleaxe.desc",
+    "item.tcongreedyaddon.trident.desc",
+    "item.moretcon.ring.desc"
 ];
 
 for lang, entries in localizationMap {
@@ -694,5 +697,5 @@ for lang, entries in localizationMap {
 }
 
 for key in blueprintDesc {
-    game.setLocalization(key, game.localize(key) + "\n" + game.localize("greedycraft.tooltip.constant.blueprint_required"));
+    game.setLocalization(key, game.localize("greedycraft.tooltip.constant.blueprint_required") + "\n" + game.localize(key));
 }
