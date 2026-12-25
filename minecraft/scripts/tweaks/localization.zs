@@ -690,6 +690,16 @@ val blueprintDesc as string[] = [
     "item.moretcon.ring.desc"
 ];
 
+val stageDesc as string[] = [
+    "item.greatblade.desc",
+    "item.allinonetool.desc",
+    "item.moretcon.bomb.desc",
+    "item.tcongreedyaddon.arcane_necklace.desc",
+    "item.tcongreedyaddon.arcane_gloves.desc",
+    "item.tcongreedyaddon.arcane_cape.desc",
+    "item.tcongreedyaddon.arcane_shield.desc"
+];
+
 for lang, entries in localizationMap {
     for k, v in entries {
         game.setLocalization(lang, k, v);
@@ -698,4 +708,8 @@ for lang, entries in localizationMap {
 
 for key in blueprintDesc {
     game.setLocalization(key, game.localize("greedycraft.tooltip.constant.blueprint_required") + "\n" + game.localize(key));
+}
+
+for key in stageDesc {
+    game.setLocalization(key, game.localize("greedycraft.tooltip.constant.stage_required") + "\n" + game.localize(key));
 }
