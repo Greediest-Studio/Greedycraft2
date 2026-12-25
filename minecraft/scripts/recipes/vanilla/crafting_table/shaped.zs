@@ -49,17 +49,17 @@ recipes.addShaped(<divinerpg:mysterious_clock> * 1, [[<divinerpg:netherite_chunk
 recipes.addShaped(<divinerpg:infernal_flame> * 1, [[<minecraft:redstone>, <divinerpg:purple_blaze>, <minecraft:glowstone_dust>], [<minecraft:redstone>, <ore:gemDivine>, <minecraft:glowstone_dust>],[<minecraft:redstone>, <divinerpg:purple_blaze>, <minecraft:glowstone_dust>]]);
 recipes.addShaped(<additions:slime_crown> * 1, [[<minecraft:gold_ingot>, <thermalfoundation:material:161>, <minecraft:gold_ingot>], [<tconstruct:ingots:3>, <minecraft:slime>, <tconstruct:ingots:3>],[<tconstruct:ingots:3>, <tconstruct:ingots:3>, <tconstruct:ingots:3>]]);
 recipes.addShaped(<ftbquests:lootcrate>.withTag({type: "loot_level_5"}), [[<ftbquests:lootcrate>.withTag({type: "loot_level_4"}), <ftbquests:lootcrate>.withTag({type: "loot_level_4"}), <ftbquests:lootcrate>.withTag({type: "loot_level_4"})],[<ftbquests:lootcrate>.withTag({type: "loot_level_4"}), <ftbquests:lootcrate>.withTag({type: "loot_level_4"}), <ftbquests:lootcrate>.withTag({type: "loot_level_4"})], [<ftbquests:lootcrate>.withTag({type: "loot_level_4"}), <ftbquests:lootcrate>.withTag({type: "loot_level_4"}), <ftbquests:lootcrate>.withTag({type: "loot_level_4"})]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "divinerpg:the_grue"}}) * 1, [[null, <ore:ingotArlemite>, null], [<ore:ingotRupee>, <minecraft:egg>, <ore:ingotRupee>],[null, <ore:ingotArlemite>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "divinerpg:enthralled_dramcryx"}}) * 1, [[null, <divinerpg:rupee_ingot>, null], [<divinerpg:arlemite_ingot>, <minecraft:egg>, <divinerpg:arlemite_ingot>],[null, <divinerpg:rupee_ingot>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "divinerpg:scorcher"}}) * 1, [[null, <divinerpg:purple_blaze>, null], [<divinerpg:purple_blaze>, <minecraft:egg>, <divinerpg:purple_blaze>],[null, <divinerpg:purple_blaze>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:witherspine"}}) * 1, [[null, <minecraft:skull:1>, null], [<tconstruct:materials:17>, <minecraft:egg>, <tconstruct:materials:17>],[null, <minecraft:skull:1>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:reaper"}}) * 1, [[null, <minecraft:skull:1>, null], [<quark:black_ash>, <minecraft:egg>, <quark:black_ash>],[null, <tconstruct:materials:17>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:minighast"}}) * 1, [[null, <journey:boilpowder>, null], [<minecraft:ghast_tear>, <minecraft:egg>, <minecraft:ghast_tear>],[null, <minecraft:ghast_tear>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:screamer"}}) * 1, [[null, <journey:hellstoneingot>, null], [<journey:hellstoneingot>, <minecraft:egg>, <journey:hellstoneingot>],[null, <minecraft:ender_eye>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:turducken"}}) * 1, [[null, <minecraft:feather>, null], [<journey:storoningot>, <minecraft:egg>, <journey:storoningot>],[null, <minecraft:feather>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:purplian"}}) * 1, [[null, <tconstruct:ingots:2>, null], [<journey:shadiumingot>, <minecraft:egg>, <journey:shadiumingot>],[null, <tconstruct:ingots:2>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:overseer"}}) * 1, [[null, <thermalfoundation:material:24>, null], [<journey:luniumingot>, <minecraft:egg>, <journey:luniumingot>],[null, <thermalfoundation:material:24>, null]]);
-recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:overseerelder"}}) * 1, [[null, <minecraft:ender_eye>, null], [<journey:storoningot>, <minecraft:egg>, <journey:storoningot>],[null, <minecraft:ender_eye>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "divinerpg:the_grue"}}) * 1, [[null, <ore:ingotArlemite>, null], [<ore:ingotRupee>, <ore:egg>, <ore:ingotRupee>],[null, <ore:ingotArlemite>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "divinerpg:enthralled_dramcryx"}}) * 1, [[null, <divinerpg:rupee_ingot>, null], [<divinerpg:arlemite_ingot>, <ore:egg>, <divinerpg:arlemite_ingot>],[null, <divinerpg:rupee_ingot>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "divinerpg:scorcher"}}) * 1, [[null, <divinerpg:purple_blaze>, null], [<divinerpg:purple_blaze>, <ore:egg>, <divinerpg:purple_blaze>],[null, <divinerpg:purple_blaze>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:witherspine"}}) * 1, [[null, <minecraft:skull:1>, null], [<tconstruct:materials:17>, <ore:egg>, <tconstruct:materials:17>],[null, <minecraft:skull:1>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:reaper"}}) * 1, [[null, <minecraft:skull:1>, null], [<quark:black_ash>, <ore:egg>, <quark:black_ash>],[null, <tconstruct:materials:17>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:minighast"}}) * 1, [[null, <journey:boilpowder>, null], [<minecraft:ghast_tear>, <ore:egg>, <minecraft:ghast_tear>],[null, <minecraft:ghast_tear>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:screamer"}}) * 1, [[null, <journey:hellstoneingot>, null], [<journey:hellstoneingot>, <ore:egg>, <journey:hellstoneingot>],[null, <minecraft:ender_eye>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:turducken"}}) * 1, [[null, <minecraft:feather>, null], [<journey:storoningot>, <ore:egg>, <journey:storoningot>],[null, <minecraft:feather>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:purplian"}}) * 1, [[null, <tconstruct:ingots:2>, null], [<journey:shadiumingot>, <ore:egg>, <journey:shadiumingot>],[null, <tconstruct:ingots:2>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:overseer"}}) * 1, [[null, <thermalfoundation:material:24>, null], [<journey:luniumingot>, <ore:egg>, <journey:luniumingot>],[null, <thermalfoundation:material:24>, null]]);
+recipes.addShaped(<minecraft:spawn_egg>.withTag({EntityTag: {id: "journey:overseerelder"}}) * 1, [[null, <minecraft:ender_eye>, null], [<journey:storoningot>, <ore:egg>, <journey:storoningot>],[null, <minecraft:ender_eye>, null]]);
 recipes.addShaped(<modularmachinery:builder_1_factory_controller> * 1, [[<thermalfoundation:material:324>, <thermalfoundation:material:354>, <thermalfoundation:material:324>], [<thermalfoundation:material:354>, <modularmachinery:blockcontroller>, <thermalfoundation:material:354>],[<thermalfoundation:material:324>, <thermalfoundation:material:354>, <thermalfoundation:material:324>]]);
 recipes.addShaped(<gct_additions:blue_print_empty> * 1, [[<nuclearcraft:dust:8>, <nuclearcraft:dust:8>, <nuclearcraft:dust:8>], [<nuclearcraft:dust:8>, <minecraft:paper>, <nuclearcraft:dust:8>],[<nuclearcraft:dust:8>, <nuclearcraft:dust:8>, <nuclearcraft:dust:8>]]);
 recipes.addShaped(<gct_additions:blue_print_forge> * 1, [[<gct_additions:blue_print_empty>, <gct_additions:blue_print_empty>, <gct_additions:blue_print_empty>], [<gct_additions:blue_print_empty>, <additions:modularium_block>, <gct_additions:blue_print_empty>],[<gct_additions:blue_print_empty>, <gct_additions:blue_print_empty>, <gct_additions:blue_print_empty>]]);
@@ -303,7 +303,7 @@ RecipeUtil.addShaped("oemod2", <oeintegration:excavatemodifier>, [
 ]);
 RecipeUtil.addShaped("spawn_slime", <minecraft:spawn_egg>.withTag({EntityTag: {id: "minecraft:slime"}}), [
     [null, <ore:slimeball>, null],
-    [<ore:slimeball>, <minecraft:egg>, <ore:slimeball>],
+    [<ore:slimeball>, <ore:egg>, <ore:slimeball>],
     [null, <ore:slimeball>, null]
 ]);
 RecipeUtil.addShaped("villager_vial", <enderio:item_soul_vial:1>.withTag({entityId: "minecraft:villager"}), [
@@ -313,27 +313,27 @@ RecipeUtil.addShaped("villager_vial", <enderio:item_soul_vial:1>.withTag({entity
 ]);
 RecipeUtil.addShaped("auto_gen_2051907122", <minecraft:spawn_egg>.withTag({EntityTag: {id: "minecraft:villager"}}), [
     [null, <minecraft:emerald>, null],
-    [<minecraft:emerald>, <minecraft:egg>, <minecraft:emerald>],
+    [<minecraft:emerald>, <ore:egg>, <minecraft:emerald>],
     [null, <minecraft:emerald>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_421398898", <minecraft:spawn_egg>.withTag({EntityTag: {id: "minecraft:blaze"}}), [
     [null, <minecraft:blaze_powder>, null],
-    [<minecraft:blaze_powder>, <minecraft:egg>, <minecraft:blaze_powder>],
+    [<minecraft:blaze_powder>, <ore:egg>, <minecraft:blaze_powder>],
     [null, <minecraft:blaze_powder>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_-1453796942", <minecraft:spawn_egg>.withTag({EntityTag: {id: "thermalfoundation:blizz"}}), [
     [null, <thermalfoundation:material:2049>, null],
-    [<thermalfoundation:material:2049>, <minecraft:egg>, <thermalfoundation:material:2049>],
+    [<thermalfoundation:material:2049>, <ore:egg>, <thermalfoundation:material:2049>],
     [null, <thermalfoundation:material:2049>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_-497967694", <minecraft:spawn_egg>.withTag({EntityTag: {id: "thermalfoundation:basalz"}}), [
     [null, <thermalfoundation:material:2053>, null],
-    [<thermalfoundation:material:2053>, <minecraft:egg>, <thermalfoundation:material:2053>],
+    [<thermalfoundation:material:2053>, <ore:egg>, <thermalfoundation:material:2053>],
     [null, <thermalfoundation:material:2053>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_-402635342", <minecraft:spawn_egg>.withTag({EntityTag: {id: "thermalfoundation:blitz"}}), [
     [null, <thermalfoundation:material:2051>, null],
-    [<thermalfoundation:material:2051>, <minecraft:egg>, <thermalfoundation:material:2051>],
+    [<thermalfoundation:material:2051>, <ore:egg>, <thermalfoundation:material:2051>],
     [null, <thermalfoundation:material:2051>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_-1181238140", <bountifulbaubles:trinketapple>, [
@@ -528,7 +528,7 @@ RecipeUtil.addShaped("auto_gen_235539040", <additions:experience_ingot>, [
 ]);
 RecipeUtil.addShaped("auto_gen_-1799280324", <minecraft:spawn_egg>.withTag({EntityTag:{id:"minecraft:enderman"}}), [
     [null, <minecraft:ender_pearl>, null],
-    [<minecraft:ender_pearl>, <minecraft:egg>, <minecraft:ender_pearl>],
+    [<minecraft:ender_pearl>, <ore:egg>, <minecraft:ender_pearl>],
     [null, <minecraft:ender_pearl>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_-444867109", <tconstruct:tooltables>, [
@@ -578,7 +578,7 @@ RecipeUtil.addShaped("auto_gen_-360710734", <extrautils2:chickenring>, [
 ]);
 RecipeUtil.addShaped("auto_gen_-2072364347", <minecraft:spawn_egg>.withTag({EntityTag:{id:"minecraft:ghast"}}), [
     [<ore:dustGlowstone>, <ore:blockGlass>, <ore:dustGlowstone>],
-    [<ore:blockGlass>, <minecraft:egg>, <ore:blockGlass>],
+    [<ore:blockGlass>, <ore:egg>, <ore:blockGlass>],
     [<ore:dustGlowstone>, <ore:blockGlass>, <ore:dustGlowstone>]
 ]);
 RecipeUtil.addShaped("auto_gen_-1542308372", <cyclicmagic:cable_wireless>, [
@@ -727,7 +727,7 @@ RecipeUtil.addShaped("auto_gen_-14951606", <zensummoning:altar>, [
 ]);
 RecipeUtil.addShaped("shadow_egg", <minecraft:spawn_egg>.withTag({EntityTag: {id: "abyssalcraft:shadowmonster"}}), [
     [null, <ore:blockCoal>, null],
-    [<ore:blockCoal>, <minecraft:egg>, <ore:blockCoal>],
+    [<ore:blockCoal>, <ore:egg>, <ore:blockCoal>],
     [null, <ore:blockCoal>, null]
 ]);
 RecipeUtil.addShaped("card_0", <rftools:shape_card>, [
@@ -762,12 +762,12 @@ RecipeUtil.addShaped("terra_alloy_block", <additions:terra_alloy_block>, [
 ]);
 RecipeUtil.addShaped("auto_gen_-637448521", <minecraft:spawn_egg>.withTag({EntityTag:{id:"minecraft:stray"}}), [
     [null, <ore:wool>, null],
-    [<ore:bone>, <ore:listAllegg>, <ore:bone>],
+    [<ore:bone>, <ore:egg>, <ore:bone>],
     [null, <ore:wool>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_1478856706", <minecraft:spawn_egg>.withTag({EntityTag:{id:"thaumcraft:cultistportallesser"}}), [
     [null, <ore:ingotThaumium>, null],
-    [<ore:enderpearl>, <ore:listAllegg>, <ore:enderpearl>],
+    [<ore:enderpearl>, <ore:egg>, <ore:enderpearl>],
     [null, <ore:ingotThaumium>, null]
 ]);
 RecipeUtil.addShaped("auto_gen_1834508295", <abyssalcraft:stone:7> * 8, [
@@ -1231,7 +1231,7 @@ RecipeUtil.addShaped("blood_apple", <variegated:blood_apple>, [
 ]);
 RecipeUtil.addShaped("hydra_spawn_egg", <minecraft:spawn_egg>.withTag({EntityTag: {id: "twilightforest:hydra"}}), [
     [<twilightforest:cooked_meef>, <twilightforest:cooked_meef>, <twilightforest:cooked_meef>],
-    [<twilightforest:meef_stroganoff>, <minecraft:egg>, <twilightforest:meef_stroganoff>],
+    [<twilightforest:meef_stroganoff>, <ore:egg>, <twilightforest:meef_stroganoff>],
     [<twilightforest:cooked_meef>, <twilightforest:cooked_meef>, <twilightforest:cooked_meef>]
 ]);
 RecipeUtil.addShaped("exu_building_wand", <extrautils2:itembuilderswand>, [
