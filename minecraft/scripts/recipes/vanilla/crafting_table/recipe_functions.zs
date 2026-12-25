@@ -21,13 +21,13 @@ import scripts.util.lang as LangUtil;
 
 val errorStone = <minecraft:stone>.withTag({display: {Name: LangUtil.translate("greedycraft.misc.bug_stone.name"), Lore: [LangUtil.translate("greedycraft.misc.bug_stone.tooltip.1"), LangUtil.translate("greedycraft.misc.bug_stone.tooltip.2")]}}) as IItemStack;
 
-recipes.addShapeless("nametag_to_human_spawn_egg", <minecraft:spawn_egg>, [<minecraft:name_tag>.marked("nametag"), <minecraft:egg>], 
+recipes.addShapeless("nametag_to_human_spawn_egg", <minecraft:spawn_egg>, [<minecraft:name_tag>.marked("nametag"), <ore:egg>], 
 function(out, ins, cInfo) {
     var name = ins.nametag.displayName;
     return <minecraft:spawn_egg>.withTag({display: {Name: "§e" + name + LangUtil.translate("greedycraft.misc.spawn_egg")}, EntityTag: {Username: name, id: "headcrumbs:human"}});
 }, null);
 
-recipes.addShapeless("head_to_human_spawn_egg", <minecraft:spawn_egg>, [<minecraft:skull:3>.marked("head"), <minecraft:egg>], 
+recipes.addShapeless("head_to_human_spawn_egg", <minecraft:spawn_egg>, [<minecraft:skull:3>.marked("head"), <ore:egg>], 
 function(out, ins, cInfo) {
     var name = "null";
     if (ins.head.tag.asString().contains("SkullOwner:")) {

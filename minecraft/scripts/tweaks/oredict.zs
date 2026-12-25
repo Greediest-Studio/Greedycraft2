@@ -1285,7 +1285,9 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
     <ore:dustFierymetal> : [<moretcon:dustfiery>],
     <ore:itemCompressedOsmium> : [<mekanism_extras:enriched_osmium>],
     <ore:itemCompressedLead> : [<mekanism_extras:enriched_lead>],
-    <ore:sheetHDPE> : [<mekanism:hdpe_sheet>]
+    <ore:sheetHDPE> : [<mekanism:hdpe_sheet>],
+    <ore:egg> : [<farmers_future_delight:blue_egg>, <farmers_future_delight:brown_egg>],
+    <ore:listAllegg> : [<farmers_future_delight:blue_egg>, <farmers_future_delight:brown_egg>]
 };
 
 var removeMap as IIngredient[][IOreDictEntry] = {
