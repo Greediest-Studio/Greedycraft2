@@ -166,7 +166,6 @@ val tooltipMap as string[][IIngredient] = {
     <thaumadditions:vis_scribing_tools:*> : [game.localize("greedycraft.tooltip.thaumadditions.vis_scribing_tools.1")],
     <torchmaster:feral_flare_lantern> : [game.localize("greedycraft.tooltip.torchmaster.feral_flare_lantern.1"), game.localize("greedycraft.tooltip.torchmaster.feral_flare_lantern.2")],
     <snad:snad:*> : [game.localize("greedycraft.tooltip.snad.snad.1")],
-    <gravestone:death_info> : [game.localize("greedycraft.tooltip.gravestone.death_info.1"), game.localize("greedycraft.tooltip.gravestone.death_info.2"), game.localize("greedycraft.tooltip.gravestone.death_info.3")],
     <defiledlands:conjuring_altar> : [game.localize("greedycraft.tooltip.defiledlands.conjuring_altar.1")],
     <forestry:forester_bag_t2> : [ae_lag],
     <cyclicmagic:storage_bag> : [ae_lag],

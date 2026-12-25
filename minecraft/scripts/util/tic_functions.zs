@@ -9,33 +9,8 @@ import crafttweaker.entity.IEntity;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.util.Position3f;
 
-$expand IItemStack$getTicTraits() as string[] {
-    return this.getTicTrait();
-}
-$expand IItemStack$getSpecialTraitColor(traitid as string) as int {
-    return this.getTraitColor(traitid);
-}
-$expand IItemStack$getSpecialTraitLevel(traitid as string) as int {
-    return this.getTraitLevel(traitid);
-}
-$expand IPlayer$getTicArmorTrait(type as int) as string[] {
-    if (type == 0) {
-        return this.getPlayerTicArmorTrait();
-    } else if (type == 1) {
-        return this.getPlayerTicHelmetTrait();
-    } else if (type == 2) {
-        return this.getPlayerTicChestplateTrait();
-    } else if (type == 3) {
-        return this.getPlayerTicLeggingsTrait();
-    } else if (type == 4) {
-        return this.getPlayerTicBootsTrait();
-    } else {
-        return [];
-    }
-}
-
 $expand IItemStack$getOverslime() as int {
-    if (this.isTicTool() || this.isTicArmor()) {
+    if (this.isTool() || this.isArmor()) {
         if (!isNull(this.tag."moretcon.overslime".remaining)) {
             return this.tag."moretcon.overslime".remaining as int;
         }
@@ -45,7 +20,7 @@ $expand IItemStack$getOverslime() as int {
 }
 
 $expand IMutableItemStack$setOverslime(num as int) as void {
-    if (this.hasTicTrait("moretcon.overslime")) {
+    if (this.hasTrait("moretcon.overslime")) {
         this.updateTag({"moretcon.overslime" : {remaining : num as int}});
     }
 }

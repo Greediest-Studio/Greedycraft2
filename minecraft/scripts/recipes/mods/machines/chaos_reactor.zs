@@ -231,7 +231,7 @@ RecipeBuilder.newBuilder("react", "chaos_reactor", 20)
         var mul = 1.0f;
 
         val fuelCost = (speed * 20) as int;
-        val coolantCost = fuelCost * 10 * fuelLevel;
+        val coolantCost = fuelCost * 2 * fuelLevel;
 
         
         //冷却剂乘数
