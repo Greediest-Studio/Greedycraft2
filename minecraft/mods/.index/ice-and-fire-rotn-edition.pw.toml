@@ -1,13 +1,12 @@
 name = "Ice and Fire: RotN Edition"
-filename = "IceAndFireRotN-1.9.1-1.3.3.jar"
+filename = "Ice-and-Fire-2.1.0.jar"
 side = "both"
 
 [download]
 hash-format = "sha1"
-hash = "7e4328206ca04580ff7cf5772e63e8cdbb90ee80"
+hash = "77bbe345a2ab9869239396d2e62cc20ae994dbcd"
 mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 5262046
+file-id = 9640412
 project-id = 457668

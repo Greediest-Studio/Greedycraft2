@@ -508,6 +508,17 @@
           "block": "minecraft:chest"
         }
       ]
+    },
+    {
+      "profession": "iceandfire:scriber",
+      "career": "scriber",
+      "enabled": true,
+      "generatedFallback": true,
+      "workstations": [
+        {
+          "block": "minecraft:chest"
+        }
+      ]
     }
   ]
 }

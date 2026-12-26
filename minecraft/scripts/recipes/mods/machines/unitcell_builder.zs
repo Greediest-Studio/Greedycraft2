@@ -22,6 +22,7 @@ import mods.modularmachinery.FactoryRecipeFinishEvent;
 import mods.modularmachinery.FactoryRecipeStartEvent;
 import mods.modularmachinery.FactoryRecipeThread;
 import mods.modularmachinery.RecipeCheckEvent;
+import mods.modularmachinery.IngredientArrayBuilder;
 import mods.ctutils.utils.Math;
 import mods.jei.JEI;
 
@@ -42,6 +43,10 @@ MachineModifier.addControllerMode("unitcell_builder",
 );
 
 MachineModifier.addCoreThread("unitcell_builder", FactoryRecipeThread.createCoreThread("星辰输入模块"));
+MachineModifier.addCoreThread("unitcell_builder", FactoryRecipeThread.createCoreThread("星辰重塑模块")
+    .addRecipe("as_crystal")
+    .addRecipe("as_eternal_crystal")
+);
 
 MMEvents.onControllerGUIRender("unitcell_builder", function(event as ControllerGUIRenderEvent) {
     var mode as string = event.controller.getControllerMode("模式") == 0 ? "原子再构" : (event.controller.getControllerMode("模式") == 1 ? "共晶复制" : "星辰重塑");
@@ -214,7 +219,11 @@ RecipeBuilder.newBuilder("cp_stormy", "unitcell_builder", 400)
     .build();
     
 RecipeBuilder.newBuilder("as_crystal", "unitcell_builder", 1200)
-    .addItemInput(<ore:dustAstralMetal>)
+    .addIngredientArrayInput(IngredientArrayBuilder.newBuilder()
+        .addIngredient(<ore:dustAstralMetal>)
+        .addIngredient(<astralsorcery:itemcelestialcrystal>.withTag({}))
+        .addIngredient(<astralsorcery:itemtunedcelestialcrystal>.withTag({}))
+    )
     .addEnergyPerTickInput(6400)
     .setParallelized(false)
     .setMaxThreads(1)
@@ -266,10 +275,15 @@ RecipeBuilder.newBuilder("as_crystal", "unitcell_builder", 1200)
         "§e抛光：§c<抛光参数>⁰˙⁵%§e（最大100%）"
     )
     .setJEICategory("astral", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 主线程")
+    .setThreadName("星辰重塑模块")
     .build();
 
 RecipeBuilder.newBuilder("as_eternal_crystal", "unitcell_builder", 1200)
-    .addItemInput(<ore:dustZodiacite>)
+    .addIngredientArrayInput(IngredientArrayBuilder.newBuilder()
+        .addIngredient(<ore:dustZodiacite>)
+        .addIngredient(<gctcore:eternal_crystal>.withTag({}))
+        .addIngredient(<gctcore:tuned_eternal_crystal>.withTag({}))
+    )
     .addEnergyPerTickInput(6400)
     .setParallelized(false)
     .setMaxThreads(1)
@@ -321,6 +335,7 @@ RecipeBuilder.newBuilder("as_eternal_crystal", "unitcell_builder", 1200)
         "§e抛光：§c<抛光参数>⁰˙⁵%§e（最大100%）"
     )
     .setJEICategory("astral", "§dLV3 - 晶胞重塑器 - 星辰重塑 - 主线程")
+    .setThreadName("星辰重塑模块")
     .build();
 
 val sizeItems as double[IIngredient] = {

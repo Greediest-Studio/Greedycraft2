@@ -1,0 +1,86 @@
+{
+  "name": "apathy",
+  "tool": {
+    "head": {
+      "attackDamage": 185,
+      "speed": 23,
+      "durability": 6800,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 2.1,
+      "durability": 1500
+    },
+    "extra": {
+      "durability": 1800
+    },
+    "bow": {
+      "speed": 0.32,
+      "range": 3.4,
+      "bonusDamage": 135
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 550,
+      "defense": 190
+    },
+    "plates": {
+      "modifier": 4.4,
+      "durability": 420,
+      "toughness": 16
+    },
+    "trim": {
+      "extraDurability": 400
+    }
+  },
+  "color": "#6CD5E7",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "meltingTemperature": 1500,
+  "looks": {
+    "shininess": 0.65,
+    "brightness": 0.1,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1500,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Apathy",
+    "zh_cn": "失感"
+  },
+  "smeltingItems": {
+    "ingot": ["gctcore:apathy_ingot"],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["tconevo.mana_infused", "insensible", "cold_avoidance"],
+    "HANDLE": ["tconevo.mana_infused", "insensible", "cold_avoidance"],
+    "EXTRA": ["tconevo.mana_infused", "insensible", "cold_avoidance"],
+    "BOW": ["tconevo.mana_infused", "insensible", "cold_avoidance"],
+    "CORE": ["tconevo.mana_infused_armor", "indifference_armor", "insulation_armor"],
+    "PLATES": ["tconevo.mana_infused_armor", "indifference_armor", "insulation_armor"],
+    "TRIM": ["tconevo.mana_infused_armor", "indifference_armor", "insulation_armor"]
+  }
+}

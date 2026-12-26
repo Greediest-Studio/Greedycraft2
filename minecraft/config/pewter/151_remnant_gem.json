@@ -1,0 +1,86 @@
+{
+  "name": "remnant_gem",
+  "tool": {
+    "head": {
+      "attackDamage": 198,
+      "speed": 24,
+      "durability": 24000,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 2.8,
+      "durability": 3200
+    },
+    "extra": {
+      "durability": 3000
+    },
+    "bow": {
+      "speed": 0.32,
+      "range": 3.4,
+      "bonusDamage": 145
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 1400,
+      "defense": 195
+    },
+    "plates": {
+      "modifier": 6,
+      "durability": 750,
+      "toughness": 19
+    },
+    "trim": {
+      "extraDurability": 680
+    }
+  },
+  "color": "#004728",
+  "craftable": true,
+  "madeInToolForge": false,
+  "createMeltingRecipes": false,
+  "meltingTemperature": 1000,
+  "looks": {
+    "shininess": 0.3,
+    "brightness": 0.08,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 0
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Remnant Gem",
+    "zh_cn": "残存宝石"
+  },
+  "smeltingItems": {
+    "ingot": ["additions:remnant_gem"],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["abysscalling2", "qi_deviation"],
+    "HANDLE": ["abysscalling2", "qi_deviation"],
+    "EXTRA": ["abysscalling2", "qi_deviation"],
+    "BOW": ["abysscalling2", "qi_deviation"],
+    "CORE": ["specific_immunity_armor", "remnant_assimilation_armor"],
+    "PLATES": ["specific_immunity_armor", "remnant_assimilation_armor"],
+    "TRIM": ["specific_immunity_armor", "remnant_assimilation_armor"]
+  }
+}

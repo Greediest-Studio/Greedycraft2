@@ -72,6 +72,7 @@ import native.thebetweenlands.api.capability.IDecayCapability;
 import native.thebetweenlands.common.capability.decay.DecayStats;
 import native.thebetweenlands.common.registries.CapabilityRegistry;
 import native.com.smd.gctcore.common.integration.extrabotany.SubspaceHelper;
+import native.com.smd.gctcore.api.NilfheimErosion;
 import native.thaumcraft.api.capabilities.IPlayerKnowledge;
 import native.thaumcraft.api.capabilities.ThaumcraftCapabilities;
 import native.thaumcraft.api.research.ResearchCategory;
@@ -80,6 +81,7 @@ import native.nc.radiation.RadiationHelper;
 import native.nc.capability.radiation.source.IRadiationSource;
 
 import native.net.minecraft.server.MinecraftServer;
+import native.net.minecraft.entity.EnumCreatureType;
 import native.net.minecraft.util.math.BlockPos;
 import native.net.minecraft.world.biome.Biome;
 import native.net.minecraft.world.biome.BiomeDecorator;
@@ -6323,4 +6325,37 @@ insensibleTrait.calcDamage = function(trait, tool, attacker, target, originalDam
     return newDamage;
 };
 insensibleTrait.register();
+
+val cold_avoidanceTrait = ToolTraitBuilder.create("cold_avoidance");
+cold_avoidanceTrait.color = Color.fromHex("6cd5e7").getIntColor();
+cold_avoidanceTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.cold_avoidanceTrait.name");
+cold_avoidanceTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.cold_avoidanceTrait.desc");
+cold_avoidanceTrait.afterHit = function(trait, tool, attacker, target, damageDealt, wasCritical, wasHit) {
+    if (wasHit && damageDealt > 0.0f && attacker instanceof IPlayer && !attacker.world.remote
+        && attacker.dimension == 43 && !isNull(target) && target.health <= 0.0f) {
+        val player as IPlayer = attacker;
+        val reduction as int = 200 + (Math.floor(Math.random() * 801.0d) as int);
+        NilfheimErosion.addValue(player.native, -(reduction as double));
+    }
+};
+cold_avoidanceTrait.register();
+
+val qi_deviationTrait = ToolTraitBuilder.create("qi_deviation");
+qi_deviationTrait.color = Color.fromHex("952a52").getIntColor();
+qi_deviationTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.qi_deviationTrait.name");
+qi_deviationTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.qi_deviationTrait.desc");
+qi_deviationTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    return newDamage * 2.0f;
+};
+qi_deviationTrait.afterHit = function(trait, tool, attacker, target, damageDealt, wasCritical, wasHit) {
+    if (!wasHit || damageDealt <= 0.0f || !(attacker instanceof IPlayer) || attacker.world.remote
+        || isNull(target) || target instanceof IPlayer || target.health > 0.0f) {
+        return;
+    }
+    val player as IPlayer = attacker;
+    val sanityLoss as float = target.native.isCreatureType(EnumCreatureType.MONSTER, false) ? 10.0f : 20.0f;
+    val data = player.native.getEntityData();
+    data.setFloat("sanityAbyss", Math.max(-100.0f, data.getFloat("sanityAbyss") - sanityLoss) as float);
+};
+qi_deviationTrait.register();
 

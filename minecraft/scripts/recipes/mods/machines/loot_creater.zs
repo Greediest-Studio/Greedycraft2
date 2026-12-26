@@ -535,7 +535,7 @@ val dragonList as IItemStack[][] = [
     [<iceandfire:dragonegg_sapphire>, <iceandfire:dragonscales_sapphire> * 16, <iceandfire:ice_dragon_blood> * 8, <iceandfire:ice_dragon_heart>],
     [<iceandfire:dragonegg_silver>, <iceandfire:dragonscales_silver> * 16, <iceandfire:ice_dragon_blood> * 8, <iceandfire:ice_dragon_heart>],
     [<iceandfire:dragonegg_electric>, <iceandfire:dragonscales_electric> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
-    [<iceandfire:dragonegg_amythest>, <iceandfire:dragonscales_amythest> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
+    [<iceandfire:dragonegg_amethyst>, <iceandfire:dragonscales_amethyst> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
     [<iceandfire:dragonegg_copper>, <iceandfire:dragonscales_copper> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>],
     [<iceandfire:dragonegg_black>, <iceandfire:dragonscales_black> * 16, <iceandfire:lightning_dragon_blood> * 8, <iceandfire:lightning_dragon_heart>]
 ];

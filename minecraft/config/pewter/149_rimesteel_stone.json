@@ -1,0 +1,86 @@
+{
+  "name": "rimesteel_stone",
+  "tool": {
+    "head": {
+      "attackDamage": 142,
+      "speed": 16,
+      "durability": 4200,
+      "harvestLevel": 9
+    },
+    "handle": {
+      "modifier": 1.5,
+      "durability": 850
+    },
+    "extra": {
+      "durability": 1000
+    },
+    "bow": {
+      "speed": 0.28,
+      "range": 2.8,
+      "bonusDamage": 100
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 350,
+      "defense": 165
+    },
+    "plates": {
+      "modifier": 2.8,
+      "durability": 240,
+      "toughness": 10
+    },
+    "trim": {
+      "extraDurability": 230
+    }
+  },
+  "color": "#384144",
+  "craftable": true,
+  "madeInToolForge": true,
+  "createMeltingRecipes": false,
+  "meltingTemperature": 1500,
+  "looks": {
+    "shininess": 0.1,
+    "brightness": 0.05,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1500,
+    "luminosity": 0
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "BOW", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Rimesteel Stone",
+    "zh_cn": "霜钢石"
+  },
+  "smeltingItems": {
+    "ingot": ["gctcore:rimesteel_stone"],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["cold_avoidance"],
+    "HANDLE": ["cold_avoidance"],
+    "EXTRA": ["cold_avoidance"],
+    "BOW": ["cold_avoidance"],
+    "CORE": ["insulation_armor"],
+    "PLATES": ["insulation_armor"],
+    "TRIM": ["insulation_armor"]
+  }
+}

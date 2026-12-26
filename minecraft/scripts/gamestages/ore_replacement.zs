@@ -115,7 +115,7 @@ OreStages.addReplacements(GameStagesUtil.stageCosmic, [<additions:oneo_ore>, <ad
 
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:izumium_ore>, <thebetweenlands:betweenstone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:arimite_ore>, <additions:astral_aquamarine_ore>);
-OreStages.addReplacement(GameStagesUtil.stageFinal, <iceandfire:amythest_ore>, <minecraft:stone>);
+OreStages.addReplacement(GameStagesUtil.stageFinal, <iceandfire:amethyst_ore>, <minecraft:stone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:lumixeium_ore>, <journey:eucastone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:noxexeum_ore>, <journey:depthsstone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:tonitruium_ore>, <journey:cloudiarock>);

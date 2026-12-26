@@ -2709,6 +2709,18 @@ molten_draugr.stillLocation = "base:fluids/molten";
 molten_draugr.flowingLocation = "base:fluids/molten_flowing";
 molten_draugr.register();
 
+val molten_apathy = mods.contenttweaker.VanillaFactory.createFluid("apathy", Color.fromHex("6cd5e7").getIntColor());
+molten_apathy.material = <blockmaterial:lava>;
+molten_apathy.viscosity = 8000;
+molten_apathy.density = 1500;
+molten_apathy.colorize = true;
+molten_apathy.temperature = 1500;
+molten_apathy.luminosity = 8;
+molten_apathy.color = Color.fromHex("6cd5e7").getIntColor();
+molten_apathy.stillLocation = "base:fluids/molten";
+molten_apathy.flowingLocation = "base:fluids/molten_flowing";
+molten_apathy.register();
+
 val molten_calculus = mods.contenttweaker.VanillaFactory.createFluid("calculus", Color.fromHex("ffd700").getIntColor());
 molten_calculus.material = <blockmaterial:lava>;
 molten_calculus.viscosity = 2000;
