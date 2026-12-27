@@ -5,27 +5,11 @@
 
 #priority 233
 
-import crafttweaker.block.IBlock;
-import crafttweaker.block.IBlockState;
-import crafttweaker.command.ICommandSender;
-import crafttweaker.damage.IDamageSource;
-import crafttweaker.data.IData;
-import crafttweaker.entity.IEntityLivingBase;
-import crafttweaker.event.IPlayerEvent;
 import crafttweaker.event.PlayerLoggedInEvent;
-import crafttweaker.event.PlayerRespawnEvent;
 import crafttweaker.event.PlayerTickEvent;
-import crafttweaker.item.IIngredient;
-import crafttweaker.item.IItemStack;
 import crafttweaker.player.IPlayer;
-import crafttweaker.potions.IPotionEffect;
-import crafttweaker.util.Position3f;
-import crafttweaker.world.IBlockPos;
-import crafttweaker.world.IFacing;
 import crafttweaker.text.ITextComponent;
 
-import mods.ctutils.utils.Math;
-import mods.ctutils.world.IGameRules;
 import mods.ItemStages;
 import mods.jei.JEI;
 

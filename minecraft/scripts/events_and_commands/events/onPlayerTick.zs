@@ -6,45 +6,31 @@
 #priority 90
 
 import mods.ticlib.TicTool;
-import crafttweaker.event.PlayerLoggedInEvent;
-import crafttweaker.event.IPlayerEvent;
-import crafttweaker.event.PlayerRespawnEvent;
 import crafttweaker.event.PlayerTickEvent;
 import crafttweaker.data.IData;
 import crafttweaker.damage.IDamageSource;
-import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.player.IPlayer;
 import crafttweaker.util.Position3f;
 import crafttweaker.block.IBlock;
 import crafttweaker.world.IBlockPos;
-import crafttweaker.block.IBlockState;
 import crafttweaker.potions.IPotionEffect;
 import crafttweaker.world.IFacing;
-import crafttweaker.command.ICommandSender;
 import crafttweaker.text.ITextComponent;
 import crafttweaker.world.IBiome;
-import crafttweaker.world.IBiomeType;
 import crafttweaker.world.IWorld;
 import crafttweaker.potions.IPotion;
 import crafttweaker.item.IItemStack;
-import crafttweaker.item.IIngredient;
-import crafttweaker.entity.IEntityEquipmentSlot;
-import crafttweaker.item.IMutableItemStack;
 import crafttweaker.entity.AttributeModifier;
 import mods.zenutils.DataUpdateOperation.OVERWRITE;
 import mods.zenutils.DataUpdateOperation.APPEND;
 import mods.zenutils.DataUpdateOperation.MERGE;
 import mods.zenutils.DataUpdateOperation.REMOVE;
 import mods.zenutils.DataUpdateOperation.BUMP;
-import mods.zenutils.NetworkHandler;
-import mods.zenutils.IByteBufWriter;
 
 import mods.ctintegration.advancement.AdvancementHelper;
 import mods.ctintegration.advancement.IAdvancement;
 import mods.ctintegration.advancement.IAdvancementProgress;
 import mods.ctutils.utils.Math;
-import mods.ctutils.world.IGameRules;
-import mods.nuclearcraft.RadiationScrubber;
 
 import native.net.minecraft.util.ResourceLocation;
 import native.net.minecraft.entity.player.EntityPlayerMP;

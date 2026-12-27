@@ -5,11 +5,8 @@
 
 #priority 50
 
-import crafttweaker.event.CommandEvent;
-import crafttweaker.event.PlayerRespawnEvent;
 import crafttweaker.player.IPlayer;
 import crafttweaker.item.IItemStack;
-import crafttweaker.event.EntityLivingDeathEvent;
 import crafttweaker.data.IData;
 import crafttweaker.block.IBlock;
 import crafttweaker.world.IBlockPos;
@@ -22,14 +19,9 @@ import crafttweaker.text.ITextComponent;
 import crafttweaker.world.IWorld;
 
 import mods.ctutils.utils.Math;
-import mods.ctutils.world.IGameRules;
 import mods.zenutils.command.ZenCommand;
-import mods.zenutils.command.ZenUtilsCommandSender;
 import mods.zenutils.command.CommandUtils;
 import mods.zenutils.command.IGetTabCompletion;
-import mods.zenutils.command.TabCompletion;
-import mods.zenutils.StringList;
-import mods.zenutils.I18n;
 
 import scripts.util.lang as LangUtil;
 

@@ -13,16 +13,10 @@
 
 #priority 2200
 
-import crafttweaker.liquid.ILiquidStack;
-import crafttweaker.game.IGame;
 
-import mods.contenttweaker.tconstruct.Material;
 import mods.contenttweaker.tconstruct.MaterialBuilder;
-import mods.contenttweaker.Fluid;
-import mods.contenttweaker.VanillaFactory;
 import mods.contenttweaker.Color;
 import mods.contenttweaker.conarm.ExtendedMaterialBuilder;
-import modtweaker.tconstruct.ITICMaterial;
 
 function getDrawSpeed(inversed as float) as float {
     return (1.0f / inversed as float) as float;

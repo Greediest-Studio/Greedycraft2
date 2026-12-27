@@ -5,9 +5,6 @@
 
 #priority 900
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
 
 import crafttweaker.liquid.ILiquidStack;
 import mods.ItemStages;

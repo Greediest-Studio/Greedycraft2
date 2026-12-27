@@ -6,11 +6,7 @@
 #priority 930
 
 import mods.orestages.OreStages;
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
-
-import mods.ItemStages;
 
 import scripts.util.gamestages as GameStagesUtil;
 

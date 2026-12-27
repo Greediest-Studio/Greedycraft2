@@ -3,11 +3,8 @@
 import crafttweaker.event.PlayerInteractEntityEvent;
 import crafttweaker.world.IWorld;
 import crafttweaker.entity.IEntityLivingBase;
-import crafttweaker.entity.IEntity;
 import crafttweaker.player.IPlayer;
-import crafttweaker.block.IBlock;
 import crafttweaker.world.IBlockPos;
-import crafttweaker.item.IItemStack;
 
 import mods.ctutils.utils.Math;
 import mods.contenttweaker.Commands;

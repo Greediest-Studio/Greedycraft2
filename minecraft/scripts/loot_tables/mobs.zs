@@ -6,18 +6,12 @@
 #priority 120
 // Powered by TCreopargh
 
-import loottweaker.vanilla.loot.LootTables;
 import loottweaker.vanilla.loot.LootTable;
 import loottweaker.vanilla.loot.LootPool;
 import loottweaker.vanilla.loot.Conditions;
 import loottweaker.vanilla.loot.Functions;
 import loottweaker.LootTweaker;
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
-import crafttweaker.entity.IEntity;
-import crafttweaker.entity.IEntityLivingBase;
 
 import native.net.minecraft.util.ResourceLocation;
 import native.net.minecraft.entity.EntityLivingBase;

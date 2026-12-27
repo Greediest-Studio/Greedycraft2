@@ -10,8 +10,6 @@ import crafttweaker.world.IWorld;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.entity.IEntityLiving;
 import crafttweaker.event.EntityLivingDamageEvent;
-import crafttweaker.damage.IDamageSource;
-
 import mods.champions.AffixBuilder;
 
 //魅魔

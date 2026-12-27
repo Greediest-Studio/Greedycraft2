@@ -1,6 +1,5 @@
 #priority 2200
 
-import zentraits.TraitManager;
 import mods.plustic.toolstats;
 import modtweaker.tconstruct.ITICMaterial;
 

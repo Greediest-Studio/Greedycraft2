@@ -6,10 +6,6 @@
 #priority 90
 // Powered by TCreopargh
 
-import loottweaker.vanilla.loot.LootTables;
-import loottweaker.vanilla.loot.LootTable;
-import loottweaker.vanilla.loot.LootPool;
-import loottweaker.vanilla.loot.Conditions;
 import loottweaker.vanilla.loot.Functions;
 import loottweaker.LootTweaker;
 

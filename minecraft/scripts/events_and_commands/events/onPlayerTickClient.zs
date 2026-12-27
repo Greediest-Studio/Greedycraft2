@@ -5,7 +5,6 @@
 
 #sideonly client
 
-import crafttweaker.player.IPlayer;
 import mods.zenutils.NetworkHandler;
 
 import mods.eventtweaker.Minecraft;

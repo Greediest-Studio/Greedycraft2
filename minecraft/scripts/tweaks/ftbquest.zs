@@ -1,7 +1,5 @@
 
 
-import crafttweaker.player.IPlayer;
-import mods.zenutils.ftbq.ITaskChecker;
 import mods.zenutils.ftbq.CustomTaskEvent;
 import mods.zenutils.ftbq.QuestCompletedEvent;
 

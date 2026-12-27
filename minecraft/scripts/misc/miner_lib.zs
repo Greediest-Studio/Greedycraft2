@@ -11,14 +11,7 @@ change my word, further away ~
 
 #priority 5000
 
-import crafttweaker.oredict.IOreDictEntry;
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
-import crafttweaker.liquid.ILiquidStack;
-
 import mods.modularmachinery.IMachineController;
-import mods.modularmachinery.MachineModifier;
 import mods.modularmachinery.RecipeModifierBuilder;
 import mods.modularmachinery.MachineUpgradeBuilder;
 import mods.modularmachinery.MachineUpgradeHelper;

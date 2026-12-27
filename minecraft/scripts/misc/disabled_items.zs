@@ -6,7 +6,6 @@
 #priority 50
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
 import mods.ItemStages;
@@ -14,7 +13,6 @@ import mods.jei.JEI;
 
 import scripts.util.recipes as RecipeUtil;
 import scripts.util.lang as LangUtil;
-import crafttweaker.recipes.ICraftingRecipe;
 
 var disabledItems as IIngredient[] = [
     <actuallyadditions:item_drill:3>,

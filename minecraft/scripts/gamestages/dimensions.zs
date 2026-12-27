@@ -55,11 +55,7 @@
 #priority 910
 
 import mods.DimensionStages;
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
 
-import mods.ItemStages;
 
 import scripts.util.gamestages as GameStagesUtil;
 

@@ -5,7 +5,6 @@
 
 #priority 32020
 
-import mods.ctutils.utils.Math;
 
 // For calculating power of int values 
 function pow(base as int, exp as int) as long {

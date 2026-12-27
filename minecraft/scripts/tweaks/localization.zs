@@ -5,7 +5,6 @@
 
 #priority 800
 
-import crafttweaker.game.IGame;
 
 import scripts.util.lang as LangUtil;
 

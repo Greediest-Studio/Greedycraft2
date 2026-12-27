@@ -5,11 +5,7 @@
 
 #priority 32000
 
-import crafttweaker.oredict.IOreDictEntry;
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
-import crafttweaker.liquid.ILiquidStack;
 
 import mods.modularmachinery.RecipeBuilder;
 import mods.ctutils.utils.Math;

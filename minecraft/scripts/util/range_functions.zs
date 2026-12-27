@@ -1,11 +1,7 @@
 #priority 32767
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.item.IMutableItemStack;
-import crafttweaker.player.IPlayer;
 import crafttweaker.entity.IEntity;
 import crafttweaker.entity.IEntityLivingBase;
-import crafttweaker.world.IBlockPos;
 import crafttweaker.util.Position3f;
 
 import mods.ctutils.utils.Math;

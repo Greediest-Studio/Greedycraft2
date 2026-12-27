@@ -7,16 +7,10 @@
 #priority 90
 #sideonly client
 
-import mods.ticlib.TicTool;
 import crafttweaker.player.IPlayer;
 import crafttweaker.item.IItemStack;
-import crafttweaker.entity.IEntityMob;
-import crafttweaker.damage.IDamageSource;
-import crafttweaker.item.IMutableItemStack;
 
 import mods.zenutils.NetworkHandler;
-import mods.randomtweaker.botania.IManaItemHandler;
-import mods.ctutils.utils.Math;
 
 import native.net.minecraftforge.event.entity.player.PlayerInteractEvent.LeftClickEmpty;
 import native.com.smd.gctcore.common.integration.extrabotany.SubspaceHelper;

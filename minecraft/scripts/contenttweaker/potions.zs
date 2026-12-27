@@ -6,21 +6,12 @@
 #loader contenttweaker 
 #priority 2200
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.block.IBlock;
-import crafttweaker.item.IItemDefinition;
-import crafttweaker.block.IBlockState;
-import crafttweaker.world.IBlockPos;
 import crafttweaker.player.IPlayer;
-import crafttweaker.text.ITextComponent;
 import crafttweaker.entity.IEntityLiving;
 
 import mods.contenttweaker.VanillaFactory;
-import mods.contenttweaker.Player;
 import mods.randomtweaker.cote.IPotion;
 
-import mods.zenutils.I18n;
 
 // 从 Gct_tcon 迁移的匠魂状态效果。
 function createTconPotion(name as string, color as int, visible as bool, beneficial as bool) as IPotion {

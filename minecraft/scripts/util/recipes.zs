@@ -6,7 +6,6 @@
 #priority 32010
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
 function addShaped(name as string, output as IItemStack, recipe as IIngredient[][]) {

@@ -6,9 +6,7 @@
 #priority 80
 
 import crafttweaker.world.IWorld;
-import crafttweaker.data.IData;
 
-import mods.zenutils.I18n;
 
 import scripts.util.lang as LangUtil;
 import scripts.util.versions as VersionUtil;

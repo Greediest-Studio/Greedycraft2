@@ -2,7 +2,6 @@
 #priority 2201
 
 import mods.mekatweaker.GasFactory;
-import mods.mekatweaker.Gas;
 
 var nitrogen = GasFactory.createGas("nitrogen");
 nitrogen.setUnlocalizedName("nitrogen");

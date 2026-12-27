@@ -1,7 +1,6 @@
 
 import crafttweaker.event.EntityLivingDeathEvent;
 import crafttweaker.entity.IEntityLivingBase;
-import crafttweaker.entity.IEntityLiving;
 
 events.onEntityLivingDeath(function(event as EntityLivingDeathEvent) {
     if (!isNull(event.entityLivingBase)) {

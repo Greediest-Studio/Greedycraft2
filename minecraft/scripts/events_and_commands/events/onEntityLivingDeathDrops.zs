@@ -4,7 +4,6 @@ import crafttweaker.event.EntityLivingDeathDropsEvent;
 import crafttweaker.player.IPlayer;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.item.IItemStack;
-import crafttweaker.entity.IEntityItem;
 
 import mods.ticlib.TicTool;
 import mods.ctutils.utils.Math;

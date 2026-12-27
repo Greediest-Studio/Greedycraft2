@@ -8,28 +8,11 @@
 
 // For other items added by this modpack, please go to the /addons/additions folder.
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.block.IBlock;
-import crafttweaker.item.IItemDefinition;
-import crafttweaker.block.IBlockState;
-import crafttweaker.world.IBlockPos;
 import crafttweaker.player.IPlayer;
 import crafttweaker.text.ITextComponent;
 
 import mods.contenttweaker.VanillaFactory;
-import mods.contenttweaker.Item;
-import mods.contenttweaker.IItemRightClick;
 import mods.contenttweaker.Commands;
-import mods.contenttweaker.BlockPos;
-import mods.contenttweaker.BlockState;
-import mods.contenttweaker.ResourceLocation;
-import mods.contenttweaker.MaterialBuilder;
-import mods.contenttweaker.Material;
-import mods.contenttweaker.Part;
-import mods.contenttweaker.PartBuilder;
-import mods.contenttweaker.PartType;
-import mods.contenttweaker.MaterialSystem;
 import mods.zenutils.I18n;
 
 var eTablet = VanillaFactory.createItem("tablet_of_enlightenment");

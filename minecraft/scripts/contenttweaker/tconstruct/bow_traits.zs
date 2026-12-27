@@ -21,8 +21,6 @@ import crafttweaker.entity.AttributeModifier;
 import mods.cc.tic.BowTraitBuilder;
 import mods.cc.event.onBowShootEvent;
 import mods.contenttweaker.Color;
-import mods.zenutils.I18n;
-
 import mods.ctutils.utils.Math;
 
 val slimy_shotTrait = BowTraitBuilder.create("slimy_shot");

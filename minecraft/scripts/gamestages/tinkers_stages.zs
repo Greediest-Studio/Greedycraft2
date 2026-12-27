@@ -5,7 +5,6 @@
 
 #priority 299
 
-import crafttweaker.item.IItemStack;
 import mods.TinkerStages;
 
 val materialStages as string[string] = {

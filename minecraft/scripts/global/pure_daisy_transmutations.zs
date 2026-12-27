@@ -6,9 +6,7 @@
 #priority 32767
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
-import crafttweaker.block.IBlockState;
 
 global pureDaisyTransmutations as IItemStack[IIngredient] = {
     <ore:stone> : <botania:livingrock>,

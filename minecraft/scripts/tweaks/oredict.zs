@@ -5,11 +5,8 @@
 
 #priority 1
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import crafttweaker.game.IGame;
 import crafttweaker.oredict.IOreDictEntry;
 
 import scripts.util.oredict as OredictUtil;

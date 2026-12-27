@@ -5,53 +5,24 @@
 
 #priority 90
 
-import mods.ticlib.TicTool;
-import crafttweaker.event.PlayerLoggedInEvent;
-import crafttweaker.event.IPlayerEvent;
-import crafttweaker.event.PlayerRespawnEvent;
-import crafttweaker.event.PlayerTickEvent;
 import crafttweaker.event.PlayerInteractEntityEvent;
-import crafttweaker.event.PlayerInteractEvent;
-import crafttweaker.data.IData;
 import crafttweaker.damage.IDamageSource;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.entity.IEntityLiving;
-import crafttweaker.entity.IEntityDefinition;
-import crafttweaker.entity.IEntity;
 import crafttweaker.player.IPlayer;
-import crafttweaker.util.Position3f;
-import crafttweaker.block.IBlock;
-import crafttweaker.world.IBlockPos;
-import crafttweaker.block.IBlockState;
-import crafttweaker.potions.IPotionEffect;
-import crafttweaker.world.IFacing;
-import crafttweaker.command.ICommandSender;
 import crafttweaker.text.ITextComponent;
-import crafttweaker.chat.IChatMessage;
-import crafttweaker.world.IBlockAccess;
-import crafttweaker.command.ICommand;
 import crafttweaker.item.IItemStack;
-import crafttweaker.world.IWorld;
 import crafttweaker.entity.AttributeModifier;
-import crafttweaker.entity.AttributeInstance;
-import crafttweaker.entity.Attribute;
 
+import mods.ticlib.TicTool;
 import mods.ctutils.utils.Math;
-import mods.ctutils.world.IGameRules;
-import mods.ctintegration.data.DataUtil;
-import mods.ctintegration.util.DateUtil;
-import mods.ctintegration.date.IDate;  
-import mods.zenutils.I18n;
-import mods.modularmachinery.MachineController;
-import mods.modularmachinery.IMachineController;
-
-import native.vazkii.botania.common.block.BlockAlfPortal;
-
 import mods.zenutils.DataUpdateOperation.OVERWRITE;
 import mods.zenutils.DataUpdateOperation.APPEND;
 import mods.zenutils.DataUpdateOperation.MERGE;
 import mods.zenutils.DataUpdateOperation.REMOVE;
 import mods.zenutils.DataUpdateOperation.BUMP;
+
+import native.vazkii.botania.common.block.BlockAlfPortal;
 import native.java.math.BigInteger;
 import native.slimeknights.tconstruct.library.utils.ToolHelper;
 

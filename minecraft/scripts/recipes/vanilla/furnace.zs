@@ -6,8 +6,6 @@
 #priority 3000
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
 
 val removedRecipes as IItemStack[] = [
     <tconstruct:materials>,

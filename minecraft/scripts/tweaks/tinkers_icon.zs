@@ -3,7 +3,6 @@
  * You may NOT use this script in any other publicly distributed modpack without my permission.
  */
 
-import modtweaker.tconstruct.ITICMaterial;
 import mods.randomtweaker.tconstruct.IBook;
 
 IBook.changeMaterialItem("xu_magical_wood", <extrautils2:decorativesolidwood:1>);

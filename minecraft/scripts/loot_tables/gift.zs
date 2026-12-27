@@ -5,16 +5,9 @@
 
 #priority 72
 
-import loottweaker.vanilla.loot.LootTables;
-import loottweaker.vanilla.loot.LootTable;
-import loottweaker.vanilla.loot.LootPool;
-import loottweaker.vanilla.loot.Conditions;
 import loottweaker.vanilla.loot.Functions;
 import loottweaker.LootTweaker;
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;  
 
 val giftTable = LootTweaker.newTable("loottweaker:gift_loot_table");
 var giftTableMainPool = giftTable.addPool("main", 1, 1, 0, 0);

@@ -6,8 +6,6 @@
 
 #priority 25000
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
 import mods.ctintegration.projecte.EMCManager;

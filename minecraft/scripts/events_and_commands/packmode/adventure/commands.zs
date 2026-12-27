@@ -8,23 +8,15 @@
 // Powered by TCreopargh
 
 import crafttweaker.event.CommandEvent;
-import crafttweaker.event.PlayerRespawnEvent;
 import crafttweaker.player.IPlayer;
-import crafttweaker.item.IItemStack;
-import crafttweaker.event.EntityLivingDeathEvent;
 import crafttweaker.data.IData;
 import crafttweaker.event.PlayerTickEvent;
 import crafttweaker.text.ITextComponent;
 import crafttweaker.world.IWorld;
 
 import mods.zenutils.command.ZenCommand;
-import mods.zenutils.command.ZenUtilsCommandSender;
 import mods.zenutils.command.CommandUtils;
-import mods.zenutils.command.TabCompletion;
-import mods.ctutils.utils.Math;
-import mods.ctutils.world.IGameRules;
 
-import mods.zenutils.I18n;
 
 import scripts.util.lang as LangUtil;
 import scripts.util.versions as VersionUtil;

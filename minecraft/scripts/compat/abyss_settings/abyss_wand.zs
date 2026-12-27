@@ -5,7 +5,6 @@ import crafttweaker.item.IItemStack;
 import crafttweaker.player.IPlayer;
 import crafttweaker.world.IBlockPos;
 import crafttweaker.world.IWorld;
-import crafttweaker.world.IFacing;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.entity.IEntityLiving;
 import crafttweaker.entity.IEntity;
@@ -14,7 +13,6 @@ import crafttweaker.util.Position3f;
 
 import mods.contenttweaker.Commands;
 
-import mods.ctutils.utils.Math;
 
 $expand IEntity$rorateAroundBlock(pos as IBlockPos, polar as double[]) {
     var newX as int = vectorToPos(polar, pos.x as double, pos.y as double, pos.z as double)[0] as int;

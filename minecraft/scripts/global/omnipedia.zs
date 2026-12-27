@@ -6,10 +6,7 @@
 #priority 30000
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
 
-import mods.zenutils.I18n;
 
 import scripts.util.lang as LangUtil;
 

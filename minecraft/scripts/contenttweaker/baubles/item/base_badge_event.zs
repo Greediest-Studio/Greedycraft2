@@ -2,9 +2,7 @@
 
 import crafttweaker.event.EntityLivingDamageEvent;
 import crafttweaker.player.IPlayer;
-import crafttweaker.damage.IDamageSource;
 import crafttweaker.entity.IEntityLivingBase;
-import crafttweaker.event.ILivingEvent;
 
 import crafttweaker.world.IWorld;
 

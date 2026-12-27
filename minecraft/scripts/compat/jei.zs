@@ -5,8 +5,6 @@
 
 #priority 500
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
 import mods.jei.JEI;

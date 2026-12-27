@@ -1,5 +1,4 @@
 import crafttweaker.mods.IMod;
-import crafttweaker.oredict.IOreDictEntry;
 
 import mods.jei.JEI;
 

@@ -5,14 +5,10 @@
 
 #priority 2000
 
-import thaumcraft.aspect.CTAspect;
 import thaumcraft.aspect.CTAspectStack;
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
-import mods.randomtweaker.thaumcraft.IAspectList;
 
 var aspectMap as CTAspectStack[][IIngredient] = {
     <minecraft:wooden_axe> : [<aspect:instrumentum> * 5, <aspect:herba> * 5],

@@ -6,7 +6,6 @@
 #priority 32767
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 
 global furnaceXp as double = 2.0;

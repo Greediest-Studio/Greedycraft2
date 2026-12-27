@@ -8,10 +8,8 @@
 
 import crafttweaker.event.PlayerAttackEntityEvent;
 import crafttweaker.player.IPlayer;
-import crafttweaker.entity.IEntity;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.item.IItemStack;
-import crafttweaker.command.ICommandSender;
 import crafttweaker.text.ITextComponent;
 import crafttweaker.damage.IDamageSource;
 

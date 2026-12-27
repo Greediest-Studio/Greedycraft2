@@ -8,7 +8,6 @@
 import mods.ctutils.utils.Math;
 import crafttweaker.damage.IDamageSource;
 import crafttweaker.player.IPlayer;
-import crafttweaker.data.IData;
 import crafttweaker.item.IItemStack;
 
 import mods.compatskills.TraitCreator;

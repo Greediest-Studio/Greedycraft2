@@ -6,8 +6,6 @@
 #priority 32200
 
 import crafttweaker.player.IPlayer;
-import mods.versioner.Versioner;
-import mods.versioner.Sponsors;
 
 function isPatreon(player as IPlayer) as bool {
     return false;

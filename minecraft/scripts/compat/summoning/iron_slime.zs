@@ -5,10 +5,6 @@
 
 #priority 20
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.item.IIngredient;
-import crafttweaker.world.IBlockPos;
-import crafttweaker.block.IBlockState;
 import crafttweaker.block.IBlock;
 
 import mods.zensummoning.SummoningDirector;

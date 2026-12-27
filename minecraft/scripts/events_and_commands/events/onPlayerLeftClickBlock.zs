@@ -6,29 +6,9 @@
 
 #priority 90
 
-import crafttweaker.event.PlayerLoggedInEvent;
-import crafttweaker.event.IPlayerEvent;
-import crafttweaker.event.PlayerRespawnEvent;
-import crafttweaker.event.PlayerTickEvent;
 import crafttweaker.event.PlayerLeftClickBlockEvent;
-import crafttweaker.event.PlayerInteractEvent;
-import crafttweaker.data.IData;
-import crafttweaker.damage.IDamageSource;
-import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.player.IPlayer;
-import crafttweaker.util.Position3f;
-import crafttweaker.block.IBlock;
-import crafttweaker.world.IBlockPos;
-import crafttweaker.block.IBlockState;
-import crafttweaker.potions.IPotionEffect;
-import crafttweaker.world.IFacing;
-import crafttweaker.command.ICommandSender;
-import crafttweaker.text.ITextComponent;
-import crafttweaker.chat.IChatMessage;
-import crafttweaker.world.IBlockAccess;
-import crafttweaker.command.ICommand;
 import crafttweaker.item.IItemStack;
-import crafttweaker.entity.IEntityMob;
 
 events.onPlayerLeftClickBlock(function(event as PlayerLeftClickBlockEvent) {
     if (!isNull(event.player.mainHandHeldItem)) {

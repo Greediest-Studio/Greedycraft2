@@ -5,10 +5,7 @@
 
 #priority 100
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
-import crafttweaker.game.IGame;
 
 val disabled = game.localize("greedycraft.tooltip.constant.disabled");
 val flight_disabled = game.localize("greedycraft.tooltip.constant.flight_disabled");

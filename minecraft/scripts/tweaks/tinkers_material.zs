@@ -6,7 +6,6 @@
 
 import modtweaker.tconstruct.ITICMaterial;
 import crafttweaker.conarm.IConArmMaterial;
-import zentraits.TraitManager;
 
 #priority 2700
 

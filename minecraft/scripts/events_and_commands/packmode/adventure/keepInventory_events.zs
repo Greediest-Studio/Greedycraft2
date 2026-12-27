@@ -5,8 +5,6 @@
 
 #priority 100
 
-import crafttweaker.text.ITextComponent;
-
 events.onWorldTick(function(event as crafttweaker.event.WorldTickEvent) {
     if (event.world.getWorldTime() as long % 100 == 0 && event.phase == "END" && event.side == "SERVER") {
         event.world.gameRules.setOrCreateGameRule("keepInventory", "true");

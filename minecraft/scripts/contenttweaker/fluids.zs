@@ -7,12 +7,7 @@
 
 #priority 2201
 
-import crafttweaker.liquid.ILiquidStack;
-import crafttweaker.game.IGame;
 
-import mods.contenttweaker.tconstruct.Material;
-import mods.contenttweaker.tconstruct.MaterialBuilder;
-import mods.contenttweaker.Fluid;
 import mods.contenttweaker.VanillaFactory;
 import mods.contenttweaker.Color;
 

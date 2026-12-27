@@ -1,10 +1,8 @@
 #priority 32000
 
 
-import mods.ticlib.TicTool;
 import crafttweaker.item.IItemStack;
 import crafttweaker.item.IMutableItemStack;
-import crafttweaker.player.IPlayer;
 import crafttweaker.entity.IEntity;
 import crafttweaker.entity.IEntityLivingBase;
 import crafttweaker.util.Position3f;

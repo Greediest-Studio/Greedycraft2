@@ -5,11 +5,6 @@
 
 #priority 80
 
-import crafttweaker.player.IFoodStats;
-import crafttweaker.event.PlayerLoggedInEvent;
-import crafttweaker.player.IPlayer;
-import crafttweaker.event.IPlayerEvent;
-import crafttweaker.server.IServer;
 import crafttweaker.text.ITextComponent;
 
 import mods.ctutils.utils.Math;
@@ -18,7 +13,6 @@ import mods.hungertweaker.Starvation;
 import mods.hungertweaker.Exhaustion;
 import mods.hungertweaker.events.HungerEvents;
 import mods.hungertweaker.Regen;
-import mods.hungertweaker.Hunger;
 
 Regen.setInterval("x*1.2");
 SaturatedRegen.setInterval("x*1.2");

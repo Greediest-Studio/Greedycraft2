@@ -6,10 +6,7 @@
 #priority 40
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
 
-import mods.ItemStages;
 import mods.jei.JEI;
 
 val add as IItemStack[] = [

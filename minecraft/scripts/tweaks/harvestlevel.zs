@@ -4,7 +4,6 @@
  */
 
 #priority 50
-import mods.contenttweaker.Item;
 
 <item:minecraft:bedrock>.asBlock().definition.hardness = 500.0f;
 <item:minecraft:bedrock>.asBlock().definition.setHarvestLevel("pickaxe", 10);
