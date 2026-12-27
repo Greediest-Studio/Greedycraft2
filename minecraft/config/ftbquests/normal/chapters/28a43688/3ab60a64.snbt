@@ -29,18 +29,18 @@
 		count: 4
 	},
 	{
-		uid: "d99cfd97",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "856ab1e1",
-		type: "random",
-		table: 2
-	},
-	{
 		uid: "2c2a6e3a",
 		type: "xp",
 		xp: 4000
+	},
+	{
+		uid: "1ec5c778",
+		type: "item",
+		item: "additions:reward_ticket_legendary"
+	},
+	{
+		uid: "cefdcc3c",
+		type: "item",
+		item: "additions:reward_ticket_epic"
 	}]
 }

@@ -45,23 +45,19 @@
 		count: 3
 	},
 	{
-		uid: "0d25f0d2",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "51eef5d6",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "c74eead3",
-		type: "random",
-		table: 2
-	},
-	{
 		uid: "55b286a8",
 		type: "xp",
 		xp: 10000
+	},
+	{
+		uid: "4bc5756f",
+		type: "item",
+		item: "additions:reward_ticket_legendary",
+		count: 2
+	},
+	{
+		uid: "11467b5b",
+		type: "item",
+		item: "additions:reward_ticket_epic"
 	}]
 }

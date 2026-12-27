@@ -24,18 +24,18 @@
 		random_bonus: 4
 	},
 	{
-		uid: "2dd09b8b",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "9359cb22",
-		type: "random",
-		table: 4
-	},
-	{
 		uid: "f95a3228",
 		type: "xp",
 		xp: 78000
+	},
+	{
+		uid: "b901ae98",
+		type: "item",
+		item: "additions:reward_ticket_myth"
+	},
+	{
+		uid: "37f9a336",
+		type: "item",
+		item: "additions:reward_ticket_legendary"
 	}]
 }

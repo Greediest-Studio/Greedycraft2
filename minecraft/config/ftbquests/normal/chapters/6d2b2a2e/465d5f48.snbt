@@ -41,18 +41,14 @@
 		count: 16
 	},
 	{
-		uid: "62af01c1",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "5487086b",
-		type: "random",
-		table: 3
-	},
-	{
 		uid: "140b0b62",
 		type: "xp",
 		xp: 100000
+	},
+	{
+		uid: "ca7122bd",
+		type: "item",
+		item: "additions:reward_ticket_legendary",
+		count: 2
 	}]
 }

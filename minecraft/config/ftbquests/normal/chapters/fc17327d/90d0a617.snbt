@@ -29,18 +29,18 @@
 		count: 24
 	},
 	{
-		uid: "afae37ba",
-		type: "random",
-		table: 1
-	},
-	{
 		uid: "588687f2",
 		type: "xp",
 		xp: 1000
 	},
 	{
-		uid: "9facca17",
-		type: "random",
-		table: 2
+		uid: "3807603e",
+		type: "item",
+		item: "additions:reward_ticket_epic"
+	},
+	{
+		uid: "fec52145",
+		type: "item",
+		item: "additions:reward_ticket_rare"
 	}]
 }

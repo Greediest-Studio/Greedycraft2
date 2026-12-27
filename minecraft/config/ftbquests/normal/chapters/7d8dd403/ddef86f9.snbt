@@ -56,18 +56,14 @@
 		count: 32
 	},
 	{
-		uid: "ca35b384",
-		type: "random",
-		table: 2
-	},
-	{
-		uid: "98a36a87",
-		type: "random",
-		table: 2
-	},
-	{
 		uid: "8d037494",
 		type: "xp",
 		xp: 4000
+	},
+	{
+		uid: "b77d962e",
+		type: "item",
+		item: "additions:reward_ticket_epic",
+		count: 2
 	}]
 }

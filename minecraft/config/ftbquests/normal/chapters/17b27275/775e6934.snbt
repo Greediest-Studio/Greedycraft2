@@ -23,11 +23,6 @@
 		count: 8
 	},
 	{
-		uid: "e8abfeb6",
-		type: "random",
-		table: 3
-	},
-	{
 		uid: "2905de72",
 		type: "item",
 		item: "thebetweenlands:octine_block",
@@ -49,5 +44,10 @@
 		uid: "7038c1b8",
 		type: "xp",
 		xp: 10000
+	},
+	{
+		uid: "a37f47b1",
+		type: "item",
+		item: "additions:reward_ticket_legendary"
 	}]
 }

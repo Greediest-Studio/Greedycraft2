@@ -27,13 +27,13 @@
 		random_bonus: 28
 	},
 	{
-		uid: "76af3aa5",
-		type: "random",
-		table: 2
-	},
-	{
 		uid: "25105bc1",
 		type: "xp",
 		xp: 1000
+	},
+	{
+		uid: "c306b2a2",
+		type: "item",
+		item: "additions:reward_ticket_epic"
 	}]
 }

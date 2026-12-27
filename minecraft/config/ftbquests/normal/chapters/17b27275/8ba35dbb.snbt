@@ -45,18 +45,14 @@
 		count: 4
 	},
 	{
-		uid: "6fe3624a",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "65e3dba7",
-		type: "random",
-		table: 3
-	},
-	{
 		uid: "cf3f1c2b",
 		type: "xp",
 		xp: 10000
+	},
+	{
+		uid: "ace4aa31",
+		type: "item",
+		item: "additions:reward_ticket_legendary",
+		count: 2
 	}]
 }

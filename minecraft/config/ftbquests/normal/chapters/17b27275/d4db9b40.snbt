@@ -17,16 +17,6 @@
 		value: 1L
 	}],
 	rewards: [{
-		uid: "0ecf1d03",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "2d5b2ab2",
-		type: "random",
-		table: 3
-	},
-	{
 		uid: "23bab6a5",
 		type: "item",
 		item: "moretcon:ingotrotiron",
@@ -36,5 +26,11 @@
 		uid: "35efd4d7",
 		type: "xp",
 		xp: 10000
+	},
+	{
+		uid: "42d19c3e",
+		type: "item",
+		item: "additions:reward_ticket_legendary",
+		count: 2
 	}]
 }

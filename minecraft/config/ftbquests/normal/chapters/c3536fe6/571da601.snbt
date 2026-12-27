@@ -30,23 +30,19 @@
 		count: 16
 	},
 	{
-		uid: "4804e67f",
-		type: "random",
-		table: 3
-	},
-	{
-		uid: "33bef48b",
-		type: "random",
-		table: 2
-	},
-	{
-		uid: "6b9ee339",
-		type: "random",
-		table: 2
-	},
-	{
 		uid: "101f506a",
 		type: "xp",
 		xp: 5000
+	},
+	{
+		uid: "d4b0db62",
+		type: "item",
+		item: "additions:reward_ticket_legendary"
+	},
+	{
+		uid: "c4880444",
+		type: "item",
+		item: "additions:reward_ticket_epic",
+		count: 2
 	}]
 }
