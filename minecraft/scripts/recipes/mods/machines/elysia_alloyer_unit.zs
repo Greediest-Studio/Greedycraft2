@@ -60,7 +60,6 @@ alloyerAdapter.addRecipeTooltip("§d合金配方支持模块化电容升级，�
 alloyerAdapter.forInputItemTypes(1)
     .remove()
     .build();
-// 仅在大型合金单元中移除允许多种金属替代的铁合金配方
 alloyerAdapter.forOutput(<enderio:item_alloy_ingot:9>)
     .remove()
     .build();
