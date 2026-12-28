@@ -27,6 +27,7 @@ OreStages.addReplacement(GameStagesUtil.stageHardmode, <draconicevolution:dracon
 OreStages.addReplacement(GameStagesUtil.stageHardmode, <draconicevolution:draconium_ore:2>, <minecraft:end_stone>);
 OreStages.addReplacement(GameStagesUtil.stageHardmode, <draconicevolution:draconium_ore>, <minecraft:stone>);
 OreStages.addReplacement(GameStagesUtil.stageHardmode, <netherex:amethyst_ore>, <minecraft:netherrack>);
+OreStages.addReplacement(GameStagesUtil.stageHardmode, <iceandfire:amethyst_ore>, <minecraft:stone>);
 OreStages.addReplacement(GameStagesUtil.stageHardmode, <ore:oreCryonium>, <minecraft:stone>);
 OreStages.addReplacements(GameStagesUtil.stageHardmode, [<ore:oreTitanium>, <taiga:abyssum_ore:*>, <taiga:aurorium_ore:*>] as IIngredient[], <minecraft:end_stone>);
 OreStages.addReplacements(GameStagesUtil.stageHardmode, [<taiga:dilithium_ore:*>, <taiga:duranite_ore:*>, <taiga:eezo_ore:*>] as IIngredient[], <minecraft:stone>);
@@ -111,7 +112,6 @@ OreStages.addReplacements(GameStagesUtil.stageCosmic, [<additions:oneo_ore>, <ad
 
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:izumium_ore>, <thebetweenlands:betweenstone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:arimite_ore>, <additions:astral_aquamarine_ore>);
-OreStages.addReplacement(GameStagesUtil.stageFinal, <iceandfire:amethyst_ore>, <minecraft:stone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:lumixeium_ore>, <journey:eucastone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:noxexeum_ore>, <journey:depthsstone>);
 OreStages.addReplacement(GameStagesUtil.stageFinal, <additions:tonitruium_ore>, <journey:cloudiarock>);
