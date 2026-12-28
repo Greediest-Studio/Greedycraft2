@@ -961,7 +961,8 @@ var disabledItems as IIngredient[] = [
     <farmers_future_delight:raw_copper>,
     <farmers_future_delight:raw_copper_block>,
     <modularmachineryaddons:advancedmachinedisassembler>,
-    <journey:sapphire>
+    <journey:sapphire>,
+    <netherex:red_elder_mushroom>
 ] as IIngredient[];
 
 val disabledRecipeRegexByMod as string[][string] = {
