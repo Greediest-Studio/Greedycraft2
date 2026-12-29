@@ -1,13 +1,12 @@
-filename = 'neofontrender-ui-enhancements-0.9.0.jar'
-name = 'Revo UI'
-side = 'client'
+name = "Revo UI"
+filename = "neofontrender-ui-enhancements-0.10.0.jar"
+side = "both"
 
 [download]
-hash = 'ecf07d70d7d3e86fe2055c48b03db446f5315958'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "8ef91c1419dc56855743d875dec03eaa65b857bc"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 10163837
+file-id = 10542258
 project-id = 1620532
