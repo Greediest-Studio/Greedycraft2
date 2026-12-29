@@ -2752,7 +2752,8 @@ ItemStages.addItemStages(GameStagesUtil.stageWakeUp, [
     <ore:nuggetSeasonite>,
     <ore:dustSeasonite>,
     <ore:plateSeasonite>,
-    <gct_additions:spellplague_origins>
+    <gct_additions:spellplague_origins>,
+    <gctcore:advanced_celestial_manipulator>
 ] as IIngredient[]);
 
 ItemStages.addItemStages(GameStagesUtil.stageFarRealm, [

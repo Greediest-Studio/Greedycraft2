@@ -1848,6 +1848,11 @@ RecipeUtil.addShaped("mek_infinite_tier_installer", <mekanism_extras:infinite_ti
     [<ore:PlutoniumPellet>, <ore:plankWood>, <ore:PoloniumPellet>],
     [<mekanism_extras:alloy_spectrum>, <ore:circuitNovachrome>, <mekanism_extras:alloy_spectrum>]
 ]);
+RecipeUtil.addShaped("celestial_manipulator_advanced", <gctcore:advanced_celestial_manipulator>, [
+    [<ore:blockClearite>, <sereneseasons:season_clock>, <ore:blockClearite>],
+    [<ore:ingotSeasonite>, <draconicevolution:celestial_manipulator>, <ore:ingotSeasonite>],
+    [<ore:ingotHafnium>, <gct_additions:ordered_core>, <ore:ingotHafnium>]
+]);
 /*
 RecipeUtil.addShaped("", , [
     [null, null, null],
