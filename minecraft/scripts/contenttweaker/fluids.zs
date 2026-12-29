@@ -2032,6 +2032,66 @@ molten_aurune.stillLocation = "base:fluids/molten";
 molten_aurune.flowingLocation = "base:fluids/molten_flowing";
 molten_aurune.register();
 
+val molten_springium = mods.contenttweaker.VanillaFactory.createFluid("springium", Color.fromHex("79b85a").getIntColor());
+molten_springium.material = <blockmaterial:lava>;
+molten_springium.viscosity = 8000;
+molten_springium.density = 1500;
+molten_springium.colorize = true;
+molten_springium.temperature = 1700;
+molten_springium.luminosity = 8;
+molten_springium.color = Color.fromHex("79b85a").getIntColor();
+molten_springium.stillLocation = "base:fluids/molten";
+molten_springium.flowingLocation = "base:fluids/molten_flowing";
+molten_springium.register();
+
+val molten_summerium = mods.contenttweaker.VanillaFactory.createFluid("summerium", Color.fromHex("51652a").getIntColor());
+molten_summerium.material = <blockmaterial:lava>;
+molten_summerium.viscosity = 8000;
+molten_summerium.density = 1500;
+molten_summerium.colorize = true;
+molten_summerium.temperature = 1700;
+molten_summerium.luminosity = 8;
+molten_summerium.color = Color.fromHex("51652a").getIntColor();
+molten_summerium.stillLocation = "base:fluids/molten";
+molten_summerium.flowingLocation = "base:fluids/molten_flowing";
+molten_summerium.register();
+
+val molten_autumnium = mods.contenttweaker.VanillaFactory.createFluid("autumnium", Color.fromHex("cc7439").getIntColor());
+molten_autumnium.material = <blockmaterial:lava>;
+molten_autumnium.viscosity = 8000;
+molten_autumnium.density = 1500;
+molten_autumnium.colorize = true;
+molten_autumnium.temperature = 1700;
+molten_autumnium.luminosity = 8;
+molten_autumnium.color = Color.fromHex("cc7439").getIntColor();
+molten_autumnium.stillLocation = "base:fluids/molten";
+molten_autumnium.flowingLocation = "base:fluids/molten_flowing";
+molten_autumnium.register();
+
+val molten_winterium = mods.contenttweaker.VanillaFactory.createFluid("winterium", Color.fromHex("9bd3f1").getIntColor());
+molten_winterium.material = <blockmaterial:lava>;
+molten_winterium.viscosity = 8000;
+molten_winterium.density = 1500;
+molten_winterium.colorize = true;
+molten_winterium.temperature = 1700;
+molten_winterium.luminosity = 8;
+molten_winterium.color = Color.fromHex("9bd3f1").getIntColor();
+molten_winterium.stillLocation = "base:fluids/molten";
+molten_winterium.flowingLocation = "base:fluids/molten_flowing";
+molten_winterium.register();
+
+val molten_seasonite = mods.contenttweaker.VanillaFactory.createFluid("seasonite", Color.fromHex("a5d394").getIntColor());
+molten_seasonite.material = <blockmaterial:lava>;
+molten_seasonite.viscosity = 8000;
+molten_seasonite.density = 1500;
+molten_seasonite.colorize = true;
+molten_seasonite.temperature = 1900;
+molten_seasonite.luminosity = 8;
+molten_seasonite.color = Color.fromHex("a5d394").getIntColor();
+molten_seasonite.stillLocation = "base:fluids/molten";
+molten_seasonite.flowingLocation = "base:fluids/molten_flowing";
+molten_seasonite.register();
+
 val molten_sorrowium = mods.contenttweaker.VanillaFactory.createFluid("sorrowium", Color.fromHex("e16422").getIntColor());
 molten_sorrowium.material = <blockmaterial:lava>;
 molten_sorrowium.viscosity = 3000;

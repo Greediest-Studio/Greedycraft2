@@ -18,7 +18,6 @@ import crafttweaker.world.IFacing;
 import crafttweaker.text.ITextComponent;
 import crafttweaker.world.IBiome;
 import crafttweaker.world.IWorld;
-import crafttweaker.potions.IPotion;
 import crafttweaker.item.IItemStack;
 import crafttweaker.entity.AttributeModifier;
 import mods.zenutils.DataUpdateOperation.OVERWRITE;
@@ -30,14 +29,12 @@ import mods.zenutils.DataUpdateOperation.BUMP;
 import mods.ctintegration.advancement.AdvancementHelper;
 import mods.ctintegration.advancement.IAdvancement;
 import mods.ctintegration.advancement.IAdvancementProgress;
-import mods.ctutils.utils.Math;
 
 import native.net.minecraft.util.ResourceLocation;
 import native.net.minecraft.entity.player.EntityPlayerMP;
 import native.net.minecraft.inventory.Container;
 import native.net.minecraft.world.WorldProvider;
 import native.net.minecraft.item.ItemStack;
-import native.slimeknights.tconstruct.library.utils.ToolHelper;
 import native.baubles.api.BaublesApi;
 import native.baubles.api.inv.SlotDefinition;
 import native.baubles.common.init.SlotDefinitions;
@@ -86,91 +83,13 @@ function grantAdvancement(player as IPlayer, advancementId as string) {
     } 
 }
 
-static insulationModifierId as string = "74600a1d-29f4-4cf8-b97f-a6b138b0811c";
-static supercoldModifierId as string = "a5d5a378-6483-4888-941c-3a410ea5ee29";
-static supercoldEffects as IPotion[] = [
-    <potion:twilightforest:frosted>, <potion:netherex:frozen>, <potion:netherex:frostbitten>,
-    <potion:gaiapro:forst>, <potion:mowziesmobs:frozen>, <potion:farmers_future_delight:freezing>,
-    <potion:lycanitesmobs:freezeaura>
-];
-
-function updateSupercoldArmor(player as IPlayer) as void {
-    var pieces as int = 0;
-    for armor in player.armorInventory {
-        if (!isNull(armor) && TicTool.hasTrait(armor, "supercold_armor") && !ToolHelper.isBroken(armor.native)) {
-            pieces += 1;
-        }
-    }
-
-    var bonus as double = 0.0d;
-    if (pieces > 0) {
-        val temperature as double = player.world.getBiome(player.position).temperature as double;
-        var perPiece as double = Math.min(2.0d, Math.max(0.0d, temperature)) * 0.025d;
-        for effect in supercoldEffects {
-            if (player.isPotionActive(effect)) {
-                perPiece = 0.05d;
-                break;
-            }
-        }
-        bonus = perPiece * (pieces as double);
-    }
-
-    val armorAttribute = player.getAttribute("generic.armor");
-    val oldModifier = armorAttribute.getModifier(supercoldModifierId);
-    if (!isNull(oldModifier)) {
-        if (oldModifier.amount == bonus) {
-            return;
-        }
-        armorAttribute.removeModifier(supercoldModifierId);
-    }
-    if (bonus > 0.0d) {
-        val modifier = AttributeModifier.createModifier("supercold", bonus, 2, supercoldModifierId);
-        modifier.saved = false;
-        armorAttribute.applyModifier(modifier);
-    }
-}
-
 events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
 
-    if (event.side != "SERVER") {
+    if (event.phase != "END" || event.side != "SERVER") {
         return;
     }
 
     var player = event.player;
-
-    if (event.phase == "START") {
-        //Insulation Trait
-        // Update before GCT-Core accumulates erosion at END.
-        val erosionAttribute = player.getAttribute("gctcore.erosion_resistance");
-        if (!isNull(erosionAttribute)) {
-            var isInsulation as bool = false;
-            for armor in player.armorInventory {
-                if (!isNull(armor) && TicTool.hasTrait(armor, "insulation_armor") && !ToolHelper.isBroken(armor.native)) {
-                    isInsulation = true;
-                    break;
-                }
-            }
-
-            val insulationModifier = erosionAttribute.getModifier(insulationModifierId);
-            if (isInsulation) {
-                if (isNull(insulationModifier)) {
-                    val modifier = AttributeModifier.createModifier("insulation", -0.75d, 2, insulationModifierId);
-                    modifier.saved = false;
-                    erosionAttribute.applyModifier(modifier);
-                }
-            } else if (!isNull(insulationModifier)) {
-                erosionAttribute.removeModifier(insulationModifierId);
-            }
-        }
-        return;
-    }
-
-    if (event.phase != "END") {
-        return;
-    }
-
-    //Supercold Trait
-    updateSupercoldArmor(player);
 
     // Prevent Night Vision flash
     if (player.isPotionActive(<potion:minecraft:night_vision>) && player.getActivePotionEffect(<potion:minecraft:night_vision>).duration <= 200) {

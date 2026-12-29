@@ -21,6 +21,7 @@ import crafttweaker.item.IMutableItemStack;
 import crafttweaker.data.IData;
 import crafttweaker.world.IBiome;
 import crafttweaker.entity.AttributeModifier;
+import crafttweaker.potions.IPotion;
 import crafttweaker.util.IAxisAlignedBB;
 import crafttweaker.util.Position3f;
 import crafttweaker.world.IBlockPos;
@@ -49,8 +50,14 @@ import kbtwkr.keybinding.Modifier;
 import kbtwkr.keybinding.Keys;
 
 import native.slimeknights.tconstruct.library.utils.ToolHelper;
+import native.net.minecraft.entity.EnumCreatureType;
+import native.sereneseasons.api.season.Season;
+import native.sereneseasons.api.season.SeasonHelper;
+import native.sereneseasons.config.SeasonsConfig;
+import native.java.util.Objects;
 import native.com.smd.gctcore.common.integration.extrabotany.SubspaceHelper;
 import native.thaumcraft.api.capabilities.IPlayerKnowledge;
+import native.thaumcraft.api.capabilities.IPlayerKnowledge.EnumKnowledgeType;
 import native.thaumcraft.api.capabilities.ThaumcraftCapabilities;
 import native.thaumcraft.api.research.ResearchCategory;
 import native.thaumcraft.api.research.ResearchCategories;
@@ -58,6 +65,7 @@ import native.nc.radiation.RadiationHelper;
 import native.nc.capability.radiation.source.IRadiationSource;
 
 import native.net.minecraft.util.math.BlockPos;
+import native.net.minecraft.init.Blocks;
 
 import native.java.math.BigDecimal;
 import native.java.math.MathContext;
@@ -721,37 +729,24 @@ elementfriendlyTrait.localizedName = game.localize("greedycraft.tconstruct.armor
 elementfriendlyTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.elementfriendlyTrait.desc");
 elementfriendlyTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player)) {
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:strength>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:speed>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:haste>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:jump_boost>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:potioncore:diamond_skin>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:absorption>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:resistance>.makePotionEffect(100, 2, false, false));
-        }
-        if (Math.random() <= 0.005) {
-            player.addPotionEffect(<potion:minecraft:instant_health>.makePotionEffect(1, 4, false, false));
-        }
+        ToolTraits.applyElementfriendlyEffects(player, 0.005d);
     }
     return newDamage;
 };
 elementfriendlyTrait.register();
+
+val elementfriendly2Trait = ArmorTraitBuilder.create("elementfriendly2");
+elementfriendly2Trait.color = Color.fromHex("ffffff").getIntColor();
+elementfriendly2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.elementfriendlyTrait2.name");
+elementfriendly2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.elementfriendlyTrait.desc");
+elementfriendly2Trait.lowerTrait = ["elementfriendly_armor"];
+elementfriendly2Trait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (!isNull(player)) {
+        ToolTraits.applyElementfriendlyEffects(player, 0.015d);
+    }
+    return newDamage;
+};
+elementfriendly2Trait.register();
 
 val geneticevolutionTrait = ArmorTraitBuilder.create("geneticevolution");
 geneticevolutionTrait.color = Color.fromHex("ffffff").getIntColor();
@@ -5293,7 +5288,7 @@ function getTheoryKnowledge(player as IPlayer) as int {
         var total as int = 0;
         var categories = ResearchCategories.researchCategories;
         for name, category in categories {
-            total += knowledge.getKnowledge(IPlayerKnowledge.EnumKnowledgeType.THEORY, category);
+            total += knowledge.getKnowledge(EnumKnowledgeType.THEORY, category);
         }
         return total;
     }
@@ -5475,7 +5470,7 @@ val brandTrait = ArmorTraitBuilder.create("brand");
 brandTrait.color = Color.fromHex("ffffff").getIntColor();
 brandTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.brandTrait.name");
 brandTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.brandTrait.desc");
-brandTrait.onDamaged = function(trait, armor, player, source, damage, newDamage, evt) {
+brandTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player) && !isNull(source.getTrueSource())) {
         if (player.health / player.maxHealth < 0.4f) {
             var armorToughness as float = player.getAttribute("generic.armorToughness").attributeValue as float;
@@ -5490,7 +5485,7 @@ val botanistTrait = ArmorTraitBuilder.create("botanist");
 botanistTrait.color = Color.fromHex("ffffff").getIntColor();
 botanistTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.botanistTrait.name");
 botanistTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.botanistTrait.desc");
-botanistTrait.onDamaged = function(trait, armor, player, source, damage, newDamage, evt) {
+botanistTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
     if (!isNull(player) && ToolTraits.botanistHasSurfacePlants(player.world.native.getBiome(player.position.native))) {
         return newDamage * 0.6f;
     }
@@ -5512,26 +5507,523 @@ abyssfallTrait.onArmorTick = function(trait, armor, world, player) {
 };
 abyssfallTrait.register();
 
+static plagueBearerEffects as IPotion[] = [
+    <potion:abyssalcraft:cplague>, <potion:abyssalcraft:dplague>,
+    <potion:abyssalcraft:dplague_long>, <potion:gct_additions:abyssplague>
+];
+
 val plague_bearerTrait = ArmorTraitBuilder.create("plague_bearer");
 plague_bearerTrait.color = Color.fromHex("ffffff").getIntColor();
 plague_bearerTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.name");
 plague_bearerTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.plague_bearerTrait.desc");
+plague_bearerTrait.onDamaged = function(trait, armor, player, source, damage, newDamage, evt) {
+    val attackerEntity = source.getTrueSource();
+    if (isNull(player) || player.world.remote || evt.canceled || newDamage <= 0.0f
+        || !(attackerEntity instanceof IEntityLivingBase)) {
+        return newDamage;
+    }
+    var isFirstPiece as bool = false;
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, "plague_bearer_armor") && !ToolHelper.isBroken(worn.native)) {
+            isFirstPiece = Objects.equals(worn.mutable().native, armor.mutable().native);
+            break;
+        }
+    }
+    if (!isFirstPiece) {
+        return newDamage;
+    }
+    val attacker as IEntityLivingBase = attackerEntity;
+    var infected as bool = false;
+    for plague in plagueBearerEffects {
+        if (attacker.isPotionActive(plague)) {
+            infected = true;
+            val effect = attacker.getActivePotionEffect(plague);
+            val duration = (Math.min(effect.duration, 3000) as int) * 2;
+            if (duration != effect.duration) {
+                val replacement = plague.makePotionEffect(duration, effect.amplifier, effect.isAmbient, effect.doesShowParticles);
+                if (duration < effect.duration) {
+                    attacker.removePotionEffect(plague);
+                }
+                attacker.addPotionEffect(replacement);
+            }
+        }
+    }
+    return infected ? newDamage * 0.3f : newDamage;
+};
 plague_bearerTrait.register();
+
+static supercoldModifierId as string = "a5d5a378-6483-4888-941c-3a410ea5ee29";
+static supercoldEffects as IPotion[] = [
+    <potion:twilightforest:frosted>, <potion:netherex:frozen>, <potion:netherex:frostbitten>,
+    <potion:gaiapro:forst>, <potion:mowziesmobs:frozen>, <potion:farmers_future_delight:freezing>,
+    <potion:lycanitesmobs:freezeaura>
+];
 
 val supercoldTrait = ArmorTraitBuilder.create("supercold");
 supercoldTrait.color = Color.fromHex("86dbff").getIntColor();
 supercoldTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.name");
 supercoldTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.supercoldTrait.desc");
+supercoldTrait.onArmorTick = function(trait, armor, world, player) {
+    if (isNull(player) || world.remote) {
+        return;
+    }
+    var isFirstPiece as bool = false;
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, "supercold_armor") && !ToolHelper.isBroken(worn.native)) {
+            isFirstPiece = Objects.equals(worn.mutable().native, armor.mutable().native);
+            break;
+        }
+    }
+    if (!isFirstPiece) {
+        return;
+    }
+    var pieces as int = 0;
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, "supercold_armor") && !ToolHelper.isBroken(worn.native)) {
+            pieces += 1;
+        }
+    }
+    var bonus as double = 0.0d;
+    if (pieces > 0) {
+        val temperature as double = player.world.getBiome(player.position).temperature as double;
+        var perPiece as double = Math.min(2.0d, Math.max(0.0d, temperature)) * 0.025d;
+        for effect in supercoldEffects {
+            if (player.isPotionActive(effect)) {
+                perPiece = 0.05d;
+                break;
+            }
+        }
+        bonus = perPiece * (pieces as double);
+    }
+    val armorAttribute = player.getAttribute("generic.armor");
+    val armorAmount as double = bonus;
+    if (!isNull(armorAttribute)) {
+        val previous = armorAttribute.getModifier(supercoldModifierId);
+        if (isNull(previous) || previous.amount != armorAmount) {
+            if (!isNull(previous)) {
+                armorAttribute.removeModifier(supercoldModifierId);
+            }
+            if (armorAmount != 0.0d) {
+                val modifier = AttributeModifier.createModifier("supercold", armorAmount, 2, supercoldModifierId);
+                modifier.saved = false;
+                armorAttribute.applyModifier(modifier);
+            }
+        }
+    }
+};
+supercoldTrait.onArmorRemove = function(trait, armor, player, index) {
+    if (!isNull(player) && !player.world.remote) {
+        var pieces as int = 0;
+        for worn in player.armorInventory {
+            if (!isNull(worn) && TicTool.hasTrait(worn, "supercold_armor") && !ToolHelper.isBroken(worn.native)) {
+                pieces += 1;
+            }
+        }
+        var bonus as double = 0.0d;
+        if (pieces > 0) {
+            val temperature as double = player.world.getBiome(player.position).temperature as double;
+            var perPiece as double = Math.min(2.0d, Math.max(0.0d, temperature)) * 0.025d;
+            for effect in supercoldEffects {
+                if (player.isPotionActive(effect)) {
+                    perPiece = 0.05d;
+                    break;
+                }
+            }
+            bonus = perPiece * (pieces as double);
+        }
+        val armorAttribute = player.getAttribute("generic.armor");
+        val armorAmount as double = bonus;
+        if (!isNull(armorAttribute)) {
+            val previous = armorAttribute.getModifier(supercoldModifierId);
+            if (isNull(previous) || previous.amount != armorAmount) {
+                if (!isNull(previous)) {
+                    armorAttribute.removeModifier(supercoldModifierId);
+                }
+                if (armorAmount != 0.0d) {
+                    val modifier = AttributeModifier.createModifier("supercold", armorAmount, 2, supercoldModifierId);
+                    modifier.saved = false;
+                    armorAttribute.applyModifier(modifier);
+                }
+            }
+        }
+    }
+};
+supercoldTrait.onUpdate = function(trait, armor, world, owner, itemSlot, isSelected) {
+    if (!world.remote && owner instanceof IPlayer && ToolHelper.isBroken(armor.native)) {
+        val player as IPlayer = owner;
+        var pieces as int = 0;
+        for worn in player.armorInventory {
+            if (!isNull(worn) && TicTool.hasTrait(worn, "supercold_armor") && !ToolHelper.isBroken(worn.native)) {
+                pieces += 1;
+            }
+        }
+        var bonus as double = 0.0d;
+        if (pieces > 0) {
+            val temperature as double = player.world.getBiome(player.position).temperature as double;
+            var perPiece as double = Math.min(2.0d, Math.max(0.0d, temperature)) * 0.025d;
+            for effect in supercoldEffects {
+                if (player.isPotionActive(effect)) {
+                    perPiece = 0.05d;
+                    break;
+                }
+            }
+            bonus = perPiece * (pieces as double);
+        }
+        val armorAttribute = player.getAttribute("generic.armor");
+        val armorAmount as double = bonus;
+        if (!isNull(armorAttribute)) {
+            val previous = armorAttribute.getModifier(supercoldModifierId);
+            if (isNull(previous) || previous.amount != armorAmount) {
+                if (!isNull(previous)) {
+                    armorAttribute.removeModifier(supercoldModifierId);
+                }
+                if (armorAmount != 0.0d) {
+                    val modifier = AttributeModifier.createModifier("supercold", armorAmount, 2, supercoldModifierId);
+                    modifier.saved = false;
+                    armorAttribute.applyModifier(modifier);
+                }
+            }
+        }
+    }
+};
 supercoldTrait.register();
 
 val indifferenceTrait = ArmorTraitBuilder.create("indifference");
 indifferenceTrait.color = Color.fromHex("91a8bb").getIntColor();
 indifferenceTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.indifferenceTrait.name");
 indifferenceTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.indifferenceTrait.desc");
+indifferenceTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (isNull(player) || player.world.remote || evt.canceled
+        || player.motionX != 0.0d || player.motionY != 0.0d || player.motionZ != 0.0d) {
+        return newDamage;
+    }
+    var isFirstPiece as bool = false;
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, "indifference_armor") && !ToolHelper.isBroken(worn.native)) {
+            isFirstPiece = Objects.equals(worn.mutable().native, armor.mutable().native);
+            break;
+        }
+    }
+    if (!isFirstPiece) {
+        return newDamage;
+    }
+    if (Math.random() < 0.25d) {
+        evt.cancel();
+        return 0.0f;
+    }
+    return newDamage;
+};
 indifferenceTrait.register();
+
+static insulationModifierId as string = "74600a1d-29f4-4cf8-b97f-a6b138b0811c";
 
 val insulationTrait = ArmorTraitBuilder.create("insulation");
 insulationTrait.color = Color.fromHex("edbb83").getIntColor();
 insulationTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.insulationTrait.name");
 insulationTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.insulationTrait.desc");
+insulationTrait.onArmorTick = function(trait, armor, world, player) {
+    if (!isNull(player) && !world.remote) {
+        val erosion = player.getAttribute("gctcore.erosion_resistance");
+        if (!isNull(erosion) && isNull(erosion.getModifier(insulationModifierId))) {
+            val modifier = AttributeModifier.createModifier("insulation", -0.75d, 2, insulationModifierId);
+            modifier.saved = false;
+            erosion.applyModifier(modifier);
+        }
+    }
+};
+insulationTrait.onArmorRemove = function(trait, armor, player, index) {
+    if (!isNull(player) && !player.world.remote) {
+        val erosion = player.getAttribute("gctcore.erosion_resistance");
+        if (isNull(erosion) || isNull(erosion.getModifier(insulationModifierId))) {
+            return;
+        }
+        for worn in player.armorInventory {
+            if (!isNull(worn) && TicTool.hasTrait(worn, "insulation_armor") && !ToolHelper.isBroken(worn.native)) {
+                return;
+            }
+        }
+        erosion.removeModifier(insulationModifierId);
+    }
+};
+insulationTrait.onUpdate = function(trait, armor, world, owner, itemSlot, isSelected) {
+    if (!world.remote && owner instanceof IPlayer && ToolHelper.isBroken(armor.native)) {
+        val player as IPlayer = owner;
+        val erosion = player.getAttribute("gctcore.erosion_resistance");
+        if (isNull(erosion) || isNull(erosion.getModifier(insulationModifierId))) {
+            return;
+        }
+        for worn in player.armorInventory {
+            if (!isNull(worn) && TicTool.hasTrait(worn, "insulation_armor") && !ToolHelper.isBroken(worn.native)) {
+                return;
+            }
+        }
+        erosion.removeModifier(insulationModifierId);
+    }
+};
 insulationTrait.register();
+
+static seasonalModifierId as string = "8d72b940-cb6a-47ca-8f15-b44942ecdf7c";
+
+val seasonalTrait = ArmorTraitBuilder.create("seasonal");
+seasonalTrait.color = Color.fromHex("79b85a").getIntColor();
+seasonalTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.seasonalTrait.name");
+seasonalTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.seasonalTrait.desc");
+seasonalTrait.onArmorTick = function(trait, armor, world, player) {
+    if (isNull(player) || world.remote) {
+        return;
+    }
+    var isFirstPiece as bool = false;
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, "seasonal_armor") && !ToolHelper.isBroken(worn.native)) {
+            isFirstPiece = Objects.equals(worn.mutable().native, armor.mutable().native);
+            break;
+        }
+    }
+    if (!isFirstPiece) {
+        return;
+    }
+    val season as Season = SeasonsConfig.isDimensionWhitelisted(world.dimension)
+        ? SeasonHelper.getSeasonState(world.native).getSeason() : null;
+    val armorAttribute = player.getAttribute("generic.armor");
+    val armorAmount as double = season == Season.SPRING ? 0.4d : 0.0d;
+    if (!isNull(armorAttribute)) {
+        val previous = armorAttribute.getModifier(seasonalModifierId);
+        if (isNull(previous) || previous.amount != armorAmount) {
+            if (!isNull(previous)) {
+                armorAttribute.removeModifier(seasonalModifierId);
+            }
+            if (armorAmount != 0.0d) {
+                val modifier = AttributeModifier.createModifier("seasonal", armorAmount, 2, seasonalModifierId);
+                modifier.saved = false;
+                armorAttribute.applyModifier(modifier);
+            }
+        }
+    }
+    val toughnessAttribute = player.getAttribute("generic.armorToughness");
+    val toughnessAmount as double = season == Season.WINTER ? 0.2d : 0.0d;
+    if (!isNull(toughnessAttribute)) {
+        val previous = toughnessAttribute.getModifier(seasonalModifierId);
+        if (isNull(previous) || previous.amount != toughnessAmount) {
+            if (!isNull(previous)) {
+                toughnessAttribute.removeModifier(seasonalModifierId);
+            }
+            if (toughnessAmount != 0.0d) {
+                val modifier = AttributeModifier.createModifier("seasonal", toughnessAmount, 2, seasonalModifierId);
+                modifier.saved = false;
+                toughnessAttribute.applyModifier(modifier);
+            }
+        }
+    }
+    if (season == Season.SUMMER) {
+        if (player.air < 300) {
+            player.air = 300;
+        }
+        if (player.isPotionActive(<potion:potioncore:drown>)) {
+            player.removePotionEffect(<potion:potioncore:drown>);
+        }
+    } else if (season == Season.WINTER && player.isBurning) {
+        player.extinguish();
+    }
+};
+seasonalTrait.onArmorRemove = function(trait, armor, player, index) {
+    if (!isNull(player) && !player.world.remote) {
+        val armorAttribute = player.getAttribute("generic.armor");
+        val toughnessAttribute = player.getAttribute("generic.armorToughness");
+        val hasArmorBonus = !isNull(armorAttribute.getModifier(seasonalModifierId));
+        val hasToughnessBonus = !isNull(toughnessAttribute.getModifier(seasonalModifierId));
+        if (!hasArmorBonus && !hasToughnessBonus) {
+            return;
+        }
+        for worn in player.armorInventory {
+            if (!isNull(worn) && TicTool.hasTrait(worn, "seasonal_armor") && !ToolHelper.isBroken(worn.native)) {
+                return;
+            }
+        }
+        if (hasArmorBonus) {
+            armorAttribute.removeModifier(seasonalModifierId);
+        }
+        if (hasToughnessBonus) {
+            toughnessAttribute.removeModifier(seasonalModifierId);
+        }
+    }
+};
+seasonalTrait.onUpdate = function(trait, armor, world, owner, itemSlot, isSelected) {
+    if (!world.remote && owner instanceof IPlayer && ToolHelper.isBroken(armor.native)) {
+        val player as IPlayer = owner;
+        val armorAttribute = player.getAttribute("generic.armor");
+        val toughnessAttribute = player.getAttribute("generic.armorToughness");
+        val hasArmorBonus = !isNull(armorAttribute.getModifier(seasonalModifierId));
+        val hasToughnessBonus = !isNull(toughnessAttribute.getModifier(seasonalModifierId));
+        if (!hasArmorBonus && !hasToughnessBonus) {
+            return;
+        }
+        for worn in player.armorInventory {
+            if (!isNull(worn) && TicTool.hasTrait(worn, "seasonal_armor") && !ToolHelper.isBroken(worn.native)) {
+                return;
+            }
+        }
+        if (hasArmorBonus) {
+            armorAttribute.removeModifier(seasonalModifierId);
+        }
+        if (hasToughnessBonus) {
+            toughnessAttribute.removeModifier(seasonalModifierId);
+        }
+    }
+};
+seasonalTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (!isNull(player) && !player.world.remote && !evt.canceled && source.getDamageType() == "drown"
+        && SeasonsConfig.isDimensionWhitelisted(player.world.dimension)
+        && SeasonHelper.getSeasonState(player.world.native).getSeason() == Season.SUMMER) {
+        evt.cancel();
+        return 0.0f;
+    }
+    return newDamage;
+};
+seasonalTrait.onDamaged = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (isNull(player) || player.world.remote || evt.canceled || newDamage <= 0.0f
+        || !SeasonsConfig.isDimensionWhitelisted(player.world.dimension)) {
+        return newDamage;
+    }
+    var isFirstPiece as bool = false;
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, "seasonal_armor") && !ToolHelper.isBroken(worn.native)) {
+            isFirstPiece = Objects.equals(worn.mutable().native, armor.mutable().native);
+            break;
+        }
+    }
+    if (!isFirstPiece) {
+        return newDamage;
+    }
+    val season = SeasonHelper.getSeasonState(player.world.native).getSeason();
+    if (season == Season.SUMMER) {
+        val attackerEntity = source.getTrueSource();
+        if (attackerEntity instanceof IEntityLivingBase) {
+            val attacker as IEntityLivingBase = attackerEntity;
+            if (!attacker.native.canBreatheUnderwater()
+                && !attacker.native.isCreatureType(EnumCreatureType.WATER_CREATURE, false)) {
+                return newDamage * 0.5f;
+            }
+        }
+    } else if (season == Season.AUTUMN) {
+        if (player.foodStats.foodLevel < 20) {
+            player.foodStats.foodLevel += 1;
+        }
+        player.addPotionEffect(<potion:potioncore:iron_skin>.makePotionEffect(60, 9, false, false));
+    }
+    return newDamage;
+};
+seasonalTrait.register();
+
+function isFirstSeasonalArmorPiece(player as IPlayer, armor as IItemStack, traitId as string) as bool {
+    for worn in player.armorInventory {
+        if (!isNull(worn) && TicTool.hasTrait(worn, traitId) && !ToolHelper.isBroken(worn.native)) {
+            return Objects.equals(worn.mutable().native, armor.mutable().native);
+        }
+    }
+    return false;
+}
+
+val springTrait = ArmorTraitBuilder.create("spring");
+springTrait.color = Color.fromHex("79b85a").getIntColor();
+springTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.springTrait.name");
+springTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.springTrait.desc");
+springTrait.onArmorTick = function(trait, armor, world, player) {
+    if (isNull(player) || world.remote || !isFirstSeasonalArmorPiece(player, armor, "spring_armor")) {
+        return;
+    }
+    val chance as double = ToolTraits.getSeasonalToolSeason(world) == Season.SPRING ? 0.002d : 0.001d;
+    if (Math.random() < chance) {
+        player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(160, 3, false, false));
+    }
+};
+springTrait.register();
+
+val summerTrait = ArmorTraitBuilder.create("summer");
+summerTrait.color = Color.fromHex("f6bb42").getIntColor();
+summerTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.summerTrait.name");
+summerTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.summerTrait.desc");
+summerTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (isNull(player) || player.world.remote || evt.canceled || !isFirstSeasonalArmorPiece(player, armor, "summer_armor")) {
+        return newDamage;
+    }
+    if (source.isFireDamage()) {
+        evt.cancel();
+        return 0.0f;
+    }
+
+    val attacker = source.getTrueSource();
+    if (attacker instanceof IEntityLivingBase) {
+        val living as IEntityLivingBase = attacker;
+        if (living.isBurning) {
+            return newDamage * (ToolTraits.getSeasonalToolSeason(player.world) == Season.SUMMER ? 0.5f : 0.7f);
+        }
+    }
+    return newDamage;
+};
+summerTrait.register();
+
+val autumnTrait = ArmorTraitBuilder.create("autumn");
+autumnTrait.color = Color.fromHex("cc7439").getIntColor();
+autumnTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.autumnTrait.name");
+autumnTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.autumnTrait.desc");
+autumnTrait.onDamaged = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (!isNull(player) && !player.world.remote && !evt.canceled && newDamage > 0.0f
+        && isFirstSeasonalArmorPiece(player, armor, "autumn_armor")) {
+        player.addExperience(ToolTraits.getSeasonalToolSeason(player.world) == Season.AUTUMN ? 90 : 30);
+    }
+    return newDamage;
+};
+autumnTrait.register();
+
+function isStandingOnSnow(player as IPlayer) as bool {
+    if (!player.onGround()) {
+        return false;
+    }
+    val world = player.world.native;
+    val feet as BlockPos = player.position.native;
+    val ground = world.getBlockState(feet.down()).getBlock();
+    return ground == Blocks.SNOW || ground == Blocks.SNOW_LAYER || world.getBlockState(feet).getBlock() == Blocks.SNOW_LAYER;
+}
+
+val winterTrait = ArmorTraitBuilder.create("winter");
+winterTrait.color = Color.fromHex("9bd3f1").getIntColor();
+winterTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.winterTrait.name");
+winterTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.winterTrait.desc");
+winterTrait.onArmorTick = function(trait, armor, world, player) {
+    if (isNull(player) || world.remote || !player.onGround() || !isFirstSeasonalArmorPiece(player, armor, "winter_armor")) {
+        return;
+    }
+    if (isStandingOnSnow(player)) {
+        player.addPotionEffect(<potion:minecraft:resistance>.makePotionEffect(20, 2, false, false));
+    }
+    if (ToolTraits.getSeasonalToolSeason(world) != Season.WINTER) {
+        return;
+    }
+
+    val feet as IBlockPos = player.position;
+    val pos as BlockPos = feet.native;
+    val nativeWorld = world.native;
+    val now as long = nativeWorld.getTotalWorldTime();
+    val data = player.native.getEntityData();
+    val changedColumn as bool = data.getLong("greedycraft.winterTrailTick") == now - 1 as long
+        && data.getInteger("greedycraft.winterTrailDimension") == world.dimension
+        && (data.getInteger("greedycraft.winterTrailX") != pos.getX()
+            || data.getInteger("greedycraft.winterTrailZ") != pos.getZ());
+    data.setLong("greedycraft.winterTrailTick", now);
+    data.setInteger("greedycraft.winterTrailDimension", world.dimension);
+    data.setInteger("greedycraft.winterTrailX", pos.getX());
+    data.setInteger("greedycraft.winterTrailZ", pos.getZ());
+
+    if (changedColumn && nativeWorld.getBlockState(pos).getBlock() == Blocks.AIR
+        && nativeWorld.getBlockState(pos.down()).isFullCube() && Blocks.SNOW_LAYER.canPlaceBlockAt(nativeWorld, pos)) {
+        world.setBlockState(<blockstate:minecraft:snow_layer>, feet);
+    }
+};
+winterTrait.onHurt = function(trait, armor, player, source, damage, newDamage, evt) {
+    if (!isNull(player) && !player.world.remote && !evt.canceled && isStandingOnSnow(player)
+        && isFirstSeasonalArmorPiece(player, armor, "winter_armor")) {
+        return newDamage * 0.6f;
+    }
+    return newDamage;
+};
+winterTrait.register();

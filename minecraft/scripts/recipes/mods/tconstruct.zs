@@ -654,6 +654,7 @@ Melting.addRecipe(<liquid:polonium> * 16, <ore:PoloniumPellet>, 620);
 Melting.addRecipe(<liquid:plutonium> * 16, <ore:PlutoniumPellet>, 1080);
 Melting.addRecipe(<liquid:darkice> * 8, <betterendforge:ancient_emerald_ice>, 500);
 Melting.addRecipe(<liquid:obsidiorite_fluid> * 288, <taiga:obsidioritecobble_block>, 1050);
+Melting.addRecipe(<liquid:resin> * 1296, <ore:blockResinClump>, 150);
 
 Fuel.registerFuel(<liquid:infernium> * 1, 600);
 Fuel.registerFuel(<liquid:cosmilite> * 1, 2400);

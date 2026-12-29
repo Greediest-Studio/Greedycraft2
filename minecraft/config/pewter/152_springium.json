@@ -1,0 +1,125 @@
+{
+  "name": "springium",
+  "tool": {
+    "head": {
+      "attackDamage": 225,
+      "speed": 25,
+      "durability": 23200,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 3.4,
+      "durability": 4800
+    },
+    "extra": {
+      "durability": 4700
+    },
+    "bow": {
+      "speed": 0.72,
+      "range": 3.2,
+      "bonusDamage": 205
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 2120,
+      "defense": 207
+    },
+    "plates": {
+      "modifier": 23.5,
+      "durability": 810,
+      "toughness": 23.5
+    },
+    "trim": {
+      "extraDurability": 840
+    }
+  },
+  "color": "#79b85a",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "fluidNames": ["springium"],
+  "meltingTemperature": 1700,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1700,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Springium",
+    "zh_cn": "春意金属"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "additions:springium_ingot"
+    ],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": [
+      "aura_infused",
+      "globiome",
+      "spring"
+    ],
+    "HANDLE": [
+      "aura_infused",
+      "globiome",
+      "spring"
+    ],
+    "EXTRA": [
+      "aura_infused",
+      "globiome",
+      "spring"
+    ],
+    "BOW": [
+      "aura_infused",
+      "globiome",
+      "spring"
+    ],
+    "CORE": [
+      "aura_infused_armor",
+      "globiome_armor",
+      "spring_armor"
+    ],
+    "PLATES": [
+      "aura_infused_armor",
+      "globiome_armor",
+      "spring_armor"
+    ],
+    "TRIM": [
+      "aura_infused_armor",
+      "globiome_armor",
+      "spring_armor"
+    ]
+  }
+}

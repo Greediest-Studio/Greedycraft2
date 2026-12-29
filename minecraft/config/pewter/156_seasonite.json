@@ -1,0 +1,132 @@
+{
+  "name": "seasonite",
+  "tool": {
+    "head": {
+      "attackDamage": 242,
+      "speed": 29,
+      "durability": 24600,
+      "harvestLevel": 14
+    },
+    "handle": {
+      "modifier": 3.65,
+      "durability": 5350
+    },
+    "extra": {
+      "durability": 5350
+    },
+    "bow": {
+      "speed": 0.78,
+      "range": 3.35,
+      "bonusDamage": 222
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 2400,
+      "defense": 225
+    },
+    "plates": {
+      "modifier": 25.5,
+      "durability": 950,
+      "toughness": 26
+    },
+    "trim": {
+      "extraDurability": 950
+    }
+  },
+  "color": "#a5d394",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "fluidNames": ["seasonite"],
+  "meltingTemperature": 1900,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1900,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Seasonite",
+    "zh_cn": "四季合金"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "additions:seasonite_ingot"
+    ],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": [
+      "aura_infused",
+      "elementfriendly2",
+      "globiome",
+      "seasonal"
+    ],
+    "HANDLE": [
+      "aura_infused",
+      "elementfriendly2",
+      "globiome",
+      "seasonal"
+    ],
+    "EXTRA": [
+      "aura_infused",
+      "elementfriendly2",
+      "globiome",
+      "seasonal"
+    ],
+    "BOW": [
+      "aura_infused",
+      "elementfriendly2",
+      "globiome",
+      "seasonal"
+    ],
+    "CORE": [
+      "aura_infused_armor",
+      "elementfriendly2_armor",
+      "globiome_armor",
+      "seasonal_armor"
+    ],
+    "PLATES": [
+      "aura_infused_armor",
+      "elementfriendly2_armor",
+      "globiome_armor",
+      "seasonal_armor"
+    ],
+    "TRIM": [
+      "aura_infused_armor",
+      "elementfriendly2_armor",
+      "globiome_armor",
+      "seasonal_armor"
+    ]
+  }
+}

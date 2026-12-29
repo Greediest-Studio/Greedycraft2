@@ -1,0 +1,125 @@
+{
+  "name": "winterium",
+  "tool": {
+    "head": {
+      "attackDamage": 227,
+      "speed": 25,
+      "durability": 23600,
+      "harvestLevel": 13
+    },
+    "handle": {
+      "modifier": 3.35,
+      "durability": 4900
+    },
+    "extra": {
+      "durability": 4800
+    },
+    "bow": {
+      "speed": 0.73,
+      "range": 3.2,
+      "bonusDamage": 208
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 2200,
+      "defense": 210
+    },
+    "plates": {
+      "modifier": 24,
+      "durability": 830,
+      "toughness": 24
+    },
+    "trim": {
+      "extraDurability": 880
+    }
+  },
+  "color": "#9bd3f1",
+  "craftable": false,
+  "madeInToolForge": true,
+  "createMeltingRecipes": true,
+  "fluidNames": ["winterium"],
+  "meltingTemperature": 1700,
+  "looks": {
+    "shininess": 0.25,
+    "brightness": 0.25,
+    "hueshift": -0.1
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1700,
+    "luminosity": 8
+  },
+  "oreDictSuffixes": [],
+  "matParts": [
+    "HEAD",
+    "HANDLE",
+    "EXTRA",
+    "BOW",
+    "CORE",
+    "PLATES",
+    "TRIM"
+  ],
+  "nameLocales": {
+    "en_us": "Winterium",
+    "zh_cn": "冬雪金属"
+  },
+  "smeltingItems": {
+    "ingot": [
+      "additions:winterium_ingot"
+    ],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": [
+      "aura_infused",
+      "globiome",
+      "winter"
+    ],
+    "HANDLE": [
+      "aura_infused",
+      "globiome",
+      "winter"
+    ],
+    "EXTRA": [
+      "aura_infused",
+      "globiome",
+      "winter"
+    ],
+    "BOW": [
+      "aura_infused",
+      "globiome",
+      "winter"
+    ],
+    "CORE": [
+      "aura_infused_armor",
+      "globiome_armor",
+      "winter_armor"
+    ],
+    "PLATES": [
+      "aura_infused_armor",
+      "globiome_armor",
+      "winter_armor"
+    ],
+    "TRIM": [
+      "aura_infused_armor",
+      "globiome_armor",
+      "winter_armor"
+    ]
+  }
+}

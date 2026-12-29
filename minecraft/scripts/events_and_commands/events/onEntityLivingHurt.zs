@@ -16,8 +16,6 @@ import crafttweaker.event.EntityLivingHurtEvent;
 
 import mods.ctutils.utils.Math;
 
-import native.slimeknights.tconstruct.library.utils.ToolHelper;
-
 static damageScalingBlacklist as string[] = [
     "abyssalcraft:jzahar",
     "draconicevolution:chaosguardian",
@@ -36,22 +34,6 @@ static skeletonEntities as string[] = [
 events.onEntityLivingHurt(function(event as EntityLivingHurtEvent) {
     var entity as IEntityLivingBase = event.entityLivingBase;
 
-    //Indifference Trait
-    if (entity instanceof IPlayer && !entity.world.remote
-        && entity.motionX == 0.0d && entity.motionY == 0.0d && entity.motionZ == 0.0d) {
-        val defender as IPlayer = entity;
-        for armor in defender.armorInventory {
-            if (!isNull(armor) && TicTool.hasTrait(armor, "indifference_armor") && !ToolHelper.isBroken(armor.native)) {
-                if (Math.random() < 0.25d) {
-                    event.amount = 0.0f;
-                    event.cancel();
-                    return;
-                }
-                break;
-            }
-        }
-    }
-    
     // Make burning undead mobs burn quicker
     if (entity.isUndead && entity.isBurning && !entity.isBoss && entity.world.canSeeSky(entity.position) && entity.world.isDayTime() && event.damageSource.isFireDamage()) {
         event.amount += (entity.maxHealth as float / 20.0f);

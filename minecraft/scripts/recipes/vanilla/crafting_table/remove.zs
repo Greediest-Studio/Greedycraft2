@@ -533,7 +533,8 @@ val removedRecipeNames as string[] = [
     "betterendforge:ender_block",
     "betterendforge:amber_block",
     "thebetweenlands:recipe_plant_tonic_syrmorite",
-    "thebetweenlands:recipe_plant_tonic_weedwood"
+    "thebetweenlands:recipe_plant_tonic_weedwood",
+    "farmers_future_delight:netherite_ingot"
 ];
 
 for ingredient in removedRecipes {

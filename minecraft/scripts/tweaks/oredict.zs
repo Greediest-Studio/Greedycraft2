@@ -1237,6 +1237,7 @@ var oredictMap as IIngredient[][IOreDictEntry] = {
     <ore:blockMoonstoneTiths> : [<tiths:block_moon_stone>],
     <ore:oreMoonstoneTiths> : [<tiths:ore_moon_stone>],
     <ore:elvenPixieDust> : [<iceandfire:pixie_dust>],
+    <ore:blockResinClump> : [<farmers_future_delight:resin_block>],
     <ore:plantErebus> : [
         <erebus:planted_flower>,
         <erebus:planted_flower:1>,

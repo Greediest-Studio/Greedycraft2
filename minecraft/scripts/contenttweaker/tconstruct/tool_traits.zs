@@ -44,6 +44,9 @@ import mods.modularmachinery.IMachineController;
 import mods.randomtweaker.botania.IManaItemHandler;
 
 import native.slimeknights.tconstruct.library.utils.ToolHelper;
+import native.sereneseasons.api.season.Season;
+import native.sereneseasons.api.season.SeasonHelper;
+import native.sereneseasons.config.SeasonsConfig;
 import native.slimeknights.tconstruct.library.TinkerRegistry;
 import native.slimeknights.tconstruct.library.materials.Material;
 import native.slimeknights.tconstruct.library.traits.ITrait;
@@ -57,6 +60,7 @@ import native.thebetweenlands.common.registries.CapabilityRegistry;
 import native.com.smd.gctcore.common.integration.extrabotany.SubspaceHelper;
 import native.com.smd.gctcore.api.NilfheimErosion;
 import native.thaumcraft.api.capabilities.IPlayerKnowledge;
+import native.thaumcraft.api.capabilities.IPlayerKnowledge.EnumKnowledgeType;
 import native.thaumcraft.api.capabilities.ThaumcraftCapabilities;
 import native.thaumcraft.api.research.ResearchCategory;
 import native.thaumcraft.api.research.ResearchCategories;
@@ -69,6 +73,8 @@ import native.net.minecraft.util.math.BlockPos;
 import native.net.minecraft.world.biome.Biome;
 import native.net.minecraft.world.biome.BiomeDecorator;
 import native.net.minecraftforge.fml.common.FMLCommonHandler;
+import native.net.minecraftforge.common.BiomeDictionary;
+import native.net.minecraftforge.common.BiomeDictionary.Type as BiomeType;
 import native.biomesoplenty.api.biome.BOPBiomes;
 import native.biomesoplenty.api.biome.IExtendedBiome;
 import native.biomesoplenty.api.generation.GeneratorStage;
@@ -854,6 +860,7 @@ abysscallingTrait.calcDamage = function(trait, tool, attacker, target, originalD
     return newDamage;
 };
 abysscallingTrait.register();
+
 val abysscalling2Trait = ToolTraitBuilder.create("abysscalling2");
 abysscalling2Trait.color = Color.fromHex("ffffff").getIntColor(); 
 abysscalling2Trait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.abysscalling2Trait.name");
@@ -868,42 +875,58 @@ abysscalling2Trait.calcDamage = function(trait, tool, attacker, target, original
 };
 abysscalling2Trait.register();
 
+function applyElementfriendlyEffects(player as IPlayer, chance as double) as void {
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:strength>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:speed>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:haste>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:jump_boost>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:potioncore:diamond_skin>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:absorption>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:resistance>.makePotionEffect(100, 2, false, false));
+    }
+    if (Math.random() <= chance) {
+        player.addPotionEffect(<potion:minecraft:instant_health>.makePotionEffect(1, 4, false, false));
+    }
+}
+
 val elementfriendlyTrait = ToolTraitBuilder.create("elementfriendly");
 elementfriendlyTrait.color = Color.fromHex("ffffff").getIntColor(); 
 elementfriendlyTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.elementfriendlyTrait.name");
 elementfriendlyTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.elementfriendlyTrait.desc");
 elementfriendlyTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
     val player as IPlayer = attacker;
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:strength>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:speed>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:haste>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:regeneration>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:jump_boost>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:potioncore:diamond_skin>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:absorption>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:resistance>.makePotionEffect(100, 2, false, false));
-    }
-    if (Math.random() <= 0.005) {
-        player.addPotionEffect(<potion:minecraft:instant_health>.makePotionEffect(1, 4, false, false));
-    }
+    applyElementfriendlyEffects(player, 0.005d);
     return newDamage;
 };
 elementfriendlyTrait.register();
+
+val elementfriendly2Trait = ToolTraitBuilder.create("elementfriendly2");
+elementfriendly2Trait.color = Color.fromHex("ffffff").getIntColor();
+elementfriendly2Trait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.elementfriendlyTrait2.name");
+elementfriendly2Trait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.elementfriendlyTrait.desc");
+elementfriendly2Trait.lowerTrait = ["elementfriendly"];
+elementfriendly2Trait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    val player as IPlayer = attacker;
+    applyElementfriendlyEffects(player, 0.015d);
+    return newDamage;
+};
+elementfriendly2Trait.register();
 
 val dnaengineeringTrait = ToolTraitBuilder.create("dnaengineering");
 dnaengineeringTrait.color = Color.fromHex("ffffff").getIntColor();
@@ -3691,6 +3714,11 @@ leveling_durabilityTrait.onToolDamage = function(trait, tool, unmodifiedAmount, 
 
         var difficulty as float = player.shDiff as float;
         var needDamage as int = 1 * Math.max(Math.ceil(Math.sqrt(unmodifiedAmount)), Math.ceil(pow((difficulty / 256), 1.5)));
+        
+        if (TicTool.hasTrait(tool, "seasonal") && getSeasonalToolSeason(holder.world) == Season.SPRING) {
+            return 0;
+        }
+
         if (TicTool.hasTrait(tool, "bedrock")) {
             if (Math.random() < 0.85f) {
                 return 0;
@@ -5909,7 +5937,7 @@ function getTheoryKnowledge(player as IPlayer) as int {
         var total as int = 0;
         var categories = ResearchCategories.researchCategories;
         for name, category in categories {
-            total += knowledge.getKnowledge(IPlayerKnowledge.EnumKnowledgeType.THEORY, category);
+            total += knowledge.getKnowledge(EnumKnowledgeType.THEORY, category);
         }
         return total;
     }
@@ -6185,7 +6213,7 @@ function botanistHasSurfacePlants(biome as Biome) as bool {
         val plantStages as GeneratorStage[] = [GeneratorStage.TREE, GeneratorStage.FLOWERS, GeneratorStage.GRASS,
             GeneratorStage.CACTUS, GeneratorStage.DEAD_BUSH, GeneratorStage.REED, GeneratorStage.LILYPAD, GeneratorStage.PUMPKIN];
         for stage in plantStages {
-            if (manager.getGeneratorsForStage(stage).size() > 0) {
+            if (manager.getGeneratorsForStage(stage).toArray().length > 0) {
                 return true;
             }
         }
@@ -6341,4 +6369,147 @@ qi_deviationTrait.afterHit = function(trait, tool, attacker, target, damageDealt
     data.setFloat("sanityAbyss", Math.max(-100.0f, data.getFloat("sanityAbyss") - sanityLoss) as float);
 };
 qi_deviationTrait.register();
+
+function getSeasonalToolSeason(world as IWorld) as Season {
+    if (!SeasonsConfig.isDimensionWhitelisted(world.dimension)) {
+        return null;
+    }
+    return SeasonHelper.getSeasonState(world.native).getSeason();
+}
+
+val seasonalTrait = ToolTraitBuilder.create("seasonal");
+seasonalTrait.color = Color.fromHex("79b85a").getIntColor();
+seasonalTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.seasonalTrait.name");
+seasonalTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.seasonalTrait.desc");
+seasonalTrait.getMiningSpeed = function(trait, tool, event) {
+    if (!event.canceled && !ToolHelper.isBroken(tool.native)
+        && getSeasonalToolSeason(event.player.world) == Season.SPRING) {
+        event.newSpeed = event.newSpeed * 2.0f;
+    }
+};
+seasonalTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    val season = getSeasonalToolSeason(attacker.world);
+    if (season == Season.SUMMER && (target.immuneToFire || target.isPotionActive(<potion:minecraft:fire_resistance>))) {
+        return newDamage * 2.0f;
+    }
+    if (season == Season.AUTUMN && target.health < target.maxHealth * 0.5f) {
+        return newDamage * 2.0f;
+    }
+    if (season == Season.WINTER && attacker.world.isRaining()) {
+        return newDamage * 2.0f;
+    }
+    return newDamage;
+};
+seasonalTrait.calcKnockBack = function(trait, tool, attacker, target, damage, originalKnockBack, newKnockBack, isCritical) {
+    if (getSeasonalToolSeason(attacker.world) == Season.AUTUMN) {
+        return newKnockBack + 4.0f;
+    }
+    return newKnockBack;
+};
+seasonalTrait.afterHit = function(trait, tool, attacker, target, damageDealt, wasCritical, wasHit) {
+    if (!wasHit || attacker.world.remote) {
+        return;
+    }
+    val season = getSeasonalToolSeason(attacker.world);
+    if (season == Season.SUMMER) {
+        target.setFire(5);
+    } else if (season == Season.WINTER && target.isBurning) {
+        target.extinguish();
+    }
+};
+seasonalTrait.register();
+
+val springTrait = ToolTraitBuilder.create("spring");
+springTrait.color = Color.fromHex("79b85a").getIntColor();
+springTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.springTrait.name");
+springTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.springTrait.desc");
+springTrait.afterHit = function(trait, tool, attacker, target, damageDealt, wasCritical, wasHit) {
+    if (!wasHit || !(attacker instanceof IPlayer) || attacker.world.remote) {
+        return;
+    }
+    val player as IPlayer = attacker;
+    val maxHealth as float = player.maxHealth;
+    val health as float = player.health;
+    if (health >= maxHealth * 0.60f) {
+        return;
+    }
+
+    val data = player.native.getEntityData();
+    val now as long = FMLCommonHandler.instance().getMinecraftServerInstance().getWorld(0).getTotalWorldTime();
+    val nextHeal as long = data.getLong("greedycraft.springNextHeal");
+    if (now < nextHeal) {
+        return;
+    }
+
+    val healFraction as float = getSeasonalToolSeason(player.world) == Season.SPRING ? 0.03f : 0.01f;
+    val healAmount as float = Math.min(maxHealth * healFraction, maxHealth * 0.80f - health);
+    if (healAmount > 0.0f) {
+        data.setLong("greedycraft.springNextHeal", now + 15 as long);
+        player.heal(healAmount);
+    }
+};
+springTrait.register();
+
+val summerTrait = ToolTraitBuilder.create("summer");
+summerTrait.color = Color.fromHex("f6bb42").getIntColor();
+summerTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.summerTrait.name");
+summerTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.summerTrait.desc");
+summerTrait.onBlockHarvestDrops = function(trait, tool, event) {
+    if (event.world.remote || isNull(event.player) || Math.random() >= 0.5) {
+        return;
+    }
+
+    val block as IBlock = event.block;
+    val blockItem as IItemStack = itemUtils.getItem(block.definition.id, block.meta);
+    if (isNull(blockItem) || isNull(blockItem.ores)) {
+        return;
+    }
+    var isOre as bool = false;
+    for ore in blockItem.ores {
+        if (ore.name.startsWith("ore")) {
+            isOre = true;
+            break;
+        }
+    }
+    if (!isOre) {
+        return;
+    }
+
+    val smelted as IItemStack = furnace.getSmeltingResult(blockItem);
+    if (isNull(smelted)) {
+        return;
+    }
+
+    val amount as int = getSeasonalToolSeason(event.world) == Season.SUMMER ? 3 : 1;
+    event.addItem(smelted.withAmount(amount).weight(1.0f));
+};
+summerTrait.register();
+
+val autumnTrait = ToolTraitBuilder.create("autumn");
+autumnTrait.color = Color.fromHex("cc7439").getIntColor();
+autumnTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.autumnTrait.name");
+autumnTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.autumnTrait.desc");
+autumnTrait.afterHit = function(trait, tool, attacker, target, damageDealt, wasCritical, wasHit) {
+    if (wasHit && attacker instanceof IPlayer && !attacker.world.remote) {
+        val player as IPlayer = attacker;
+        player.addExperience(getSeasonalToolSeason(player.world) == Season.AUTUMN ? 45 : 15);
+    }
+};
+autumnTrait.register();
+
+val winterTrait = ToolTraitBuilder.create("winter");
+winterTrait.color = Color.fromHex("9bd3f1").getIntColor();
+winterTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.winterTrait.name");
+winterTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.winterTrait.desc");
+winterTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (attacker instanceof IPlayer) {
+        val player as IPlayer = attacker;
+        val biome as Biome = player.world.native.getBiome(player.position.native);
+        if (BiomeDictionary.hasType(biome, BiomeType.COLD)) {
+            return newDamage * (getSeasonalToolSeason(player.world) == Season.WINTER ? 2.4f : 1.7f);
+        }
+    }
+    return newDamage;
+};
+winterTrait.register();
 
