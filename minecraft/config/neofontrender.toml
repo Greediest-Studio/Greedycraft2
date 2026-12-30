@@ -3,20 +3,21 @@ enabled = true
 fixImeInput = true
 
 [brilliant]
-	enabled = true
+	enabled = false
 
 #调试日志选项。
 [debug]
 	overlayEngine = "inherit"
+	optimizeOverlay = true
 	cacheOverlayOpacity = 0.78
 	cacheOverlayFps = false
+	overlayRefreshHz = 20
 	cacheOverlay = false
 	#将 IME 输入修复详情记录到游戏日志中（用于诊断表情符号输入问题）。
 	imeInput = false
 	#为 F3/命令收集高频字体渲染器命中/未命中/淘汰计数器、分段计数器和耗时光栅像素统计信息。正常游戏时请禁用。
 	renderStats = false
-	optimizeOverlay = false
-	overlayRefreshHz = 20
+	overlayStyle = "panel"
 
 #文字阴影渲染选项。
 [shadow]
@@ -39,6 +40,7 @@ fixImeInput = true
 	offsetY = 0.3
 	#将彩色柔和阴影烘焙到现代后端纹理中，实现单次前景提交。
 	modern = true
+	blurBackend = "cpu"
 	#使用每个格式化文本段的前景 RGB 作为阴影颜色，而非使用配置的/加深的阴影颜色。
 	colored = false
 	#彩色阴影 RGB 重映射规则，例如 rgb:FFFFFF=000000;slot:e=6A5200。规则保留文本透明度，仅影响阴影。
@@ -48,7 +50,6 @@ fixImeInput = true
 	coloredRatio = 0.25
 	#在 mask 模式下跳过阴影的字体族列表，用逗号分隔。
 	maskFonts = ""
-	blurBackend = "cpu"
 
 #OpenGL 纹理渲染选项。
 [rendering]
@@ -76,6 +77,7 @@ fixImeInput = true
 	overlayMipmapLodBias = -0.5
 	#当有效字体分辨率低于或等于此值时，上传 2 倍最近邻纹理以减少模糊。
 	blurReduction = 10.0
+	gpuGlyphRasterization = false
 	vanillaFormattingCompatibility = true
 	#从示例字形光栅化中自动检测亮度补偿。设为 true 时，rendering.brightness 将被忽略。
 	brightnessAuto = true
@@ -91,6 +93,7 @@ fixImeInput = true
 	excludeHighMagnification = true
 	#使用 GL_LINEAR 纹理过滤代替 GL_NEAREST。
 	interpolation = true
+	glyphBatchBuffer = "adaptive"
 	#尝试可复用令牌分段前的最小格式化段长度。
 	segmentCacheMinRunLength = 8
 	#增强着色器管线使用的文本边缘补偿强度。0 禁用额外的 alpha 增强；3 接近 SmoothFont 风格的默认值。
@@ -110,8 +113,7 @@ fixImeInput = true
 	mipmapLodBias = -0.3
 	#允许阴影文本使用平滑过滤的最小有效字体分辨率。
 	smoothShadowThreshold = 24.0
-	gpuGlyphRasterization = false
-	glyphBatchBuffer = "adaptive"
+	cosmicRgbaAtlas = false
 
 #输入行为调整。
 [input]
@@ -166,6 +168,7 @@ fixImeInput = true
 	cjkLineBreak = true
 	relaxedObfuscation = true
 	protocolWrap = true
+	obfuscationRefreshHz = 60
 
 	[fix.protocolWrapScopes]
 		other = true
@@ -175,6 +178,7 @@ fixImeInput = true
 
 [ui]
 	showMainMenuBranding = false
+	enableEasterEgg = false
 
 #实验性功能。
 [laboratory]

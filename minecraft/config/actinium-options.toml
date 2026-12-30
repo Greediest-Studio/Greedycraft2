@@ -1,0 +1,292 @@
+# Legacy setting. The installed build determines whether the debug tab is available.
+enable_debug_tab = false
+
+[quality]
+# Rain and snow quality (DEFAULT, FAST or FANCY).
+weather_quality = "DEFAULT"
+# Leaf quality (DEFAULT, FAST or FANCY).
+leaves_quality = "DEFAULT"
+# Mipmap generator (VANILLA, CELERITAS or MODERN).
+mipmap_generation = "CELERITAS"
+# Darken the edges of the screen.
+enable_vignette = true
+# Base fog on radial distance from the camera.
+circular_fog = false
+# Use modern lava fog distances without a shader pack.
+modern_lava_fog = false
+# Adjust the field of view when sprinting, flying or drawing a bow.
+dynamic_fov = false
+# Use face normals to shade model quads.
+use_quad_normals_for_shading_v2 = true
+# Chunk fade-in time in milliseconds. Set to 0 to disable fading.
+chunk_fade_in_duration = 0
+# Texture sampling (NEAREST or LINEAR).
+texel_sampling = "NEAREST"
+# Use rotated grid supersampling for terrain textures.
+use_rgss_texture_filtering = false
+# Terrain anisotropic filtering level. Set to 1 to disable it.
+terrain_anisotropy = 1
+# Biome color blending radius in blocks.
+legacy_biome_blend_radius = 3
+# GUI block supersampling (OFF, X2, X4, X8 or X16).
+gui_block_supersampling = "OFF"
+# Add subtle color variation within each biome.
+use_biome_color_noise = true
+# Grass color variation as a fraction (0.08 means 8%).
+biome_color_noise_grass_intensity = 0.08
+# Foliage color variation as a fraction (0.08 means 8%).
+biome_color_noise_foliage_intensity = 0.08
+# Water color variation as a fraction (0.08 means 8%).
+biome_color_noise_water_intensity = 0.08
+# Cloud render distance in chunks. Set to 0 to follow the terrain distance.
+cloud_render_distance_chunks = 0
+# Cloud cell size multiplier. Use 1 for vanilla size.
+cloud_scale = 1
+# Show the enchantment glint on items in the world.
+glint_world = true
+
+[advanced]
+# Allow framebuffers that fail the driver completeness check.
+ignore_framebuffer_errors = false
+# Use the SDL GPU backend on the next launch.
+render_backend_sdl_gpu = false
+# Use vulkan, direct3d12 or metal where supported. Leave empty for automatic selection.
+render_backend_driver = ""
+# Vulkan driver on macOS (AUTO, KOSMICKRISP or MOLTENVK). AUTO prefers KosmicKrisp on Apple Silicon with macOS 26 or newer.
+mac_vulkan_driver = "AUTO"
+# Maximum OpenGL version. Use 46 for 4.6 or 0 for automatic detection.
+gl_version = 0
+# Maximum number of frames queued by SDL GPU.
+sdl_gpu_frames_in_flight = 2
+# Present SDL GPU frames on a separate thread.
+sdl_gpu_presenter_thread = true
+# Clear fragment color outputs before running shader pack code.
+sdl_gpu_initialize_fragment_outputs = false
+# Keep coplanar overlays aligned across SDL GPU vertex shaders.
+sdl_gpu_precise_position = true
+# Trace memory allocations.
+enable_memory_tracing = false
+# Use advanced staging buffers for uploads.
+use_advanced_staging_buffers = true
+# Hide incompatible mod warnings.
+disable_incompatible_mod_warnings = false
+# Allow the renderer to read and write memory directly.
+allow_direct_memory_access = true
+# Batch particle draws to reduce draw calls.
+enable_deferred_batching = true
+# Skip particles outside the camera view.
+use_particle_culling = true
+# Batch model part draws.
+use_model_renderer_batching = true
+# Cache model parts in display lists.
+use_model_renderer_display_lists = true
+# Use the fast renderer for lit items.
+use_fast_lit_item_rendering = true
+# Cache lit item geometry in display lists.
+use_fast_lit_item_display_lists = true
+# Draw rain and snow using instancing.
+use_instanced_weather = true
+# Maximum frames the CPU can run ahead of the GPU. Set to 0 to disable the limit.
+cpu_render_ahead_limit = 0
+# Terrain draw mode (AUTO, DIRECT, INDIRECT or INDIVIDUAL).
+multi_draw_mode = "INDIRECT"
+# Reuse indirect terrain draw command buffers.
+reuse_indirect_terrain_buffers = true
+# Buffer upload method (BUFFER_DATA, BUFFER_SUB_DATA or MAP_BUFFER_RANGE).
+streaming_upload_strategy = "MAP_BUFFER_RANGE"
+
+[performance]
+# Chunk building threads. Set to 0 to select automatically.
+chunk_builder_threads = 0
+# Release oversized chunk build buffers when demand drops.
+trim_chunk_build_scratch = true
+# Continue rendering while urgent chunk updates finish.
+always_defer_chunk_updates_v2 = true
+# Update animations only for visible textures.
+animate_only_visible_textures = true
+# Skip entities hidden behind terrain.
+use_entity_culling = true
+# Reduce draw distance above this many visible dropped items. Use 2048 for unlimited.
+dropped_item_limit = 256
+# Skip chunks completely hidden by fog.
+use_fog_occlusion = true
+# Skip block faces that cannot be seen.
+use_block_face_culling = true
+# Skip fluid surfaces covered by solid blocks.
+use_hidden_fluid_culling = true
+# Store chunk vertices in a compact format.
+use_compact_vertex_format = true
+# Let shaders fetch vertex data directly from buffers.
+use_vertex_pulling = true
+# Translucent face sorting (OFF, FAST or FANCY).
+translucency_mode = "FAST"
+# Draw block entities before translucent terrain.
+block_entities_before_translucent_terrain = true
+# Choose render passes based on actual texture transparency.
+use_render_pass_optimization = true
+# Combine compatible terrain render passes.
+use_render_pass_consolidation = true
+# Use the fast cloud renderer.
+use_faster_clouds = true
+# Request an OpenGL context without error checks.
+use_no_error_g_l_context = true
+# Frame rate cap in FPS when no world is loaded.
+loading_screen_framerate_limit = 60
+# Use the fast block model renderer.
+use_fast_block_renderer = true
+# Capture these block models on the render thread, e.g. ["example:machine"].
+deferred_block_ids = []
+# Batch entity and block entity draws.
+enable_entity_batching = true
+# Draw cuboid model parts as instances of a shared cube.
+enable_cube_instancing = true
+# Compute cube instance geometry on the GPU.
+enable_gpu_cube_data = false
+# Project entity shadows on the GPU.
+enable_gpu_shadow_projection = false
+# Skip fully transparent model faces.
+enable_model_face_culling = false
+# Pack entity and block entity textures into a shared atlas.
+enable_entity_texture_atlas = true
+# Replay shadow pass entity draws in the main view.
+enable_entity_shadow_replay = false
+# Full Java class names of entities excluded from shadow replay.
+entity_shadow_replay_excluded_classes = ["twilightforest.entity.passive.EntityTFMobileFirefly", "gregtech.common.entity.EntityDrone"]
+# Full Java class names excluded from glow depth replay.
+glow_depth_replay_excluded_classes = []
+# Maximum number of cached item meshes.
+item_renderer_cache_size = 512
+# Asynchronous occlusion culling (NONE, ONLY_SHADOW or EVERYTHING).
+async_occlusion_mode = "EVERYTHING"
+# Use rasterization to detect occluded geometry.
+use_raster_occlusion_culling = true
+# Culling method (CPU_ONLY or COMPUTE).
+gpu_culling_mode = "COMPUTE"
+
+[notifications]
+# Legacy donation prompt setting. Resets to false on load.
+force_disable_donation_prompts = false
+# Records whether the donation button was dismissed.
+has_cleared_donation_button = false
+# Records whether the donation prompt was shown.
+has_seen_donation_prompt = false
+
+[debug]
+# Allow manual frame capture.
+scene_capture = false
+# Capture target (ANY, FRAME, WORLD, ENTITY, BLOCK_ENTITY, SECTION, PASS or RESOURCE).
+scene_capture_kind = "ANY"
+# Filter captured objects. Leave empty to match all.
+scene_capture_filter = ""
+# Capture render state.
+scene_capture_state = true
+# Record render state changes.
+scene_capture_changes = true
+# Include call stacks in captures.
+scene_capture_stacks = true
+# Include graphics resources in captures.
+scene_capture_resources = true
+# Include pixel data in captures.
+scene_capture_pixels = false
+# Send profiling data to Tracy.
+profiler_tracy = false
+# Collect JVM memory, thread and garbage collection metrics.
+profiler_jvm_metrics = false
+# Record GPU timings in Tracy.
+profiler_tracy_gpu = false
+# Load RenderDoc before creating the graphics device.
+render_doc = false
+# Enable the RenderDoc Vulkan capture layer.
+render_doc_vulkan_layer = false
+# Path to the RenderDoc runtime library or installation directory.
+render_doc_path = ""
+# Enable Java Flight Recorder.
+jfr_recording = false
+# Maximum age of retained JFR data in seconds.
+jfr_history_seconds = 120
+# Maximum size of retained JFR data in MiB.
+jfr_history_mi_b = 256
+# Enable crash recording.
+enable_crash_recording = false
+# Open the most recent single-player world at startup.
+auto_enter_recent_world = false
+# Warm-up time before benchmarking, in seconds.
+benchmark_warmup_seconds = 30
+# Seconds to benchmark before shutdown. Set to 0 to keep the world open.
+benchmark_duration_seconds = 0
+# Legacy setting. The advanced section takes precedence.
+ignore_framebuffer_errors = false
+# Enable LWJGL debug output.
+enable_lwjgl_debug = false
+# Check for OpenGL errors before rendering.
+enable_frame_gl_error_check = false
+# Check for OpenGL errors after rendering.
+enable_post_render_gl_error_check = false
+# Disable Actinium's OpenGL error checks.
+disable_error_checks = false
+# Log classes transformed by the redirector.
+enable_redirector_debug = false
+# Log each method redirection. This generates large logs.
+enable_redirector_log_spam = false
+# Export class files before and after redirection.
+enable_redirector_class_dump = false
+
+[window]
+# Prefer MAILBOX presentation when VSync is enabled.
+prefer_mailbox = false
+
+[reducer]
+# Reduce frame rate and volume when unfocused, minimized or idle.
+enabled = true
+# Frame rate cap in FPS while another window has focus.
+unfocused_fps_limit = 30
+# Frame rate cap in FPS while idle.
+idle_fps_limit = 30
+# World rendering cap in FPS behind menus. Set to 0 to disable it.
+gui_world_fps_limit = 60
+# Minutes without input before idle limits apply.
+idle_timeout_minutes = 5
+# Cap menus at 30 FPS when no world is loaded.
+limit_menu_frame_rate = true
+# Master volume percentage while another window has focus.
+unfocused_volume = 100
+# Master volume percentage while idle.
+idle_volume = 100
+# Master volume percentage while minimized.
+minimized_volume = 100
+
+[performance_indicator]
+# Show the performance overlay.
+enabled = false
+# Time between overlay updates in milliseconds.
+refresh_interval_millis = 500
+# List metrics in display order (fps, fps_low, memory, cpu, gpu, vram).
+rows = ["fps"]
+
+[resource_packs]
+# Apply MCPatcher and OptiFine connected texture rules.
+connected_textures = false
+# Rotate and flip block textures using natural texture rules.
+natural_textures = false
+# Apply CTM metadata when the CTM mod is absent.
+ctm_mod_textures = false
+# Connect matching textures on inside faces.
+ctm_connect_inside = false
+# Draw emissive texture layers at full brightness.
+emissive = false
+# Apply custom item and equipment textures.
+cit = false
+# Apply custom colors and lightmaps.
+custom_colors = false
+# Select entity textures using resource pack rules.
+random_entities = false
+# Draw custom sky layers when CleanSkyboxes is absent.
+custom_sky = false
+# Apply custom animations, fonts, dials, panoramas and loading backgrounds.
+extended_textures = false
+# Apply custom container textures.
+custom_guis = false
+# Load custom models and animations for entities and block entities.
+custom_entity_models = false
+# Records whether Continuity settings have been imported.
+continuity_options_imported = false

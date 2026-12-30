@@ -137,6 +137,50 @@
 	dimensionChange = false
 	#Show the programmatically drawn rotating indicator.
 	spinner = false
+	#Show the modern screen while leaving a world.
+	worldExit = true
+	#Keep loading frames moving during the vanilla local profile lookup.
+	smoothHandoff = true
+	#Keep map through handoff.
+	keepMap = true
+	#Loading refresh target.
+	loadingFps = 60
+	#Use last world frame.
+	exitLastFrame = true
+	#Animate exit.
+	exitAnimation = true
+	#Exit dimming.
+	exitDim = 35
+	#Slow zoom on exit.
+	exitZoom = true
+	#Gradually sharpen the loading image as progress advances.
+	progressBlur = false
+	#Soften exit background.
+	exitBlur = false
+	#Menu crossfade.
+	menuFadeMs = 280
+	#Log slow loading frames.
+	traceLongFrames = false
+	#Hide the external Tips renderer without unloading its resources.
+	suppressTipsOverlay = false
+	#Prefer localized Darkhax Tips entries for world loading.
+	readTipsResources = false
+	#Trace loading screen handoffs in latest.log.
+	loadingDiagnostics = false
+	#Use background.png and tips.txt from config/neofontrender/loading during world loading.
+	usePackResources = false
+	#Spawn map. Options: [True, False].
+	spawnPreview = false
+	#Map style. Options: ['hybrid', 'terrain', 'status'].
+	previewStyle = "hybrid"
+	#Map resolution. Options: [1, 2, 4].
+	previewScale = 1
+	#Map size. Options: [50, 80, 100, 125, 150].
+	previewSize = 80
+	#Cell transition. Options: [0, 120, 250, 500, 750].
+	previewFadeMs = 250
+	#Shade by elevation. Options: [True, False].
+	previewShade = false
 
 [resourceReload]
 	#Show progress when switching languages.
@@ -152,7 +196,7 @@
 	#ARGB loading-label and percentage color.
 	textColor = "#FFFFFFFF"
 	#Show progress while Minecraft reloads client resources.
-	enabled = true
+	enabled = false
 	#Show the generated rotating indicator.
 	spinner = true
 
@@ -573,7 +617,7 @@
 	textScale = 80
 	#Replace underwater air bubbles.
 	air = true
-	#Master switch; false leaves every vanilla HUD element untouched.
+	#Enable bar replacements; enhanced icons are independent.
 	enabled = true
 	#Replace hunger and render saturation, exhaustion and food preview.
 	food = true
@@ -591,7 +635,7 @@
 	mountHealth = true
 	#Use rounded analytic geometry.
 	rounded = true
-	#Visual theme: modern, flat, glass, segmented or minimal.
+	#Visual theme: modern, continuous, flat, glass, segmented, minimal or classic.
 	theme = "modern"
 	#Show armor toughness when non-zero.
 	toughness = true
@@ -599,6 +643,8 @@
 	smoothValues = true
 	#Bar height in GUI pixels (7-16).
 	height = 9
+	#Replace SimpleDifficulty thirst icons.
+	thirst = true
 
 	[hudBars.color]
 		#Saturation color.
@@ -686,7 +732,7 @@
 		#Skip vanilla front-facing third person.
 		skipThirdPersonFront = false
 		#Insert UIE camera modes into vanilla F5 perspective cycling.
-		enabled = true
+		enabled = false
 		#Include Drone view in the F5 cycle.
 		drone = false
 		#Remember the last selected F5 mode.
@@ -797,6 +843,16 @@
 		rollSpeedDegrees = 180.0
 		#Drone translation speed in blocks per second.
 		speed = 12.0
+		#Use world up and down for drone lift instead of the camera's local vertical axis.
+		worldVertical = true
+
+	[camera.orthographic]
+		#Use an orthographic projection for world rendering.
+		enabled = false
+		#Visible world height in orthographic projection.
+		height = 16.0
+		#Projection transition in milliseconds.
+		transitionMs = 200
 
 [cjkTypography]
 	#CJK paragraph engine: tiqian (experimental, Simplified Chinese) or legacy.
@@ -814,7 +870,7 @@
 	#Enable all JSVG-supported static features and embedded resources; scripts remain disabled.
 	fullSvg = false
 	#Align LaTeX inline content to the active FontRenderer line height.
-	latexMatchLineHeight = true
+	latexMatchLineHeight = false
 	#Render explicit local, resource-pack and external SVG tokens.
 	svg = false
 	#Show tooltip layout bounds while the F3 debug overlay is visible.
@@ -1158,7 +1214,7 @@
 	#Persist received chat components with formatting and events.
 	persistReceived = false
 	#Master switch for integrated chat enhancements.
-	enabled = true
+	enabled = false
 	#Persist sent-message command history.
 	persistSent = false
 	#Search and filter the current chat history with Ctrl+F.
@@ -1282,7 +1338,7 @@
 		#Unread channel tab ARGB color.
 		unreadTab = "#C03A3420"
 		#Replace TabbyChat's fixed texture with configurable colors.
-		enabled = true
+		enabled = false
 		#Channel tray background ARGB color.
 		trayBackground = "#A0000000"
 		#Hovered channel tab ARGB color.
@@ -1377,3 +1433,75 @@
 	showControllerColumnInKeyboardTab = false
 	#Enable the in-game radial action wheel overlay.
 	wheelEnabled = false
+	#Enable the collapsible visual keyboard binding panel in the Keyboard & Mouse tab.
+	visualKeyboardEnabled = false
+	#Remember whether the visual keyboard binding panel is expanded.
+	visualKeyboardExpanded = true
+
+[nutrition]
+	#enabled
+	enabled = true
+	#iconOverlays
+	iconOverlays = false
+	#preview
+	preview = true
+	#saturation
+	saturation = true
+	#exhaustion
+	exhaustion = true
+	#healthPreview
+	healthPreview = false
+	#drinkPreview
+	drinkPreview = true
+	#hydration
+	hydration = true
+	#waterExhaustion
+	waterExhaustion = true
+	#barInnerOutline
+	barInnerOutline = false
+	#barDepletion
+	barDepletion = false
+	#continuousGraphics
+	continuousGraphics = false
+	#tooltipText
+	tooltipText = true
+	#modernGraphics
+	modernGraphics = false
+	#foodTooltip
+	foodTooltip = true
+	#drinkTooltip
+	drinkTooltip = true
+	#foodShift
+	foodShift = false
+	#drinkShift
+	drinkShift = false
+	#recipeBook
+	recipeBook = true
+	#danger
+	danger = true
+	#pulse
+	pulse = true
+	#iconMotion
+	iconMotion = true
+	#animatePaused
+	animatePaused = false
+	#debugFood
+	debugFood = true
+	#debugWater
+	debugWater = true
+	#Empty = localized. Tokens: %h, %s, %e, %eM.
+	foodDebugFormat = ""
+	#Empty = localized. Tokens: %t, %s, %e, %eM.
+	waterDebugFormat = ""
+	#Maximum preview opacity, percent.
+	opacity = 65
+	#Water color.
+	waterColor = "#FF3988DB"
+	#Hydration color.
+	hydrationColor = "#FF80C9FF"
+	#Food gain preview.
+	foodPreviewColor = "#FFFFAC73"
+	#Water gain preview.
+	waterPreviewColor = "#FF76B6F5"
+	#Harmful food or drink.
+	dangerColor = "#FFE96363"
