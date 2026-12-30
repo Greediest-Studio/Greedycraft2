@@ -72,7 +72,7 @@ events.onPlayerLoggedIn(function (event as PlayerLoggedInEvent) {
     }
 });
 
-events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
+events.onPlayerTick(function(event as PlayerTickEvent) {
 
     if (!badModLoaded() || event.phase != "END" || event.side != "SERVER") {
         return;

@@ -4,20 +4,12 @@
 
 #priority 50
 
-import crafttweaker.oredict.IOreDictEntry;
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
-import crafttweaker.liquid.ILiquidStack;
 
 import mods.modularmachinery.RecipeBuilder;
 import mods.modularmachinery.MMEvents;
-import mods.modularmachinery.MachineTickEvent;
-import mods.modularmachinery.RecipeTickEvent;
 import mods.modularmachinery.MachineModifier;
 import mods.modularmachinery.ControllerGUIRenderEvent;
-import mods.ctutils.utils.Math;
-import mods.jei.JEI;
 
 MachineModifier.setMaxThreads("crimson_extractor", 1);
 MachineModifier.setMaxParallelism("crimson_extractor", 65536);

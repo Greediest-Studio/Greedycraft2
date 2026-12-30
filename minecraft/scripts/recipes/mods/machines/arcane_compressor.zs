@@ -5,19 +5,11 @@
 
 #priority 50
 
-import crafttweaker.oredict.IOreDictEntry;
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
-import crafttweaker.liquid.ILiquidStack;
 
 import mods.modularmachinery.RecipeBuilder;
-import mods.modularmachinery.RecipePrimer;
-import mods.ctutils.utils.Math;
 import mods.modularmachinery.ControllerGUIRenderEvent;
 import mods.modularmachinery.MMEvents;
 import mods.modularmachinery.MachineModifier;
-import mods.jei.JEI;
 
 MMEvents.onControllerGUIRender("arcane_compressor", function(event as ControllerGUIRenderEvent) {
     var info as string[] = ["§a///奥术凝聚台控制面板///", "§a机器名称：§eLV3 - 奥术凝聚台"];

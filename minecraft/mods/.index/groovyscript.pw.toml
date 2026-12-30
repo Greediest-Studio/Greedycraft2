@@ -1,13 +1,12 @@
-filename = 'groovyscript-1.5.0.jar'
-name = 'GroovyScript'
-side = 'both'
+name = "GroovyScript"
+filename = "groovyscript-1.6.0.jar"
+side = "both"
 
 [download]
-hash = '8df80398fe5d1ef6dea499a6a9901dcd90592dd7'
-hash-format = 'sha1'
-mode = 'metadata:curseforge'
+hash-format = "sha1"
+hash = "cb3aa0478b4dbeb06a75600e8a4e4d736e67db60"
+mode = "metadata:curseforge"
 
-[update]
 [update.curseforge]
-file-id = 9367380
+file-id = 10649067
 project-id = 687577

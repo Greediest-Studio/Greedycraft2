@@ -10,7 +10,6 @@ import crafttweaker.item.IItemStack;
 import mods.jei.JEI;
 import mods.randomtweaker.jei.IJeiPanel;
 import mods.randomtweaker.jei.IJeiUtils;
-import mods.randomtweaker.jei.IJeiRecipe;
 
 var seeker_altarJEI as IJeiPanel = JEI.createJei("seeker_altar", "窥视祭坛");
 seeker_altarJEI.setModid("gct_aby");

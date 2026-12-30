@@ -5,13 +5,13 @@
 
 #priority 80
 
+import crafttweaker.event.PlayerLoggedInEvent;
 import crafttweaker.world.IWorld;
-
 
 import scripts.util.lang as LangUtil;
 import scripts.util.versions as VersionUtil;
 
-events.onPlayerLoggedIn(function(event as crafttweaker.event.PlayerLoggedInEvent) {
+events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
 
     var showScoreboard as bool = true;
     var player = event.player;

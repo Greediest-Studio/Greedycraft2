@@ -7,6 +7,7 @@
 
 import crafttweaker.text.ITextComponent;
 
+import mods.hungertweaker.events.ExhaustedEvent;
 import mods.ctutils.utils.Math;
 import mods.hungertweaker.SaturatedRegen;
 import mods.hungertweaker.Starvation;
@@ -20,7 +21,7 @@ Starvation.setDamage(3);
 Exhaustion.setMaxExhaustionLevel("x*0.75");
 
 // Decreasing hunger consumption at lower hunger values
-HungerEvents.onExhausted(function(event as mods.hungertweaker.events.ExhaustedEvent) {
+HungerEvents.onExhausted(function(event as ExhaustedEvent) {
     if ((Math.random() * 10000) < ((20 - event.player.foodStats.foodLevel) * 400)) {
         event.deltaHunger = 0;
         event.deltaSaturation = 0;

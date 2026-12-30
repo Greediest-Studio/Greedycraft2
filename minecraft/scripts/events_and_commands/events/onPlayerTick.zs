@@ -484,34 +484,3 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
         }
     }
 });
-
-$expand Container$isStack(slotIndex as int, stackTarget as IItemStack) as bool {
-    if (!isNull(this.inventorySlots[slotIndex].getStack())) {
-        var stack as ItemStack = this.inventorySlots[slotIndex].getStack();
-        var stackCT as IItemStack = stack.wrapper;
-        if (!(isNull(stackCT) || isNull(stackCT.definition) || isNull(stackCT.definition.id))) {
-            if (stackCT.definition.id == stackTarget.definition.id) {
-                return true;
-            }
-        }
-    }
-    return false;
-}
-
-$expand IItemStack[]$matches(target as IItemStack[]) as bool {
-    if (this.length != target.length) {
-        return false;
-    }
-    for i in 0 to this.length {
-        if (isNull(this[i]) && isNull(target[i])) {
-            continue;
-        } else if (isNull(this[i]) || isNull(target[i])) {
-            return false;
-        } else if (this[i].definition.id != target[i].definition.id) {
-            return false;
-        } else if (this[i].metadata != target[i].metadata) {
-            return false;
-        }
-    }
-    return true;
-}

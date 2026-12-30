@@ -9,18 +9,15 @@
 import crafttweaker.item.IWeightedIngredient;
 
 import mods.thermalexpansion.Transposer;
-import mods.thermalexpansion.Compactor;
 import mods.thermalexpansion.InductionSmelter;
 import mods.thermalexpansion.Insolator;
 import mods.thermalexpansion.Pulverizer;
 import mods.thermalexpansion.Infuser;
 import mods.thermalexpansion.Coolant;
-import mods.thermalexpansion.Enchanter;
 import mods.thermalexpansion.Crucible;
 import mods.thermalexpansion.Refinery;
 import mods.thermalexpansion.Centrifuge;
 import mods.thermalexpansion.Factorizer;
-import mods.thermalexpansion.Extruder;
 
 Transposer.addFillRecipe(<thermalfoundation:fertilizer:1>, <thermalfoundation:fertilizer:0>, <liquid:resin> * 200, 20);
 
