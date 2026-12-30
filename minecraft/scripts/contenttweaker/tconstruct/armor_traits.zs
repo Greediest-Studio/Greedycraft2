@@ -6027,3 +6027,23 @@ winterTrait.onHurt = function(trait, armor, player, source, damage, newDamage, e
     return newDamage;
 };
 winterTrait.register();
+
+val divineGrace2Trait = ArmorTraitBuilder.create("divine_grace2");
+divineGrace2Trait.color = Color.fromHex("b0f518").getIntColor();
+divineGrace2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.divineGrace2Trait.name");
+divineGrace2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.divineGrace2Trait.desc");
+divineGrace2Trait.lowerTrait = ["tconevo.divine_grace_armor"];
+divineGrace2Trait.register();
+
+val invigorating2Trait = ArmorTraitBuilder.create("invigorating2");
+invigorating2Trait.color = Color.fromHex("ff55ff").getIntColor();
+invigorating2Trait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.invigorating2Trait.name");
+invigorating2Trait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.invigorating2Trait.desc");
+invigorating2Trait.lowerTrait = ["invigorating_armor"];
+invigorating2Trait.register();
+
+val chivalryTrait = ArmorTraitBuilder.create("chivalry");
+chivalryTrait.color = Color.fromHex("a95dbe").getIntColor();
+chivalryTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.chivalryTrait.name");
+chivalryTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.chivalryTrait.desc");
+chivalryTrait.register();

@@ -27,6 +27,8 @@ import native.net.minecraft.init.Items;
 import scripts.util.patreons as PatreonUtil;
 import scripts.util.lang as LangUtil;
 import mods.ticlib.TicTool;
+import native.slimeknights.tconstruct.library.entity.EntityProjectileBase;
+import native.slimeknights.tconstruct.library.utils.ToolHelper;
 
 events.onEntityLivingDeath(function (event as EntityLivingDeathEvent) {
     if (event.entityLivingBase instanceof IPlayer) {
@@ -209,10 +211,37 @@ events.onEntityLivingDeath(function (event as EntityLivingDeathEvent) {
         }
     }
 
-    //Sukhavati Trait Kill Count
     if (!isNull(event.damageSource.getTrueSource()) && !event.entity.world.remote) {
         if (event.damageSource.getTrueSource() instanceof IPlayer) {
             var player as IPlayer = event.damageSource.getTrueSource();
+            
+            // Replay Trait
+            if (!event.canceled && !isNull(event.entityLivingBase) && !(event.entityLivingBase instanceof IPlayer)) {
+                val directEntity = event.damageSource.getImmediateSource();
+                var replayKill as bool = false;
+                if (!isNull(directEntity)) {
+                    val direct = directEntity.native;
+                    if (direct instanceof EntityProjectileBase) {
+                        val projectile = (direct as EntityProjectileBase).tinkerProjectile;
+                        for nativeStack in [projectile.getItemStack(), projectile.getLaunchingStack()] {
+                            if (isNull(nativeStack)) {
+                                continue;
+                            }
+                            val stack as IItemStack = nativeStack.wrapper;
+                            if (!isNull(stack) && TicTool.hasTrait(stack, "replay") && !ToolHelper.isBroken(nativeStack)) {
+                                replayKill = true;
+                                break;
+                            }
+                        }
+                    } else if (directEntity.id == player.id) {
+                        val item = player.mainHandHeldItem;
+                        replayKill = !isNull(item) && !ToolHelper.isBroken(item.native) && TicTool.hasTrait(item, "replay");
+                    }
+                }
+                event.entityLivingBase.native.getEntityData().setBoolean("greedycraft.replayKill", replayKill);
+            }
+
+            //Sukhavati Trait Kill Count
             if (player.isPotionActive(<potion:gctcore:sukhavati>)) {
                 if (!isNull(player.nbt) && !isNull(player.nbt.ForgeData) && !isNull(player.nbt.ForgeData.sukhavatiKill)) {
                     var killCount = player.nbt.ForgeData.sukhavatiKill as int;

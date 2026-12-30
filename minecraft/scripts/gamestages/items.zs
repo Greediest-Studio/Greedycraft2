@@ -1382,7 +1382,11 @@ ItemStages.addItemStages(GameStagesUtil.stageHardmode, [
     <gct_additions:genite_machine_frame>,
     <gct_additions:orichalcos_machine_frame>,
     <additions:amberwood_composite>,
-    <moretcon:compositeenderexamite>
+    <moretcon:compositeenderexamite>,
+    <ore:ingotReplayMatrix>,
+    <ore:nuggetReplayMatrix>,
+    <ore:blockReplayMatrix>,
+    <ore:dustReplayMatrix>
 ] as IIngredient[]);
 
 ItemStages.addItemStages(GameStagesUtil.stageInfinity, [

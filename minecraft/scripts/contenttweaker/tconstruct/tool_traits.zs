@@ -67,6 +67,17 @@ import native.thaumcraft.api.research.ResearchCategories;
 import native.nc.radiation.RadiationHelper;
 import native.nc.capability.radiation.source.IRadiationSource;
 
+import native.java.util.Collection;
+import native.net.minecraft.entity.EntityLiving;
+import native.c4.champions.common.affix.Affix;
+import native.c4.champions.common.affix.AffixCategory;
+import native.c4.champions.common.affix.AffixCompatibility;
+import native.c4.champions.common.affix.AffixRegistry;
+import native.c4.champions.common.affix.filter.AffixFilterManager;
+import native.c4.champions.common.champion.ChampionCapability;
+import native.c4.champions.common.champion.ChampionService;
+import native.c4.champions.common.config.ConfigHandler as ChampionsConfig;
+
 import native.net.minecraft.server.MinecraftServer;
 import native.net.minecraft.entity.EnumCreatureType;
 import native.net.minecraft.util.math.BlockPos;
@@ -6513,3 +6524,98 @@ winterTrait.calcDamage = function(trait, tool, attacker, target, originalDamage,
 };
 winterTrait.register();
 
+function championAffixCategoryLimit(category as AffixCategory) as int {
+    val config = ChampionsConfig.affix;
+    if (!config.useCategories) {
+        return 0;
+    }
+    val limits = config.categoryLimits;
+    if (category == AffixCategory.CC) {
+        return limits.cc;
+    }
+    if (category == AffixCategory.OFFENSE) {
+        return limits.offense;
+    }
+    if (category == AffixCategory.DEFENSE) {
+        return limits.defense;
+    }
+    return 0;
+}
+
+function replaceChampionAffix(target as EntityLiving) as bool {
+    val champion = ChampionCapability.getElite(target);
+    if (isNull(champion) || Math.random() >= 0.8d) {
+        return false;
+    }
+
+    val current = champion.getAffixIds();
+    val currentIds = current.toArray();
+    val tier as int = champion.getRank().getTier();
+    var removedId as string = null;
+    var addedId as string = null;
+    var validPairs as int = 0;
+    for candidate in AffixRegistry.getAllAffixes() {
+        val candidateId as string = candidate.getIdentifier();
+        if (champion.hasAffix(candidateId) || !candidate.canApply(target) || !AffixFilterManager.isValidAffix(candidate, target, tier)) {
+            continue;
+        }
+
+        val category = candidate.getCategory();
+        val limit as int = championAffixCategoryLimit(category);
+        for oldAffix in currentIds {
+            val oldId as string = oldAffix as string;
+            val remaining = champion.getAffixIds();
+            (remaining as Collection).remove(oldId);
+            if (!isNull(AffixCompatibility.firstConflict(candidate, remaining))) {
+                continue;
+            }
+
+            if (limit > 0) {
+                var count as int = 0;
+                for remainingId in remaining.toArray() {
+                    val existing as Affix = AffixRegistry.getAffix(remainingId as string);
+                    if (existing.getCategory() == category) {
+                        count += 1;
+                    }
+                }
+                if (count >= limit) {
+                    continue;
+                }
+            }
+
+            validPairs += 1;
+            if (Math.random() * validPairs < 1.0d) {
+                removedId = oldId;
+                addedId = candidateId;
+            }
+        }
+    }
+    if (validPairs == 0) {
+        return false;
+    }
+
+    (current as Collection).remove(removedId);
+    current.add(addedId);
+    return ChampionService.setAffixes(target, current);
+}
+
+val metamorphosisTrait = ToolTraitBuilder.create("metamorphosis");
+metamorphosisTrait.color = Color.fromHex("a087d0").getIntColor();
+metamorphosisTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.metamorphosisTrait.name");
+metamorphosisTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.metamorphosisTrait.desc");
+metamorphosisTrait.calcDamage = function(trait, tool, attacker, target, originalDamage, newDamage, isCritical) {
+    if (!target.world.remote) {
+        val nativeTarget = target.native;
+        if (nativeTarget instanceof EntityLiving && replaceChampionAffix(nativeTarget as EntityLiving)) {
+            return newDamage * 1.5f;
+        }
+    }
+    return newDamage;
+};
+metamorphosisTrait.register();
+
+val replayTrait = ToolTraitBuilder.create("replay");
+replayTrait.color = Color.fromHex("a95dbe").getIntColor();
+replayTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.replayTrait.name");
+replayTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.replayTrait.desc");
+replayTrait.register();

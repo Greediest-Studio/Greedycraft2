@@ -1,0 +1,81 @@
+{
+  "name": "replay_matrix",
+  "tool": {
+    "head": {
+      "attackDamage": 20.5,
+      "speed": 14.5,
+      "durability": 12500,
+      "harvestLevel": 8
+    },
+    "handle": {
+      "modifier": 1.9,
+      "durability": 680
+    },
+    "extra": {
+      "durability": 900
+    }
+  },
+  "armor": {
+    "core": {
+      "durability": 260,
+      "defense": 54
+    },
+    "plates": {
+      "modifier": 3.7,
+      "durability": 30,
+      "toughness": 4.5
+    },
+    "trim": {
+      "extraDurability": 30
+    }
+  },
+  "color": "#a95dbe",
+  "craftable": true,
+  "madeInToolForge": false,
+  "createMeltingRecipes": true,
+  "fluidNames": ["replay_matrix"],
+  "meltingTemperature": 1000,
+  "looks": {
+    "shininess": 0.3,
+    "brightness": 0.15,
+    "hueshift": 0
+  },
+  "fluid": {
+    "viscosity": 8000,
+    "density": 1500,
+    "temperature": 1000,
+    "luminosity": 0
+  },
+  "oreDictSuffixes": [],
+  "matParts": ["HEAD", "HANDLE", "EXTRA", "CORE", "PLATES", "TRIM"],
+  "nameLocales": {
+    "en_us": "Replay Matrix",
+    "zh_cn": "复奏矩阵"
+  },
+  "smeltingItems": {
+    "ingot": ["additions:replay_matrix_ingot"],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "smeltingTags": {
+    "ingot": [],
+    "block": [],
+    "nugget": [],
+    "ore": [],
+    "dust": [],
+    "plate": [],
+    "gear": []
+  },
+  "specificTraits": {
+    "HEAD": ["stalwart", "knowledgeful", "tconevo.deadly_precision"],
+    "HANDLE": ["arcane", "replay"],
+    "EXTRA": ["arcane", "replay"],
+    "CORE": ["divine_grace2_armor", "invigorating2_armor", "knowledgeful_armor"],
+    "PLATES": ["chivalry_armor"],
+    "TRIM": ["chivalry_armor"]
+  }
+}

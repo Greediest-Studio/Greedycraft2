@@ -19,6 +19,9 @@ import mods.zenutils.DataUpdateOperation.MERGE;
 import mods.zenutils.DataUpdateOperation.REMOVE;
 import mods.zenutils.DataUpdateOperation.BUMP;
 import mods.ticlib.TicTool;
+import crafttweaker.util.Position3f;
+import native.net.minecraft.entity.EntityLivingBase;
+import native.slimeknights.tconstruct.library.utils.ToolHelper;
 
 events.onEntityLivingDamage(function(event as EntityLivingDamageEvent) {
 
@@ -61,6 +64,36 @@ events.onEntityLivingDamage(function(event as EntityLivingDamageEvent) {
 
         if (pass) {
             event.amount = 0.0f;
+        }
+
+        // Chivalry Trait
+        if (!event.canceled && event.amount > 0.0f && event.amount >= player.health) {
+            val data = player.native.getEntityData();
+            val persisted = data.getCompoundTag("PlayerPersisted");
+            if (!persisted.getBoolean("greedycraft.chivalryUsed")) {
+                for armor in player.armorInventory {
+                    if (isNull(armor) || ToolHelper.isBroken(armor.native) || !TicTool.hasTrait(armor, "chivalry_armor")) {
+                        continue;
+                    }
+                    event.cancel();
+                    persisted.setBoolean("greedycraft.chivalryUsed", true);
+                    data.setTag("PlayerPersisted", persisted);
+                    player.health = player.maxHealth;
+
+                    val corner1 = Position3f.create(player.x - 7, player.y - 7, player.z - 7);
+                    val corner2 = Position3f.create(player.x + 7, player.y + 7, player.z + 7);
+                    for nearby in player.world.getEntitiesInArea(corner1, corner2) {
+                        if (nearby.id != player.id && nearby.getDistanceSqToEntity(player) <= 49.0d) {
+                            val nativeNearby = nearby.native;
+                            if (nativeNearby instanceof EntityLivingBase) {
+                                val livingNearby as IEntityLivingBase = (nativeNearby as EntityLivingBase).wrapper;
+                                livingNearby.addPotionEffect(<potion:minecraft:weakness>.makePotionEffect(200, 1, false, false));
+                            }
+                        }
+                    }
+                    break;
+                }
+            }
         }
     }
 

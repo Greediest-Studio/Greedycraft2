@@ -30,6 +30,9 @@ val killEntities as string[] = [
 ];
 
 events.onPlayerRespawn(function (event as crafttweaker.event.PlayerRespawnEvent) {
+    if (!event.endConquered && !event.player.world.remote) {
+        event.player.native.getEntityData().getCompoundTag("PlayerPersisted").removeTag("greedycraft.chivalryUsed");
+    }
 
     for entity in killEntities {
         server.commandManager.executeCommand(server, "/ctrlkill " + entity + " 0");

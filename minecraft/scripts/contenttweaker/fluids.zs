@@ -24,6 +24,18 @@ molten_fusion_matrix.stillLocation = "base:fluids/molten";
 molten_fusion_matrix.flowingLocation = "base:fluids/molten_flowing";
 molten_fusion_matrix.register();
 
+val molten_replay_matrix = mods.contenttweaker.VanillaFactory.createFluid("replay_matrix", Color.fromHex("a95dbe").getIntColor());
+molten_replay_matrix.material = <blockmaterial:lava>;
+molten_replay_matrix.viscosity = 8000;
+molten_replay_matrix.density = 1500;
+molten_replay_matrix.colorize = true;
+molten_replay_matrix.temperature = 1000;
+molten_replay_matrix.luminosity = 0;
+molten_replay_matrix.color = Color.fromHex("a95dbe").getIntColor();
+molten_replay_matrix.stillLocation = "base:fluids/molten";
+molten_replay_matrix.flowingLocation = "base:fluids/molten_flowing";
+molten_replay_matrix.register();
+
 val molten_insanium = mods.contenttweaker.VanillaFactory.createFluid("insanium", Color.fromHex("aa00ff").getIntColor());
 molten_insanium.material = <blockmaterial:lava>;
 molten_insanium.viscosity = 2000;

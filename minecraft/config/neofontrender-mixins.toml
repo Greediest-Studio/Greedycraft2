@@ -231,3 +231,13 @@
 	AccessorGuiControls = true
 	# neofontrender.addons.mixin.MixinGuiControlsModularBridge
 	MixinGuiControlsModularBridge = true
+	# neofontrender.addons.mixin.MixinForgeHooksClientWorldSnapshot
+	MixinForgeHooksClientWorldSnapshot = true
+	# neofontrender.addons.mixin.MixinEntityRendererWorldSnapshot
+	MixinEntityRendererWorldSnapshot = true
+	# neofontrender.addons.mixin.MixinEntityRendererOrthographicProjection
+	MixinEntityRendererOrthographicProjection = true
+	# neofontrender.mixin.books.MixinMaterialPage
+	MixinMaterialPage = true
+	# neofontrender.mixin.books.MixinMantleText
+	MixinMantleText = true

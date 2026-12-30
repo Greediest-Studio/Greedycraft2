@@ -38,6 +38,7 @@ import native.net.minecraft.item.ItemStack;
 import native.baubles.api.BaublesApi;
 import native.baubles.api.inv.SlotDefinition;
 import native.baubles.common.init.SlotDefinitions;
+import native.slimeknights.tconstruct.library.utils.ToolHelper;
 
 val advancementMap as string[string] = {
     twilight_forest: "greedycraft:elysia/log1",
@@ -448,6 +449,57 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
     } else {
         if (player.getAttribute("generic.maxHealth").hasModifier(heatstrokeModifier)) {
             player.getAttribute("generic.maxHealth").removeModifier("19584374-3cb5-4f6d-8f2d-1a2b3c4d5e6f");
+        }
+    }
+
+    if (player.health > 0.0f) {
+        var gracePieces as int = 0;
+        var vigorPieces as int = 0;
+        for armor in player.armorInventory {
+            if (isNull(armor) || ToolHelper.isBroken(armor.native)) {
+                continue;
+            }
+            if (TicTool.hasTrait(armor, "divine_grace2_armor")) {
+                gracePieces += 1;
+            }
+            if (TicTool.hasTrait(armor, "invigorating2_armor")) {
+                vigorPieces += 1;
+            }
+        }
+
+        // Divine Grace II
+        val healingAttribute = player.getAttribute("tconevo.healingReceived");
+        if (!isNull(healingAttribute)) {
+            val graceModifierId = "6e06a63c-31bf-4e77-990d-193cfc9b3206";
+            val graceAmount = gracePieces * 0.20d;
+            val previousGrace = healingAttribute.getModifier(graceModifierId);
+            if (isNull(previousGrace) || previousGrace.amount != graceAmount) {
+                if (!isNull(previousGrace)) {
+                    healingAttribute.removeModifier(graceModifierId);
+                }
+                if (graceAmount > 0.0d) {
+                    healingAttribute.applyModifier(AttributeModifier.createModifier("tconevo.healingReceived", graceAmount, 1, graceModifierId));
+                }
+            }
+        }
+
+        // Invigorating II
+        val healthAttribute = player.getAttribute("generic.maxHealth");
+        if (!isNull(healthAttribute)) {
+            val vigorModifierId = "49fda357-9652-4f13-a76a-b990700d4fd1";
+            val vigorAmount = vigorPieces * 8.0d;
+            val previousVigor = healthAttribute.getModifier(vigorModifierId);
+            if (isNull(previousVigor) || previousVigor.amount != vigorAmount) {
+                if (!isNull(previousVigor)) {
+                    healthAttribute.removeModifier(vigorModifierId);
+                }
+                if (vigorAmount > 0.0d) {
+                    healthAttribute.applyModifier(AttributeModifier.createModifier("generic.maxHealth", vigorAmount, 0, vigorModifierId));
+                }
+            }
+        }
+        if (player.health > player.maxHealth) {
+            player.health = player.maxHealth;
         }
     }
 
