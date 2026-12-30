@@ -1,12 +1,6 @@
 #priority 3000
 
-import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
-import crafttweaker.item.IIngredient;
 
-import mods.avaritia.ExtremeCrafting;
-import mods.avaritia.Compressor;
-import mods.ctintegration.util.RecipePattern;
 import mods.extendedcrafting.TableCrafting;
 
 TableCrafting.addShaped(0, <denseneutroncollectors:triple_compressed_neutron_collector>, [

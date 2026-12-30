@@ -537,12 +537,12 @@ RecipeUtil.addShapeless("pattern_mirror_turning_1", <modularmachinery:blockmepat
 RecipeUtil.addShapeless("pattern_mirror_turning_2", <whimcraft:blockshareinfhandler>,
     [<modularmachinery:blockmepatternmirrorimage>]
 );
-RecipeUtil.addShapeless("mmce_dimensional_binder", <mmce_complement:mechanical_binding_tool>, [
+RecipeUtil.addShapeless("mmce_dimensional_binder", <mmce_complement:mechanical_binding_tool>, 
     [<additions:modular_dimensional_magnifier>]
-]);
-RecipeUtil.addShapeless("mmce_dimensional_binder_reverse", <additions:modular_dimensional_magnifier>, [
+);
+RecipeUtil.addShapeless("mmce_dimensional_binder_reverse", <additions:modular_dimensional_magnifier>, 
     [<mmce_complement:mechanical_binding_tool>]
-]);
+);
 RecipeUtil.addShapeless("noxexeum_dust", <gct_additions:noxexeum_dust> * 2, 
     [<gct_additions:bninz_dust>, <minecraft:soul_sand>, <thermalfoundation:material:768>, <minecraft:redstone>]
 );
@@ -555,21 +555,21 @@ RecipeUtil.addShapeless("naturaeum_dust", <gct_additions:naturaeum_dust> * 2,
 RecipeUtil.addShapeless("tonitruium_dust", <gct_additions:tonitruium_dust> * 2, 
     [<gct_additions:bthdz_dust>, <minecraft:flint>, <appliedenergistics2:material:3>, <minecraft:redstone>]
 );
-RecipeUtil.addShapeless("bninz_dust", <gct_additions:bninz_dust> * 2, [
+RecipeUtil.addShapeless("bninz_dust", <gct_additions:bninz_dust> * 2, 
     [<gct_additions:bninz_rod>]
-]);
-RecipeUtil.addShapeless("bligtz_dust", <gct_additions:bligtz_dust> * 2, [
+);
+RecipeUtil.addShapeless("bligtz_dust", <gct_additions:bligtz_dust> * 2, 
     [<gct_additions:bligtz_rod>]
-]);
-RecipeUtil.addShapeless("bnatuz_dust", <gct_additions:bnatuz_dust> * 2, [
+);
+RecipeUtil.addShapeless("bnatuz_dust", <gct_additions:bnatuz_dust> * 2, 
     [<gct_additions:bnatuz_rod>]
-]);
-RecipeUtil.addShapeless("bthdz_dust", <gct_additions:bthdz_dust> * 2, [
+);
+RecipeUtil.addShapeless("bthdz_dust", <gct_additions:bthdz_dust> * 2, 
     [<gct_additions:bthdz_rod>]
-]);
-RecipeUtil.addShapeless("evoporation_block_change", <gctcore:thermal_evaporation_block>, [
+);
+RecipeUtil.addShapeless("evoporation_block_change", <gctcore:thermal_evaporation_block>, 
     [<mekanism:basicblock2>]
-]);
-RecipeUtil.addShapeless("evoporation_block_change_reverse", <mekanism:basicblock2>, [
+);
+RecipeUtil.addShapeless("evoporation_block_change_reverse", <mekanism:basicblock2>, 
     [<gctcore:thermal_evaporation_block>]
-]);
+);

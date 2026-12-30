@@ -6,17 +6,14 @@
 #priority 800
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
 import crafttweaker.liquid.ILiquidStack;
-import crafttweaker.oredict.IOreDictEntry;
 
 import mods.nuclearcraft.Melter;
 import mods.nuclearcraft.ChemicalReactor;
 import mods.nuclearcraft.Supercooler;
 import mods.nuclearcraft.Electrolyzer;
 import mods.nuclearcraft.Pressurizer;
-import mods.nuclearcraft.RadiationScrubber;
 import mods.nuclearcraft.Radiation;
 import mods.nuclearcraft.Crystallizer;
 import mods.nuclearcraft.Separator;
@@ -25,7 +22,6 @@ import mods.nuclearcraft.Centrifuge;
 import mods.nuclearcraft.SaltMixer;
 import mods.nuclearcraft.IngotFormer;
 import mods.nuclearcraft.Infuser;
-import mods.nuclearcraft.Registration;
 import mods.nuclearcraft.Extractor;
 import mods.nuclearcraft.MultiblockInfiltrator;
 import mods.nuclearcraft.InfiltratorPressureFluid;

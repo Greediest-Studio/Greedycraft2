@@ -5,17 +5,21 @@
 
 #priority 100
 
-events.onWorldTick(function(event as crafttweaker.event.WorldTickEvent) {
+import crafttweaker.event.PlayerLoggedInEvent;
+import crafttweaker.event.PlayerRespawnEvent;
+import crafttweaker.event.WorldTickEvent;
+
+events.onWorldTick(function(event as WorldTickEvent) {
     if (event.world.getWorldTime() as long % 100 == 0 && event.phase == "END" && event.side == "SERVER") {
         event.world.gameRules.setOrCreateGameRule("keepInventory", "true");
     }
 });
 
-events.onPlayerRespawn(function(event as crafttweaker.event.PlayerRespawnEvent) {
+events.onPlayerRespawn(function(event as PlayerRespawnEvent) {
     event.player.world.gameRules.setOrCreateGameRule("keepInventory", "true");
 });
 
-events.onPlayerLoggedIn(function(event as crafttweaker.event.PlayerLoggedInEvent) {
+events.onPlayerLoggedIn(function(event as PlayerLoggedInEvent) {
     event.player.world.gameRules.setOrCreateGameRule("keepInventory", "true");
     server.commandManager.executeCommand(server, "/gamerule keepInventory true");
 });

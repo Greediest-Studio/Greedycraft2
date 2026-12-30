@@ -6,7 +6,6 @@
 #priority 1000
 
 import crafttweaker.item.IItemStack;
-import crafttweaker.oredict.IOreDict;
 import crafttweaker.oredict.IOreDictEntry;
 import crafttweaker.item.IIngredient;
 import crafttweaker.liquid.ILiquidStack;
@@ -16,7 +15,6 @@ import mods.tconstruct.Casting;
 import mods.tconstruct.Alloy;
 import mods.tconstruct.Fuel;
 import mods.tcomplement.highoven.HighOven;
-import mods.tcomplement.highoven.MixRecipeBuilder;
 import mods.moretcon.MoreTCon;
 
 val VOLUME_BLOCK = 1296;

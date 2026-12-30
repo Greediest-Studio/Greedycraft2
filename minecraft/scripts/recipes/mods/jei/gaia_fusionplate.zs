@@ -5,7 +5,6 @@
 
 #priority 1400
 
-import crafttweaker.item.IItemStack;
 
 import mods.jei.JEI;
 import mods.randomtweaker.jei.IJeiPanel;

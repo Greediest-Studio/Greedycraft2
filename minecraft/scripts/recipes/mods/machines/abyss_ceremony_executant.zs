@@ -6,27 +6,13 @@
 
 #priority 20
 
-import crafttweaker.oredict.IOreDictEntry;
 import crafttweaker.item.IItemStack;
-import crafttweaker.data.IData;
 import crafttweaker.item.IIngredient;
-import crafttweaker.liquid.ILiquidStack;
-import crafttweaker.entity.IEntityDefinition;
-import crafttweaker.util.Position3f;
 
 import mods.modularmachinery.RecipeBuilder;
-import mods.modularmachinery.MachineUpgradeBuilder;
-import mods.modularmachinery.MachineUpgradeHelper;
 import mods.modularmachinery.MachineModifier;
-import mods.modularmachinery.IMachineController;
 import mods.modularmachinery.RecipePrimer;
-import mods.modularmachinery.RecipeModifier;
-import mods.modularmachinery.RecipeModifierBuilder;
-import mods.modularmachinery.FactoryRecipeThread;
-import mods.modularmachinery.RecipeAdapterBuilder;
-import mods.modularmachinery.RecipeCheckEvent;
 import mods.modularmachinery.ControllerGUIRenderEvent;
-import mods.modularmachinery.IngredientArrayPrimer;
 import mods.modularmachinery.IngredientArrayBuilder;
 import mods.modularmachinery.MMEvents;
 import mods.modularmachinery.ControllerMode;
