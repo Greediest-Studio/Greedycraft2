@@ -84,7 +84,7 @@ $expand IMachineController$getAltarLP() as string {
 
 function outputValue(data as IData) as IBigDecimal {
     val xj = isNull(data.xj) ? 0 : data.xj as int;
-    return xj > 200 ? IBigDecimal.create("86462904") + IBigDecimal.create((4000000 * (xj - 200)) as string) : IBigDecimal.create("5000") * IBigDecimal.create("1.06").pow(xj);
+    return xj > 200 ? IBigDecimal.create("86462904") + IBigDecimal.create((4000000 * (xj - 200)) as string) : IBigDecimal.create("5000") * IBigDecimal.create("1.05").pow(xj);
 }
 
 function getStoredAltarLP(controller as IMachineController) as IBigInteger {
