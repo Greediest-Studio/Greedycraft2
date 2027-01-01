@@ -6,6 +6,7 @@
 #priority 90
 
 import mods.ticlib.TicTool;
+import mods.zenutils.NetworkHandler;
 import crafttweaker.event.PlayerTickEvent;
 import crafttweaker.data.IData;
 import crafttweaker.damage.IDamageSource;
@@ -38,6 +39,13 @@ import native.net.minecraft.item.ItemStack;
 import native.baubles.api.BaublesApi;
 import native.baubles.api.inv.SlotDefinition;
 import native.baubles.common.init.SlotDefinitions;
+import native.c4.conarm.lib.tinkering.TinkersArmor;
+import native.slimeknights.tconstruct.library.materials.Material;
+import native.slimeknights.tconstruct.library.tinkering.PartMaterialType;
+import native.slimeknights.tconstruct.library.tinkering.TinkersItem;
+import native.slimeknights.tconstruct.library.traits.ITrait;
+import native.slimeknights.tconstruct.library.utils.TagUtil;
+import native.slimeknights.tconstruct.library.utils.TinkerUtil;
 import native.slimeknights.tconstruct.library.utils.ToolHelper;
 
 val advancementMap as string[string] = {
@@ -501,6 +509,128 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
         if (player.health > player.maxHealth) {
             player.health = player.maxHealth;
         }
+    }
+
+    // Dubhe Radiance
+    var hasDubhe as bool = false;
+    var dubheLevel as int = 0;
+    if (player.health > 0.0f) {
+        var equipment as IItemStack[] = [player.mainHandHeldItem, player.offHandHeldItem];
+        for piece in player.armorInventory {
+            equipment += piece;
+        }
+        for slot in 0 to equipment.length {
+            val piece = equipment[slot];
+            val traitId = slot < 2 ? "dubhe_radiance" : "dubhe_radiance_armor";
+            if (isNull(piece) || !TicTool.hasTrait(piece, traitId) || (slot >= 2 && ToolHelper.isBroken(piece.native))) {
+                continue;
+            }
+            hasDubhe = true;
+            if (dubheLevel == 15) {
+                break;
+            }
+            val item = piece.native.getItem();
+            var parts as PartMaterialType[] = [];
+            if (item instanceof TinkersItem) {
+                for part in (item as TinkersItem).getRequiredComponents().toArray() {
+                    parts += part as PartMaterialType;
+                }
+            } else if (item instanceof TinkersArmor) {
+                for part in (item as TinkersArmor).getRequiredComponents().toArray() {
+                    parts += part as PartMaterialType;
+                }
+            }
+            val materials = TinkerUtil.getMaterialsFromTagList(TagUtil.getBaseMaterialsTagList(piece.native)).toArray();
+            for partIndex in 0 to parts.length {
+                if (partIndex >= materials.length || dubheLevel == 15) {
+                    break;
+                }
+                val material as Material = materials[partIndex] as Material;
+                for entry in parts[partIndex].getApplicableTraitsForMaterial(material).toArray() {
+                    val trait as ITrait = entry as ITrait;
+                    if (trait.getIdentifier() == traitId) {
+                        dubheLevel += 1;
+                        break;
+                    }
+                }
+            }
+        }
+    }
+    val dubheTag = "greedycraft.bigdipper.dubhe";
+    if (hasDubhe && !(player.tags has dubheTag)) {
+        player.addTag(dubheTag);
+    } else if (!hasDubhe && player.tags has dubheTag) {
+        player.removeTag(dubheTag);
+    }
+
+    val starTags = player.tags;
+    val starData = player.native.getEntityData();
+    var activeStars as int = 0;
+    var starMask as int = 0;
+    var starLevels as int = 0;
+    var starBit as int = 1;
+    var levelPlace as int = 1;
+    for star in bigDipperStars {
+        if (starTags has ("greedycraft.bigdipper." + star)) {
+            activeStars += 1;
+            starMask += starBit;
+            var level as int = dubheLevel;
+            if (star != "dubhe") {
+                level = starData.getInteger("greedycraft.bigdipper.level." + star);
+                level = level < 1 ? 1 : (level > 15 ? 15 : level);
+            }
+            starLevels += level * levelPlace;
+        }
+        starBit *= 2;
+        levelPlace *= 16;
+    }
+
+    val dubheHealth = player.getAttribute("generic.maxHealth");
+    if (!isNull(dubheHealth)) {
+        val healthScale as double[] = [0.0d, 0.05d, 0.10d, 0.16d, 0.22d, 0.29d, 0.36d, 0.45d];
+        val bonus as double = starTags has dubheTag ? healthScale[activeStars] : 0.0d;
+        val modifierId = "64c78b43-24e4-4720-a31f-f6d89bca81c2";
+        val previousModifier = dubheHealth.getModifier(modifierId);
+        if (isNull(previousModifier) || previousModifier.amount != bonus) {
+            if (!isNull(previousModifier)) {
+                dubheHealth.removeModifier(modifierId);
+            }
+            if (bonus > 0.0d) {
+                dubheHealth.applyModifier(AttributeModifier.createModifier("generic.maxHealth", bonus, 2, modifierId));
+            }
+            if (player.health > player.maxHealth) {
+                player.health = player.maxHealth;
+            }
+        }
+    }
+
+    // Dubhe uses the same healing attribute and stacking operation as Divine Grace.
+    val dubheHealing = player.getAttribute("tconevo.healingReceived");
+    if (!isNull(dubheHealing)) {
+        val healingBonus = dubheLevel * 0.08d;
+        val modifierId = "857a8bf8-21a4-4bae-afc3-bc4d0f022bcd";
+        val previousModifier = dubheHealing.getModifier(modifierId);
+        if (isNull(previousModifier) || previousModifier.amount != healingBonus) {
+            if (!isNull(previousModifier)) {
+                dubheHealing.removeModifier(modifierId);
+            }
+            if (healingBonus > 0.0d) {
+                dubheHealing.applyModifier(AttributeModifier.createModifier("tconevo.healingReceived", healingBonus, 1, modifierId));
+            }
+        }
+    }
+
+    if (starData.getInteger("greedycraft.bigDipperLastSent") != starMask + 1
+        || starData.getInteger("greedycraft.bigDipperLastLevels") != starLevels
+        || player.world.native.getTotalWorldTime() % 40 == 0) {
+        starData.setInteger("greedycraft.bigDipperLastSent", starMask + 1);
+        starData.setInteger("greedycraft.bigDipperLastLevels", starLevels);
+        val activeMask = starMask;
+        val activeLevels = starLevels;
+        NetworkHandler.sendTo("greedycraftBigDipperLevels", player, function(byteBuf) {
+            byteBuf.writeInt(activeMask);
+            byteBuf.writeInt(activeLevels);
+        });
     }
 
     //Exskeletal Trait

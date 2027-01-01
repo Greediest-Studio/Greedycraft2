@@ -622,3 +622,19 @@ Infusion.registerRecipe("giant_talisman", "", <gctcore:giant_talisman>, 40, [
     <ore:blockHighfield>,
     <ore:blockValkyrie>
 ]);
+
+Infusion.registerRecipe("replay_matrix", "", <additions:replay_matrix_ingot>, 12, [
+    <aspect:sonus> * 100,
+    <aspect:ordo> * 90,
+    <aspect:potentia> * 80,
+    <aspect:metallum> * 40
+], <ore:ingotFusionMatrix>, [
+    <ore:record>,
+    <ore:gemSing>,
+    <ore:record>,
+    <ore:gemDiamondSakura>,
+    <ore:record>,
+    <ore:gemSing>,
+    <ore:record>,
+    <ore:gemDiamondSakura>
+]);

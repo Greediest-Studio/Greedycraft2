@@ -868,11 +868,11 @@
 	#Maximum number of rasterized LaTeX/SVG entries kept by the LRU cache (16-1024).
 	rasterCacheEntries = 192
 	#Enable all JSVG-supported static features and embedded resources; scripts remain disabled.
-	fullSvg = false
+	fullSvg = true
 	#Align LaTeX inline content to the active FontRenderer line height.
-	latexMatchLineHeight = false
+	latexMatchLineHeight = true
 	#Render explicit local, resource-pack and external SVG tokens.
-	svg = false
+	svg = true
 	#Show tooltip layout bounds while the F3 debug overlay is visible.
 	tooltipLayoutDebug = false
 	#Render bounded single-line Markdown through the standard text pipeline.
@@ -882,7 +882,7 @@
 	#LaTeX raster oversampling factor (1-8).
 	latexOversample = 2.0
 	#Render $...$ and $$...$$ formulas through JLaTeXMath.
-	latex = false
+	latex = true
 	#Persist rasterized LaTeX, SVG, and local image results to disk across restarts.
 	diskCacheEnabled = true
 	#Maximum disk space used by the UIE inline raster cache (8-1024 MB).

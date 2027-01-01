@@ -6047,3 +6047,9 @@ chivalryTrait.color = Color.fromHex("a95dbe").getIntColor();
 chivalryTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.chivalryTrait.name");
 chivalryTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.chivalryTrait.desc");
 chivalryTrait.register();
+
+val dubheRadianceTrait = ArmorTraitBuilder.create("dubhe_radiance");
+dubheRadianceTrait.color = Color.fromHex("e0e7ff").getIntColor();
+dubheRadianceTrait.localizedName = game.localize("greedycraft.tconstruct.armor_trait.dubheRadianceTrait.name");
+dubheRadianceTrait.localizedDescription = game.localize("greedycraft.tconstruct.armor_trait.dubheRadianceTrait.desc");
+dubheRadianceTrait.register();

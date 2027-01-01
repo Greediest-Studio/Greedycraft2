@@ -6619,3 +6619,9 @@ replayTrait.color = Color.fromHex("a95dbe").getIntColor();
 replayTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.replayTrait.name");
 replayTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.replayTrait.desc");
 replayTrait.register();
+
+val dubheRadianceTrait = ToolTraitBuilder.create("dubhe_radiance");
+dubheRadianceTrait.color = Color.fromHex("e0e7ff").getIntColor();
+dubheRadianceTrait.localizedName = game.localize("greedycraft.tconstruct.tool_trait.dubheRadianceTrait.name");
+dubheRadianceTrait.localizedDescription = game.localize("greedycraft.tconstruct.tool_trait.dubheRadianceTrait.desc");
+dubheRadianceTrait.register();

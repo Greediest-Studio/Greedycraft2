@@ -3,11 +3,12 @@ enabled = true
 fixImeInput = true
 
 [brilliant]
-	enabled = false
+	enabled = true
 
 #调试日志选项。
 [debug]
 	overlayEngine = "inherit"
+	overlayStyle = "panel"
 	optimizeOverlay = true
 	cacheOverlayOpacity = 0.78
 	cacheOverlayFps = false
@@ -17,7 +18,6 @@ fixImeInput = true
 	imeInput = false
 	#为 F3/命令收集高频字体渲染器命中/未命中/淘汰计数器、分段计数器和耗时光栅像素统计信息。正常游戏时请禁用。
 	renderStats = false
-	overlayStyle = "panel"
 
 #文字阴影渲染选项。
 [shadow]
@@ -73,6 +73,7 @@ fixImeInput = true
 	#excludeHighMagnification 使用的放大倍率阈值。
 	limitMagnification = 3.0
 	sdfDistanceRange = 4
+	cosmicRgbaAtlas = false
 	#启用 adaptiveRasterScale 时，正交 GUI 文本的 Mipmap LOD 偏移量。
 	overlayMipmapLodBias = -0.5
 	#当有效字体分辨率低于或等于此值时，上传 2 倍最近邻纹理以减少模糊。
@@ -113,7 +114,6 @@ fixImeInput = true
 	mipmapLodBias = -0.3
 	#允许阴影文本使用平滑过滤的最小有效字体分辨率。
 	smoothShadowThreshold = 24.0
-	cosmicRgbaAtlas = false
 
 #输入行为调整。
 [input]
@@ -177,8 +177,8 @@ fixImeInput = true
 		sign = true
 
 [ui]
-	showMainMenuBranding = false
 	enableEasterEgg = false
+	showMainMenuBranding = false
 
 #实验性功能。
 [laboratory]
@@ -186,7 +186,7 @@ fixImeInput = true
 	#匹配 RGB Chat Vintage：当 #RGB 标记开始新的颜色段时，清除粗体/斜体等样式。
 	hexChatResetStyles = true
 	#在原版和 ModularUI 文本输入框中启用逐字段撤销/重做历史记录（Ctrl+Z、Ctrl+Y、Ctrl+Shift+Z）。
-	textUndoRedo = false
+	textUndoRedo = true
 	#实验性 #RRGGBB 聊天渲染，适用于 Cosmic 文本后端。
 	hexChat = false
 

@@ -30,8 +30,8 @@
     }
   },
   "color": "#a95dbe",
-  "craftable": true,
-  "madeInToolForge": false,
+  "craftable": false,
+  "madeInToolForge": true,
   "createMeltingRecipes": true,
   "fluidNames": ["replay_matrix"],
   "meltingTemperature": 1000,

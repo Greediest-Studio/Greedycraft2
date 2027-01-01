@@ -3376,6 +3376,22 @@ putrallium.addPlatesMaterialStats(30, 1000, 28);
 putrallium.addTrimMaterialStats(1000);
 putrallium.register();
 
+val dubhe_crystal = ExtendedMaterialBuilder.create("dubhe_crystal");
+dubhe_crystal.color = Color.fromHex("FFD768").getIntColor();
+dubhe_crystal.craftable = true;
+dubhe_crystal.castable = false;
+dubhe_crystal.representativeItem = <item:additions:dubhe_crystal>;
+dubhe_crystal.addItem(<item:additions:dubhe_crystal>);
+dubhe_crystal.localizedName = game.localize("greedycraft.tconstruct.material.dubhe_crystal.name");
+dubhe_crystal.addHeadMaterialStats(25200, 29, 232, 13);
+dubhe_crystal.addHandleMaterialStats(3.8, 5400);
+dubhe_crystal.addExtraMaterialStats(5600);
+dubhe_crystal.addBowMaterialStats(getDrawSpeed(1.3) as float, 3.6, 235);
+dubhe_crystal.addCoreMaterialStats(2650, 230);
+dubhe_crystal.addPlatesMaterialStats(31, 1050, 29);
+dubhe_crystal.addTrimMaterialStats(1050);
+dubhe_crystal.register();
+
 val order_scale = ExtendedMaterialBuilder.create("order_scale");
 order_scale.color = Color.fromHex("ffffff").getIntColor();
 order_scale.craftable = true;

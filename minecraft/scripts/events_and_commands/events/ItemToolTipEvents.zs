@@ -8,6 +8,7 @@ import crafttweaker.data.IData;
 import native.net.minecraftforge.event.entity.player.ItemTooltipEvent;
 import native.net.minecraft.client.gui.GuiScreen;
 import mods.ticlib.TicTool;
+import mods.zenutils.NetworkHandler;
 import mods.ctutils.utils.Math;
 
 var EIOitemLevelList as string[string] = {
@@ -93,6 +94,11 @@ function getBrightAltarCrystalTooltip(itemStack as IItemStack) as string {
     val constellationName as string = brightAltarTooltipConstellationNames[constellationId];
     return "§7璀璨祭坛增幅: §b" ~ constellationName ~ "\n§7产率: §6" ~ formatBrightAltarTooltipPercent(yieldBonus) ~ "\n§7速度: §6" ~ formatBrightAltarTooltipPercent(speedBonus);
 }
+
+NetworkHandler.registerServer2ClientMessage("greedycraftBigDipperLevels", function(player, byteBuf) {
+    player.native.getEntityData().setInteger("greedycraft.bigDipperMask", byteBuf.readInt());
+    player.native.getEntityData().setInteger("greedycraft.bigDipperLevels", byteBuf.readInt());
+});
 
 events.register(function(event as ItemTooltipEvent) {
 
@@ -200,6 +206,88 @@ events.register(function(event as ItemTooltipEvent) {
                 if (event.getToolTip().length >= toolTipListLength - 2) {
                     event.getToolTip()[0 .. (toolTipListLength - 3)].add("已走过生物群系数量：" + list.length);
                 }
+            }
+        }
+
+        // Big Dipper Radiance
+        var starTraitNames as string[] = [];
+        for star in bigDipperStars {
+            val traitId = star + "_radiance";
+            if (TicTool.hasTrait(itemStack, traitId)) {
+                starTraitNames += game.localize("greedycraft.tconstruct.tool_trait." + star + "RadianceTrait.name");
+            }
+            if (TicTool.hasTrait(itemStack, traitId + "_armor")) {
+                starTraitNames += game.localize("greedycraft.tconstruct.armor_trait." + star + "RadianceTrait.name");
+            }
+        }
+        if (starTraitNames.length > 0) {
+            val tooltips = event.getToolTip();
+            var starLine as int = -1;
+            for line in 1 to tooltips.length {
+                for traitName in starTraitNames {
+                    if (traitName != "" && tooltips[line] has traitName) {
+                        starLine = line;
+                        break;
+                    }
+                }
+                if (starLine >= 0) {
+                    break;
+                }
+            }
+            if (starLine >= 0) {
+                val viewer = event.getEntityPlayer();
+                var mask as int = isNull(viewer) ? 0 : viewer.getEntityData().getInteger("greedycraft.bigDipperMask");
+                var packedLevels as int = isNull(viewer) ? 0 : viewer.getEntityData().getInteger("greedycraft.bigDipperLevels");
+                var lit as bool[] = [];
+                var levels as int[] = [];
+                var colors as string[] = [];
+                val levelColors as string[] = ["white", "%2399E68A", "%2356A8FF", "%23B77AFF", "%23FFA74D"];
+                for star in bigDipperStars {
+                    val active = mask % 2 == 1;
+                    val level = packedLevels % 16;
+                    lit += active;
+                    levels += level;
+                    val band as int = level > 0 ? (level - 1) / 3 : 0;
+                    colors += active ? levelColors[band] : "%23555555";
+                    mask = mask / 2;
+                    packedLevels = packedLevels / 16;
+                }
+
+                // Draw the numerals as SVG strokes so they do not depend on a font.
+                val roman as string[] = ["", "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII", "XIII", "XIV", "XV"];
+                val x as int[] = [150, 143, 104, 108, 77, 47, 13];
+                val y as int[] = [17, 45, 41, 24, 20, 12, 23];
+                var svg as string = "%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='52' viewBox='0 0 160 52'%3E";
+                for starIndex in 0 to 6 {
+                    val next = starIndex + 1;
+                    val color = lit[starIndex] && lit[next] ? "white" : "%23555555";
+                    svg += "%3Cpath d='M" + x[starIndex] + " " + y[starIndex] + "L" + x[next] + " " + y[next]
+                        + "' stroke='" + color + "' stroke-width='1.8'/%3E";
+                }
+                for starIndex in 0 to 7 {
+                    val color = colors[starIndex];
+                    svg += "%3Ccircle cx='" + x[starIndex] + "' cy='" + y[starIndex] + "' r='3' fill='" + color + "'/%3E";
+                    if (lit[starIndex] && levels[starIndex] > 0) {
+                        val numeral = roman[levels[starIndex]];
+                        val top = y[starIndex] - 11;
+                        var left as int = x[starIndex] - (numeral.length * 4 - 1) / 2;
+                        var strokes as string = "";
+                        for letter in 0 to numeral.length {
+                            val glyph = numeral.substring(letter, letter + 1);
+                            if (glyph == "I") {
+                                strokes += "M" + (left + 1) + " " + top + "v5";
+                            } else if (glyph == "V") {
+                                strokes += "M" + left + " " + top + "l1.5 5 1.5-5";
+                            } else {
+                                strokes += "M" + left + " " + top + "l3 5m0-5l-3 5";
+                            }
+                            left += 4;
+                        }
+                        svg += "%3Cpath d='" + strokes + "' fill='none' stroke='" + color + "'/%3E";
+                    }
+                }
+                svg += "%3C/svg%3E";
+                event.getToolTip()[0 .. (starLine + 1)].add("<svg:data:image/svg+xml," + svg + ">[height=34]");
             }
         }
 
