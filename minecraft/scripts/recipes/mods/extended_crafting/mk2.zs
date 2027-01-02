@@ -193,13 +193,6 @@ TableCrafting.addShaped(0, <gct_additions:rune_active_10>, [
 	[<ore:dustPhotonium>, <ore:dustShadowium>, <ore:dustElfsteel>, <ore:dustShadowium>, <ore:dustPhotonium>], 
 	[null, <ore:dustPhotonium>, <ore:dustShadowium>, <ore:dustPhotonium>, null]
 ]);
-TableCrafting.addShaped(0, <gct_additions:naturalline>, [
-	[null, null, null, null, null], 
-	[null, <gct_additions:naturalline_scrap>, <gct_additions:naturalline_scrap>, <gct_additions:naturalline_scrap>, null], 
-	[null, <gct_additions:naturalline_scrap>, <gct_additions:naturalline_scrap>, <gct_additions:naturalline_scrap>, null], 
-	[null, <gct_additions:naturalline_scrap>, <gct_additions:naturalline_scrap>, <gct_additions:naturalline_scrap>, null], 
-	[null, null, null, null, null]
-]);
 TableCrafting.addShaped(0, <additions:sanite_ethaxium_capsule> * 16, [
 	[null, null, null, null, null], 
 	[null, <ore:ingotSanite>, <ore:ingotEthaxium>, <ore:ingotEthaxium>, null], 
