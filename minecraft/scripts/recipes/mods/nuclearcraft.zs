@@ -962,7 +962,7 @@ for plant in ErebusPlants {
 }
 
 Extractor.addRecipe(<gct_additions:botanical_soul>, <botania:manaresource:5>, <liquid:concentrated_plant_essence> * 200, 10.0d, 8.0d);
-Extractor.addRecipe(<gct_additions:botanical_stone>, <gct_additions:alf_stone>, <liquid:concentrated_plant_essence> * 50, 1.5d, 4.0d);
+Extractor.addRecipe(<gct_additions:botanical_stone>, <gct_additions:alf_stone>, <liquid:concentrated_plant_essence> * 250, 1.5d, 4.0d);
 Extractor.addRecipe(<additions:tarantula_poison_bottle>, <minecraft:glass_bottle>, <liquid:tarantula_poison> * 250, 0.05d, 0.1d);
 
 DecayHastener.addRecipe(<ore:dustIridium192>, <mekanism:dust:2>, 0.12d, 1.0d, number(850.0d, u));
