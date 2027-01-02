@@ -1868,26 +1868,6 @@ RecipeUtil.addShaped("spawnegg_ac_dragonminion", <minecraft:spawn_egg>.withTag({
 	[<abyssalcraft:platec>, <ore:listAllegg>, <abyssalcraft:platec>], 
 	[null, <ore:ingotLiquifiedCoralium>, null]
 ]);
-RecipeUtil.addShaped("spawnegg_gctadd_bnatuz", <minecraft:spawn_egg>.withTag({EntityTag: {id: "gct_additions:bnatuz"}}), [
-    [null, <ore:ingotCompressite>, null],
-    [<ore:dustPyrotheum>, <ore:egg>, <ore:dustPyrotheum>],
-    [null, <ore:ingotCompressite>, null]
-]);
-RecipeUtil.addShaped("spawnegg_gctadd_bthdz", <minecraft:spawn_egg>.withTag({EntityTag: {id: "gct_additions:bthdz"}}), [
-    [null, <ore:ingotCompressite>, null],
-    [<ore:dustCryotheum>, <ore:egg>, <ore:dustCryotheum>],
-    [null, <ore:ingotCompressite>, null]
-]);
-RecipeUtil.addShaped("spawnegg_gctadd_bligtz", <minecraft:spawn_egg>.withTag({EntityTag: {id: "gct_additions:bligtz"}}), [
-    [null, <ore:ingotCompressite>, null],
-    [<ore:dustAerotheum>, <ore:egg>, <ore:dustAerotheum>],
-    [null, <ore:ingotCompressite>, null]
-]);
-RecipeUtil.addShaped("spawnegg_gctadd_bninz", <minecraft:spawn_egg>.withTag({EntityTag: {id: "gct_additions:bninz"}}), [
-    [null, <ore:ingotCompressite>, null],
-    [<ore:dustPetrotheum>, <ore:egg>, <ore:dustPetrotheum>],
-    [null, <ore:ingotCompressite>, null]
-]);
 RecipeUtil.addShaped("celestial_manipulator_advanced", <gctcore:advanced_celestial_manipulator>, [
     [<ore:blockClearite>, <sereneseasons:season_clock>, <ore:blockClearite>],
     [<ore:ingotSeasonite>, <draconicevolution:celestial_manipulator>, <ore:ingotSeasonite>],
