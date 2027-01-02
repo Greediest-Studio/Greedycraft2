@@ -879,6 +879,16 @@ addBuilderRecipe(<modularmachinery:kabalah_builder_factory_controller>, [
     <gctcore:gct_mana_wood> * 8
 ], 4, 1800);
 
+addBuilderRecipe(<modularmachinery:inworld_crafter_factory_controller>, [
+    <additions:logic_processor_2> * 16,
+    <additions:calculation_processor_2> * 16,
+    <additions:engineering_processor_2> * 16,
+    <crazyae:material:16> * 12,
+    <gct_additions:shalloite> * 96,
+    <ore:ingotThermallite> * 12,
+    <ore:ingotBoundlessAlloy> * 12
+], 4, 16000);
+
 addBuilderRecipe(<modularmachinery:builder_5_factory_controller>, [
     <additions:logic_processor_3> * 20,
     <additions:calculation_processor_3> * 20,
