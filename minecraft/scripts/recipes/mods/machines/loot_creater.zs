@@ -446,8 +446,8 @@ createLootRecipe("cosmilite_loot", [
 createLootRecipe("cosmilite_loot", [
     <minecraft:spawn_egg>.withTag({EntityTag: {id: "thaumadditions:blue_wolf"}})
 ], [
-    <thaumadditions:zeith_fur> * 2
-], 40, 1.2E7 as long, 0);
+    <thaumadditions:zeith_fur> * 5
+], 40, 1.0E6 as long, 0);
 
 //污泥威胁
 createLootRecipe("finallium_loot", [
