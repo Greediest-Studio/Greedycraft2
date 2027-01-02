@@ -74,7 +74,7 @@ events.onBlockBreak(function(event as BlockBreakEvent) {
     }
 });
 
-events.onBlockHarvestDrops(function(event as crafttweaker.event.BlockHarvestDropsEvent) {
+events.onBlockHarvestDrops(function(event as BlockHarvestDropsEvent) {
     if (event.block.definition.id == "minecraft:mob_spawner" && event.isPlayer) {
         event.addItem(<additions:time_fragment>);
         event.addItem(<additions:time_fragment> % 33);

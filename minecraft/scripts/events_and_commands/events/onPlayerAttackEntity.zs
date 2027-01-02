@@ -19,8 +19,9 @@ events.onPlayerAttackEntity(function(event as PlayerAttackEntityEvent) {
     if (!isNull(event.target.definition)) {
         var player as IPlayer = event.player;
         var entity as IEntityLivingBase = event.target;
+        val item = player.mainHandHeldItem;
 
-        if (event.target.definition.id == "minecraft:ender_dragon") {
+        if (event.target.isType(<entity:minecraft:ender_dragon>)) {
             if (entity.health <= 0.0f) {
                 player.world.catenation()
                     .run(function(world, context) {})
@@ -48,7 +49,7 @@ events.onPlayerAttackEntity(function(event as PlayerAttackEntityEvent) {
             event.cancel();
         }
         //dummy fix +
-        if (!isNull(player.mainHandHeldItem) && entity.definition.id == "testdummy:dummy" && (player.mainHandHeldItem.definition.id == "bloodmagic:dagger_of_sacrifice" || player.mainHandHeldItem.definition.id == "bloodarsenal:glass_dagger_of_sacrifice")) {
+        if (!isNull(player.mainHandHeldItem) && entity.isType(<entity:testdummy:dummy>) && (item.isType(<bloodmagic:dagger_of_sacrifice>) || item.isType(<bloodarsenal:glass_dagger_of_sacrifice>))) {
             if (!player.world.remote) {
                 player.sendRichTextStatusMessage(ITextComponent.fromString("§d显然，试炼假人不喜欢献祭刀"));
                 player.attackEntityFrom(IDamageSource.OUT_OF_WORLD(), 10.0);
@@ -58,19 +59,10 @@ events.onPlayerAttackEntity(function(event as PlayerAttackEntityEvent) {
 
         //vethea
         if (!player.world.remote && player.getDimension() == 427 && !isNull(player.mainHandHeldItem) && !player.hasGameStage("vethea_breaker")) {
-            val item = player.mainHandHeldItem;
             if (isNull(item.tag.vetheaBreaker) || item.tag.vetheaBreaker == 0) {
                 player.sendRichTextStatusMessage(ITextComponent.fromString("§d梦魇世界尚未认可你，你还不能使用外来装备！"));
                 event.cancel();
             }
         }
-
-        //print entity.definition.id
-        /*
-        if (!isNull(player.currentItem) && player.currentItem.definition.id == "minecraft:stick") {
-            print(entity.definition.id);
-            player.sendMessage(entity.definition.id);
-        }
-        */
     }
 });

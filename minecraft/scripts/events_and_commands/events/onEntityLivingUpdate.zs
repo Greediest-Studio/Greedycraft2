@@ -38,29 +38,27 @@ events.onEntityLivingUpdate(function(event as EntityLivingUpdateEvent) {
     }
 
     // Extra Skills of Fortress Boss
-    if (!isNull(entity.definition)) {
-        if (entity.definition.id == "thebetweenlands:fortress_boss") {
-            if (entity.world.getWorldTime() % 50 == 0 && entity.health <= (entity.maxHealth / 2) && !isNull(entity.revengeTarget)) {
-                var target as IEntityLivingBase = entity.revengeTarget;
-                var distance as double = Math.sqrt(pow(entity.posX - target.posX, 2.0d) + pow(entity.posY - target.posY, 2.0d) + pow(entity.posZ - target.posZ, 2.0d));
-                if (distance <= 32.0d) {
-                    var centerPos as IBlockPos = target.position.down(1);
-                    var spike as IEntityDefinition = <entity:db:hiero_spike>;
-                    spike.spawnEntity(target.world, centerPos);
-                    spike.spawnEntity(target.world, centerPos.north(2));
-                    spike.spawnEntity(target.world, centerPos.south(2));
-                    spike.spawnEntity(target.world, centerPos.east(2));
-                    spike.spawnEntity(target.world, centerPos.west(2));
-                }
+    if(entity.isType(<entity:thebetweenlands:fortress_boss>)) {
+        if (entity.world.getWorldTime() % 50 == 0 && entity.health <= (entity.maxHealth / 2) && !isNull(entity.revengeTarget)) {
+            var target as IEntityLivingBase = entity.revengeTarget;
+            var distance as double = Math.sqrt(pow(entity.posX - target.posX, 2.0d) + pow(entity.posY - target.posY, 2.0d) + pow(entity.posZ - target.posZ, 2.0d));
+            if (distance <= 32.0d) {
+                var centerPos as IBlockPos = target.position.down(1);
+                var spike as IEntityDefinition = <entity:db:hiero_spike>;
+                spike.spawnEntity(target.world, centerPos);
+                spike.spawnEntity(target.world, centerPos.north(2));
+                spike.spawnEntity(target.world, centerPos.south(2));
+                spike.spawnEntity(target.world, centerPos.east(2));
+                spike.spawnEntity(target.world, centerPos.west(2));
             }
-            if (Math.random() < 0.005) {
-                server.commandManager.executeCommandSilent(entity, "setDecay @a[r=20] 20");
-            }
+        }
+        if (Math.random() < 0.005) {
+            server.commandManager.executeCommandSilent(entity, "setDecay @a[r=20] 20");
         }
     }
 
     //Fix Gaia maxHealth
-    if (!isNull(entity.definition) && entity.definition.id == "botania:doppleganger") {
+    if(entity.isType(<entity:botania:doppleganger>)){
         var playerAmount = 0;
         val pS = Position3f.create(entity.x + 7,entity.y + 4,entity.z + 7);
         val pE = Position3f.create(entity.x - 7,entity.y - 4,entity.z - 7);

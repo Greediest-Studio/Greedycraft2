@@ -92,7 +92,7 @@ function grantAdvancement(player as IPlayer, advancementId as string) {
     } 
 }
 
-events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
+events.onPlayerTick(function(event as PlayerTickEvent) {
 
     if (event.phase != "END" || event.side != "SERVER") {
         return;
@@ -291,11 +291,14 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
             }
         }
     }
+    
     //Astral perk(StarAbility) fix
-    if (!isNull(player.getPerkLevel()) && player.getPerkLevel() > 25 && player.world.getWorldTime() as long % 20 == 0) {
-        player.sendRichTextStatusMessage(ITextComponent.fromString("§d你知道自己干了什么喵，改回去重进游戏喵"));
-        player.addPotionEffect(<potion:minecraft:blindness>.makePotionEffect(50, 0, false, false));
-        player.addPotionEffect(<potion:astralsorcery:potiontimefreeze>.makePotionEffect(50, 0, false, false));
+    if (player.world.getWorldTime() as long % 20 == 0) {
+        if (!isNull(player.getPerkLevel()) && player.getPerkLevel() > 25){
+            player.sendRichTextStatusMessage(ITextComponent.fromString("§d你知道自己干了什么喵，改回去重进游戏喵"));
+            player.addPotionEffect(<potion:minecraft:blindness>.makePotionEffect(50, 0, false, false));
+            player.addPotionEffect(<potion:astralsorcery:potiontimefreeze>.makePotionEffect(50, 0, false, false));
+        }
     }
 
     //Laser Gun Mode Lock
@@ -653,16 +656,6 @@ events.onPlayerTick(function(event as crafttweaker.event.PlayerTickEvent) {
         }
     }
 
-    //Dragon Body Trait
-    var hasDragonBody as int = player.hasTraitAmount("dragon_body_armor");
-    var dragonBodyModifier = AttributeModifier.createModifier("generic.movementSpeed", 0.7f + 0.3f * hasDragonBody as float, 1, "abcdefab-1234-5678-9abc-defabcdefabc");
-    if (hasDragonBody >= 2) {
-        if (!player.getAttribute("generic.movementSpeed").hasModifier(dragonBodyModifier)) {
-            player.getAttribute("generic.movementSpeed").applyModifier(dragonBodyModifier);
-        }
-    } else {
-        if (player.getAttribute("generic.movementSpeed").hasModifier(dragonBodyModifier)) {
-            player.getAttribute("generic.movementSpeed").removeModifier("abcdefab-1234-5678-9abc-defabcdefabc");
-        }
-    }
+    
+
 });
